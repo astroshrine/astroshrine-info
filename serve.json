@@ -27,6 +27,11 @@
       "type": 302
     },
     {
+      "source": "/go",
+      "destination": "/consult",
+      "type": 302
+    },
+    {
       "source": "/go/:code",
       "destination": "https://app-backend-production-a782.up.railway.app/v1/wa/go/:code",
       "type": 302
