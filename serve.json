@@ -22,6 +22,11 @@
       "type": 301
     },
     {
+      "source": "/consult",
+      "destination": "https://play.google.com/store/apps/details?id=com.astroshrine",
+      "type": 302
+    },
+    {
       "source": "/webapp/**",
       "destination": "/",
       "type": 302
