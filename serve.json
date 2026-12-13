@@ -12,13 +12,23 @@
   ],
   "redirects": [
     {
+      "source": "/home",
+      "destination": "/",
+      "type": 301
+    },
+    {
+      "source": "/home.html",
+      "destination": "/",
+      "type": 301
+    },
+    {
       "source": "/download",
-      "destination": "/home#download",
+      "destination": "/#download",
       "type": 301
     },
     {
       "source": "/download.html",
-      "destination": "/home#download",
+      "destination": "/#download",
       "type": 301
     },
     {
