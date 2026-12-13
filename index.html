@@ -35,6 +35,7 @@
 
     <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="hero.css">
+    <!-- TODO: add aggregateRating to MobileApplication once the store rating and review count are confirmed. Not added: a store rating is third-party data and would need a Play Store reference in metadata (see CLAUDE.md). -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -57,7 +58,18 @@
           "url": "https://www.astroshrine.in/",
           "description": "Talk to verified Vedic astrologers on chat and call, make your free Kundli, check Kundli Matching, read your daily Rashifal and book pujas by temple pandits.",
           "applicationCategory": "LifestyleApplication",
-          "publisher": { "@id": "https://www.astroshrine.in/#organization" }
+          "publisher": { "@id": "https://www.astroshrine.in/#organization" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Is the Kundli on AstroShrine free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can make your free Kundli and check Kundli Matching on AstroShrine." } },
+            { "@type": "Question", "name": "Are the astrologers on AstroShrine verified?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. AstroShrine lists verified Vedic astrologers. Our team reviews each astrologer application within 5–7 business days." } },
+            { "@type": "Question", "name": "How does chat and call pricing work?", "acceptedAnswer": { "@type": "Answer", "text": "Sessions are billed by time and paid from your AstroShrine wallet, where 1 point equals 1 INR. Each astrologer sets their own rate for chat and calls. TODO: add the chat and call rates, which the site does not state." } },
+            { "@type": "Question", "name": "Can I book a puja online through AstroShrine?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Pujas are performed by our experienced pandits, and you can book one through AstroShrine. Choose the date and time at checkout, pay online, and see your booking under My Puja Bookings. TODO: confirm how the booking is confirmed to you (for example, by notification or message)." } },
+            { "@type": "Question", "name": "Is my birth data and chat kept private?", "acceptedAnswer": { "@type": "Answer", "text": "Your birth details are used to calculate your Vedic birth chart. All data is encrypted in transit (HTTPS) and stored on secure cloud infrastructure. Astrologers you book can see your display name, profile picture, and the messages you send in a session. They cannot see your phone number, email, wallet balance, or birth details unless you share them in chat. See our Privacy Policy for full details." } }
+          ]
         }
       ]
     }
@@ -615,6 +627,41 @@
     </div>
 </section>
 
+<!-- ============ FAQ ============ -->
+<section class="section reveal home-faq" id="faq">
+    <div class="section-head">
+        <div>
+            <span class="kicker">&bull; Questions</span>
+            <h2>Frequently asked questions</h2>
+        </div>
+    </div>
+
+    <details class="faq-item">
+        <summary>Is the Kundli on AstroShrine free?</summary>
+        <div class="ans">Yes. You can make your free Kundli and check Kundli Matching on AstroShrine.</div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Are the astrologers on AstroShrine verified?</summary>
+        <div class="ans">Yes. AstroShrine lists verified Vedic astrologers. Our team reviews each astrologer application within 5–7 business days.</div>
+    </details>
+
+    <details class="faq-item">
+        <summary>How does chat and call pricing work?</summary>
+        <div class="ans">Sessions are billed by time and paid from your AstroShrine wallet, where 1 point equals 1 INR. Each astrologer sets their own rate for chat and calls. TODO: add the chat and call rates, which the site does not state.</div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Can I book a puja online through AstroShrine?</summary>
+        <div class="ans">Yes. Pujas are performed by our experienced pandits, and you can book one through AstroShrine. Choose the date and time at checkout, pay online, and see your booking under My Puja Bookings. TODO: confirm how the booking is confirmed to you (for example, by notification or message).</div>
+    </details>
+
+    <details class="faq-item">
+        <summary>Is my birth data and chat kept private?</summary>
+        <div class="ans">Your birth details are used to calculate your Vedic birth chart. All data is encrypted in transit (HTTPS) and stored on secure cloud infrastructure. Astrologers you book can see your display name, profile picture, and the messages you send in a session. They cannot see your phone number, email, wallet balance, or birth details unless you share them in chat. See our <a href="privacy-policy.html">Privacy Policy</a> for full details.</div>
+    </details>
+</section>
+
 </main>
 
 <!-- ============ SCROLL POPUP — opens once per page load when the services section reaches mid-screen (script.js) ============ -->
@@ -719,8 +766,8 @@
     <div class="footer-base">
         <span>&copy; 2026 AstroShrine Portal. Timeless Vedic Heritage Preserved.</span>
         <nav>
-            <a href="terms-of-service.html">Terms of Sanctity</a>
-            <a href="privacy-policy.html">Privacy Architecture</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
             <a href="support.html">Support</a>
             <a href="delete-account.html">Delete Account</a>
         </nav>

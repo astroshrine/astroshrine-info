@@ -138,8 +138,8 @@ const text = defineMessages({
     footerNav: "Footer",
     tagline: "Faith • Astrology • Life Solutions",
     footer: "Astrologer console",
-    terms: "Terms of Sanctity",
-    privacy: "Privacy Architecture",
+    terms: "Terms of Service",
+    privacy: "Privacy Policy",
     support: "Support",
   },
 });
