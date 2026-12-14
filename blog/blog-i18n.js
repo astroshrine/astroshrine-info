@@ -1,0 +1,92 @@
+// Language menu for the blog: the same 12 languages as the homepage and the web app (app.astroshrine.in).
+// English is the source text in each blog page. Each text block (heading, paragraph, list item, table cell, caption,
+// menu link) is swapped as a whole, inline links and bold included, from /blog/i18n/<page>.<code>.json, where the keys
+// are the block's English HTML. A block missing from a language stays English, so a new post works at once and shows
+// in other languages as its translations are added (see blog/README.md).
+// The choice is shared with the homepage (localStorage "as-lang").
+(() => {
+    const LANGS = [
+        ["hi", "हिन्दी", "हिं"], ["en", "English", "EN"], ["bn", "বাংলা", "বাং"], ["mr", "मराठी", "मरा"],
+        ["gu", "ગુજરાતી", "ગુજ"], ["pa", "ਪੰਜਾਬੀ", "ਪੰਜ"], ["or", "ଓଡ଼ିଆ", "ଓଡ଼"], ["as", "অসমীয়া", "অস"],
+        ["ta", "தமிழ்", "தமி"], ["te", "తెలుగు", "తెలు"], ["kn", "ಕನ್ನಡ", "ಕನ್ನ"], ["ml", "മലയാളം", "മല"]
+    ];
+    const CODES = LANGS.map(l => l[0]);
+    const KEY = "as-lang";
+    const BLOCKS = "h1,h2,h3,h4,p,li,th,td,figcaption,dt,dd,summary,.b-logo small,.b-links a,.b-btn,.b-crumbs a,.b-crumbs > span:not(:empty),.b-foot nav a";
+    const SKIP = "script,style,.lang-menu,[data-no-i18n]";
+    const norm = s => s.replace(/\s+/g, " ").trim();
+    // the page's name: "index" for /blog, else the post's slug
+    const page = (location.pathname.replace(/\/+$/, "").split("/blog")[1] || "").replace(/^\/|\.html$/g, "") || "index";
+
+    // innermost blocks only (a list item holding a paragraph is swapped through the paragraph)
+    const blocks = [...document.querySelectorAll(BLOCKS)]
+        .filter(el => !el.closest(SKIP) && !el.querySelector(BLOCKS) && norm(el.textContent))
+        .map(el => [el, el.innerHTML]);
+    const alts = [...document.querySelectorAll("img[alt]")].filter(el => norm(el.alt)).map(el => [el, el.alt]);
+    const title = document.title;
+    const desc = document.querySelector('meta[name="description"]');
+    const descEn = desc ? desc.content : "";
+
+    // every English key of this page, for adding translations of a new post
+    window.blogI18nKeys = () => {
+        const keys = [title, descEn, ...blocks.map(b => norm(b[1])), ...alts.map(a => norm(a[1]))].filter(Boolean);
+        return [...new Set(keys)];
+    };
+
+    const dicts = { en: {} };
+    const load = code => dicts[code] ? Promise.resolve(dicts[code])
+        : fetch(`/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = d));
+
+    const menus = [...document.querySelectorAll(".lang-menu")];
+    const apply = (code) => {
+        const d = dicts[code] || {};
+        const tr = en => d[norm(en)];
+        blocks.forEach(([el, en]) => { const t = tr(en); el.innerHTML = t || en; el.lang = t ? code : "en"; });
+        alts.forEach(([el, en]) => { el.alt = tr(en) || en; });
+        document.title = tr(title) || title;
+        if (desc) desc.content = tr(descEn) || descEn;
+        document.documentElement.lang = code;
+        const [, name, short] = LANGS.find(l => l[0] === code);
+        menus.forEach(m => {
+            m.querySelector(".lm-cur").textContent = short;
+            m.querySelector(".lm-btn").setAttribute("aria-label", `Choose language: ${name}`);
+            m.querySelectorAll("[data-lang]").forEach(o => o.setAttribute("aria-selected", o.dataset.lang === code ? "true" : "false"));
+        });
+    };
+    const choose = code => load(code).then(() => apply(code));
+
+    menus.forEach(m => {
+        const btn = m.querySelector(".lm-btn");
+        const list = m.querySelector(".lm-list");
+        list.innerHTML = LANGS.map(([c, name]) =>
+            `<li role="option" tabindex="-1" data-lang="${c}" lang="${c}" aria-selected="false">${name}</li>`).join("");
+        const close = () => { m.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
+        btn.addEventListener("click", e => {
+            e.stopPropagation();
+            const open = !m.classList.contains("open");
+            m.classList.toggle("open", open);
+            btn.setAttribute("aria-expanded", open ? "true" : "false");
+            if (open) (list.querySelector('[aria-selected="true"]') || list.firstElementChild).focus();
+        });
+        list.addEventListener("click", e => {
+            const o = e.target.closest("[data-lang]");
+            if (!o) return;
+            try { localStorage.setItem(KEY, o.dataset.lang); } catch (err) {}
+            choose(o.dataset.lang);
+            close();
+            btn.focus();
+        });
+        list.addEventListener("keydown", e => {
+            const items = [...list.children], i = items.indexOf(document.activeElement);
+            if (e.key === "ArrowDown") { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+            else if (e.key === "ArrowUp") { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+            else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); document.activeElement.click(); }
+            else if (e.key === "Escape") { close(); btn.focus(); }
+        });
+        document.addEventListener("click", e => { if (!m.contains(e.target)) close(); });
+    });
+
+    let lang = "en";
+    try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
+    if (lang !== "en") choose(lang); else apply("en");
+})();
