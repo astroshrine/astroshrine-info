@@ -6,9 +6,9 @@
 // The choice is shared with the homepage (localStorage "as-lang").
 (() => {
     const LANGS = [
-        ["hi", "हिन्दी", "हिं"], ["en", "English", "EN"], ["bn", "বাংলা", "বাং"], ["mr", "मराठी", "मरा"],
-        ["gu", "ગુજરાતી", "ગુજ"], ["pa", "ਪੰਜਾਬੀ", "ਪੰਜ"], ["or", "ଓଡ଼ିଆ", "ଓଡ଼"], ["as", "অসমীয়া", "অস"],
-        ["ta", "தமிழ்", "தமி"], ["te", "తెలుగు", "తెలు"], ["kn", "ಕನ್ನಡ", "ಕನ್ನ"], ["ml", "മലയാളം", "മല"]
+        ["hi", "Hindi", "HI"], ["en", "English", "EN"], ["bn", "Bengali", "BN"], ["mr", "Marathi", "MR"],
+        ["gu", "Gujarati", "GU"], ["pa", "Punjabi", "PA"], ["or", "Odia", "OR"], ["as", "Assamese", "AS"],
+        ["ta", "Tamil", "TA"], ["te", "Telugu", "TE"], ["kn", "Kannada", "KN"], ["ml", "Malayalam", "ML"]
     ];
     const CODES = LANGS.map(l => l[0]);
     const KEY = "as-lang";
