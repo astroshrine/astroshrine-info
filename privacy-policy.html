@@ -55,7 +55,7 @@
   <div class="container doc-hero-inner">
     <div class="crumbs"><a href="index.html">Home</a> · Privacy Policy</div>
     <h1>Privacy Policy</h1>
-    <div class="meta">Last updated: October 8, 2026</div>
+    <div class="meta">Last updated: 15 December 2026</div>
   </div>
 </section>
 
@@ -70,17 +70,21 @@
       <li><a href="#security">5. Storage &amp; Security</a></li>
       <li><a href="#retention">6. Data Retention</a></li>
       <li><a href="#rights">7. Your Rights</a></li>
-      <li><a href="#international">8. Users Outside India</a></li>
-      <li><a href="#children">9. Children's Privacy</a></li>
-      <li><a href="#changes">10. Changes to This Policy</a></li>
-      <li><a href="#contact">11. Contact Us</a></li>
+      <li><a href="#delete">8. Deleting Your Account</a></li>
+      <li><a href="#international">9. Users Outside India</a></li>
+      <li><a href="#children">10. Age Requirement</a></li>
+      <li><a href="#changes">11. Changes to This Policy</a></li>
+      <li><a href="#contact">12. Contact Us</a></li>
     </ul>
   </aside>
 
   <article class="doc-content">
 
     <h2 id="intro">1. Introduction</h2>
-    <p>AstroShrine ("we", "our", "us") operates the AstroShrine mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App. Please read this policy carefully. By using AstroShrine, you consent to the practices described in this policy.</p>
+    <p>AstroShrine Private Limited ("AstroShrine", "we", "our", "us"), Raipur, Chhattisgarh, India, operates the AstroShrine mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our App. Please read this policy carefully. Where we rely on your consent (for example for notifications), we ask for it in the App, and you can withdraw it at any time as described in Section 7.</p>
+    <div class="callout">
+      <strong>AI features:</strong> AI-powered readings are offered only in the Android app and on the website. AI features are not available in the iOS apps, and no data from the iOS apps is sent to an AI provider.
+    </div>
 
     <h2 id="collect">2. Information We Collect</h2>
 
@@ -89,14 +93,15 @@
       <thead><tr><th>Data</th><th>Purpose</th></tr></thead>
       <tbody>
         <tr><td>Name</td><td>Display name in your profile and during consultations</td></tr>
-        <tr><td>Email address</td><td>Account authentication (Google Sign-In), communication</td></tr>
+        <tr><td>Email address</td><td>Account authentication (Google or Apple sign-in), communication</td></tr>
         <tr><td>Phone number</td><td>Account authentication (OTP verification), contact</td></tr>
         <tr><td>Date of birth</td><td>Vedic birth chart calculation (planetary positions at your time of birth)</td></tr>
         <tr><td>Time of birth</td><td>Vedic birth chart calculation (precise house and ascendant calculation)</td></tr>
         <tr><td>Place of birth</td><td>Vedic birth chart calculation (geographic coordinates for chart accuracy)</td></tr>
         <tr><td>Profile picture</td><td>Displayed in your profile and during consultations</td></tr>
         <tr><td>Chat messages</td><td>Facilitating consultation sessions between you and astrologers</td></tr>
-        <tr><td>Payment information</td><td>Processing wallet recharges (handled by Razorpay; we do not store card details)</td></tr>
+        <tr><td>Puja booking details (name, gotra)</td><td>Shared with the partner temple so the priest can take the sankalp for your puja</td></tr>
+        <tr><td>Payment information</td><td>Processing wallet recharges and puja payments (handled by Razorpay; we do not store card details)</td></tr>
       </tbody>
     </table>
 
@@ -108,6 +113,7 @@
         <tr><td>FCM device tokens</td><td>Sending push notifications via Firebase Cloud Messaging</td></tr>
         <tr><td>IP address</td><td>Security, fraud prevention</td></tr>
         <tr><td>App usage data</td><td>Improving our service, analytics</td></tr>
+        <tr><td>Crash reports</td><td>Finding and fixing app crashes</td></tr>
         <tr><td>Device type and OS</td><td>Ensuring app compatibility</td></tr>
       </tbody>
     </table>
@@ -117,38 +123,44 @@
       <thead><tr><th>Service</th><th>Data received</th></tr></thead>
       <tbody>
         <tr><td>Google Sign-In</td><td>Name, email, profile picture (with your consent during OAuth)</td></tr>
+        <tr><td>Sign in with Apple</td><td>Name and email (or an Apple private relay email, if you choose to hide your email)</td></tr>
         <tr><td>Razorpay</td><td>Payment confirmation status (we never receive or store your full card number)</td></tr>
       </tbody>
     </table>
 
     <h2 id="use">3. How We Use Your Information</h2>
     <ul>
-      <li>Providing and maintaining the App's core features (consultations, bookings, AI readings)</li>
+      <li>Providing and maintaining the App's core features (consultations, bookings, pujas)</li>
       <li>Calculating your Vedic birth chart based on your birth details</li>
       <li>Processing payments and managing your wallet balance</li>
       <li>Sending push notifications (booking reminders, session updates, promotions)</li>
       <li>Facilitating chat, audio, and video consultations with astrologers</li>
-      <li>Providing AI-powered astrology readings personalized to your birth chart</li>
+      <li>Providing AI-powered astrology readings personalized to your birth chart (Android app and website only; not available in the iOS apps)</li>
       <li>Communicating with you about your account and our services</li>
       <li>Ensuring security, preventing fraud, and enforcing our terms</li>
       <li>Improving and personalizing your experience</li>
     </ul>
 
     <h2 id="share">4. How We Share Your Information</h2>
-    <p>We do not sell your personal information. We share data with the following categories of third parties solely to operate the App:</p>
+    <p>We do not sell your personal information. We share data with the following service providers (processors) and partners solely to operate the App:</p>
     <table>
       <thead><tr><th>Third party</th><th>Data shared</th><th>Purpose</th></tr></thead>
       <tbody>
-        <tr><td><strong>Supabase</strong> (database)</td><td>Account data, birth chart data, bookings, transactions</td><td>Secure data storage and authentication</td></tr>
-        <tr><td><strong>Razorpay</strong> (payments)</td><td>Payment amount, order ID</td><td>Processing wallet recharge payments</td></tr>
-        <tr><td><strong>Firebase / Google</strong></td><td>Device token, notification content</td><td>Delivering push notifications</td></tr>
+        <tr><td><strong>Supabase</strong> (database and authentication)</td><td>Account data, birth chart data, bookings, transactions</td><td>Secure data storage and sign-in</td></tr>
+        <tr><td><strong>Railway</strong> (hosting)</td><td>Data processed by our servers while handling your requests</td><td>Hosting our backend and website</td></tr>
+        <tr><td><strong>Razorpay</strong> (payments)</td><td>Payment amount, order ID, contact details needed for the payment</td><td>Processing wallet recharges and puja payments</td></tr>
+        <tr><td><strong>Firebase / Google</strong></td><td>Device token, notification content, app usage events, crash reports</td><td>Push notifications, analytics, and crash reporting</td></tr>
         <tr><td><strong>Agora.io</strong></td><td>Audio/video stream data, user ID</td><td>Live audio/video calls and livestreams</td></tr>
+        <tr><td><strong>MSG91</strong></td><td>Phone number</td><td>Sending SMS one-time passwords (OTP) for sign-in</td></tr>
+        <tr><td><strong>Apple</strong> and <strong>Google</strong></td><td>Sign-in tokens</td><td>Sign in with Apple and Google Sign-In</td></tr>
+        <tr><td><strong>Partner temple</strong></td><td>Name and gotra you enter for a puja booking</td><td>Performing the puja and taking the sankalp in your name</td></tr>
         <tr><td><strong>Pusher</strong></td><td>User ID, channel events</td><td>Real-time chat and event delivery</td></tr>
-        <tr><td><strong>Anthropic</strong></td><td>Birth chart data, user questions (anonymized)</td><td>Generating AI astrology responses</td></tr>
+        <tr><td><strong>Anthropic</strong></td><td>Birth chart data and the questions you ask the AI (Android app and website only)</td><td>Generating AI astrology responses</td></tr>
         <tr><td><strong>AWS S3</strong></td><td>Profile pictures, chat media files</td><td>Secure file storage and CDN delivery</td></tr>
         <tr><td><strong>Google Cloud</strong></td><td>OAuth tokens</td><td>Google Sign-In authentication</td></tr>
       </tbody>
     </table>
+    <p>Every third party we share your data with provides the same or equal protection of your personal data as described in this Privacy Policy. They may use your data only to provide their service to us, and not for their own purposes.</p>
     <div class="callout">
       <strong>Astrologers</strong> you book sessions with can see your display name, profile picture, and the messages or questions you send during a session. They do not have access to your phone number, email, wallet balance, or birth details unless you share them in chat.
     </div>
@@ -166,12 +178,12 @@
     <h2 id="retention">6. Data Retention</h2>
     <ul>
       <li><strong>Account data:</strong> Retained as long as your account is active</li>
-      <li><strong>Birth chart data:</strong> Retained as long as your account is active (needed for AI readings)</li>
+      <li><strong>Birth chart data:</strong> Retained as long as your account is active (needed for your birth chart and readings)</li>
       <li><strong>Chat messages:</strong> Retained for the duration of your account for consultation history</li>
       <li><strong>Payment records:</strong> Retained for 7 years as required by financial regulations</li>
-      <li><strong>AI conversation history:</strong> Retained as long as your account is active; you can delete individual sessions</li>
+      <li><strong>AI conversation history (Android app and website):</strong> Retained as long as your account is active; you can delete individual sessions</li>
       <li><strong>Push notification tokens:</strong> Automatically deactivated on logout; stale tokens cleaned on delivery failure</li>
-      <li>Upon account deletion, your personal data is removed within 30 days (see our <a href="delete-account.html">Data Deletion page</a>)</li>
+      <li>Upon account deletion, your personal data is removed within 30 days (see Section 8 and our <a href="delete-account.html">Data Deletion page</a>)</li>
       <li><strong>Deletion record:</strong> A deletion record (your name, phone number, email, the date of deletion and your account totals) is kept for 1 year for support, dispute and fraud-prevention purposes, then your name, phone number and email are removed from it. The same phone number or email can be used to create a new account 24 hours after deletion</li>
     </ul>
 
@@ -180,32 +192,42 @@
     <ul>
       <li><strong>Access</strong> your personal data (viewable in your app profile and consultation history)</li>
       <li><strong>Correct</strong> your personal data (editable in your profile settings)</li>
-      <li><strong>Delete</strong> your account and associated data (see <a href="delete-account.html">Data Deletion</a>)</li>
-      <li><strong>Withdraw consent</strong> for notifications (adjustable in notification preferences)</li>
+      <li><strong>Delete</strong> your account and associated data (see Section 8)</li>
+      <li><strong>Withdraw consent</strong> at any time. You can turn off notifications in your notification preferences or your device settings. To withdraw consent for any other processing, email us at <a href="mailto:priyasharan@astroshrine.in">priyasharan@astroshrine.in</a>. Withdrawing consent does not affect processing that happened before</li>
       <li><strong>Object</strong> to data processing (contact us at the email below)</li>
     </ul>
 
-    <h2 id="international">8. Users Outside India</h2>
+    <h2 id="delete">8. Deleting Your Account</h2>
+    <p>You can delete your account at any time from inside the App:</p>
+    <ol>
+      <li>Open the App and go to <strong>Profile</strong></li>
+      <li>Tap <strong>Account Settings</strong></li>
+      <li>Tap <strong>Delete Account</strong> and confirm</li>
+    </ol>
+    <p>You can also request deletion without the App on our <a href="delete-account.html">Delete Account page</a>, or by emailing <a href="mailto:priyasharan@astroshrine.in">priyasharan@astroshrine.in</a>. What is kept after deletion, and for how long, is described in Section 6.</p>
+
+    <h2 id="international">9. Users Outside India</h2>
     <p>AstroShrine is operated by AstroShrine Private Limited, Raipur, India, and is available to users in other countries. If you use the App from outside India:</p>
     <ul>
-      <li><strong>Where your data goes:</strong> your information is processed by us in India and stored with our cloud and service providers (such as Supabase, Razorpay, Google and our SMS and notification providers), whose servers may be located in India or other countries. We use providers that protect data with encryption and contractual safeguards.</li>
-      <li><strong>Why we process it:</strong> to provide the services you ask for (your account, consultations, readings and payments), with your consent (for example birth details, photos for face or palm reading, and notifications), to meet legal obligations (such as tax and payment records), and for our legitimate interest in keeping the App safe and improving it.</li>
+      <li><strong>Where your data goes:</strong> your information is processed by us in India and stored with our cloud and service providers (listed in Section 4), whose servers may be located in India or other countries. We use providers that protect data with encryption and contractual safeguards.</li>
+      <li><strong>Why we process it:</strong> to provide the services you ask for (your account, consultations, readings and payments), with your consent (for example birth details, photos for face or palm reading on Android and the website, and notifications), to meet legal obligations (such as tax and payment records), and for our legitimate interest in keeping the App safe and improving it.</li>
       <li><strong>Payments:</strong> prices are shown and charged in Indian Rupees (INR). Your bank or card issuer converts the amount into your currency and may charge its own conversion or foreign-transaction fees.</li>
-      <li><strong>Sign-in:</strong> phone-number sign-in is available for Indian (+91) numbers; users in other countries sign in with Google.</li>
+      <li><strong>Sign-in:</strong> phone-number sign-in is available for Indian (+91) numbers; users in other countries sign in with Google or Apple.</li>
       <li><strong>Your additional rights:</strong> depending on where you live (for example the European Economic Area, the United Kingdom or California, USA), you may also have the right to receive a copy of your data in a portable format, to restrict or object to certain processing, to withdraw consent at any time without affecting earlier processing, and to complain to your local data protection authority. We do not sell your personal information.</li>
-      <li>To use any of these rights, email us at the address in Section 11. We reply within 30 days.</li>
+      <li>To use any of these rights, email us at the address in Section 12. We reply within 30 days.</li>
     </ul>
 
-    <h2 id="children">9. Children's Privacy</h2>
-    <p>AstroShrine is not intended for children under 13 years of age, or under the minimum age for consent to online services in your country (16 in some countries) if that is higher. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete such information promptly.</p>
+    <h2 id="children">10. Age Requirement</h2>
+    <p>AstroShrine is for adults only. You must be at least 18 years old to create an account or use the App. We do not knowingly collect personal information from anyone under 18. If we learn that someone under 18 has given us personal information, we will delete their account and that information promptly.</p>
 
-    <h2 id="changes">10. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of material changes by posting the new policy on this page and updating the "Last Updated" date. Your continued use of the App after changes constitutes acceptance.</p>
+    <h2 id="changes">11. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of material changes in the App or by posting the new policy on this page and updating the "Last updated" date.</p>
 
-    <h2 id="contact">11. Contact Us</h2>
+    <h2 id="contact">12. Contact Us</h2>
     <p>If you have questions or concerns about this Privacy Policy or your data, contact us:</p>
     <ul>
-      <li><strong>Email:</strong> support.astroshrine@gmail.com</li>
+      <li><strong>Email:</strong> <a href="mailto:priyasharan@astroshrine.in">priyasharan@astroshrine.in</a></li>
+      <li><strong>Company:</strong> AstroShrine Private Limited (CIN: U96906CT2023PTC015562), WD-28, Opp. Akansha School, Telibandha, Avanti Vihar, Raipur, Chhattisgarh – 492001, India</li>
       </ul>
   </article>
 </div>
@@ -238,7 +260,7 @@
       <div>
         <h4>Contact</h4>
         <ul class="footer-links">
-          <li>support.astroshrine@gmail.com</li>
+          <li>priyasharan@astroshrine.in</li>
         </ul>
       </div>
     </div>
