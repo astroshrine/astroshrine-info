@@ -1,0 +1,5 @@
+{
+  "_about": "Posts that were removed, and the post each one now sends readers to (a permanent redirect). npm run blog:seo puts them in serve.json for this site; npm run blog:sync in the web app copies them there for every language. Keep old entries: links to them may still be out there.",
+  "prem-breakup-janmkundli": "prem-aur-breakup",
+  "heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho": "heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"
+}
