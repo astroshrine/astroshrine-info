@@ -1,0 +1,28 @@
+# AstroShrine
+
+> AstroShrine is a Vedic astrology app. Talk to verified Vedic astrologers by chat or call, make a free Kundli, check Kundli Matching, read the daily Rashifal, and book pujas performed by temple pandits.
+
+Our astrologers have an average of 12 years of experience. Each astrologer sets their own chat and call rate, shown before a session starts. Sessions are paid from an AstroShrine wallet, where 1 point equals 1 INR.
+
+## Main pages
+
+- [Home](https://www.astroshrine.in/): the app, free Kundli, Kundli Matching, Rashifal and puja booking
+- [Blog](https://www.astroshrine.in/blog/): guides on Vedic astrology, Kundli and Jyotish
+- [Support](https://www.astroshrine.in/support.html): help with the app and your account
+
+## Policies
+
+- [Privacy policy](https://www.astroshrine.in/privacy-policy.html)
+- [Terms of service](https://www.astroshrine.in/terms-of-service.html)
+- [Delete your account](https://www.astroshrine.in/delete-account.html)
+
+## For astrologers
+
+- [Astrologer onboarding](https://www.astroshrine.in/astrologer-onboarding.html)
+- [Astrologer payout policy](https://www.astroshrine.in/astrologer-payout-policy.html)
+- [Astrologer privacy policy](https://www.astroshrine.in/astrologer-privacy-policy.html)
+- [Astrologer support](https://www.astroshrine.in/astrologer-support.html)
+
+## Notes
+
+Astrology content on this site describes traditional Vedic concepts for education and culture. It is not scientifically established and is not a guarantee of outcomes.
