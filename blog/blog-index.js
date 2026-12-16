@@ -3,8 +3,26 @@
 // visible if this file does not load. (The newest-first order is done by the one-line script after the grid.)
 (() => {
     const grid = document.querySelector(".b-grid");
-    if (!grid || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const cards = [...grid.querySelectorAll(".b-card")];
+    if (!grid) return;
+
+    // Newest 48 cards first; "Show more posts" reveals the next 48. Every card stays in the HTML for search engines.
+    const all = [...grid.querySelectorAll(".b-card")];
+    const PAGE = 48;
+    let shown = PAGE;
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "b-more";
+    more.textContent = "Show more posts";
+    grid.after(more);
+    const showPage = () => {
+        all.forEach((c, i) => { c.hidden = i >= shown; });
+        more.hidden = shown >= all.length;
+    };
+    more.addEventListener("click", () => { shown += PAGE; showPage(); });
+    showPage();
+
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const cards = all;
 
     if ("IntersectionObserver" in window) {
         const io = new IntersectionObserver(entries => entries.forEach(e => {
