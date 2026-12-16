@@ -8,6 +8,10 @@
 //    language the post is translated into (blog/i18n/<slug>.<code>.json) is the same post on the web app,
 //    app.astroshrine.in/<code>/blog/<slug>, where it is a page of its own. The web app's pages link back the same way,
 //    so search engines show each reader the post in their language.
+// 3. "Related posts" at the end of each post: up to 4 posts that share a topic with it (tools/blog-topics.json),
+//    with their translations, so readers and search engines move from post to post.
+// 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage.
+// 5. Warns about titles and descriptions too long for Google's results, and posts without a topic.
 // Running it twice changes nothing.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -59,6 +63,134 @@ function setHreflang(file, links) {
 setHreflang(join(BLOG, "index.html"), indexLinks);
 for (const p of posts) setHreflang(join(BLOG, `${p.slug}.html`), postLinks(p));
 
+// ---------- helpers for page text ----------
+const norm = s => s.replace(/\s+/g, " ").trim();
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rarr: "→", larr: "←", mdash: "—", ndash: "–", hellip: "…", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“" };
+const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) =>
+    e[0] === "#" ? String.fromCodePoint(e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)) : ENT[e] ?? m);
+const text = s => norm(decode(s.replace(/<[^>]+>/g, " ")));
+// HTML the way the browser's innerHTML writes it (the form the translation files use as keys): entities decoded
+// except &, < and >
+const asBrowser = s => decode(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const innerAsBrowser = s => s.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, txt) => tag || asBrowser(txt));
+const readJson = f => JSON.parse(read(f));
+function writeJsonLike(file, data) {
+    const raw = read(file);
+    const line = raw.split(/\r?\n/)[1] || "";
+    const indent = line.length - line.trimStart().length || 1;
+    const out = JSON.stringify(data, null, indent) + "\n";
+    writeFileSync(file, eolOf(raw) === "\r\n" ? out.replace(/\n/g, "\r\n") : out);
+}
+
+// ---------- related posts at the end of each post ----------
+// Links each post to up to 4 others that share a topic (tools/blog-topics.json), newest first. The links use the
+// card titles of the blog page, and their translations come from blog/i18n/index.<code>.json, so the list shows in
+// every language. Posts that already end with their own "More from the AstroShrine blog" list are left alone.
+const TOPICS = readJson(join(ROOT, "tools", "blog-topics.json"));
+const RSTART = "<!-- related (npm run blog:seo) -->";
+const REND = "<!-- /related -->";
+const RELATED = {
+    en: "Related posts", hi: "ये लेख भी पढ़ें", bn: "এই লেখাগুলিও পড়ুন", mr: "हे लेखही वाचा", gu: "આ લેખો પણ વાંચો",
+    pa: "ਇਹ ਲੇਖ ਵੀ ਪੜ੍ਹੋ", or: "ଏହି ଲେଖାଗୁଡ଼ିକ ମଧ୍ୟ ପଢ଼ନ୍ତୁ", as: "এই লেখাসমূহো পঢ়ক", ta: "இவற்றையும் படியுங்கள்",
+    te: "ఇవి కూడా చదవండి", kn: "ಇವುಗಳನ್ನೂ ಓದಿ", ml: "ഇവയും വായിക്കുക",
+};
+const cardLink = Object.fromEntries([...index.matchAll(/<h2>(<a href="\/blog\/([a-z0-9-]+)">[\s\S]*?<\/a>)<\/h2>/g)].map(m => [m[2], innerAsBrowser(m[1])]));
+const indexI18n = Object.fromEntries(LANGS.map(l => [l, existsSync(join(BLOG, "i18n", `index.${l}.json`)) ? readJson(join(BLOG, "i18n", `index.${l}.json`)) : {}]));
+const noTopic = [];
+let linked = 0;
+for (const p of posts) {
+    const file = join(BLOG, `${p.slug}.html`);
+    const eol = eolOf(read(file));
+    let html = read(file).replace(new RegExp(`[ \\t]*${esc(RSTART)}[\\s\\S]*?${esc(REND)}\\r?\\n`), "");
+    const mine = TOPICS[p.slug];
+    if (!mine) noTopic.push(p.slug);
+    const related = !mine || html.includes("More from the AstroShrine blog") ? [] : posts
+        .filter(q => q.slug !== p.slug && cardLink[q.slug] && (TOPICS[q.slug] || []).some(t => mine.includes(t)))
+        .map(q => ({ q, shared: TOPICS[q.slug].filter(t => mine.includes(t)).length }))
+        .sort((a, b) => b.shared - a.shared) // stable, so newest first among equals
+        .slice(0, 4)
+        .map(r => r.q);
+    if (related.length) {
+        const block = [`  ${RSTART}`, `  <section class="b-related">`, `    <h2>${RELATED.en}</h2>`, `    <ul>`,
+            ...related.map(q => `      <li>${cardLink[q.slug]}</li>`), `    </ul>`, `  </section>`, `  ${REND}`].join(eol) + eol;
+        html = html.replace(/([ \t]*)<\/article>/, `${block}$1</article>`);
+        linked++;
+        for (const l of p.translations) {
+            const f = join(BLOG, "i18n", `${p.slug}.${l}.json`);
+            const d = readJson(f);
+            const add = { [RELATED.en]: RELATED[l] };
+            for (const q of related) if (indexI18n[l][norm(cardLink[q.slug])]) add[norm(cardLink[q.slug])] = indexI18n[l][norm(cardLink[q.slug])];
+            if (Object.keys(add).some(k => d[k] !== add[k])) writeJsonLike(f, { ...d, ...add });
+        }
+    }
+    writeFileSync(file, html);
+}
+
+// ---------- structured data: breadcrumbs and FAQ ----------
+// A BreadcrumbList for every post, and an FAQPage from the post's FAQ section (questions as <h3> or as a bold
+// question at the start of a paragraph), unless the post's own JSON-LD already has them.
+const LSTART = "<!-- structured data (npm run blog:seo) -->";
+const LEND = "<!-- /structured data -->";
+function faqOf(html) {
+    const article = (html.match(/<article[^>]*>([\s\S]*?)<\/article>/) || [])[1] || "";
+    const m = article.match(/<h2[^>]*>\s*(?:FAQs?|Frequently asked questions|अक्सर पूछे जाने वाले प्रश्न)[^<]*<\/h2>([\s\S]*?)(?=<h2[\s>]|$)/i);
+    if (!m) return [];
+    const out = [];
+    for (const [, q, a] of m[1].matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>\s*(<(p|ul|ol)[\s>][\s\S]*?<\/\3>)/g)) {
+        const question = text(q).replace(/^\d+[.)]\s*/, "");
+        if (!question.includes("?")) break;
+        out.push([question, text(a)]);
+    }
+    if (!out.length)
+        for (const [, q, a] of m[1].matchAll(/<p[^>]*>\s*<strong>([\s\S]*?)<\/strong>([\s\S]*?)<\/p>/g)) {
+            const question = text(q).replace(/^(?:प्रश्न|Q)\s*\d*\s*[:.]\s*/, "");
+            if (question.includes("?") && text(a)) out.push([question, text(a)]);
+        }
+    return out.filter(([, a]) => a);
+}
+let faqs = 0;
+for (const p of posts) {
+    const file = join(BLOG, `${p.slug}.html`);
+    const eol = eolOf(read(file));
+    let html = read(file).replace(new RegExp(`[ \\t]*${esc(LSTART)}[\\s\\S]*?${esc(LEND)}\\r?\\n`), "");
+    const has = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => m[1]).join(" ");
+    const url = `${SITE}/blog/${p.slug}`;
+    const graph = [];
+    if (!/"BreadcrumbList"/.test(has))
+        graph.push({
+            "@type": "BreadcrumbList",
+            itemListElement: [["AstroShrine", `${SITE}/`], ["Blog", `${SITE}/blog`], [text((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [, p.slug])[1]), url]]
+                .map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })),
+        });
+    const faq = /"FAQPage"/.test(has) ? [] : faqOf(html);
+    if (faq.length >= 2) {
+        faqs++;
+        graph.push({
+            "@type": "FAQPage",
+            "@id": `${url}#faq`,
+            mainEntity: faq.map(([name, answer]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text: answer } })),
+        });
+    }
+    if (graph.length) {
+        const json = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
+        html = html.replace(/([ \t]*)<\/head>/, `    ${LSTART}${eol}    <script type="application/ld+json">${json}</script>${eol}    ${LEND}${eol}$1</head>`);
+    }
+    writeFileSync(file, html);
+}
+
+// ---------- checks for search results ----------
+// Google shows about 60 characters of a title and 160 of a description; longer ones are cut off.
+const warnings = [];
+for (const p of posts) {
+    const html = read(join(BLOG, `${p.slug}.html`));
+    const title = decode((html.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1]);
+    const desc = decode((html.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1]);
+    if (title.length > 75) warnings.push(`${p.slug}: title is ${title.length} characters (keep the keywords in the first 60)`);
+    if (desc.length > 160) warnings.push(`${p.slug}: description is ${desc.length} characters (160 at most)`);
+    if (!desc) warnings.push(`${p.slug}: no meta description`);
+}
+for (const slug of noTopic) warnings.push(`${slug}: no topic in tools/blog-topics.json, so it gets no related posts`);
+
 // ---------- sitemap.xml ----------
 const sitemapFile = join(ROOT, "sitemap.xml");
 let sitemap = read(sitemapFile);
@@ -85,4 +217,6 @@ sitemap = sitemap.replace(/<\/urlset>/, `${blogEntries}${eol}</urlset>`);
 writeFileSync(sitemapFile, sitemap);
 
 const translated = posts.filter(p => p.translations.length).length;
-console.log(`Blog SEO: ${posts.length} posts in sitemap.xml; hreflang links on the blog page and ${translated} translated posts.`);
+console.log(`Blog SEO: ${posts.length} posts in sitemap.xml; hreflang links on the blog page and ${translated} translated posts;`);
+console.log(`related posts on ${linked} posts; FAQ structured data on ${faqs} posts.`);
+if (warnings.length) console.log(`\nTo fix:\n- ${warnings.join("\n- ")}`);
