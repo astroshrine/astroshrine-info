@@ -12,6 +12,8 @@
     ];
     const CODES = LANGS.map(l => l[0]);
     const KEY = "as-lang";
+    // the language the page is written in: English for most posts, Hindi for some
+    const SRC = document.documentElement.lang || "en";
     const BLOCKS = "h1,h2,h3,h4,p,li,th,td,figcaption,dt,dd,summary,.b-logo small,.b-links a,.b-btn,.b-crumbs a,.b-crumbs > span:not(:empty),.b-foot nav a";
     const SKIP = "script,style,.lang-menu,[data-no-i18n]";
     const norm = s => s.replace(/\s+/g, " ").trim();
@@ -41,11 +43,11 @@
     const apply = (code) => {
         const d = dicts[code] || {};
         const tr = en => d[norm(en)];
-        blocks.forEach(([el, en]) => { const t = tr(en); el.innerHTML = t || en; el.lang = t ? code : "en"; });
+        blocks.forEach(([el, en]) => { const t = tr(en); el.innerHTML = t || en; el.lang = t ? code : SRC; });
         alts.forEach(([el, en]) => { el.alt = tr(en) || en; });
         document.title = tr(title) || title;
         if (desc) desc.content = tr(descEn) || descEn;
-        document.documentElement.lang = code;
+        document.documentElement.lang = code === "en" ? SRC : code;
         const [, name, short] = LANGS.find(l => l[0] === code);
         menus.forEach(m => {
             m.querySelector(".lm-cur").textContent = short;

@@ -38,12 +38,15 @@ const posts = slugs.map((slug, order) => {
     const html = read(join(BLOG, `${slug}.html`));
     const date = (html.match(/<meta property="article:published_time" content="([^"]+)"/) || [])[1] || "";
     const modified = (html.match(/"dateModified"\s*:\s*"([^"]+)"/) || [])[1] || date;
-    const translations = LANGS.filter(l => existsSync(join(BLOG, "i18n", `${slug}.${l}.json`)));
-    return { slug, order, date, modified, translations };
+    // the language the post is written in (<html lang>): most are English, some are written in Hindi
+    const lang = (html.match(/<html lang="([a-z]{2})"/) || [])[1] || "en";
+    // a translation into the post's own language would be a copy of this page, so it is left out of the links
+    const translations = LANGS.filter(l => l !== lang && existsSync(join(BLOG, "i18n", `${slug}.${l}.json`)));
+    return { slug, order, date, modified, translations, lang };
 }).sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.order - a.order);
 
 const postLinks = p => [
-    ["en", `${SITE}/blog/${p.slug}`],
+    [p.lang, `${SITE}/blog/${p.slug}`],
     ...p.translations.map(l => [l, `${APP}/${l}/blog/${p.slug}`]),
     ["x-default", `${SITE}/blog/${p.slug}`],
 ];
