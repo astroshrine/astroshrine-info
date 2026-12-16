@@ -33,3 +33,12 @@ A block without a translation stays in English, so a new post works straight awa
      60 characters, end it with "| AstroShrine", and keep the description to 160 characters.
    Run it again after adding translations. Then, in the web app repository, run
    `npm run blog:sync` so the web app has the new post too.
+
+## Removing a post (for example a duplicate)
+
+1. Delete the post's HTML file, its card in `index.html`, its picture in `images/` and its `i18n/<slug>.<code>.json` files,
+   and remove it from `tools/blog-topics.json`.
+2. Add it to `redirects.json`: `"<removed-slug>": "<slug-of-the-post-that-replaces-it>"`. Keep old entries.
+3. Run `npm run blog:seo`. It makes the redirect permanent (301) in `serve.json`, takes the post out of the sitemap and the
+   related posts, and drops translations of links to it. Then run `npm run blog:sync` in the web app, which redirects
+   the post there in every language.

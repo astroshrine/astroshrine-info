@@ -11,7 +11,8 @@
 // 3. "Related posts" at the end of each post: up to 4 posts that share a topic with it (tools/blog-topics.json),
 //    with their translations, so readers and search engines move from post to post.
 // 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage.
-// 5. Warns about titles and descriptions too long for Google's results, and posts without a topic.
+// 5. Redirects for removed posts (blog/redirects.json) in serve.json, so old links reach the post that replaced them.
+// 6. Warns about titles and descriptions too long for Google's results, and posts without a topic.
 // Running it twice changes nothing.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -181,6 +182,52 @@ for (const p of posts) {
     writeFileSync(file, html);
 }
 
+// ---------- redirects for removed posts ----------
+// blog/redirects.json maps a removed post to the post that replaces it. Each becomes a permanent (301) redirect in
+// serve.json, so old links and search results land on the post that stays. A chain (a -> b, then b removed -> c)
+// goes straight to the end.
+const redirectWarnings = [];
+{
+    const file = join(BLOG, "redirects.json");
+    const map = existsSync(file) ? Object.fromEntries(Object.entries(readJson(file)).filter(([k]) => !k.startsWith("_"))) : {};
+    const finalOf = slug => {
+        const seen = new Set();
+        while (map[slug] && !seen.has(slug)) { seen.add(slug); slug = map[slug]; }
+        return slug;
+    };
+    const redirects = Object.keys(map).sort().map(from => {
+        const to = finalOf(from);
+        if (!existsSync(join(BLOG, `${to}.html`))) redirectWarnings.push(`blog/redirects.json: ${from} goes to ${to}, which is not a post`);
+        if (existsSync(join(BLOG, `${from}.html`))) redirectWarnings.push(`blog/redirects.json: ${from} is still a post; remove it or its redirect`);
+        return { source: `/blog/${from}`, destination: `/blog/${to}`, type: 301 };
+    });
+    const serveFile = join(ROOT, "serve.json");
+    const raw = read(serveFile);
+    const serve = JSON.parse(raw);
+    const blogRedirect = r => /^\/blog\/[a-z0-9-]+$/.test(r.source) && /^\/blog\/[a-z0-9-]+$/.test(r.destination);
+    serve.redirects = [...(serve.redirects || []).filter(r => !blogRedirect(r)), ...redirects];
+    const out = JSON.stringify(serve, null, 2) + "\n";
+    writeFileSync(serveFile, eolOf(raw) === "\r\n" ? out.replace(/\n/g, "\r\n") : out);
+}
+
+// Translations of links to posts that are gone (a related post that was removed) are dropped from the
+// translation files, unless the page still has that link.
+{
+    const live = new Set(posts.map(p => p.slug));
+    for (const p of posts) {
+        const page = read(join(BLOG, `${p.slug}.html`));
+        for (const l of p.translations) {
+            const f = join(BLOG, "i18n", `${p.slug}.${l}.json`);
+            const d = readJson(f);
+            const keep = Object.fromEntries(Object.entries(d).filter(([k]) => {
+                const m = k.match(/^<a href="\/blog\/([a-z0-9-]+)">[^<]*<\/a>$/);
+                return !m || live.has(m[1]) || page.includes(`href="/blog/${m[1]}"`);
+            }));
+            if (Object.keys(keep).length !== Object.keys(d).length) writeJsonLike(f, keep);
+        }
+    }
+}
+
 // ---------- checks for search results ----------
 // Google shows about 60 characters of a title and 160 of a description; longer ones are cut off.
 const warnings = [];
@@ -193,6 +240,7 @@ for (const p of posts) {
     if (!desc) warnings.push(`${p.slug}: no meta description`);
 }
 for (const slug of noTopic) warnings.push(`${slug}: no topic in tools/blog-topics.json, so it gets no related posts`);
+warnings.push(...redirectWarnings);
 
 // ---------- sitemap.xml ----------
 const sitemapFile = join(ROOT, "sitemap.xml");

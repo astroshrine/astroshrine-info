@@ -50,6 +50,16 @@
       "source": "/webapp/**",
       "destination": "/",
       "type": 302
+    },
+    {
+      "source": "/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho",
+      "destination": "/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars",
+      "type": 301
+    },
+    {
+      "source": "/blog/prem-breakup-janmkundli",
+      "destination": "/blog/prem-aur-breakup",
+      "type": 301
     }
   ]
 }
