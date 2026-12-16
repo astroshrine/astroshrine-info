@@ -11,6 +11,12 @@ A block without a translation stays in English, so a new post works straight awa
 
 1. Add the post's HTML file and its card in `index.html` as before. Include the language menu (`<div class="lang-menu">…`)
    in the header and `<script src="/blog/blog-i18n.js"></script>` before `</body>`, as in the other posts.
+   Put the new card **at the end** of the grid, just before `</section>`: the page shows the cards newest first, so the
+   last card in the file is the featured one at the top.
+   No picture? Use `/assets/logo-sun.jpg` with the post's title as `alt` in the card, then run `npm run posters`: it makes a
+   1200x630 AstroShrine poster in `blog/images/<slug>.jpg` and puts it on the card, at the top of the post and in the
+   post's share tags (`og:image`, Twitter card). It uses the Chrome or Edge on your computer (Node 22 or newer). Look at
+   the poster before publishing; `npm run posters -- --only <slug>` makes one again.
 2. Open the post locally, and in the browser console run `copy(JSON.stringify(Object.fromEntries(blogI18nKeys().map(k => [k, ""])), null, 1))`.
    This copies every English text block of the page (keys are the block's HTML).
 3. Make `i18n/<slug>.<code>.json` for each of the 11 languages with the same keys and the translations as values.
