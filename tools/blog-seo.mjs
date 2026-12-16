@@ -8,8 +8,8 @@
 //    language the post is translated into (blog/i18n/<slug>.<code>.json) is the same post on the web app,
 //    app.astroshrine.in/<code>/blog/<slug>, where it is a page of its own. The web app's pages link back the same way,
 //    so search engines show each reader the post in their language.
-// 3. "Related posts" at the end of each post: up to 4 posts that share a topic with it (tools/blog-topics.json),
-//    with their translations, so readers and search engines move from post to post.
+// 3. "Related posts" at the end of each post: up to 4 posts that share its tags (tools/blog-topics.json), with their
+//    translations, so readers and search engines move from post to post.
 // 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage.
 // 5. Redirects for removed posts (blog/redirects.json) in serve.json, so old links reach the post that replaced them.
 // 6. Warns about titles and descriptions too long for Google's results, and posts without a topic.
@@ -87,9 +87,12 @@ function writeJsonLike(file, data) {
 }
 
 // ---------- related posts at the end of each post ----------
-// Links each post to up to 4 others that share a topic (tools/blog-topics.json), newest first. The links use the
-// card titles of the blog page, and their translations come from blog/i18n/index.<code>.json, so the list shows in
-// every language. Posts that already end with their own "More from the AstroShrine blog" list are left alone.
+// Links each post to up to 4 others that share a tag with it (tools/blog-topics.json). Posts sharing more tags come
+// first, and a tag on few posts (sade-sati) counts for more than one on many (planets); among equals, the posts
+// closest in date, so the links spread over the whole blog. The links use the card titles of the blog page, and the
+// heading is in the post's own language. A translated post links only to translated posts, whose titles are in
+// blog/i18n/index.<code>.json, so its list shows in every language. Posts that already end with their own
+// "More from the AstroShrine blog" list are left alone.
 const TOPICS = readJson(join(ROOT, "tools", "blog-topics.json"));
 const RSTART = "<!-- related (npm run blog:seo) -->";
 const REND = "<!-- /related -->";
@@ -102,6 +105,10 @@ const cardLink = Object.fromEntries([...index.matchAll(/<h2>(<a href="\/blog\/([
 const indexI18n = Object.fromEntries(LANGS.map(l => [l, existsSync(join(BLOG, "i18n", `index.${l}.json`)) ? readJson(join(BLOG, "i18n", `index.${l}.json`)) : {}]));
 const noTopic = [];
 let linked = 0;
+const tagCount = {};
+for (const p of posts) for (const t of TOPICS[p.slug] || []) tagCount[t] = (tagCount[t] || 0) + 1;
+const weight = t => Math.log(1 + posts.length / tagCount[t]);
+const day = d => Date.parse(d) || 0;
 for (const p of posts) {
     const file = join(BLOG, `${p.slug}.html`);
     const eol = eolOf(read(file));
@@ -109,22 +116,25 @@ for (const p of posts) {
     const mine = TOPICS[p.slug];
     if (!mine) noTopic.push(p.slug);
     const related = !mine || html.includes("More from the AstroShrine blog") ? [] : posts
-        .filter(q => q.slug !== p.slug && cardLink[q.slug] && (TOPICS[q.slug] || []).some(t => mine.includes(t)))
-        .map(q => ({ q, shared: TOPICS[q.slug].filter(t => mine.includes(t)).length }))
-        .sort((a, b) => b.shared - a.shared) // stable, so newest first among equals
+        .filter(q => q.slug !== p.slug && cardLink[q.slug] && (!p.translations.length || q.translations.length))
+        .map(q => ({ q, shared: Math.round((TOPICS[q.slug] || []).filter(t => mine.includes(t)).reduce((s, t) => s + weight(t), 0) * 1e6) }))
+        .filter(r => r.shared > 0)
+        .sort((a, b) => b.shared - a.shared || Math.abs(day(a.q.date) - day(p.date)) - Math.abs(day(b.q.date) - day(p.date)))
         .slice(0, 4)
         .map(r => r.q);
     if (related.length) {
-        const block = [`  ${RSTART}`, `  <section class="b-related">`, `    <h2>${RELATED.en}</h2>`, `    <ul>`,
+        const head = RELATED[p.lang] || RELATED.en;
+        const block = [`  ${RSTART}`, `  <section class="b-related">`, `    <h2>${head}</h2>`, `    <ul>`,
             ...related.map(q => `      <li>${cardLink[q.slug]}</li>`), `    </ul>`, `  </section>`, `  ${REND}`].join(eol) + eol;
         html = html.replace(/([ \t]*)<\/article>/, `${block}$1</article>`);
         linked++;
         for (const l of p.translations) {
             const f = join(BLOG, "i18n", `${p.slug}.${l}.json`);
             const d = readJson(f);
-            const add = { [RELATED.en]: RELATED[l] };
-            for (const q of related) if (indexI18n[l][norm(cardLink[q.slug])]) add[norm(cardLink[q.slug])] = indexI18n[l][norm(cardLink[q.slug])];
-            if (Object.keys(add).some(k => d[k] !== add[k])) writeJsonLike(f, { ...d, ...add });
+            const next = { ...d, [head]: RELATED[l] };
+            if (head !== RELATED.en) delete next[RELATED.en]; // the heading used to be English on every post
+            for (const q of related) if (indexI18n[l][norm(cardLink[q.slug])]) next[norm(cardLink[q.slug])] = indexI18n[l][norm(cardLink[q.slug])];
+            if (JSON.stringify(next) !== JSON.stringify(d)) writeJsonLike(f, next);
         }
     }
     writeFileSync(file, html);
