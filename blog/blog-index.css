@@ -1,0 +1,162 @@
+/* Blog index (/blog) only: the cosmic header band, the newest post as a featured card, the card grid and its motion.
+   The cards are listed oldest first in index.html; a one-line script after the grid shows them newest first.
+   Every effect is switched off for visitors who ask for reduced motion. */
+@property --b-a{syntax:'<angle>';inherits:false;initial-value:0deg}
+
+/* the band runs edge to edge: cqw is the page width without the scrollbar (vw counts it) */
+body{overflow-x:clip;container-type:inline-size}
+:root{--b-ease:cubic-bezier(.22,1,.36,1);--b-gold:#F0C43A;--b-gold-soft:#F8E08F}
+
+/* ---------- header band ---------- */
+.b-index-head{position:relative;isolation:isolate;padding:64px 0 124px;color:#fff}
+.b-sky{position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);left:calc(50% - 50cqw);right:calc(50% - 50cqw);overflow:hidden;
+  background:radial-gradient(120% 95% at 50% 0%,#1a3a68 0%,#0C2340 55%,#081a31 100%);
+  border-radius:0 0 50% 50% / 0 0 44px 44px}
+.b-stars{position:absolute;inset:-20px;opacity:.75;animation:bTwinkle 5s ease-in-out infinite alternate;
+  background-image:
+    radial-gradient(1.4px 1.4px at 22px 34px,#fff 60%,transparent),
+    radial-gradient(1px 1px at 128px 86px,#fff 60%,transparent),
+    radial-gradient(1.2px 1.2px at 64px 150px,#fff 60%,transparent),
+    radial-gradient(1px 1px at 196px 22px,#fff 60%,transparent),
+    radial-gradient(1.6px 1.6px at 232px 128px,#fff 60%,transparent),
+    radial-gradient(1px 1px at 170px 176px,#fff 60%,transparent);
+  background-size:260px 200px}
+.b-stars--gold{opacity:.9;animation-duration:7s;animation-delay:-3s;
+  background-image:
+    radial-gradient(1.8px 1.8px at 40px 60px,var(--b-gold) 55%,transparent),
+    radial-gradient(1.2px 1.2px at 300px 30px,var(--b-gold-soft) 55%,transparent),
+    radial-gradient(1.5px 1.5px at 210px 240px,var(--b-gold) 55%,transparent),
+    radial-gradient(1.2px 1.2px at 360px 170px,var(--b-gold-soft) 55%,transparent);
+  background-size:420px 300px}
+.b-orb{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(10px);
+  background:radial-gradient(circle,rgba(240,196,58,.22),transparent 62%);top:-260px;left:-120px;animation:bDrift 16s ease-in-out infinite alternate}
+.b-orb--2{background:radial-gradient(circle,rgba(196,92,38,.24),transparent 62%);top:auto;bottom:-300px;left:auto;right:-140px;animation-duration:20s;animation-direction:alternate-reverse}
+.b-ring{position:absolute;top:50%;left:50%;width:620px;height:620px;margin:-338px 0 0 -310px;color:rgba(240,196,58,.22);animation:bRot 160s linear infinite}
+.b-ring circle,.b-ring line{fill:none;stroke:currentColor;stroke-width:1}
+.b-ring .b-ring-dash{stroke-dasharray:2 7}
+.b-ring .b-ring-dot{fill:currentColor;stroke:none}
+.b-shoot{position:absolute;top:22%;left:-10%;width:140px;height:1.5px;border-radius:2px;opacity:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.9));rotate:12deg;animation:bShoot 9s ease-in 2.5s infinite}
+
+.b-index-head h1{margin:0 0 6px;letter-spacing:-.01em;color:#fff;
+  background:linear-gradient(100deg,#fff 0%,#fff 38%,var(--b-gold-soft) 46%,var(--b-gold) 50%,var(--b-gold-soft) 54%,#fff 62%,#fff 100%);
+  background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:bUp .9s var(--b-ease) .05s both,bShimmer 7s ease-in-out 1.2s infinite}
+.b-index-head p{color:rgba(255,255,255,.8);animation:bUp .9s var(--b-ease) .18s both}
+.b-index-head p::before{content:"";display:block;width:72px;height:2px;margin:6px auto 16px;border-radius:2px;
+  background:linear-gradient(90deg,transparent,var(--b-gold),transparent)}
+
+/* ---------- grid ---------- */
+.b-grid{position:relative;z-index:1;margin-top:-72px;padding:0 0 72px;gap:28px 24px;grid-template-columns:minmax(0,1fr)}
+.b-card{position:relative;transition:transform .45s var(--b-ease),box-shadow .45s var(--b-ease),border-color .45s,
+  opacity .7s ease var(--d,0s),translate .8s var(--b-ease) var(--d,0s)}
+.b-card:nth-child(-n+4){animation:bUp .8s var(--b-ease) both}
+.b-card:nth-child(1){animation-delay:.25s}
+.b-card:nth-child(2){animation-delay:.38s}
+.b-card:nth-child(3){animation-delay:.46s}
+.b-card:nth-child(4){animation-delay:.54s}
+.b-card.rv{opacity:0;translate:0 32px}
+.b-card.rv.in{opacity:1;translate:none}
+
+/* cover picture: a navy starry frame; square logo covers sit in it as a glowing sun instead of being cropped */
+.b-card > a:first-child{display:block;position:relative;overflow:hidden;aspect-ratio:16/9;
+  background:
+    radial-gradient(1.3px 1.3px at 18% 28%,rgba(255,255,255,.8) 60%,transparent),
+    radial-gradient(1px 1px at 72% 18%,rgba(255,255,255,.7) 60%,transparent),
+    radial-gradient(1.4px 1.4px at 86% 70%,rgba(240,196,58,.9) 60%,transparent),
+    radial-gradient(1px 1px at 30% 80%,rgba(255,255,255,.6) 60%,transparent),
+    radial-gradient(1.2px 1.2px at 58% 88%,rgba(240,196,58,.7) 60%,transparent),
+    radial-gradient(circle at 50% 50%,#1d3d6c 0%,#0C2340 62%,#081a31 100%)}
+.b-card > a:first-child img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;background:none;
+  transition:transform 1s var(--b-ease),filter .5s}
+.b-card > a:first-child img[src$="/logo-sun.jpg"]{position:absolute;inset:0;margin:auto;width:auto;height:56%;aspect-ratio:1/1;border-radius:50%;
+  box-shadow:0 0 0 8px rgba(240,196,58,.08),0 0 0 18px rgba(240,196,58,.04),0 0 70px rgba(240,196,58,.45)}
+.b-card > a:first-child::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.28) 48%,transparent 64%);translate:-120% 0;transition:translate .9s var(--b-ease)}
+
+/* gold line on top, soft light that follows the pointer */
+.b-card::before{content:"";position:absolute;z-index:3;left:0;right:0;top:0;height:3px;pointer-events:none;
+  background:linear-gradient(90deg,#C45C26,var(--b-gold),#C45C26);transform:scaleX(0);transform-origin:left;transition:transform .55s var(--b-ease)}
+.b-card::after{content:"";position:absolute;z-index:2;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .35s;
+  background:radial-gradient(380px circle at var(--mx,50%) var(--my,30%),rgba(240,196,58,.12),transparent 55%)}
+
+.b-card h2 a{background:linear-gradient(currentColor,currentColor) 0 100% / 0 1.5px no-repeat;transition:background-size .45s var(--b-ease),color .3s}
+.b-read{align-self:flex-start;transition:translate .35s var(--b-ease),color .3s}
+
+/* the three newest posts carry a pulsing dot */
+.b-card:nth-child(-n+3) .b-cat::before{content:"";display:inline-block;width:8px;height:8px;margin:0 8px 2px 0;border-radius:50%;
+  vertical-align:middle;background:var(--sindoor);animation:bPing 2s ease-out infinite}
+
+@media (hover:hover){
+  .b-card:hover{transform:translateY(-6px);border-color:rgba(240,196,58,.7);
+    box-shadow:0 22px 44px -16px rgba(12,35,64,.32),0 0 0 1px rgba(240,196,58,.35)}
+  .b-card:hover::before{transform:scaleX(1)}
+  .b-card:hover::after{opacity:1}
+  .b-card:hover > a:first-child img{transform:scale(1.06)}
+  .b-card:hover > a:first-child img[src$="/logo-sun.jpg"]{transform:rotate(30deg) scale(1.08)}
+  .b-card:hover > a:first-child::after{translate:120% 0}
+  .b-card h2 a:hover{background-size:100% 1.5px}
+  .b-card:hover .b-read{translate:5px 0}
+}
+.b-card a:focus-visible{outline:2px solid var(--b-gold);outline-offset:3px;border-radius:4px}
+
+/* ---------- the newest post, featured ---------- */
+.b-card:first-child{border:1.5px solid transparent;
+  background:linear-gradient(var(--paper),var(--paper)) padding-box,
+    conic-gradient(from var(--b-a),rgba(240,196,58,.25),var(--b-gold) 12%,#C45C26 22%,rgba(240,196,58,.25) 34%,rgba(240,196,58,.25)) border-box;
+  box-shadow:0 26px 60px -24px rgba(12,35,64,.45);
+  animation:bUp .8s var(--b-ease) .25s both,bSpin 7s linear infinite}
+/* the whole picture shows (posters carry their title), on the navy frame */
+.b-card:first-child > a:first-child img:not([src$="/logo-sun.jpg"]){object-fit:contain;animation:bKen 20s ease-in-out infinite alternate}
+.b-card:first-child > a:first-child img[src$="/logo-sun.jpg"]{height:62%;animation:bRot 90s linear infinite}
+.b-card:first-child h2{font-size:clamp(22px,2.2vw,27px);line-height:1.3}
+.b-card:first-child > a:first-child{background-color:#0a1640;background-image:radial-gradient(1.3px 1.3px at 18% 12%,rgba(255,255,255,.7) 60%,transparent),radial-gradient(1px 1px at 78% 90%,rgba(255,255,255,.6) 60%,transparent),radial-gradient(1.2px 1.2px at 40% 94%,rgba(240,196,58,.7) 60%,transparent),radial-gradient(1.2px 1.2px at 88% 8%,rgba(240,196,58,.7) 60%,transparent),radial-gradient(120% 90% at 75% 50%,#132760 0%,#0a1640 60%,#070e2a 100%)}
+.b-card:first-child .b-read{display:inline-flex;align-items:center;margin-top:auto;padding:10px 20px;border-radius:999px;
+  background:var(--shila);color:#fff;transition:translate .35s var(--b-ease),background .3s,color .3s}
+.b-card:first-child .b-read:hover{background:var(--b-gold);color:var(--shila)}
+
+/* ---------- columns: 1 on phones, 2 on tablets, 3 on laptops; a short last row sits in the middle ---------- */
+@media (min-width:761px){
+  .b-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .b-card{grid-column:span 2}
+  .b-card:first-child{grid-column:1 / -1}
+  .b-card:first-child .b-card-in{padding:24px 30px 28px}
+  .b-card:first-child p:not(.b-cat){font-size:16.5px;margin-bottom:12px}
+  .b-card:first-child .b-read{margin-top:8px}
+}
+/* phones and tablets: the newest post stacks, its picture at the posters' own shape (1200x630) */
+@media (max-width:1023px){
+  .b-card:first-child > a:first-child{aspect-ratio:40/21}
+}
+@media (min-width:761px) and (max-width:1023px){
+  .b-card:nth-child(2n):last-child{grid-column:2 / span 2}
+}
+@media (min-width:1024px){
+  .b-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .b-card:first-child{flex-direction:row}
+  .b-card:first-child > a:first-child{flex:0 0 60%;aspect-ratio:auto;min-height:320px}
+  .b-card:first-child .b-card-in{padding:30px 36px;justify-content:center}
+  .b-card:nth-child(3n+2):last-child{grid-column:3 / span 2}
+  .b-card:nth-child(3n+2):nth-last-child(2){grid-column:2 / span 2}
+}
+@media (max-width:760px){
+  .b-index-head{padding:44px 0 100px}
+  .b-sky{border-radius:0 0 50% 50% / 0 0 28px 28px}
+  .b-ring{width:440px;height:440px;margin:-240px 0 0 -220px}
+  .b-grid{margin-top:-60px;gap:22px}
+}
+
+@keyframes bUp{from{opacity:0;translate:0 26px}}
+@keyframes bShimmer{0%,55%{background-position:100% 0}100%{background-position:0 0}}
+@keyframes bTwinkle{from{opacity:.35}to{opacity:.85}}
+@keyframes bDrift{to{translate:90px 40px}}
+@keyframes bRot{to{rotate:360deg}}
+@keyframes bSpin{to{--b-a:360deg}}
+@keyframes bKen{from{scale:1}to{scale:1.04}}
+@keyframes bShoot{0%{opacity:0;translate:0 0}4%{opacity:1}14%{opacity:0;translate:760px 160px}100%{opacity:0;translate:760px 160px}}
+@keyframes bPing{0%{box-shadow:0 0 0 0 rgba(196,92,38,.55)}80%,100%{box-shadow:0 0 0 9px rgba(196,92,38,0)}}
+
+@media (prefers-reduced-motion:reduce){
+  .b-index-head *,.b-index-head *::before,.b-card,.b-card *,.b-card::before,.b-card::after,.b-card *::before,.b-card *::after{animation:none!important;transition:none!important}
+  .b-index-head h1{background-position:50% 0}
+}

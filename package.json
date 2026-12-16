@@ -5,7 +5,8 @@
   "private": true,
   "scripts": {
     "start": "serve . -l ${PORT:-3000} --no-clipboard",
-    "dev": "serve . -l 3000 --no-clipboard"
+    "dev": "serve . -l 3000 --no-clipboard",
+    "posters": "node tools/make-posters.mjs"
   },
   "dependencies": {
     "serve": "^14.2.0"
