@@ -22,7 +22,14 @@ A block without a translation stays in English, so a new post works straight awa
 3. Make `i18n/<slug>.<code>.json` for each of the 11 languages with the same keys and the translations as values.
    Keep every HTML tag and link exactly as in the key. Do the same for `index` (the new card's title and summary).
 4. Check a few languages in the menu before publishing.
-5. Run `npm run blog:seo`. It adds the post to `sitemap.xml` (with its date) and adds hreflang links tying the English
-   page here to its translations on the web app (app.astroshrine.in/<code>/blog/<slug>), so Google shows each reader the
-   post in their language. Run it again after adding translations. Then, in the web app repository, run
+5. Give the post one or more topics in `tools/blog-topics.json` (astroshrine, basics, marriage, planets, saturn, 2027,
+   health, or a new one). Then run `npm run blog:seo`. It:
+   - adds the post to `sitemap.xml` (with its date) and adds hreflang links tying the English page here to its
+     translations on the web app (app.astroshrine.in/<code>/blog/<slug>), so Google shows each reader the post in their
+     language;
+   - puts "Related posts" (up to 4 posts on the same topics) at the end of the post and links the post from them;
+   - adds breadcrumbs and the post's FAQ section as structured data (JSON-LD);
+   - warns if the title or description is too long for Google's results. Keep the title's keywords in its first
+     60 characters, end it with "| AstroShrine", and keep the description to 160 characters.
+   Run it again after adding translations. Then, in the web app repository, run
    `npm run blog:sync` so the web app has the new post too.

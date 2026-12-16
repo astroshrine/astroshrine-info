@@ -14,8 +14,8 @@
  "18": "18",
  "19": "19",
  "20": "20",
- "Vimshottari Dasha Explained: Mahadasha, Antardasha and How to Read Your Planetary Periods | AstroShrine Blog": "विंशोत्तरी दशा समझाई गई: महादशा, अंतर्दशा और ग्रह काल कैसे पढ़ें | AstroShrine ब्लॉग",
- "Vimshottari Dasha is the 120-year cycle of planetary periods Vedic astrologers use to time life events. Learn the Mahadasha order and years, how your starting Dasha is found, and how to read Antardasha.": "विंशोत्तरी दशा 120 वर्षों का वह ग्रह-काल चक्र है, जिसके आधार पर वैदिक ज्योतिषी जीवन की घटनाओं का समय निर्धारित करते हैं। महादशा का क्रम और वर्ष जानें, अपनी प्रारंभिक दशा कैसे ज्ञात करें, और अंतर्दशा कैसे पढ़ें।",
+ "Vimshottari Dasha: Mahadasha & Antardasha | AstroShrine": "विंशोत्तरी दशा समझाई गई: महादशा, अंतर्दशा और ग्रह काल कैसे पढ़ें | AstroShrine ब्लॉग",
+ "Vimshottari Dasha is the 120-year cycle of planetary periods in Vedic astrology. The Mahadasha order and years, your first Dasha, and how to read Antardasha.": "विंशोत्तरी दशा 120 वर्षों का वह ग्रह-काल चक्र है, जिसके आधार पर वैदिक ज्योतिषी जीवन की घटनाओं का समय निर्धारित करते हैं। महादशा का क्रम और वर्ष जानें, अपनी प्रारंभिक दशा कैसे ज्ञात करें, और अंतर्दशा कैसे पढ़ें।",
  "Vimshottari Dasha Explained: Mahadasha, Antardasha and How to Read Your Planetary Periods": "विंशोत्तरी दशा समझाई गई: महादशा, अंतर्दशा और ग्रह काल कैसे पढ़ें",
  "<strong>Quick answer:</strong> Vimshottari Dasha is the main timing system of Vedic astrology. It divides life into a 120-year cycle of nine planetary periods called Mahadashas, from Ketu (7 years) to Venus (20 years). Your first Mahadasha is set by the nakshatra the Moon occupied at birth. Each Mahadasha is split into nine sub-periods called Antardashas, which show when specific results are likely to happen.": "<strong>संक्षिप्त उत्तर:</strong> विंशोत्तरी दशा वैदिक ज्योतिष की मुख्य समय-निर्धारण प्रणाली है। यह जीवन को 120 वर्ष के चक्र में बाँटती है, जिसमें नौ ग्रह-काल होते हैं जिन्हें महादशा कहा जाता है, केतु (7 वर्ष) से लेकर शुक्र (20 वर्ष) तक। आपकी पहली महादशा जन्म के समय चंद्रमा जिस नक्षत्र में था, उससे तय होती है। हर महादशा नौ उप-कालों में बँटती है, जिन्हें अंतर्दशा कहते हैं, और ये बताती हैं कि किसी विशेष फल के मिलने की संभावना कब अधिक है।",
  "Two people can have the same planet in the same house and still live very different years. The reason, in Vedic astrology, is the Dasha. A birth chart shows what is promised; the Dasha shows when it unfolds. This is why astrologers ask \"which Dasha are you running?\" before almost any prediction.": "दो लोगों की कुंडली में एक ही ग्रह एक ही भाव में हो सकता है, फिर भी उनके वर्ष बिल्कुल अलग बीत सकते हैं। वैदिक ज्योतिष में इसका कारण दशा है। जन्मकुंडली बताती है कि क्या संभव है; दशा बताती है कि वह कब प्रकट होगा। इसी कारण लगभग किसी भी भविष्यवाणी से पहले ज्योतिषी पूछते हैं कि “आप कौन-सी दशा में चल रहे हैं?”",
@@ -89,5 +89,10 @@
  "/": "/",
  "Support": "सहायता",
  "Privacy Policy": "गोपनीयता नीति",
- "Terms of Service": "सेवा की शर्तें"
+ "Terms of Service": "सेवा की शर्तें",
+ "Related posts": "ये लेख भी पढ़ें",
+ "<a href=\"/blog/shani-mahadasha-understanding-its-meaning-effects-and-lessons\">Shani Mahadasha: Understanding Its Meaning, Effects and Lessons</a>": "<a href=\"/blog/shani-mahadasha-understanding-its-meaning-effects-and-lessons\">शनि महादशा: इसका अर्थ, प्रभाव और सीख</a>",
+ "<a href=\"/blog/mangal-dosha-explained-myths-meaning-and-traditional-remedies\">Mangal Dosha Explained: Myths, Meaning and Traditional Remedies</a>": "<a href=\"/blog/mangal-dosha-explained-myths-meaning-and-traditional-remedies\">मंगल दोष की सरल व्याख्या: भ्रांतियाँ, अर्थ और पारंपरिक उपाय</a>",
+ "<a href=\"/blog/navagraha-understanding-the-9-planets-in-vedic-astrology\">Navagraha: Understanding the 9 Planets in Vedic Astrology</a>": "<a href=\"/blog/navagraha-understanding-the-9-planets-in-vedic-astrology\">नवग्रह: वैदिक ज्योतिष के 9 ग्रहों को समझें</a>",
+ "<a href=\"/blog/guru-gochar-2027\">गुरु गोचर 2027: तीन बार राशि बदलेंगे गुरु, जानिए किन राशियों के लिए शुभ समय</a>": "<a href=\"/blog/guru-gochar-2027\">गुरु गोचर 2027: तीन बार राशि बदलेंगे गुरु, जानिए किन राशियों के लिए शुभ समय</a>"
 }
