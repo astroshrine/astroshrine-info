@@ -104,3 +104,11 @@ a{color:var(--sindoor-d)}
   .b-btn{max-width:140px;overflow:hidden;text-overflow:ellipsis}}
 html:not([lang="en"]) .b-logo span{display:none}
 @media (min-width:521px){html:not([lang="en"]) .b-logo span{display:block}}
+/* Animated photo at the top of a post: a slow zoom and a soft glow where the sun is. Still for visitors who turn motion off. */
+.b-body .b-hero-fig{margin:0 0 8px}
+.b-hero-anim{position:relative;overflow:hidden;border-radius:14px;box-shadow:var(--shadow);background:var(--shila)}
+.b-body .b-hero-anim .b-hero{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:0;box-shadow:none;transform-origin:78% 58%;animation:b-zoom 26s ease-in-out infinite alternate}
+.b-hero-anim::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 90% 59%,rgba(255,200,100,.45),rgba(255,170,60,.12) 22%,transparent 40%);mix-blend-mode:screen;animation:b-glow 5s ease-in-out infinite alternate}
+@keyframes b-zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes b-glow{from{opacity:.3}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.b-body .b-hero-anim .b-hero,.b-hero-anim::after{animation:none}}
