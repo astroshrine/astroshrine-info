@@ -22,3 +22,7 @@ A block without a translation stays in English, so a new post works straight awa
 3. Make `i18n/<slug>.<code>.json` for each of the 11 languages with the same keys and the translations as values.
    Keep every HTML tag and link exactly as in the key. Do the same for `index` (the new card's title and summary).
 4. Check a few languages in the menu before publishing.
+5. Run `npm run blog:seo`. It adds the post to `sitemap.xml` (with its date) and adds hreflang links tying the English
+   page here to its translations on the web app (app.astroshrine.in/<code>/blog/<slug>), so Google shows each reader the
+   post in their language. Run it again after adding translations. Then, in the web app repository, run
+   `npm run blog:sync` so the web app has the new post too.

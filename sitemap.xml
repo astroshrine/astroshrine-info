@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.astroshrine.in/</loc>
     <lastmod>2026-12-13</lastmod>
@@ -57,32 +57,585 @@
   </url>
   <url>
     <loc>https://www.astroshrine.in/blog</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog"/>
   </url>
   <url>
-    <loc>https://www.astroshrine.in/blog/astroshrine-vision-what-we-are-building</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.astroshrine.in/blog/face-reading-samudrik-shastra</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.astroshrine.in/blog/astroshrine-is-live-what-to-expect</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.astroshrine.in/blog/shani-mahadasha-understanding-its-meaning-effects-and-lessons</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.astroshrine.in/blog/meaning-of-the-name-astroshrine</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.astroshrine.in/blog/mangal-dosha-explained-myths-meaning-and-traditional-remedies</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.astroshrine.in/blog/is-astroshrine-a-niche-platform</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://www.astroshrine.in/blog/navagraha-understanding-the-9-planets-in-vedic-astrology</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/12-houses-in-vedic-astrology</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/lagnesh-aur-bhavesh-ki-bhumika</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/lagnesh-aur-bhavesh-ki-bhumika"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/lucky-number-2027-ank-jyotish</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/lucky-number-2027-ank-jyotish"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/lucky-number-2027-ank-jyotish"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/kundli-milan-kitne-gun-milne-chahiye</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/kundli-milan-kitne-gun-milne-chahiye"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/rashifal-2027</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/rashifal-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/rashifal-2027"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/guru-gochar-2027</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/guru-gochar-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/guru-gochar-2027"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/shani-sade-sati-2027</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/shani-sade-sati-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/shani-sade-sati-2027"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/prem-breakup-janmkundli</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/prem-breakup-janmkundli"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/prem-breakup-janmkundli"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/prem-aur-breakup</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/prem-aur-breakup"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/prem-aur-breakup"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/stomach-and-digestion-in-astrology-virgo-mercury-and-the-6th-house"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-sun-and-mars"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/heart-disease-and-blood-pressure-in-astrology-leo-the-sun-and-the-4th-and-5th-ho"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/asthma-cough-and-lung-health-in-astrology-gemini-mercury-and-saturn"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/thyroid-and-throat-problems-in-astrology-taurus-mercury-and-venus"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/teeth-gums-and-mouth-problems-in-astrology-taurus-saturn-and-mars"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/hair-fall-and-premature-grey-hair-in-astrology-saturn-rahu-and-the-sun"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/eye-problems-in-astrology-the-sun-the-moon-and-the-2nd-and-12th-houses"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/stress-anxiety-and-insomnia-in-astrology-the-role-of-the-moon-and-mercury"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/headaches-and-migraine-in-astrology-aries-mars-and-the-sun"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/mangal-dosha-manglik-dosha-meaning-how-to-check-cancellation-and-remedies"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/kundli-matching-for-marriage-how-36-gun-milan-works-and-what-score-is-good"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/astrology-history-practice-and-the-evidence</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/astrology-history-practice-and-the-evidence"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/astrology-history-practice-and-the-evidence"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/astroshrine</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/astroshrine"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/how-to-prepare-for-your-first-kundli-reading-on-astroshrine"/>
   </url>
   <url>
     <loc>https://www.astroshrine.in/blog/how-to-follow-astroshrine-official-links</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/how-to-follow-astroshrine-official-links"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/how-to-follow-astroshrine-official-links"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/is-astroshrine-a-niche-platform</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/is-astroshrine-a-niche-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/is-astroshrine-a-niche-platform"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/meaning-of-the-name-astroshrine</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/meaning-of-the-name-astroshrine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/meaning-of-the-name-astroshrine"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/astroshrine-is-live-what-to-expect</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/astroshrine-is-live-what-to-expect"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/astroshrine-is-live-what-to-expect"/>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/astroshrine-vision-what-we-are-building</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://app.astroshrine.in/bn/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="mr" href="https://app.astroshrine.in/mr/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="gu" href="https://app.astroshrine.in/gu/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="pa" href="https://app.astroshrine.in/pa/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="or" href="https://app.astroshrine.in/or/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="as" href="https://app.astroshrine.in/as/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="ta" href="https://app.astroshrine.in/ta/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="te" href="https://app.astroshrine.in/te/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="kn" href="https://app.astroshrine.in/kn/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="ml" href="https://app.astroshrine.in/ml/blog/astroshrine-vision-what-we-are-building"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.astroshrine.in/blog/astroshrine-vision-what-we-are-building"/>
   </url>
 </urlset>
