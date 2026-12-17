@@ -8,8 +8,8 @@
 //    language the post is translated into (blog/i18n/<slug>.<code>.json) is the same post on the web app,
 //    app.astroshrine.in/<code>/blog/<slug>, where it is a page of its own. The web app's pages link back the same way,
 //    so search engines show each reader the post in their language.
-// 3. "Related posts" at the end of each post: up to 4 posts that share its tags (tools/blog-topics.json), with their
-//    translations, so readers and search engines move from post to post.
+// 3. "Related posts" at the end of each post: up to 4 posts that share its tags (tools/blog-topics.json), topped up
+//    from the titles for posts with no topic, with their translations, so readers and search engines move from post to post.
 // 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage.
 // 5. Redirects for removed posts (blog/redirects.json) in serve.json, so old links reach the post that replaced them.
 // 6. Warns about titles and descriptions too long for Google's results, and posts without a topic.
@@ -92,7 +92,8 @@ function writeJsonLike(file, data) {
 // closest in date, so the links spread over the whole blog. The links use the card titles of the blog page, and the
 // heading is in the post's own language. A translated post links only to translated posts, whose titles are in
 // blog/i18n/index.<code>.json, so its list shows in every language. Posts that already end with their own
-// "More from the AstroShrine blog" list are left alone.
+// "More from the AstroShrine blog" list are left alone. A post with no topic, or with fewer than 3 topic matches, is
+// topped up to 3 or 4 with the posts whose titles are most alike (see titleMatches), so every post links to others.
 const TOPICS = readJson(join(ROOT, "tools", "blog-topics.json"));
 const RSTART = "<!-- related (npm run blog:seo) -->";
 const REND = "<!-- /related -->";
@@ -109,19 +110,35 @@ const tagCount = {};
 for (const p of posts) for (const t of TOPICS[p.slug] || []) tagCount[t] = (tagCount[t] || 0) + 1;
 const weight = t => Math.log(1 + posts.length / tagCount[t]);
 const day = d => Date.parse(d) || 0;
+// Fallback for posts with no topic, or fewer than 3 topic matches: the posts whose card titles share the most words
+// (Latin words of 4+ letters, minus a few common ones), then the posts with the same first word, then the closest in date.
+const COMMON = new Set(["what", "that", "this", "with", "your", "from", "does", "have", "about", "when", "which", "they", "their", "will", "best", "into", "should", "there", "where", "make", "need"]);
+const titleOf = slug => text(cardLink[slug] || "").toLowerCase();
+const wordsOf = slug => new Set((titleOf(slug).match(/[a-z]{4,}/g) || []).filter(w => !COMMON.has(w)));
+const startOf = slug => (titleOf(slug).match(/^[a-z]+/) || [""])[0];
+const WORDS = Object.fromEntries(posts.map(q => [q.slug, wordsOf(q.slug)]));
+const titleMatches = (p, pool) => pool
+    .map(q => ({ q, shared: [...WORDS[p.slug]].filter(w => WORDS[q.slug].has(w)).length, same: startOf(q.slug) !== "" && startOf(q.slug) === startOf(p.slug) ? 1 : 0 }))
+    .sort((a, b) => b.shared - a.shared || b.same - a.same || Math.abs(day(a.q.date) - day(p.date)) - Math.abs(day(b.q.date) - day(p.date)) || (a.q.slug < b.q.slug ? -1 : 1))
+    .map(r => r.q);
 for (const p of posts) {
     const file = join(BLOG, `${p.slug}.html`);
     const eol = eolOf(read(file));
     let html = read(file).replace(new RegExp(`[ \\t]*${esc(RSTART)}[\\s\\S]*?${esc(REND)}\\r?\\n`), "");
     const mine = TOPICS[p.slug];
     if (!mine) noTopic.push(p.slug);
-    const related = !mine || html.includes("More from the AstroShrine blog") ? [] : posts
-        .filter(q => q.slug !== p.slug && cardLink[q.slug] && (!p.translations.length || q.translations.length))
+    const pool = posts.filter(q => q.slug !== p.slug && cardLink[q.slug] && (!p.translations.length || q.translations.length));
+    const skip = html.includes("More from the AstroShrine blog");
+    let related = !mine || skip ? [] : pool
         .map(q => ({ q, shared: Math.round((TOPICS[q.slug] || []).filter(t => mine.includes(t)).reduce((s, t) => s + weight(t), 0) * 1e6) }))
         .filter(r => r.shared > 0)
         .sort((a, b) => b.shared - a.shared || Math.abs(day(a.q.date) - day(p.date)) - Math.abs(day(b.q.date) - day(p.date)))
         .slice(0, 4)
         .map(r => r.q);
+    if (!skip && related.length < 3) {
+        const have = new Set(related.map(q => q.slug));
+        related = [...related, ...titleMatches(p, pool).filter(q => !have.has(q.slug))].slice(0, 4);
+    }
     if (related.length) {
         const head = RELATED[p.lang] || RELATED.en;
         const block = [`  ${RSTART}`, `  <section class="b-related">`, `    <h2>${head}</h2>`, `    <ul>`,
@@ -249,7 +266,7 @@ for (const p of posts) {
     if (desc.length > 160) warnings.push(`${p.slug}: description is ${desc.length} characters (160 at most)`);
     if (!desc) warnings.push(`${p.slug}: no meta description`);
 }
-for (const slug of noTopic) warnings.push(`${slug}: no topic in tools/blog-topics.json, so it gets no related posts`);
+for (const slug of noTopic) warnings.push(`${slug}: no topic in tools/blog-topics.json, so its related posts come from title words`);
 warnings.push(...redirectWarnings);
 
 // ---------- sitemap.xml ----------
