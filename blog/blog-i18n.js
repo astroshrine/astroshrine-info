@@ -76,8 +76,26 @@
         ["", `; domain=${location.hostname}`, `; domain=.${site}`].forEach(d => { document.cookie = `googtrans=${v}; path=/${d}${end}`; });
     };
     let gtLoaded = false;
+    // the logo keeps the brand name in Latin letters (in sentences Google writes it in the reader's script, which reads
+    // better than a Latin word Google would glue to its neighbours)
+    const keepBrand = () => {
+        const texts = [];
+        document.querySelectorAll(".b-logo").forEach(logo => {
+            const walk = document.createTreeWalker(logo, NodeFilter.SHOW_TEXT);
+            while (walk.nextNode()) if (/Astro ?Shrine/.test(walk.currentNode.data)) texts.push(walk.currentNode);
+        });
+        texts.forEach(t => t.replaceWith(...t.data.split(/(Astro ?Shrine)/).filter(Boolean).map(part => {
+            if (!/^Astro ?Shrine$/.test(part)) return part;
+            const b = document.createElement("bdi"); // an inline element no blog style targets
+            b.className = "notranslate";
+            b.setAttribute("translate", "no");
+            b.textContent = part;
+            return b;
+        })));
+    };
     const loadGT = () => {
         gtLoaded = true;
+        keepBrand();
         const style = document.createElement("style");
         style.textContent = ".goog-te-banner-frame,iframe.skiptranslate,#goog-gt-tt,.goog-te-balloon-frame,#gt-box{display:none!important}"
             + "body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}";
