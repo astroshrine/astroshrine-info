@@ -702,8 +702,18 @@
       "type": 301
     },
     {
+      "source": "/blog/effect-of-venus-in-horoscope",
+      "destination": "/blog/ffy-1534",
+      "type": 301
+    },
+    {
       "source": "/blog/effects-of-kalsarpa-yoga",
       "destination": "/blog/know-how-to-read-the-effect-of-kalsarp-yoga",
+      "type": 301
+    },
+    {
+      "source": "/blog/efficient-management-and-planets",
+      "destination": "/blog/planets-in-efficient-management",
       "type": 301
     },
     {
@@ -2132,6 +2142,11 @@
       "type": 301
     },
     {
+      "source": "/blog/know-how-the-effect-of-planets-read",
+      "destination": "/blog/nature-and-effect-of-planets",
+      "type": 301
+    },
+    {
       "source": "/blog/know-how-to-avoid-saturn",
       "destination": "/blog/shani-drishti-effects-on-peoples-life-tpra",
       "type": 301
@@ -2293,7 +2308,7 @@
     },
     {
       "source": "/blog/know-the-nature-and-effect-of-planets",
-      "destination": "/blog/know-how-the-effect-of-planets-read",
+      "destination": "/blog/nature-and-effect-of-planets",
       "type": 301
     },
     {
@@ -2314,6 +2329,11 @@
     {
       "source": "/blog/know-the-qualities-of-the-best-page",
       "destination": "/blog/know-the-advantages-and-disadvantages-of-panna-ratna",
+      "type": 301
+    },
+    {
+      "source": "/blog/know-the-qualities-of-the-best-ruby",
+      "destination": "/blog/know-the-qualities-of-the-best-ruby-2",
       "type": 301
     },
     {
@@ -2742,6 +2762,11 @@
       "type": 301
     },
     {
+      "source": "/blog/planets-and-horoscope",
+      "destination": "/blog/ffy-873",
+      "type": 301
+    },
+    {
       "source": "/blog/planets-constellations-affect-your-mutual-relationships",
       "destination": "/blog/relation-and-astrology",
       "type": 301
@@ -2949,6 +2974,11 @@
     {
       "source": "/blog/shiv-pooja-rules-according-to-shiv-puran",
       "destination": "/blog/keep-these-things-in-mind-while-worshiping-mahadev-you-will-get-double-the-result",
+      "type": 301
+    },
+    {
+      "source": "/blog/shrawan-month-tuesday-fast",
+      "destination": "/blog/ffy-1015",
       "type": 301
     },
     {
