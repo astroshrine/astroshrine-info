@@ -48,6 +48,8 @@
         document.title = tr(title) || title;
         if (desc) desc.content = tr(descEn) || descEn;
         document.documentElement.lang = code === "en" ? SRC : code;
+        // the blog page shows only the posts of this language (blog-index.js)
+        document.dispatchEvent(new CustomEvent("blog-lang", { detail: code }));
         const [, name, short] = LANGS.find(l => l[0] === code);
         menus.forEach(m => {
             m.querySelector(".lm-cur").textContent = short;
@@ -55,9 +57,51 @@
             m.querySelectorAll("[data-lang]").forEach(o => o.setAttribute("aria-selected", o.dataset.lang === code ? "true" : "false"));
         });
     };
-    const choose = code => load(code).then(() => apply(code));
+    const choose = code => load(code).then(() => { apply(code); googleTranslate(code); });
+
+    // Google Translate, as on FutureForYou, for every page or language without its own translation file: a post
+    // written in Hindi, Kannada and so on shows in the chosen language, and so do posts added later. A post with a
+    // translation file for the chosen language uses that file instead. The blog page translates its cards from
+    // whatever language each is in. Google reads the "googtrans" cookie (/from/to) when its script loads, so a
+    // change of language after Google has translated the page reloads it.
+    const GT_SRC = page === "index" ? "auto" : SRC;
+    const hasDict = c => Object.keys(dicts[c] || {}).length > 0;
+    const needsGT = code => page === "index"
+        ? [...document.querySelectorAll(".b-card:not([data-off])")].some(c => (c.dataset.lang || "en") !== code)
+        : code !== SRC && !hasDict(code);
+    const gtCookie = () => decodeURIComponent((document.cookie.match(/(?:^|;\s*)googtrans=([^;]*)/) || [])[1] || "");
+    const setGtCookie = v => {
+        const site = location.hostname.split(".").slice(-2).join(".");
+        const end = v ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+        ["", `; domain=${location.hostname}`, `; domain=.${site}`].forEach(d => { document.cookie = `googtrans=${v}; path=/${d}${end}`; });
+    };
+    let gtLoaded = false;
+    const loadGT = () => {
+        gtLoaded = true;
+        const style = document.createElement("style");
+        style.textContent = ".goog-te-banner-frame,iframe.skiptranslate,#goog-gt-tt,.goog-te-balloon-frame,#gt-box{display:none!important}"
+            + "body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}";
+        document.head.append(style);
+        const box = document.createElement("div");
+        box.id = "gt-box";
+        document.body.append(box);
+        window.blogGT = () => new google.translate.TranslateElement({ pageLanguage: GT_SRC, autoDisplay: false }, "gt-box");
+        const s = document.createElement("script");
+        s.src = "https://translate.google.com/translate_a/element.js?cb=blogGT";
+        s.defer = true;
+        document.body.append(s);
+    };
+    const googleTranslate = code => {
+        const want = needsGT(code) ? `/${GT_SRC}/${code}` : "";
+        if (gtCookie() === want) { if (want && !gtLoaded) loadGT(); return; }
+        setGtCookie(want);
+        if (gtLoaded || document.documentElement.classList.contains("translated-ltr")) location.reload();
+        else if (want) loadGT();
+    };
 
     menus.forEach(m => {
+        m.classList.add("notranslate"); // Google must not translate the language names
+        m.setAttribute("translate", "no");
         const btn = m.querySelector(".lm-btn");
         const list = m.querySelector(".lm-list");
         list.innerHTML = LANGS.map(([c, name]) =>
@@ -90,5 +134,5 @@
 
     let lang = "en";
     try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
-    if (lang !== "en") choose(lang); else apply("en");
+    choose(lang);
 })();
