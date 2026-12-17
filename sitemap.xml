@@ -56,6 +56,21 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.astroshrine.in/astrologer-onboarding</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/astrologer-privacy-policy</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/astrologer-support</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://www.astroshrine.in/blog</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -14023,20 +14038,5 @@
     <loc>https://www.astroshrine.in/blog/will-the-new-day-after-election-change-the-state</loc>
     <lastmod>2015-05-07</lastmod>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.astroshrine.in/astrologer-onboarding</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.astroshrine.in/astrologer-privacy-policy</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.astroshrine.in/astrologer-support</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.3</priority>
   </url>
 </urlset>
