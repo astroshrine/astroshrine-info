@@ -259,7 +259,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:0 20px}
     display:block;font-style:normal;
     font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--sindoor);font-weight:600;
 }
-.panchang-head h3{font-size:19px;color:var(--ink)}
+.panchang-head h2{font-size:19px;color:var(--ink)}
 
 .panchang-grid{display:flex;flex-wrap:wrap;gap:2rem;margin-left:auto}
 .panchang>.btn{margin-left:auto;flex:none}
@@ -374,7 +374,7 @@ input::placeholder{color:#8A97A8}
     color:var(--chandan);margin:8px 0 12px;
 }
 .f-brand p{font-size:14.5px;color:#C9D3E0}
-.f-col h4{
+.f-col h3{
     font-family:var(--font-h);font-size:17px;color:var(--chandan);
     margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(240,196,58,.28);
 }
