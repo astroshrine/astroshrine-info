@@ -104,3 +104,50 @@
 .rs-days a:hover{color:#f2ca50}
 .rs-days a[aria-current="page"]{color:#3c2f00;background:linear-gradient(90deg,#e9c349,#f2ca50 55%,#ffb95f);box-shadow:0 4px 18px rgba(242,202,80,.3)}
 .rs-days i{font-size:16px}
+
+/* Lucky panel: 4 across, the gemstone links to the store */
+.rs-lucky ul{grid-template-columns:repeat(4,1fr)}
+.rs-lucky li b a{color:var(--chandan);text-decoration:underline;text-underline-offset:3px}
+.rs-swatch{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:7px;vertical-align:-1px;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.rs-small{font-size:13px;color:var(--muted);margin-top:.6rem}
+.rs-lucky .rs-small{color:rgba(255,255,255,.7)}
+
+/* Moon transit */
+.rs-moon{margin-top:1.6rem;border:1px solid var(--line);border-radius:20px;padding:20px 22px;background:var(--paper)}
+.rs-moon h2{margin-bottom:.3rem}
+.rs-moon-lead{color:var(--muted);font-size:14.5px;margin-bottom:.8rem}
+.rs-moon-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:.4rem}
+.rs-rate{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.rs-rate--good{background:#e3f4e6;color:#1f6b33}
+.rs-rate--mid{background:#fdf1d6;color:#87600a}
+.rs-rate--low{background:#fde4dc;color:#9a3412}
+
+/* Rashi match */
+.rs-nature{font-size:16px;margin-bottom:1rem;max-width:70ch}
+.rs-match{margin-bottom:2.6rem}
+.rs-match h2{font-size:clamp(20px,2.4vw,28px);margin-bottom:.5rem}
+.rs-match>p{color:var(--muted);font-size:14.5px;max-width:80ch;margin-bottom:1rem}
+.rs-match-grid{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:1rem}
+.rs-match-grid a{display:flex;flex-direction:column;align-items:center;padding:10px 6px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);transition:border-color .15s,transform .15s}
+.rs-match-grid a:hover{transform:translateY(-1px)}
+.rs-match-grid li.ok a{border-color:#9fd3ab;background:#f2faf3}
+.rs-match-grid li.no a{border-color:#f3c3b4;background:#fdf5f2}
+.rs-match-grid b{font-size:14px}
+.rs-match-grid small{font-size:11.5px;opacity:.75}
+
+/* More for the day, and the two CTA buttons */
+.rs-today-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}
+.rs-today-links b{margin-right:4px}
+.rs-today-links a{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:14px;font-weight:600}
+.rs-today-links a:hover{border-color:var(--chandan)}
+.pc-cta-btns{display:flex;flex-wrap:wrap;gap:10px}
+
+@media (max-width:960px){
+    .rs-lucky ul{grid-template-columns:repeat(2,1fr)}
+    .rs-match-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (max-width:620px){
+    .rs-match-grid{grid-template-columns:repeat(3,1fr)}
+    .rs-days{display:flex;flex-wrap:nowrap;width:100%}
+    .rs-days a{flex:1;justify-content:center;gap:5px;padding:8px 6px;font-size:13.5px}
+}
