@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18510067047"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18510067047');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="msvalidate.01" content="00A1AEFAD4ADF926055C283FAF98F39E" />
+    <title>Aaj ka Panchang &amp; Daily Rashifal | AstroShrine</title>
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <meta name="description" content="Aaj ka Panchang (पंचांग) for your city: Tithi, Nakshatra, Yoga, Karana, sunrise, Rahu Kaal and Abhijit Muhurat, plus today's Rashifal (राशिफल) for all 12 rashis.">
+    <link rel="canonical" href="https://www.astroshrine.in/panchang">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AstroShrine">
+    <meta property="og:url" content="https://www.astroshrine.in/panchang">
+    <meta property="og:title" content="Aaj ka Panchang &amp; Daily Rashifal | AstroShrine">
+    <meta property="og:description" content="Aaj ka Panchang (पंचांग) for your city: Tithi, Nakshatra, Yoga, Karana, sunrise, Rahu Kaal and Abhijit Muhurat, plus today's Rashifal (राशिफल) for all 12 rashis.">
+    <meta property="og:image" content="https://www.astroshrine.in/assets/logo.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Martel:wght@400;700&family=Tiro+Devanagari+Hindi&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script defer src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="panchang.css">
+    <!-- hide the hero until GSAP plays its entrance; shown anyway after 2.5 s if the script never runs -->
+    <script>document.documentElement.classList.add("pc-anim");setTimeout(function(){document.documentElement.classList.remove("pc-anim")},2500)</script>
+</head>
+
+<body>
+
+<header class="nav-wrap">
+    <nav class="navbar">
+        <a class="logo" href="/"><span class="logo-img"><img src="assets/logo-sun.jpg" alt=""></span><span>AstroShrine<small>Faith &bull; Astrology &bull; Life Solutions</small></span></a>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/#services">Services</a></li>
+            <li><a href="/#app">Our Mobile App</a></li>
+            <li><a href="/#pujas">Pujas</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="https://futureforyou.co/articles" target="_blank" rel="noopener">Articles</a></li>
+            <li><a class="nav-gems" href="https://astrogems.astroshrine.in" target="_blank" rel="noopener"><i class="ph-fill ph-diamond" aria-hidden="true"></i>Gemstones</a></li>
+        </ul>
+
+        <div class="nav-cta">
+            <div class="lang-menu"><button class="lm-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Choose language"><i class="ph ph-translate" aria-hidden="true"></i><span class="lm-cur">EN</span><i class="ph ph-caret-down lm-caret" aria-hidden="true"></i></button><ul class="lm-list" role="listbox" aria-label="Choose language"></ul></div>
+            <a class="btn btn-gold btn-sm" href="https://app.astroshrine.in/hi/login" target="_blank" rel="noopener"><i class="ph ph-sign-in"></i> Login / Sign up</a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i class="ph ph-list"></i></button>
+    </nav>
+</header>
+
+<main id="top" class="pc-page">
+
+<section class="pc-hero" aria-labelledby="pc-h1">
+    <div class="pc-hero-in">
+        <span class="kicker">&bull; Live Celestial Clock &bull; <span id="clock" data-no-i18n></span></span>
+        <h1 id="pc-h1">Aaj ka Panchang &amp; Rashifal</h1>
+        <p>Today&rsquo;s Tithi, Nakshatra, Yoga, Karana, Rahu Kaal and Shubh Muhurat for your city, and the daily horoscope for all 12 rashis.</p>
+        <nav class="pc-jump" aria-label="On this page">
+            <a href="#panchang"><i class="ph ph-sun" aria-hidden="true"></i> Panchang</a>
+            <a href="#rashifal"><i class="ph ph-sparkle" aria-hidden="true"></i> Daily Rashifal</a>
+        </nav>
+    </div>
+    <!-- liquid sky (WebGL) and a live orrery: the Sun and Moon sit where they are in the zodiac right now; drawn by panchang-hero.js -->
+    <canvas class="pc-liquid" aria-hidden="true"></canvas>
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ PANCHANG ============ -->
+<section class="pc-section" id="panchang" aria-labelledby="pc-title">
+    <div class="pc-bar">
+        <div>
+            <span class="kicker">&bull; Daily Panchang</span>
+            <h2 id="pc-title" data-no-i18n>Panchang</h2>
+            <p class="pc-vaar" id="pc-vaar" data-no-i18n></p>
+        </div>
+        <div class="pc-controls">
+            <label class="pc-field"><span>City</span>
+                <select id="pc-city">
+                    <option value="28.6139,77.2090">New Delhi</option>
+                    <option value="19.0760,72.8777">Mumbai</option>
+                    <option value="22.5726,88.3639">Kolkata</option>
+                    <option value="13.0827,80.2707">Chennai</option>
+                    <option value="12.9716,77.5946">Bengaluru</option>
+                    <option value="17.3850,78.4867">Hyderabad</option>
+                    <option value="18.5204,73.8567">Pune</option>
+                    <option value="23.0225,72.5714">Ahmedabad</option>
+                    <option value="26.9124,75.7873">Jaipur</option>
+                    <option value="26.8467,80.9462">Lucknow</option>
+                    <option value="25.3176,82.9739">Varanasi</option>
+                    <option value="23.1765,75.7885">Ujjain</option>
+                    <option value="23.2599,77.4126">Bhopal</option>
+                    <option value="21.2514,81.6296">Raipur</option>
+                    <option value="25.5941,85.1376">Patna</option>
+                    <option value="30.7333,76.7794">Chandigarh</option>
+                    <option value="29.9457,78.1642">Haridwar</option>
+                    <option value="20.2961,85.8245">Bhubaneswar</option>
+                    <option value="26.1445,91.7362">Guwahati</option>
+                    <option value="9.9312,76.2673">Kochi</option>
+                </select>
+            </label>
+            <label class="pc-field"><span>Date</span><input type="date" id="pc-date" min="1900-01-01" max="2100-12-31"></label>
+            <div class="pc-step" role="group" aria-label="Change day">
+                <button type="button" id="pc-prev" aria-label="Previous day"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+                <button type="button" id="pc-today">Today</button>
+                <button type="button" id="pc-next" aria-label="Next day"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="pc-out" class="pc-out" aria-live="polite" data-no-i18n>
+        <noscript><p class="pc-error">Please turn on JavaScript to see the Panchang.</p></noscript>
+    </div>
+
+    <p class="pc-note">Calculated for sunrise at the chosen city, with the Lahiri ayanamsa. All times are in IST. Rahu Kaal, Yamaganda and Gulika are eighths of the day from sunrise to sunset.</p>
+</section>
+
+<!-- ============ RASHIFAL ============ -->
+<section class="pc-section" id="rashifal" aria-labelledby="rf-h2">
+    <div class="pc-bar">
+        <div>
+            <span class="kicker">&bull; Daily Horoscope</span>
+            <h2 id="rf-h2">Aaj ka Rashifal</h2>
+            <p class="pc-vaar">Pick your rashi (Moon sign) to read today&rsquo;s reading.</p>
+        </div>
+    </div>
+
+    <div class="rf-wrap">
+        <div class="rf-signs" id="rf-signs" role="group" aria-label="Choose your rashi" data-no-i18n></div>
+        <article class="rf-card" id="rf-card" aria-live="polite" data-no-i18n></article>
+    </div>
+
+    <div class="pc-cta">
+        <div>
+            <b>Want a reading made for your own Kundli?</b>
+            <p>A daily rashifal is the same for everyone of a sign. Our verified Vedic astrologers read your full birth chart.</p>
+        </div>
+        <a class="btn btn-gold" href="https://app.astroshrine.in/en/astrologers" target="_blank" rel="noopener"><i class="ph ph-chats-circle" aria-hidden="true"></i> Talk to an astrologer</a>
+    </div>
+
+    <p class="pc-note">Rashifal and Panchang are traditional guidance for reflection, not medical, legal or financial advice.</p>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-grid">
+        <div class="f-brand">
+            <a class="logo" href="/"><span class="logo-img"><img src="assets/logo-sun.jpg" alt=""></span> AstroShrine</a>
+            <p class="tagline">Faith &bull; Wisdom &bull; Guidance</p>
+            <p>Dedicated to preserving and illuminating timeless Vedic sciences, holy temple sanctuaries, and celestial wisdom for modern seekers around the world.</p>
+
+            <div class="social-icons">
+                <div class="dropdown">
+                    <button class="icon-btn"><i class="ph ph-instagram-logo"></i> Instagram</button>
+                    <div class="dropdown-content">
+                        <a href="https://instagram.com/shri_mahakaldham" target="_blank" rel="noopener">Mahakal Dham</a>
+                        <a href="https://instagram.com/astroshrine_" target="_blank" rel="noopener">AstroShrine</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="icon-btn"><i class="ph ph-facebook-logo"></i> Facebook</button>
+                    <div class="dropdown-content">
+                        <a href="https://facebook.com/profile.php" target="_blank" rel="noopener">Mahakal Dham</a>
+                        <a href="https://facebook.com/share/1CysAQLprP" target="_blank" rel="noopener">AstroShrine</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="icon-btn"><i class="ph ph-x-logo"></i> X</button>
+                    <div class="dropdown-content">
+                        <a href="https://twitter.com/shrimahakaldham" target="_blank" rel="noopener">Mahakal Dham</a>
+                        <a href="https://x.com/astroshrine_" target="_blank" rel="noopener">AstroShrine</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="icon-btn"><i class="ph ph-linkedin-logo"></i> LinkedIn</button>
+                    <div class="dropdown-content">
+                        <a href="https://linkedin.com/in/shri-mahakal-dham" target="_blank" rel="noopener">Mahakal Dham</a>
+                        <a href="https://linkedin.com/in/astro-shrine-1b5150402" target="_blank" rel="noopener">AstroShrine</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="icon-btn"><i class="ph ph-youtube-logo"></i> YouTube</button>
+                    <div class="dropdown-content">
+                        <a href="https://youtube.com/@shrimahakaldham" target="_blank" rel="noopener">Mahakal Dham</a>
+                        <a href="https://youtube.com/@astroshrine" target="_blank" rel="noopener">AstroShrine</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="f-col">
+            <h3>In the App</h3>
+            <a href="https://play.google.com/store/apps/details?id=com.astroshrine" target="_blank" rel="noopener">Chat &amp; Call Astrologers</a>
+            <a href="https://play.google.com/store/apps/details?id=com.astroshrine" target="_blank" rel="noopener">AI Astrologer</a>
+            <a href="https://play.google.com/store/apps/details?id=com.astroshrine" target="_blank" rel="noopener">Free Kundli &amp; Matching</a>
+            <a href="https://shrimahakaldham.com/front_controller" target="_blank" rel="noopener">Book a Puja</a>
+            <a href="https://astrogems.astroshrine.in" target="_blank" rel="noopener">Gemstones &amp; Rudraksha</a>
+        </div>
+
+        <div class="f-col">
+            <h4>Vedic Wisdom</h4>
+            <a href="/panchang">Daily Panchang &amp; Rashifal</a>
+            <a href="https://futureforyou.co/articles">Sacred Scriptures</a>
+            <a href="https://futureforyou.co/articles">Mantra &amp; Stotram</a>
+            <a href="https://futureforyou.co/articles">Yantra Mysticism</a>
+            <a href="https://futureforyou.co/articles">Vedic Philosophy</a>
+        </div>
+
+        <div class="f-col f-news">
+            <h4>Celestial Insights</h4>
+            <p>Receive daily astrological guidance, auspicious Muhurat timings, and sacred festival notifications straight to your sanctuary inbox.</p>
+            <form class="news-form" onsubmit="return false">
+                <input type="email" placeholder="Enter your sacred email" required>
+                <button class="btn btn-gold btn-sm" type="submit">Subscribe</button>
+            </form>
+            <small>We honor your privacy and spiritual sanctity. Unsubscribe anytime.</small>
+        </div>
+    </div>
+
+    <div class="footer-base">
+        <span>&copy; 2026 AstroShrine Portal. Timeless Vedic Heritage Preserved.</span>
+        <nav>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="/blog">Blog</a>
+            <a href="support.html">Support</a>
+            <a href="delete-account.html">Delete Account</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/astronomy.min.js"></script>
+<script src="panchang.js"></script>
+<script src="panchang-hero.js"></script>
+<script src="i18n.js"></script>
+</body>
+</html>
