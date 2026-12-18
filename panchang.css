@@ -120,6 +120,8 @@
 .rf-lucky small{display:block;font-size:12px;color:var(--muted)}
 .rf-skel{height:18px;border-radius:8px;margin:14px 0;background:linear-gradient(90deg,var(--bhasma) 25%,#fff 50%,var(--bhasma) 75%);background-size:200% 100%;animation:pc-shine 1.2s infinite}
 .rf-skel--short{width:60%}
+.rf-more{display:inline-block;margin-top:14px;font-weight:600;color:var(--sindoor-d)}
+.rf-more:hover{color:var(--rudraksha)}
 @keyframes pc-shine{to{background-position:-200% 0}}
 
 .pc-cta{

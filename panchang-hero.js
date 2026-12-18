@@ -19,10 +19,12 @@
     // zodiac angle (0° = start of Mesha) to a point on the wheel; Mesha starts at the top and signs run clockwise
     const pt = (r, lon, c = 300) => [c + r * Math.cos((lon - 90) * Math.PI / 180), c + r * Math.sin((lon - 90) * Math.PI / 180)];
 
-    // ─── Orrery ─────────────────────────────────────────────────────────────────────────
+    // ─── Orrery (Panchang page) ─────────────────────────────────────────────────────────
     const sky = window.pcSkyNow ? window.pcSkyNow() : null;
     const zod = hero.querySelector(".orb-zodiac"), nak = hero.querySelector(".orb-nak"), glyphBox = hero.querySelector(".orb-glyphs");
     const gold = "#F0C43A";
+    let arc = null;
+    if (zod) {
 
     svgEl(zod, "circle", { cx: 300, cy: 300, r: 292, fill: "none", stroke: gold, "stroke-opacity": .25, "stroke-dasharray": "1 6" });
     svgEl(zod, "circle", { cx: 300, cy: 300, r: 268, fill: "none", stroke: gold, "stroke-opacity": .3 });
@@ -53,7 +55,6 @@
     svgEl(nak, "circle", { cx: 300, cy: 300, r: 187, fill: "none", stroke: gold, "stroke-opacity": .16, "stroke-width": 14 });
 
     // the Sun and Moon on the zodiac band, and the tithi arc: the Moon's lead over the Sun (12° per tithi)
-    let arc = null;
     if (sky) {
         const defs = svgEl(zod, "defs", {});
         const lg = svgEl(defs, "linearGradient", { id: "orb-arc-g", x1: 0, y1: 0, x2: 1, y2: 1 });
@@ -102,6 +103,32 @@
             : `M100,${100 - r} A${r},${r} 0 0 0 100,${100 + r} A${rx},${r} 0 0 ${crescent ? 1 : 0} 100,${100 - r}`;
         svgEl(core, "path", { d, fill: "url(#orb-moon-g)" });
     }
+    }
+
+    // ─── Sign medallion (Rashifal pages) ────────────────────────────────────────────────
+    // the sign's 30° lit on the zodiac scale, its nakshatras written round a ring, its ruling planet in orbit
+    const medal = hero.querySelector(".rs-medal");
+    if (medal) {
+        const index = +medal.dataset.index;
+        const scale = medal.querySelector(".md-scale"), names = medal.querySelector(".md-naks");
+        svgEl(scale, "circle", { cx: 300, cy: 300, r: 290, fill: "none", stroke: gold, "stroke-opacity": .25, "stroke-dasharray": "1 6" });
+        svgEl(scale, "circle", { cx: 300, cy: 300, r: 262, fill: "none", stroke: gold, "stroke-opacity": .3 });
+        for (let d = 0; d < 360; d += 2) {
+            const own = Math.floor(d / 30) === index;
+            const [x1, y1] = pt(262, d), [x2, y2] = pt(d % 10 ? 254 : 244, d);
+            svgEl(scale, "line", { x1, y1, x2, y2, stroke: gold, "stroke-opacity": own ? .95 : d % 30 ? .2 : .55, "stroke-width": own ? 2 : 1 });
+        }
+        const R = 274, [ax, ay] = pt(R, index * 30), [bx, by] = pt(R, index * 30 + 30);
+        svgEl(scale, "path", { class: "md-arc", d: `M${ax},${ay} A${R},${R} 0 0 1 ${bx},${by}`, fill: "none", stroke: gold, "stroke-width": 6, "stroke-linecap": "round" });
+        const defs = svgEl(names, "defs", {});
+        svgEl(defs, "path", { id: "md-circle", d: "M300,98 A202,202 0 1 1 299.9,98" });
+        const unit = medal.dataset.naks.split("|").join("  ✦  ") + "  ✦  ";
+        const text = svgEl(names, "text", { class: "md-text" });
+        const tp = svgEl(text, "textPath", { href: "#md-circle" });
+        tp.textContent = unit.repeat(Math.max(1, Math.round(118 / unit.length)));
+        svgEl(names, "circle", { cx: 300, cy: 300, r: 176, fill: "none", stroke: gold, "stroke-opacity": .25 });
+        svgEl(names, "circle", { cx: 300, cy: 300, r: 228, fill: "none", stroke: gold, "stroke-opacity": .18 });
+    }
 
     // ─── Liquid sky (WebGL) ─────────────────────────────────────────────────────────────
     const canvas = hero.querySelector(".pc-liquid");
@@ -110,7 +137,7 @@
     let draw = null;
     if (gl) {
         const FRAG = `precision highp float;
-uniform vec2 R; uniform float T; uniform vec2 M; uniform float MI; uniform vec4 RP[4];
+uniform vec2 R; uniform float T; uniform vec2 M; uniform float MI; uniform vec4 RP[4]; uniform vec3 AC;
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
 float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}
@@ -126,7 +153,7 @@ void main(){
   vec2 q=vec2(fbm(p*1.5+T*.045),fbm(p*1.5+vec2(5.2,1.3)-T*.035));
   vec2 s=vec2(fbm(p*1.5+q*2.2+vec2(1.7,9.2)+T*.06),fbm(p*1.5+q*2.2+vec2(8.3,2.8)-T*.05));
   float f=fbm(p*1.5+s*2.);
-  vec3 deep=vec3(.024,.055,.13), navy=vec3(.05,.12,.25), gold=vec3(.94,.77,.23), saff=vec3(.77,.36,.15);
+  vec3 deep=vec3(.024,.055,.13), navy=vec3(.05,.12,.25), gold=vec3(.94,.77,.23), saff=AC;
   vec3 c=mix(deep,navy,smoothstep(.25,.85,f));
   c=mix(c,saff*.6,smoothstep(.55,.95,s.x)*.42);
   c=mix(c,gold*.7,smoothstep(.62,1.,f*q.y*1.3)*.45);
@@ -151,12 +178,16 @@ void main(){
                 gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
                 const U = n => gl.getUniformLocation(prog, n);
                 const uR = U("R"), uT = U("T"), uM = U("M"), uMI = U("MI"), uRP = U("RP");
+                // the second colour of the liquid: saffron by default, the sign's element on Rashifal pages
+                const accent = (hero.dataset.accent || ".77,.36,.15").split(",").map(Number);
+                gl.uniform3f(U("AC"), accent[0], accent[1], accent[2]);
                 // the sky is soft, so it renders below device resolution: far fewer pixels, same look
                 const size = () => {
                     const scale = Math.min(devicePixelRatio || 1, 1.5) * .6;
                     canvas.width = Math.max(1, Math.round(hero.clientWidth * scale));
                     canvas.height = Math.max(1, Math.round(hero.clientHeight * scale));
                     gl.viewport(0, 0, canvas.width, canvas.height);
+                    if (draw) draw(); // resizing clears the canvas: paint it again at once
                 };
                 size();
                 new ResizeObserver(size).observe(hero);
@@ -183,24 +214,46 @@ void main(){
     // entrance: each line is unmasked from below; the wheel opens out of depth; the tithi arc draws itself
     const len = arc ? arc.getTotalLength() : 0;
     const tl = g.timeline({ defaults: { ease: "expo.out" } });
-    tl.fromTo(".pc-hero-in > *", { y: 46, clipPath: "inset(0% 0% 100% 0%)" }, { y: 0, clipPath: "inset(0% 0% -20% 0%)", duration: 1.3, stagger: .11, clearProps: "clipPath" })
-        .fromTo(".orb-tilt", { scale: .7, rotationX: 50, autoAlpha: 0 }, { scale: 1, rotationX: 0, autoAlpha: 1, duration: 2.2 }, .1)
-        .fromTo(".orb-wheel", { rotation: -120 }, { rotation: 0, duration: 2.6, ease: "power4.out" }, .1)
-        .fromTo(".orb-glyphs span", { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .9, stagger: { each: .05, from: "start" }, ease: "back.out(2.2)" }, .6)
-        .fromTo(".orb-core", { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 1.6, ease: "elastic.out(1, .6)" }, .5)
-        .fromTo(".orb-label", { autoAlpha: 0 }, { autoAlpha: 1, duration: .8 }, 1.4);
-    if (arc) tl.fromTo(arc, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut" }, 1.1);
-
-    // the sky keeps turning; signs counter-turn so they stay upright
+    const on = sel => hero.querySelectorAll(sel).length > 0;
     const loop = (t, vars) => g.to(t, Object.assign({ repeat: -1, ease: "none" }, vars));
-    tl.add(() => {
-        loop(".orb-wheel", { rotation: "+=360", duration: 240 });
-        loop(".orb-glyphs span", { rotation: "-=360", duration: 240 });
-        loop(".orb-nak", { rotation: "-=360", duration: 150 });
-        loop(".orb-rays", { rotation: "+=360", svgOrigin: "100 100", duration: 50 });
-    }, 2.2);
-    g.to(".orb-corona", { scale: 1.12, svgOrigin: "100 100", duration: 3, yoyo: true, repeat: -1, ease: "sine.inOut" });
-    g.to(".orb-dot", { opacity: .55, duration: 1.4, yoyo: true, repeat: -1, ease: "sine.inOut", stagger: .7 });
+    tl.fromTo(".pc-hero-in > *", { y: 46, clipPath: "inset(0% 0% 100% 0%)" }, { y: 0, clipPath: "inset(0% 0% -20% 0%)", duration: 1.3, stagger: .11, clearProps: "clipPath" });
+    if (on(".orb-tilt")) tl.fromTo(".orb-tilt", { scale: .7, rotationX: 50, autoAlpha: 0 }, { scale: 1, rotationX: 0, autoAlpha: 1, duration: 2.2 }, .1)
+        .fromTo(".orb-label", { autoAlpha: 0 }, { autoAlpha: 1, duration: .8 }, 1.4);
+
+    if (zod) {
+        tl.fromTo(".orb-wheel", { rotation: -120 }, { rotation: 0, duration: 2.6, ease: "power4.out" }, .1)
+            .fromTo(".orb-glyphs span", { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: .9, stagger: { each: .05, from: "start" }, ease: "back.out(2.2)" }, .6)
+            .fromTo(".orb-core", { scale: 0, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 1.6, ease: "elastic.out(1, .6)" }, .5);
+        if (arc) tl.fromTo(arc, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 1.8, ease: "power2.inOut" }, 1.1);
+        // the sky keeps turning; signs counter-turn so they stay upright
+        tl.add(() => {
+            loop(".orb-wheel", { rotation: "+=360", duration: 240 });
+            loop(".orb-glyphs span", { rotation: "-=360", duration: 240 });
+            loop(".orb-nak", { rotation: "-=360", duration: 150 });
+            loop(".orb-rays", { rotation: "+=360", svgOrigin: "100 100", duration: 50 });
+        }, 2.2);
+        g.to(".orb-corona", { scale: 1.12, svgOrigin: "100 100", duration: 3, yoyo: true, repeat: -1, ease: "sine.inOut" });
+        g.to(".orb-dot", { opacity: .55, duration: 1.4, yoyo: true, repeat: -1, ease: "sine.inOut", stagger: .7 });
+    }
+
+    if (medal) {
+        // the glyph turns in out of depth, the sign's arc draws itself, the ruling planet swings into orbit
+        const mArc = medal.querySelector(".md-arc"), mLen = mArc.getTotalLength();
+        tl.fromTo(".md-glyph", { scale: .3, rotationY: -120, autoAlpha: 0 }, { scale: 1, rotationY: 0, autoAlpha: 1, duration: 2, ease: "expo.out" }, .3)
+            .fromTo(".md-scale", { rotation: -90 }, { rotation: 0, duration: 2.4, ease: "power4.out" }, .1)
+            .fromTo(mArc, { strokeDasharray: mLen, strokeDashoffset: mLen }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut" }, .9)
+            .fromTo(".md-text", { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.2 }, 1)
+            .fromTo(".md-orbit", { rotation: -200 }, { rotation: 0, duration: 2.6, ease: "power3.out" }, .5)
+            .fromTo(".md-lord", { scale: 0 }, { scale: 1, duration: 1.2, ease: "back.out(2.5)" }, 1.2);
+        tl.add(() => {
+            loop(".md-naks", { rotation: "-=360", duration: 120 });
+            loop(".md-orbit", { rotation: "+=360", duration: 30 });
+            loop(".md-lord", { rotation: "-=360", duration: 30 }); // the planet's glyph stays upright
+        }, 2.6);
+        g.to(".md-glyph", { y: -10, duration: 3.2, yoyo: true, repeat: -1, ease: "sine.inOut" });
+        g.fromTo(".md-glyph", { backgroundPosition: "0% 50%" }, { backgroundPosition: "200% 50%", duration: 6, repeat: -1, ease: "none" }); // a sheen runs across the gold
+        g.to(mArc, { opacity: .45, duration: 1.6, yoyo: true, repeat: -1, ease: "sine.inOut", delay: 2.5 });
+    }
 
     // the liquid runs on GSAP's ticker; it rests while the hero is off screen or the tab is hidden
     let visible = true;
@@ -209,7 +262,8 @@ void main(){
 
     // ─── Touch ──────────────────────────────────────────────────────────────────────────
     const tilt = hero.querySelector(".orb-tilt");
-    const rx = g.quickTo(tilt, "rotationX", { duration: 1.1, ease: "power3" }), ry = g.quickTo(tilt, "rotationY", { duration: 1.1, ease: "power3" });
+    const noop = () => {}; // pages with only the liquid sky have nothing to tilt
+    const rx = tilt ? g.quickTo(tilt, "rotationX", { duration: 1.1, ease: "power3" }) : noop, ry = tilt ? g.quickTo(tilt, "rotationY", { duration: 1.1, ease: "power3" }) : noop;
     const fx = g.quickTo(fluid, "mx", { duration: .9, ease: "power3" }), fy = g.quickTo(fluid, "my", { duration: .9, ease: "power3" });
     const glyphs = [...hero.querySelectorAll(".orb-glyphs span")];
     const grow = glyphs.map(s => g.quickTo(s, "scale", { duration: .5, ease: "power3" }));
@@ -236,7 +290,7 @@ void main(){
         rect = hero.getBoundingClientRect();
         const r = { x: (e.clientX - rect.left) / rect.width, y: 1 - (e.clientY - rect.top) / rect.height, t: fluid.t, w: 1 };
         fluid.ripples = [r, ...fluid.ripples].slice(0, 4);
-        g.fromTo(tilt, { scale: .97 }, { scale: 1, duration: 1.2, ease: "elastic.out(1, .4)" });
+        if (tilt) g.fromTo(tilt, { scale: .97 }, { scale: 1, duration: 1.2, ease: "elastic.out(1, .4)" });
     });
 
     // magnetic buttons: they lean toward the pointer, and spring back

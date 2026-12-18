@@ -258,7 +258,9 @@
             d.append(el("small", null, l), el("b", null, String(v)));
             lucky.append(d);
         });
-        card.replaceChildren(head, el("p", "rf-pred", h.prediction || ""), areas, lucky);
+        const more = el("a", "rf-more", `Full ${sign} rashifal with remedy and FAQs →`);
+        more.href = `/rashifal/${sign.toLowerCase()}`;
+        card.replaceChildren(head, el("p", "rf-pred", h.prediction || ""), areas, lucky, more);
     };
 
     const loadHoroscope = () => {

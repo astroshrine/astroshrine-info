@@ -61,7 +61,7 @@
     const title = document.title;
 
     const load = code => dicts[code] ? Promise.resolve(dicts[code])
-        : fetch(`i18n/${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = d));
+        : fetch(`/i18n/${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = d));
 
     const menus = [...document.querySelectorAll(".lang-menu")];
     const apply = (code) => {
