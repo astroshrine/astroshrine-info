@@ -36,8 +36,12 @@
     };
 
     const dicts = { en: {} };
+    // The header's Rashifal link was added after the posts' translation files were made, so its words are here. Only
+    // added to a page that has a translation file: a page without one is translated by Google (needsGT).
+    const NAV = { Rashifal: { hi: "राशिफल", mr: "राशीभविष्य", gu: "રાશિફળ", bn: "রাশিফল", as: "ৰাশিফল", pa: "ਰਾਸ਼ੀਫਲ", or: "ରାଶିଫଳ", ta: "ராசிபலன்", te: "రాశిఫలాలు", kn: "ರಾಶಿ ಭವಿಷ್ಯ", ml: "രാശിഫലം" } };
+    const withNav = (code, d) => Object.keys(d).length ? { ...Object.fromEntries(Object.entries(NAV).map(([k, v]) => [k, v[code]]).filter(([, v]) => v)), ...d } : d;
     const load = code => dicts[code] ? Promise.resolve(dicts[code])
-        : fetch(`/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = d));
+        : fetch(`/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = withNav(code, d)));
 
     const menus = [...document.querySelectorAll(".lang-menu")];
     const apply = (code) => {
