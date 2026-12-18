@@ -31,6 +31,9 @@ const SIGNS = [
     ["aquarius", "Aquarius", "Kumbh", "कुंभ", "♒", "Saturn (Shani)", "Air", "13 February – 13 March"],
     ["pisces", "Pisces", "Meen", "मीन", "♓", "Jupiter (Guru)", "Water", "14 March – 13 April"],
 ];
+// per element: the liquid sky's second colour (r,g,b 0..1)
+const ACCENT = { Fire: ".80,.36,.14", Earth: ".42,.58,.22", Air: ".30,.52,.90", Water: ".10,.55,.62" };
+const PLANET = { Mars: "♂", Venus: "♀", Mercury: "☿", Moon: "☽", Sun: "☉", Jupiter: "♃", Saturn: "♄" };
 const NAK = ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshtha", "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"];
 
 // each rashi holds 9 of the 108 nakshatra padas (2¼ nakshatras)
@@ -79,6 +82,8 @@ const page = ({ path, title, description, body, jsonld }) => `<!DOCTYPE html>
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/panchang.css">
     <link rel="stylesheet" href="/rashifal/rashifal.css">
+    <!-- hide the hero until GSAP plays its entrance; shown anyway after 2.5 s if the script never runs -->
+    <script>document.documentElement.classList.add("pc-anim");setTimeout(function(){document.documentElement.classList.remove("pc-anim")},2500)</script>
     <script type="application/ld+json">
 ${ld(jsonld)}
     </script>
@@ -96,6 +101,8 @@ ${body}
 ${FOOTER}
 
 <script src="/script.js"></script>
+<script src="/assets/gsap.min.js"></script>
+<script src="/panchang-hero.js"></script>
 <script src="/rashifal/rashifal.js"></script>
 <script src="/i18n.js"></script>
 </body>
@@ -127,13 +134,24 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
         [`How do I know if my rashi is ${hing}?`, `In Vedic astrology your rashi is the sign the Moon was in when you were born, not your Sun sign. Make your free Kundli on AstroShrine with your birth date, time and place to see it.`],
     ];
     const body = `
-<section class="pc-hero rs-hero" aria-labelledby="rs-h1">
+<section class="pc-hero rs-hero" aria-labelledby="rs-h1" data-accent="${ACCENT[element]}">
+    <canvas class="pc-liquid" aria-hidden="true"></canvas>
     <div class="pc-hero-in">
         <span class="kicker">&bull; Daily Horoscope &bull; <span id="clock" data-no-i18n></span></span>
         <h1 id="rs-h1">${en} Horoscope Today <span class="rs-hi" lang="hi">आज का ${hi} राशिफल</span></h1>
         <p><span class="rs-date" data-no-i18n>Today</span>: Aaj ka ${hing} rashifal for love, career, money and health, with today&rsquo;s lucky number, colour, time and a simple remedy.</p>
     </div>
-    <span class="rs-glyph" aria-hidden="true">${glyph}&#xFE0E;</span>
+    <!-- sign medallion: drawn and animated by /panchang-hero.js -->
+    <div class="pc-orrery rs-medal" aria-hidden="true" data-index="${i}" data-naks="${naks.map(n => n.split(" (")[0]).join("|")}">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <svg class="orb-layer md-scale" viewBox="0 0 600 600"></svg>
+            <svg class="orb-layer md-naks" viewBox="0 0 600 600"></svg>
+            <div class="orb-layer md-orbit"><span class="md-lord">${PLANET[lord.split(" ")[0]]}&#xFE0E;</span></div>
+            <div class="md-glyph">${glyph}&#xFE0E;</div>
+            <div class="orb-label"><b>${hing} &middot; ${hi}</b><small>Ruled by ${lord.split(" ")[0]} &middot; ${element} sign</small></div>
+        </div>
+    </div>
 </section>
 
 <nav class="rs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/rashifal">Rashifal</a> <span>/</span> <span>${en} (${hing})</span></nav>
@@ -206,6 +224,7 @@ writeFileSync(join(OUT, "index.html"), page({
     description: "Aaj ka rashifal (आज का राशिफल): today's horoscope for Mesh, Vrishabh, Mithun, Kark, Simha, Kanya, Tula, Vrishchik, Dhanu, Makar, Kumbh and Meen, with lucky number, colour and time.",
     body: `
 <section class="pc-hero rs-hero" aria-labelledby="rs-h1">
+    <canvas class="pc-liquid" aria-hidden="true"></canvas>
     <div class="pc-hero-in">
         <span class="kicker">&bull; Daily Horoscope &bull; <span id="clock" data-no-i18n></span></span>
         <h1 id="rs-h1">Aaj ka Rashifal <span class="rs-hi" lang="hi">आज का राशिफल</span></h1>

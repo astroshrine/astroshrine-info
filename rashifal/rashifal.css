@@ -2,12 +2,27 @@
 .rs-hero{margin-bottom:1.2rem}
 .rs-hero h1{display:flex;flex-direction:column;gap:.2rem}
 .rs-hi{font-family:'Tiro Devanagari Hindi',var(--font-h);font-weight:400;font-size:.55em;color:var(--chandan-soft)}
-.rs-glyph{
-    position:absolute;right:6%;top:50%;transform:translateY(-50%);pointer-events:none;
-    font:clamp(120px,18vw,240px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:var(--chandan);opacity:.18;
-    text-shadow:0 0 60px rgba(240,196,58,.6);
+/* sign medallion (animated by /panchang-hero.js) */
+.rs-medal .orb-label{top:auto;bottom:-3%}
+.md-scale,.md-naks,.md-orbit{will-change:transform}
+.md-naks{transform:translateZ(30px)}
+.md-text{font:600 15px var(--font-b);letter-spacing:.18em;fill:#F8E08F;fill-opacity:.8;text-transform:uppercase}
+.md-arc{filter:drop-shadow(0 0 8px rgba(240,196,58,.9))}
+.md-orbit{transform:translateZ(50px)}
+.md-lord{
+    position:absolute;left:50%;top:9%;width:11%;aspect-ratio:1;margin:-5.5% 0 0 -5.5%;
+    display:grid;place-items:center;border-radius:50%;
+    font:clamp(16px,2vw,26px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:#0C2340;
+    background:radial-gradient(circle at 35% 30%,#FFF4C2,#F0C43A 55%,#C45C26);
+    box-shadow:0 0 24px rgba(240,196,58,.8),0 0 60px rgba(240,196,58,.35);will-change:transform;
 }
-
+.md-glyph{
+    position:absolute;inset:22%;display:grid;place-items:center;transform:translateZ(80px);
+    font:clamp(110px,15vw,200px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;
+    background:linear-gradient(100deg,#C45C26 0%,#F0C43A 30%,#FFF6CC 45%,#F0C43A 60%,#C45C26 100%) 0% 50%/200% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 0 28px rgba(240,196,58,.55));will-change:transform;
+}
 .rs-crumbs{font-size:13.5px;color:var(--muted);margin:0 0 1.6rem}
 .rs-crumbs a{color:var(--sindoor-d);font-weight:600}
 .rs-crumbs span{margin:0 4px}
@@ -77,7 +92,6 @@
 @media (max-width:960px){
     .rs-grid,.rs-index{grid-template-columns:1fr 1fr}
     .rs-about dl{grid-template-columns:1fr 1fr}
-    .rs-glyph{opacity:.1}
 }
 @media (max-width:620px){
     .rs-grid,.rs-index,.rs-lucky ul{grid-template-columns:1fr}
