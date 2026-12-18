@@ -10,7 +10,8 @@
 //    so search engines show each reader the post in their language.
 // 3. "Related posts" at the end of each post: up to 4 posts that share its tags (tools/blog-topics.json), topped up
 //    from the titles for posts with no topic, with their translations, so readers and search engines move from post to post.
-// 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage.
+// 4. Structured data (JSON-LD) in each post: breadcrumbs, and the post's FAQ section as an FAQPage. And a robots tag,
+//    max-image-preview:large, so Google may show the post's picture large in Discover and its results.
 // 5. Redirects for removed posts (blog/redirects.json) in serve.json, so old links reach the post that replaced them.
 // 6. Warns about titles and descriptions too long for Google's results, and posts without a topic.
 // Running it twice changes nothing.
@@ -184,6 +185,10 @@ for (const p of posts) {
     const file = join(BLOG, `${p.slug}.html`);
     const eol = eolOf(read(file));
     let html = read(file).replace(new RegExp(`[ \\t]*${esc(LSTART)}[\\s\\S]*?${esc(LEND)}\\r?\\n`), "");
+    // Lets Google show the post's picture large: Discover shows large pictures only with this tag (Google's guide to
+    // AI search). A post with a robots tag of its own (noindex) keeps it.
+    if (!/<meta name="robots"/i.test(html))
+        html = html.replace(/([ \t]*)(<meta name="viewport"[^>]*>)(\r?\n)/, `$1$2$3$1<meta name="robots" content="max-image-preview:large">$3`);
     const has = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => m[1]).join(" ");
     const url = `${SITE}/blog/${p.slug}`;
     const graph = [];

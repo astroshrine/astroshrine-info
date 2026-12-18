@@ -29,6 +29,8 @@ A block without a translation stays in English, so a new post works straight awa
      language;
    - puts "Related posts" (up to 4 posts on the same topics) at the end of the post and links the post from them;
    - adds breadcrumbs and the post's FAQ section as structured data (JSON-LD);
+   - adds the robots tag `max-image-preview:large`, so Google may show the post's poster large (Discover shows large
+     pictures only with it);
    - warns if the title or description is too long for Google's results. Keep the title's keywords in its first
      60 characters, end it with "| AstroShrine", and keep the description to 160 characters.
    Run it again after adding translations. Then, in the web app repository, run
