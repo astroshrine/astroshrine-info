@@ -1,0 +1,85 @@
+/* Rashifal pages (rashifal/*.html). Builds on style.css and panchang.css (hero, rf-*, pc-cta, pc-note, pc-error). */
+.rs-hero{margin-bottom:1.2rem}
+.rs-hero h1{display:flex;flex-direction:column;gap:.2rem}
+.rs-hi{font-family:'Tiro Devanagari Hindi',var(--font-h);font-weight:400;font-size:.55em;color:var(--chandan-soft)}
+.rs-glyph{
+    position:absolute;right:6%;top:50%;transform:translateY(-50%);pointer-events:none;
+    font:clamp(120px,18vw,240px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:var(--chandan);opacity:.18;
+    text-shadow:0 0 60px rgba(240,196,58,.6);
+}
+
+.rs-crumbs{font-size:13.5px;color:var(--muted);margin:0 0 1.6rem}
+.rs-crumbs a{color:var(--sindoor-d);font-weight:600}
+.rs-crumbs span{margin:0 4px}
+
+.rs-reading,.rs-about,.rs-more{margin-bottom:2.6rem}
+.rs-reading h2,.rs-about h2,.rs-more h2,.rs-faq h2{font-size:clamp(20px,2.4vw,28px);margin-bottom:.8rem}
+.rs-reading h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:.4rem}
+.rs-reading h3 i{color:var(--sindoor)}
+.rs-reading h3 span,.rs-lucky small span{font-weight:400;color:var(--muted);font-size:.9em}
+.rs-lead{font-size:17px;line-height:1.75}
+.rs-lead b{color:var(--sindoor-d)}
+.rs-reading .rf-mood{display:inline-block;margin:.6rem 0 0}
+
+.rs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:1.4rem 0}
+.rs-box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow)}
+.rs-box p{font-size:15px;line-height:1.7}
+
+.rs-lucky{border-radius:20px;padding:20px 22px;color:#fff;background:linear-gradient(160deg,#183A66,var(--shila))}
+.rs-lucky h3{color:#fff}
+.rs-lucky ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.6rem}
+.rs-lucky li{border:1px solid rgba(240,196,58,.3);border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.05)}
+.rs-lucky li small,.rs-lucky li small span{display:block;font-size:12.5px;color:rgba(255,255,255,.7)}
+.rs-lucky li b{font-size:16px;color:var(--chandan)}
+.rs-lucky .rs-remedy{grid-column:1/-1}
+.rs-lucky .rs-remedy b{font-weight:500;color:#fff}
+
+.rs-faq{margin-top:2rem}
+.rs-faq details{border:1px solid var(--line);border-radius:14px;background:var(--paper);margin-bottom:10px}
+.rs-faq summary{cursor:pointer;padding:14px 18px;font-weight:600}
+.rs-faq details p{padding:0 18px 14px;color:var(--ink)}
+
+.rs-about dl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.rs-about dl div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.rs-about dt{font-size:12.5px;color:var(--muted)}
+.rs-about dd{font-weight:600}
+.rs-about .rs-wide{grid-column:1/-1}
+
+.rs-others{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:18px}
+.rs-others a{
+    display:flex;flex-direction:column;align-items:center;padding:10px 6px;border-radius:14px;
+    border:1.5px solid var(--line);background:var(--paper);transition:border-color .15s,transform .15s;
+}
+.rs-others a:hover{border-color:var(--chandan);transform:translateY(-1px)}
+.rs-others a[aria-current="page"]{background:var(--shila);border-color:var(--shila);color:#fff}
+.rs-others a[aria-current="page"] .rf-glyph{color:var(--chandan)}
+.rs-others b{font-size:14px}
+.rs-others small{font-size:12px;opacity:.7}
+
+.rs-index{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:2.4rem}
+.rs-index>.pc-error{grid-column:1/-1}
+.rs-card{
+    display:flex;flex-direction:column;gap:2px;padding:18px 20px;border-radius:20px;
+    background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.rs-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-h);border-color:var(--chandan)}
+.rs-card-glyph{
+    display:grid;place-items:center;width:48px;height:48px;border-radius:50%;margin-bottom:6px;font-size:24px;
+    background:var(--chandan-soft);border:1px solid var(--chandan);color:var(--sindoor-d);
+}
+.rs-card b{font-family:var(--font-h);font-size:19px}
+.rs-card b span{font-family:'Tiro Devanagari Hindi',var(--font-h);font-weight:400;color:var(--muted);font-size:.85em}
+.rs-card small{color:var(--muted)}
+.rs-teaser{font-size:14.5px;line-height:1.6;margin:8px 0;min-height:3.2em;color:var(--ink)}
+.rs-go{margin-top:auto;font-size:14px;font-weight:600;color:var(--sindoor-d)}
+
+@media (max-width:960px){
+    .rs-grid,.rs-index{grid-template-columns:1fr 1fr}
+    .rs-about dl{grid-template-columns:1fr 1fr}
+    .rs-glyph{opacity:.1}
+}
+@media (max-width:620px){
+    .rs-grid,.rs-index,.rs-lucky ul{grid-template-columns:1fr}
+    .rs-others{grid-template-columns:repeat(4,1fr)}
+}
