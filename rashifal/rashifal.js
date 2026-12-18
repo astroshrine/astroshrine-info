@@ -1,5 +1,5 @@
-// Fills the Rashifal pages (built by tools/make-rashifal.mjs) with today's readings from the backend's public
-// /v1/horoscope/daily: the same readings the app shows, one set per language per IST day. Text from the API is always
+// Fills the Rashifal pages (built by tools/make-rashifal.mjs) with today's or tomorrow's readings (data-day) from the
+// backend's public /v1/horoscope/daily: the same readings the app shows, one set per language per IST day. Text from the API is always
 // set as text, never as HTML.
 (() => {
     // on localhost the backend's CORS refuses the page, so local dev goes through tools/dev-api-proxy.mjs
@@ -22,6 +22,13 @@
     const cards = [...document.querySelectorAll(".rs-card")];
     if (!reading && !cards.length) return;
 
+    // today or tomorrow, as the page says; the readings change at midnight IST
+    const tomorrow = (reading || document.querySelector(".rs-index"))?.dataset.day === "tomorrow";
+    const W = tomorrow
+        ? { Hing: "Kal ka", Mood: "Tomorrow's mood", day: "tomorrow", days: "tomorrow's", Days: "Tomorrow's" }
+        : { Hing: "Aaj ka", Mood: "Today's mood", day: "today", days: "today's", Days: "Today's" };
+    const istDate = (plusDays) => new Date(Date.now() + 5.5 * 3600e3 + plusDays * 864e5).toISOString().slice(0, 10);
+
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     // the first match gets the nodes themselves (keeping their listeners), any other match a copy
     const fill = (field, ...nodes) => document.querySelectorAll(`.rs-fill[data-field="${field}"]`).forEach((f, i) =>
@@ -42,14 +49,14 @@
 
         const { sign, hinglish } = reading.dataset;
         const h = find(sign);
-        if (!h) { showError("Today's reading for this sign is not available yet. Please check back soon.", false); return; }
+        if (!h) { showError(`${W.Days} reading for this sign is not available yet. Please check back soon.`, false); return; }
         const weekday = new Date(data.date + "T12:00:00Z").getUTCDay();
 
         const overview = el("div");
         const lead = el("p", "rs-lead");
-        lead.append(el("b", null, `Aaj ka ${hinglish} rashifal, ${date}: `), h.prediction || "");
+        lead.append(el("b", null, `${W.Hing} ${hinglish} rashifal, ${date}: `), h.prediction || "");
         overview.append(lead);
-        if (h.mood) overview.append(el("span", "rf-mood", `Today's mood: ${h.mood}`));
+        if (h.mood) overview.append(el("span", "rf-mood", `${W.Mood}: ${h.mood}`));
         fill("overview", overview);
         fill("career", el("p", null, h.career || "—"));
         fill("love", el("p", null, h.love || "—"));
@@ -58,8 +65,8 @@
         fill("luckyColor", h.luckyColor || "—");
         fill("luckyTime", h.luckyTime || "—");
         fill("remedy", REMEDY[weekday]);
-        fill("faqColor", h.luckyColor ? `The lucky color for ${sign} today, ${date}, is ${h.luckyColor}.` : "Today's lucky color is not available yet.");
-        fill("faqCareer", h.career ? `For ${hinglish} Rashi today: ${h.career}` : "Today's career reading is not available yet.");
+        fill("faqColor", h.luckyColor ? `The lucky color for ${sign} ${W.day}, ${date}, is ${h.luckyColor}.` : `${W.Days} lucky color is not available yet.`);
+        fill("faqCareer", h.career ? `For ${hinglish} Rashi ${W.day}: ${h.career}` : `${W.Days} career reading is not available yet.`);
     };
 
     const showError = (message, canRetry) => {
@@ -86,11 +93,13 @@
         const lang = document.documentElement.lang || "en";
         if (lang === loadedLang) return;
         loadedLang = lang;
-        fetch(`${API}?lang=${encodeURIComponent(lang)}`)
+        fetch(`${API}?lang=${encodeURIComponent(lang)}${tomorrow ? `&date=${istDate(1)}` : ""}`)
             .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
             .then(d => {
                 if (!d || !Array.isArray(d.horoscopes)) throw new Error("No horoscope in the answer");
                 if (lang !== loadedLang) return;
+                // the backend serves an older day when the asked one is not made yet: never show that as tomorrow's
+                if (tomorrow && d.date !== istDate(1)) { loadedLang = null; showError("Tomorrow's Rashifal is not ready yet. Please check back in a little while.", true); return; }
                 document.querySelector(".rs-index .pc-error")?.remove();
                 render(d);
             })
@@ -98,7 +107,7 @@
                 console.error("[rashifal]", e);
                 if (lang !== loadedLang) return;
                 loadedLang = null;
-                showError(navigator.onLine === false ? "You seem to be offline. Connect to the internet to see today's Rashifal." : "Could not load today's Rashifal. Please try again.", true);
+                showError(navigator.onLine === false ? `You seem to be offline. Connect to the internet to see ${W.days} Rashifal.` : `Could not load ${W.days} Rashifal. Please try again.`, true);
             });
     }
     load();

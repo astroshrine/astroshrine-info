@@ -1,5 +1,6 @@
 // Builds the Rashifal pages: rashifal/index.html (all 12 signs) and rashifal/<sign>.html (one per sign, for searches
-// like "aaj ka mesh rashifal" / "aries horoscope today"). Run after changing this file or the site header/footer:
+// like "aaj ka mesh rashifal" / "aries horoscope today"), and the same for tomorrow: rashifal/tomorrow.html and
+// rashifal/<sign>-tomorrow.html ("kal ka mesh rashifal" / "aries horoscope tomorrow"). Run after changing this file or the site header/footer:
 //
 //   npm run rashifal
 //
@@ -46,6 +47,17 @@ const nakshatrasOf = i => {
     }
     return out.map(({ n, padas }) => padas.length === 4 ? `${n} (all 4 padas)` : `${n} (pada ${padas.join(", ")})`);
 };
+
+// the words that change between today's and tomorrow's pages
+const DAYS = [
+    { key: "today", sfx: "", index: "/rashifal", Day: "Today", day: "today", Hing: "Aaj ka", hing: "aaj ka", hiKa: "आज का", hiKe: "आज के", hiKaUpay: "आज का उपाय", Days: "Today&rsquo;s", days: "today&rsquo;s", daysPlain: "today's" },
+    { key: "tomorrow", sfx: "-tomorrow", index: "/rashifal/tomorrow", Day: "Tomorrow", day: "tomorrow", Hing: "Kal ka", hing: "kal ka", hiKa: "कल का", hiKe: "कल के", hiKaUpay: "कल का उपाय", Days: "Tomorrow&rsquo;s", days: "tomorrow&rsquo;s", daysPlain: "tomorrow's" },
+];
+// Today / Tomorrow switch under the hero title; `path` is the page's path without the day suffix
+const dayTabs = (D, today, tomorrow) => `<nav class="rs-days" aria-label="Day">
+            <a href="${today}"${D.key === "today" ? ' aria-current="page"' : ""}><i class="ph ph-sun" aria-hidden="true"></i>Today</a>
+            <a href="${tomorrow}"${D.key === "tomorrow" ? ' aria-current="page"' : ""}><i class="ph ph-moon-stars" aria-hidden="true"></i>Tomorrow</a>
+        </nav>`;
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const ld = o => JSON.stringify(o, null, 2).replace(/</g, "\\u003c");
@@ -113,18 +125,19 @@ const crumbs = (items) => ({
     "@type": "BreadcrumbList",
     itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + path })),
 });
-const signLinks = (current) => `<nav class="rs-others" aria-label="Other rashis">
-        ${SIGNS.map(([slug, en, hing, , glyph]) => `<a href="/rashifal/${slug}"${slug === current ? ' aria-current="page"' : ""}><span class="rf-glyph">${glyph}&#xFE0E;</span><b>${en}</b><small>${hing}</small></a>`).join("\n        ")}
+const signLinks = (current, D) => `<nav class="rs-others" aria-label="Other rashis">
+        ${SIGNS.map(([slug, en, hing, , glyph]) => `<a href="/rashifal/${slug}${D.sfx}"${slug === current ? ' aria-current="page"' : ""}><span class="rf-glyph">${glyph}&#xFE0E;</span><b>${en}</b><small>${hing}</small></a>`).join("\n        ")}
     </nav>`;
-const CTA = `<div class="pc-cta">
+const CTA = D => `<div class="pc-cta">
         <div>
             <b>Want guidance for your own chart?</b>
-            <p>A daily rashifal is the same for everyone of a sign. Your Kundli shows what today means for you.</p>
+            <p>A daily rashifal is the same for everyone of a sign. Your Kundli shows what ${D.day} means for you.</p>
         </div>
         <a class="btn btn-gold" href="https://app.astroshrine.in/en/login?next=/kundli" target="_blank" rel="noopener"><i class="ph ph-sparkle" aria-hidden="true"></i> See my Kundli on AstroShrine</a>
     </div>`;
 const NOTE = `<p class="pc-note">Rashifal is traditional guidance for reflection, not medical, legal or financial advice. Readings follow your Moon sign (rashi).</p>`;
 
+for (const D of DAYS) {
 // ─── one page per sign ────────────────────────────────────────────────────────────────
 SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
     const naks = nakshatrasOf(i);
@@ -138,8 +151,9 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
     <canvas class="pc-liquid" aria-hidden="true"></canvas>
     <div class="pc-hero-in">
         <span class="kicker">&bull; Daily Horoscope &bull; <span id="clock" data-no-i18n></span></span>
-        <h1 id="rs-h1">${en} Horoscope Today <span class="rs-hi" lang="hi">आज का ${hi} राशिफल</span></h1>
-        <p><span class="rs-date" data-no-i18n>Today</span>: Aaj ka ${hing} rashifal for love, career, money and health, with today&rsquo;s lucky number, colour, time and a simple remedy.</p>
+        <h1 id="rs-h1">${en} Horoscope ${D.Day} <span class="rs-hi" lang="hi">${D.hiKa} ${hi} राशिफल</span></h1>
+        <p><span class="rs-date" data-no-i18n>${D.Day}</span>: ${D.Hing} ${hing} rashifal for love, career, money and health, with ${D.days} lucky number, colour, time and a simple remedy.</p>
+        ${dayTabs(D, `/rashifal/${slug}`, `/rashifal/${slug}-tomorrow`)}
     </div>
     <!-- sign medallion: drawn and animated by /panchang-hero.js -->
     <div class="pc-orrery rs-medal" aria-hidden="true" data-index="${i}" data-naks="${naks.map(n => n.split(" (")[0]).join("|")}">
@@ -154,10 +168,10 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
     </div>
 </section>
 
-<nav class="rs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/rashifal">Rashifal</a> <span>/</span> <span>${en} (${hing})</span></nav>
+<nav class="rs-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/rashifal">Rashifal</a> <span>/</span> <span>${en} (${hing})${D.key === "tomorrow" ? " tomorrow" : ""}</span></nav>
 
-<article class="rs-reading" data-sign="${en}" data-hinglish="${hing}" data-hindi="${hi}" aria-live="polite">
-    <h2>Overview: ${en} Horoscope Today (<span class="rs-date" data-no-i18n>today</span>)</h2>
+<article class="rs-reading" data-day="${D.key}" data-sign="${en}" data-hinglish="${hing}" data-hindi="${hi}" aria-live="polite">
+    <h2>Overview: ${en} Horoscope ${D.Day} (<span class="rs-date" data-no-i18n>${D.day}</span>)</h2>
     <div class="rs-fill" data-field="overview" data-no-i18n><div class="rf-skel"></div><div class="rf-skel rf-skel--short"></div></div>
 
     <div class="rs-grid">
@@ -167,19 +181,19 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
     </div>
 
     <section class="rs-lucky">
-        <h3>Today&rsquo;s Lucky Insights <span lang="hi">(आज के शुभ संकेत)</span></h3>
+        <h3>${D.Days} Lucky Insights <span lang="hi">(${D.hiKe} शुभ संकेत)</span></h3>
         <ul>
             <li><small>Lucky Number <span lang="hi">(शुभ अंक)</span></small><b class="rs-fill" data-field="luckyNumber" data-no-i18n>&hellip;</b></li>
             <li><small>Lucky Color <span lang="hi">(शुभ रंग)</span></small><b class="rs-fill" data-field="luckyColor" data-no-i18n>&hellip;</b></li>
             <li><small>Lucky Time <span lang="hi">(शुभ समय)</span></small><b class="rs-fill" data-field="luckyTime" data-no-i18n>&hellip;</b></li>
-            <li class="rs-remedy"><small>AstroShrine Remedy <span lang="hi">(आज का उपाय)</span></small><b class="rs-fill" data-field="remedy" data-no-i18n>&hellip;</b></li>
+            <li class="rs-remedy"><small>AstroShrine Remedy <span lang="hi">(${D.hiKaUpay})</span></small><b class="rs-fill" data-field="remedy" data-no-i18n>&hellip;</b></li>
         </ul>
     </section>
 
     <section class="rs-faq">
         <h2>Frequently Asked Questions (FAQs)</h2>
-        <details open><summary>What is the lucky color for ${en} today?</summary><p class="rs-fill" data-field="faqColor" data-no-i18n>&hellip;</p></details>
-        <details open><summary>How will today be for ${hing} Rashi in terms of career?</summary><p class="rs-fill" data-field="faqCareer" data-no-i18n>&hellip;</p></details>
+        <details open><summary>What is the lucky color for ${en} ${D.day}?</summary><p class="rs-fill" data-field="faqColor" data-no-i18n>&hellip;</p></details>
+        <details open><summary>How will ${D.day} be for ${hing} Rashi in terms of career?</summary><p class="rs-fill" data-field="faqCareer" data-no-i18n>&hellip;</p></details>
         ${staticFaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n        ")}
     </section>
 </article>
@@ -197,20 +211,20 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
 
 <section class="rs-more" aria-label="All rashis">
     <h2>Rashifal for other signs</h2>
-    ${signLinks(slug)}
-    ${CTA}
+    ${signLinks(slug, D)}
+    ${CTA(D)}
     ${NOTE}
 </section>
 `;
-    writeFileSync(join(OUT, `${slug}.html`), page({
-        path: `/rashifal/${slug}`,
-        title: `${en} Horoscope Today: Aaj ka ${hing} Rashifal | AstroShrine`,
-        description: `${en} daily horoscope (aaj ka ${hing} rashifal, ${hi} राशिफल): today's career, money, love and health, with lucky number, colour, time and a simple Vedic remedy.`,
+    writeFileSync(join(OUT, `${slug}${D.sfx}.html`), page({
+        path: `/rashifal/${slug}${D.sfx}`,
+        title: `${en} Horoscope ${D.Day}: ${D.Hing} ${hing} Rashifal | AstroShrine`,
+        description: `${en} horoscope for ${D.day} (${D.hing} ${hing} rashifal, ${D.hiKa} ${hi} राशिफल): ${D.daysPlain} career, money, love and health, with lucky number, colour, time and a simple Vedic remedy.`,
         body,
         jsonld: {
             "@context": "https://schema.org",
             "@graph": [
-                crumbs([["Home", "/"], ["Rashifal", "/rashifal"], [`${en} (${hing})`, `/rashifal/${slug}`]]),
+                crumbs([["Home", "/"], ["Rashifal", D.index], [`${en} (${hing})`, `/rashifal/${slug}${D.sfx}`]]),
                 { "@type": "FAQPage", mainEntity: staticFaq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
             ],
         },
@@ -218,55 +232,57 @@ SIGNS.forEach(([slug, en, hing, hi, glyph, lord, element, sunDates], i) => {
 });
 
 // ─── index: all 12 signs ──────────────────────────────────────────────────────────────
-writeFileSync(join(OUT, "index.html"), page({
-    path: "/rashifal",
-    title: "Aaj ka Rashifal: Daily Horoscope for All 12 Rashis | AstroShrine",
-    description: "Aaj ka rashifal (आज का राशिफल): today's horoscope for Mesh, Vrishabh, Mithun, Kark, Simha, Kanya, Tula, Vrishchik, Dhanu, Makar, Kumbh and Meen, with lucky number, colour and time.",
+writeFileSync(join(OUT, D.key === "today" ? "index.html" : "tomorrow.html"), page({
+    path: D.index,
+    title: D.key === "today" ? "Aaj ka Rashifal: Daily Horoscope for All 12 Rashis | AstroShrine" : "Kal ka Rashifal: Tomorrow's Horoscope for All 12 Rashis | AstroShrine",
+    description: `${D.Hing} rashifal (${D.hiKa} राशिफल): ${D.daysPlain} horoscope for Mesh, Vrishabh, Mithun, Kark, Simha, Kanya, Tula, Vrishchik, Dhanu, Makar, Kumbh and Meen, with lucky number, colour and time.`,
     body: `
 <section class="pc-hero rs-hero" aria-labelledby="rs-h1">
     <canvas class="pc-liquid" aria-hidden="true"></canvas>
     <div class="pc-hero-in">
         <span class="kicker">&bull; Daily Horoscope &bull; <span id="clock" data-no-i18n></span></span>
-        <h1 id="rs-h1">Aaj ka Rashifal <span class="rs-hi" lang="hi">आज का राशिफल</span></h1>
-        <p><span class="rs-date" data-no-i18n>Today</span>: pick your rashi (Moon sign) for today&rsquo;s love, career, money and health reading.</p>
+        <h1 id="rs-h1">${D.Hing} Rashifal <span class="rs-hi" lang="hi">${D.hiKa} राशिफल</span></h1>
+        <p><span class="rs-date" data-no-i18n>${D.Day}</span>: pick your rashi (Moon sign) for ${D.days} love, career, money and health reading.</p>
+        ${dayTabs(D, "/rashifal", "/rashifal/tomorrow")}
     </div>
 </section>
 
-<section class="rs-index" aria-label="Choose your rashi" data-no-i18n>
-    ${SIGNS.map(([slug, en, hing, hi, glyph]) => `<a class="rs-card" href="/rashifal/${slug}" data-sign="${en}">
+<section class="rs-index" data-day="${D.key}" aria-label="Choose your rashi" data-no-i18n>
+    ${SIGNS.map(([slug, en, hing, hi, glyph]) => `<a class="rs-card" href="/rashifal/${slug}${D.sfx}" data-sign="${en}">
         <span class="rs-card-glyph" aria-hidden="true">${glyph}&#xFE0E;</span>
         <b>${en} <span lang="hi">${hi}</span></b>
         <small>${hing} Rashi</small>
         <p class="rs-teaser"></p>
-        <span class="rs-go">Read today&rsquo;s ${hing} rashifal <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+        <span class="rs-go">Read ${D.days} ${hing} rashifal <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
     </a>`).join("\n    ")}
 </section>
 
 <section class="rs-more">
-    ${CTA}
+    ${CTA(D)}
     ${NOTE}
 </section>
 `,
     jsonld: {
         "@context": "https://schema.org",
         "@graph": [
-            crumbs([["Home", "/"], ["Rashifal", "/rashifal"]]),
-            { "@type": "ItemList", itemListElement: SIGNS.map(([slug, en, hing], i) => ({ "@type": "ListItem", position: i + 1, name: `${en} (${hing}) horoscope today`, url: `${SITE}/rashifal/${slug}` })) },
+            crumbs([["Home", "/"], ["Rashifal", D.index]]),
+            { "@type": "ItemList", itemListElement: SIGNS.map(([slug, en, hing], i) => ({ "@type": "ListItem", position: i + 1, name: `${en} (${hing}) horoscope ${D.day}`, url: `${SITE}/rashifal/${slug}${D.sfx}` })) },
         ],
     },
 }));
+}
 
 // ─── sitemap ──────────────────────────────────────────────────────────────────────────
 const sitemapFile = join(ROOT, "sitemap.xml");
 let sitemap = readFileSync(sitemapFile, "utf8");
 const today = new Date().toISOString().slice(0, 10);
-const paths = ["/rashifal", ...SIGNS.map(s => `/rashifal/${s[0]}`)];
+const paths = DAYS.flatMap(D => [D.index, ...SIGNS.map(s => `/rashifal/${s[0]}${D.sfx}`)]);
 const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
 if (missing.length) {
     const anchor = `  <url>\n    <loc>${SITE}/panchang</loc>`;
     if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the rashifal pages by hand");
-    const entries = missing.map(p => `  <url>\n    <loc>${SITE}${p}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${p === "/rashifal" ? "0.8" : "0.7"}</priority>\n  </url>\n`).join("");
+    const entries = missing.map(p => `  <url>\n    <loc>${SITE}${p}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${p === "/rashifal" ? "0.8" : p.includes("tomorrow") ? "0.6" : "0.7"}</priority>\n  </url>\n`).join("");
     sitemap = sitemap.replace(anchor, entries + anchor);
     writeFileSync(sitemapFile, sitemap);
 }
-console.log(`rashifal: wrote ${SIGNS.length + 1} pages, ${missing.length} new sitemap entries`);
+console.log(`rashifal: wrote ${(SIGNS.length + 1) * DAYS.length} pages, ${missing.length} new sitemap entries`);

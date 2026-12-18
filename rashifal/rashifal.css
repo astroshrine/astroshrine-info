@@ -97,3 +97,10 @@
     .rs-grid,.rs-index,.rs-lucky ul{grid-template-columns:1fr}
     .rs-others{grid-template-columns:repeat(4,1fr)}
 }
+
+/* Today / Tomorrow switch under the hero title */
+.rs-days{display:inline-flex;gap:4px;margin-top:1.1rem;padding:4px;border-radius:999px;background:rgba(16,14,12,.55);border:1px solid rgba(242,202,80,.22);backdrop-filter:blur(10px)}
+.rs-days a{display:inline-flex;align-items:center;gap:7px;padding:8px 18px;border-radius:999px;font-weight:600;font-size:14.5px;color:#e8e1dd;text-decoration:none;transition:color .15s,background .15s}
+.rs-days a:hover{color:#f2ca50}
+.rs-days a[aria-current="page"]{color:#3c2f00;background:linear-gradient(90deg,#e9c349,#f2ca50 55%,#ffb95f);box-shadow:0 4px 18px rgba(242,202,80,.3)}
+.rs-days i{font-size:16px}
