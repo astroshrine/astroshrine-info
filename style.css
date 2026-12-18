@@ -2496,3 +2496,49 @@ html.is-hi:not([lang="hi"]):not([lang="mr"]) body,html.is-hi:not([lang="hi"]):no
 .home-faq summary::after{content:"+";font-family:var(--font-h);font-size:24px;color:var(--sindoor);line-height:1}
 .home-faq details[open] summary::after{content:"\2212"}
 .home-faq .ans{padding:0 22px 20px;color:var(--muted);line-height:1.6}
+
+/* Horoscope menu in the header: Today / Tomorrow open under it on hover or keyboard focus; the link itself goes to today */
+.nav-drop{position:relative}
+.nav-sub{list-style:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);z-index:60;min-width:220px;
+    padding:6px;border-radius:18px;background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);box-shadow:0 14px 44px rgba(0,0,0,.6);
+    opacity:0;visibility:hidden;transition:opacity .15s ease,visibility .15s}
+.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{opacity:1;visibility:visible}
+.nav-links .nav-sub a{display:flex;align-items:center;gap:8px;white-space:nowrap;border-radius:12px}
+.nav-links .nav-sub a:hover{background:rgba(242,202,80,.1)}
+.nav-sub i{color:#f2ca50}
+@media (max-width:960px){
+    .nav-sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;padding:0 0 0 14px;background:none;border:0;box-shadow:none}
+    .nav-sub::before{content:none}
+}
+/* Laptop widths with the Horoscope menu: one-line labels, tighter as the window narrows */
+@media (min-width:961px) and (max-width:1440px){
+  .nav-links a{white-space:nowrap;padding:7px 12px}
+  .nav-cta a{white-space:nowrap}
+}
+@media (min-width:961px) and (max-width:1280px){
+  .navbar .logo small{display:none}
+  .navbar{gap:10px}
+  .nav-links a{padding:6px 9px;font-size:14.5px}
+}
+@media (min-width:961px) and (max-width:1100px){
+  .nav-links{gap:0}
+  .nav-links a{padding:6px 6px;font-size:13.5px}
+  .nav-links a.nav-gems{gap:4px}
+}
+@media (min-width:961px) and (max-width:1040px){
+  .nav-cta a.btn-gold i{display:none}
+}
+/* Tamil, Malayalam and Kannada labels run longest: smaller header text on laptops, and below 1180px the Login button
+   gives way (it stays in the page's own sign-in buttons) */
+@media (min-width:961px) and (max-width:1440px){
+  html:is([lang="ta"],[lang="ml"],[lang="kn"]) .navbar .logo small{display:none}
+  html:is([lang="ta"],[lang="ml"],[lang="kn"]) .nav-links a{padding:6px 7px;font-size:13.5px}
+  html:is([lang="ta"],[lang="ml"],[lang="kn"]) .nav-cta a.btn-gold i{display:none}
+}
+@media (min-width:961px) and (max-width:1180px){
+  html:is([lang="ta"],[lang="ml"],[lang="kn"]) .nav-cta a.btn-gold{display:none}
+}
+@media (min-width:961px) and (max-width:1000px){
+  html:is([lang="ta"],[lang="ml"],[lang="kn"]) .nav-links a{padding:6px 4px;font-size:13px}
+}
