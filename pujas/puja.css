@@ -1,0 +1,70 @@
+/* Puja article pages (/pujas/<slug>) and the list of pujas (/pujas). Made by tools/make-pujas.mjs. */
+body.pj-body{background:#F8F4E9}
+.pj-body .nav-wrap{position:sticky;top:0;z-index:40;background:#0C2340;padding:10px 0}
+.pj{color:#0C2340;font-family:Mukta,'Tiro Devanagari Hindi',sans-serif}
+.pj .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.pj-hero{background:linear-gradient(160deg,#0C2340,#16355f);color:#fff;padding:40px 0 34px}
+.pj-crumb{font-size:13px;color:#F8E08F;display:flex;flex-wrap:wrap;gap:6px}
+.pj-crumb a{color:#F8E08F;text-decoration:none}
+.pj-crumb a:hover{text-decoration:underline}
+.pj-hero h1{font:700 clamp(28px,4vw,42px)/1.25 Martel,'Tiro Devanagari Hindi',serif;margin:10px 0 8px;color:#fff}
+.pj-hero p.pj-lead{font-size:18px;line-height:1.6;max-width:760px;margin:0;color:#e8eef8}
+.pj-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pj-meta span{background:rgba(240,196,58,.16);border:1px solid rgba(240,196,58,.4);color:#F8E08F;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.pj-book{display:inline-flex;align-items:center;gap:8px;background:#F0C43A;color:#0C2340!important;font-weight:700;font-size:16px;padding:12px 20px;border-radius:12px;text-decoration:none;margin-top:18px}
+.pj-book:hover{filter:brightness(1.05)}
+.pj-main{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;padding:26px 20px 60px;max-width:1120px;margin:0 auto}
+.pj h2{font:700 23px/1.35 Martel,'Tiro Devanagari Hindi',serif;margin:28px 0 10px;color:#0C2340}
+.pj article p,.pj article li{font-size:17px;line-height:1.75;color:#2a3850}
+.pj article > p{margin:0 0 12px}
+.pj article li{margin-bottom:4px}
+.pj article ul{padding-left:22px}
+.pj-steps{counter-reset:s;list-style:none;padding:0!important;display:grid;gap:10px}
+.pj-steps li{counter-increment:s;background:#fff;border:1px solid #EDE7D6;border-radius:12px;padding:12px 14px 12px 52px;position:relative}
+.pj-steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:#C45C26;color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.pj-faq details{background:#fff;border:1px solid #EDE7D6;border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.pj-faq summary{font-weight:700;cursor:pointer;color:#0C2340;font-size:17px}
+.pj-faq details p{margin:8px 0 0}
+.pj-band{margin-top:34px;background:linear-gradient(120deg,#0C2340,#1d4278);color:#fff;border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.pj-band h3{font:700 21px/1.35 Martel,'Tiro Devanagari Hindi',serif;margin:0 0 4px;color:#fff}
+.pj article .pj-band p{color:#c9d6ea;margin:0;font-size:15px;line-height:1.5}
+.pj-band .pj-book{margin:0}
+.pj-pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.pj-pn a{background:#fff;border:1px solid #EDE7D6;border-radius:12px;padding:12px 14px;color:#0C2340;text-decoration:none;font-weight:700;display:flex;flex-direction:column}
+.pj-pn a small{color:#8a7a55;font-weight:400}
+.pj-pn a.pj-next{text-align:right}
+.pj-pn a:hover{border-color:#D4A82A}
+.pj article p.pj-note{font-size:14px;color:#4F5D73;margin-top:22px}
+.pj-side .pj-box{background:#fff;border:1px solid #EDE7D6;border-radius:14px;padding:14px;position:sticky;top:96px}
+.pj-side h4{margin:0 0 8px;font:700 15px Martel,'Tiro Devanagari Hindi',serif;color:#C45C26}
+.pj-side a{display:block;padding:7px 10px;border-radius:8px;color:#0C2340;text-decoration:none;font-size:15px}
+.pj-side a:hover{background:#F8F4E9}
+.pj-side a[aria-current]{background:#F8F4E9;font-weight:700;box-shadow:inset 3px 0 0 #C45C26}
+.pj-side a.pj-all{margin-top:8px;color:#C45C26;font-weight:700}
+/* list of pujas */
+.pj-list{max-width:1120px;margin:0 auto;padding:10px 20px 60px}
+.pj-list h2{display:flex;align-items:center;gap:10px}
+.pj-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.pj-card{background:#fff;border:1px solid #EDE7D6;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#0C2340;transition:border-color .15s,transform .15s}
+.pj-card:hover{border-color:#D4A82A;transform:translateY(-2px)}
+.pj-card h3{font:700 17px/1.35 Martel,'Tiro Devanagari Hindi',serif;margin:0;color:#0C2340}
+.pj-card p{font-size:15px;line-height:1.55;color:#4F5D73;margin:0;flex:1}
+.pj-card small{display:flex;justify-content:space-between;color:#C45C26;font-weight:700;font-size:14px}
+.pj-card small b{color:#8a7a55;font-weight:600}
+.pj-hero .pj-temple{display:inline-block;margin-top:14px;color:#F8E08F;font-weight:600}
+@media (max-width:860px){
+    .pj-main{grid-template-columns:1fr}
+    .pj-side .pj-box{position:static}
+    .pj-pn{grid-template-columns:1fr}
+    .pj-pn a.pj-next{text-align:left}
+}
+/* the puja's photo: beside the title, under it on phones; on the list, on top of each card */
+.pj-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:center}
+.pj-fig{margin:0}
+.pj-fig img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:3px solid rgba(240,196,58,.45);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.pj-card img{display:block;max-width:none;width:calc(100% + 32px);margin:-16px -16px 6px;height:170px;object-fit:cover;border-radius:14px 14px 0 0}
+.pj-card{overflow:hidden}
+@media (max-width:860px){
+    .pj-hero-grid{grid-template-columns:1fr;gap:20px}
+    .pj-fig{order:-1;max-width:320px}
+}

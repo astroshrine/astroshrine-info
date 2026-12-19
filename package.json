@@ -8,7 +8,8 @@
     "dev": "node tools/dev-api-proxy.mjs & serve . -l 3000 --no-clipboard",
     "posters": "node tools/make-posters.mjs",
     "blog:seo": "node tools/blog-seo.mjs",
-    "rashifal": "node tools/make-rashifal.mjs"
+    "rashifal": "node tools/make-rashifal.mjs",
+    "pujas": "node tools/make-pujas.mjs"
   },
   "dependencies": {
     "serve": "^14.2.0"

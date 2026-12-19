@@ -123,6 +123,7 @@ const page = ({ path, title, description, body, jsonld, sky }) => `<!DOCTYPE htm
     <script defer src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/panchang.css">
+    <link rel="stylesheet" href="/pujas/puja-menu.css">
     <link rel="stylesheet" href="/rashifal/rashifal.css">
     <!-- hide the hero until GSAP plays its entrance; shown anyway after 2.5 s if the script never runs -->
     <script>document.documentElement.classList.add("pc-anim");setTimeout(function(){document.documentElement.classList.remove("pc-anim")},2500)</script>
@@ -146,6 +147,7 @@ ${FOOTER}
 <script src="/assets/gsap.min.js"></script>
 <script src="/panchang-hero.js"></script>
 ${sky ? '<script src="/assets/astronomy.min.js"></script>\n' : ""}<script src="/rashifal/rashifal.js"></script>
+<script src="/pujas/puja-menu.js"></script>
 <script src="/i18n.js"></script>
 </body>
 </html>

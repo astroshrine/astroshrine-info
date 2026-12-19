@@ -1,0 +1,238 @@
+// Builds the puja pages: pujas/index.html (every puja bookable at Shri Mahakal Dham, by category) and
+// pujas/<slug>.html (one article per puja, ending in "Book your puja", which opens that puja's booking page on
+// shrimahakaldham.com). Run after changing anything in tools/pujas/ or the site header/footer:
+//
+//   npm run pujas
+//
+// Sources, in tools/pujas/:
+//   pujas.json            the pujas live on shrimahakaldham.com: id + mahakalSlug (booking link), category, price
+//   content/<id>.hi.json  the article, in Hindi (the pages' own language)
+//   content/<id>.<code>.json  the same article in another of the site's 12 languages
+//   ui.<code>.json        the pages' shared words (headings, buttons, menu) per language
+// It writes the pages, their translations pujas/i18n/<page>.<code>.json (read by pujas/puja-i18n.js), the header
+// menu's data pujas/menu.json (read by pujas/puja-menu.js on every page with the Pujas menu), and adds the pages to
+// sitemap.xml. Header and footer are copied from panchang.html with paths made absolute. Running it twice changes nothing.
+
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const SRC = join(ROOT, "tools", "pujas");
+const OUT = join(ROOT, "pujas");
+const SITE = "https://www.astroshrine.in";
+const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml"];
+
+const json = f => JSON.parse(readFileSync(f, "utf8"));
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// article text may hold <b>…</b>; everything else is escaped
+const txt = s => esc(s).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
+const rs = n => "₹" + Number(n).toLocaleString("en-IN");
+const ld = o => JSON.stringify({ "@context": "https://schema.org", "@graph": o }, null, 2).replace(/</g, "\\u003c");
+
+const { pujas: PUJAS, categories: CATS } = json(join(SRC, "pujas.json"));
+const UI = Object.fromEntries(CODES.filter(c => existsSync(join(SRC, `ui.${c}.json`))).map(c => [c, json(join(SRC, `ui.${c}.json`))]));
+const content = (id, code) => { const f = join(SRC, "content", `${id}.${code}.json`); return existsSync(f) ? json(f) : null; };
+const C = Object.fromEntries(PUJAS.map(p => [p.id, Object.fromEntries(CODES.map(c => [c, content(p.id, c)]).filter(([, v]) => v))]));
+for (const p of PUJAS) if (!C[p.id].hi) throw new Error(`tools/pujas/content/${p.id}.hi.json is missing (${p.en})`);
+// a puja's name in a language: its article's, else the Hindi one
+const nameOf = (p, code) => (C[p.id][code] || C[p.id].hi).name;
+const bookUrl = p => `https://shrimahakaldham.com/product_details/${p.id}/${p.mahakalSlug}`;
+const pathOf = p => `/pujas/${p.slug}`;
+// the puja's photo, from Shri Mahakal Dham's own product images (tools/pujas/pujas.json has its size)
+const imgOf = p => `/pujas/img/${p.slug}.jpg`;
+
+// ─── shared header and footer, from panchang.html ────────────────────────────────────
+const panchang = readFileSync(join(ROOT, "panchang.html"), "utf8");
+const cut = (a, b) => panchang.slice(panchang.indexOf(a), panchang.indexOf(b) + b.length);
+const absolute = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)/g, '$1="/');
+const HEADER = absolute(cut('<header class="nav-wrap">', "</header>"));
+const FOOTER = absolute(cut('<footer class="footer">', "</footer>"));
+const HEAD_TOP = panchang.slice(panchang.indexOf("<!-- Google tag"), panchang.indexOf("<title>")).trimEnd();
+const FONTS = panchang.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>/)[0];
+if (!HEADER.includes("data-puja-menu")) throw new Error("panchang.html: the header has no Pujas menu (li data-puja-menu)");
+
+const page = ({ path, title, description, body, jsonld, image = "/assets/logo.png" }) => `<!DOCTYPE html>
+<html lang="hi">
+<head>
+    ${HEAD_TOP}
+    <title>${esc(title)}</title>
+    <link rel="icon" type="image/png" href="/assets/logo.png" />
+    <link rel="apple-touch-icon" href="/assets/logo.png" />
+    <meta name="description" content="${esc(description)}">
+    <link rel="canonical" href="${SITE}${path}">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="AstroShrine">
+    <meta property="og:url" content="${SITE}${path}">
+    <meta property="og:title" content="${esc(title)}">
+    <meta property="og:description" content="${esc(description)}">
+    <meta property="og:image" content="${SITE}${image}">
+    <meta name="twitter:card" content="${image.endsWith(".jpg") ? "summary_large_image" : "summary"}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    ${FONTS}
+    <script defer src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/pujas/puja-menu.css">
+    <link rel="stylesheet" href="/pujas/puja.css">
+    <script type="application/ld+json">
+${ld(jsonld)}
+    </script>
+</head>
+
+<body class="pj-body">
+
+<!-- Generated by tools/make-pujas.mjs: edit tools/pujas/, then run npm run pujas. -->
+${HEADER}
+
+${body}
+
+${FOOTER}
+
+<script src="/script.js"></script>
+<script src="/pujas/puja-menu.js"></script>
+<script src="/pujas/puja-i18n.js"></script>
+</body>
+</html>
+`;
+
+// A renderer for one language. t(key, tag, inner, attrs) writes a translatable block and keeps its HTML under key, so
+// rendering a page in another language gives that page's translation file.
+const renderer = () => {
+    const blocks = {};
+    const t = (key, tag, inner, attrs = "") => { blocks[key] = inner; return `<${tag}${attrs} data-t="${key}">${inner}</${tag}>`; };
+    return { blocks, t };
+};
+const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k]);
+
+// ─── one puja's article ──────────────────────────────────────────────────────────────
+const article = (p, code) => {
+    const c = C[p.id][code], u = UI[code], { blocks, t } = renderer();
+    const cat = CATS.find(x => x[0] === p.cat);
+    const same = PUJAS.filter(x => x.cat === p.cat);
+    const i = PUJAS.indexOf(p), prev = PUJAS[(i - 1 + PUJAS.length) % PUJAS.length], next = PUJAS[(i + 1) % PUJAS.length];
+    const name = txt(c.name), price = rs(p.price);
+    const bookIcon = `<i class="ph ph-calendar-check" aria-hidden="true"></i> `;
+    const body = `<main class="pj">
+<section class="pj-hero"><div class="wrap pj-hero-grid"><div>
+    <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "a", esc(u.pujas), ' href="/pujas"')} <span>›</span> ${t("cr.cat", "a", esc(u["cat_" + p.cat]), ` href="/pujas#${p.cat}"`)}</nav>
+    ${t("h1", "h1", name)}
+    ${t("lead", "p", txt(c.lead), ' class="pj-lead"')}
+    <div class="pj-meta">${t("m.price", "span", `${esc(u.dakshina)} ${price}`)}${p.plain ? "" : t("m.temple", "span", esc(u.temple))}${t("m.pv", "span", esc(u.photoVideo))}</div>
+    ${t("book1", "a", bookIcon + esc(u.bookTop), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}
+</div>
+    <figure class="pj-fig"><img src="${imgOf(p)}" alt="${esc(c.name)}" width="${p.img[0]}" height="${p.img[1]}"></figure>
+</div></section>
+<div class="pj-main">
+<article>
+    ${t("h.what", "h2", esc(u.h_what))}
+    ${c.what.map((s, k) => t(`what.${k}`, "p", txt(s))).join("\n    ")}
+    ${t("h.who", "h2", txt(c.whoHeading))}
+    <ul>${c.who.map((s, k) => t(`who.${k}`, "li", txt(s))).join("")}</ul>
+    ${t("h.vidhi", "h2", esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
+    <ol class="pj-steps">${c.vidhi.map((s, k) => t(`vidhi.${k}`, "li", txt(s))).join("")}</ol>
+    ${t("h.benefits", "h2", esc(u.h_benefits))}
+    <ul>${c.benefits.map((s, k) => t(`ben.${k}`, "li", txt(s))).join("")}</ul>
+    ${t("h.when", "h2", esc(u.h_when))}
+    ${t("when", "p", txt(c.when))}
+    ${t("h.faq", "h2", esc(u.h_faq))}
+    <div class="pj-faq">${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
+    <div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
+        ${t("book2", "a", bookIcon + esc(u.bookBtn), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}</div>
+    <nav class="pj-pn" aria-label="More pujas">
+        <a href="${pathOf(prev)}">${t("pn.prev", "span", esc(u.prev))}${t("pn.prevName", "small", txt(nameOf(prev, code)))}</a>
+        <a class="pj-next" href="${pathOf(next)}">${t("pn.next", "span", esc(u.next))}${t("pn.nextName", "small", txt(nameOf(next, code)))}</a>
+    </nav>
+    ${t("note", "p", esc(u.note), ' class="pj-note"')}
+</article>
+<aside class="pj-side"><div class="pj-box">
+    ${t("side.h", "h4", esc(u["cat_" + p.cat]))}
+    ${same.map(x => t(`side.${x.id}`, "a", txt(nameOf(x, code)), ` href="${pathOf(x)}"${x === p ? ' aria-current="page"' : ""}`)).join("\n    ")}
+    ${t("side.all", "a", esc(u.allPujas), ' class="pj-all" href="/pujas"')}
+</div></aside>
+</div>
+</main>`;
+    blocks._title = `${c.title} | AstroShrine`;
+    blocks._desc = c.description;
+    return { body, blocks, c, cat };
+};
+
+// ─── the list of pujas ───────────────────────────────────────────────────────────────
+const index = (code) => {
+    const u = UI[code], { blocks, t } = renderer();
+    const body = `<main class="pj">
+<section class="pj-hero"><div class="wrap">
+    <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "span", esc(u.pujas))}</nav>
+    ${t("h1", "h1", esc(u.indexH1))}
+    ${t("lead", "p", esc(u.indexLead), ' class="pj-lead"')}
+    ${t("temple", "a", esc(u.templeSite), ' class="pj-temple" href="https://shrimahakaldham.com/temple" target="_blank" rel="noopener"')}
+</div></section>
+<div class="pj-list">
+${CATS.map(([key]) => `    <section id="${key}">
+    ${t(`h.${key}`, "h2", esc(u["cat_" + key]))}
+    <div class="pj-cards">
+${PUJAS.filter(p => p.cat === key).map(p => {
+        const c = C[p.id][code] || C[p.id].hi;
+        return `        <a class="pj-card" href="${pathOf(p)}"><img src="${imgOf(p)}" alt="" width="${p.img[0]}" height="${p.img[1]}" loading="lazy">${t(`n.${p.id}`, "h3", txt(c.name))}${t(`l.${p.id}`, "p", txt(c.lead))}<small>${t(`more.${p.id}`, "span", esc(u.readMore))}<b>${rs(p.price)}</b></small></a>`;
+    }).join("\n")}
+    </div>
+    </section>`).join("\n")}
+</div>
+</main>`;
+    blocks._title = `${u.indexTitle} | AstroShrine`;
+    blocks._desc = u.indexDesc;
+    return { body, blocks };
+};
+
+// ─── write ───────────────────────────────────────────────────────────────────────────
+mkdirSync(join(OUT, "i18n"), { recursive: true });
+const writeDict = (name, code, blocks) => writeFileSync(join(OUT, "i18n", `${name}.${code}.json`), JSON.stringify(blocks, null, 1) + "\n");
+let dicts = 0;
+
+for (const p of PUJAS) {
+    const { body, c, cat } = article(p, "hi");
+    const path = pathOf(p);
+    writeFileSync(join(OUT, `${p.slug}.html`), page({
+        path, title: `${c.title} | AstroShrine`, description: c.description, body, image: imgOf(p),
+        jsonld: [
+            { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + path, image: SITE + imgOf(p),
+              author: { "@type": "Organization", name: "AstroShrine" }, publisher: { "@type": "Organization", name: "AstroShrine", logo: { "@type": "ImageObject", url: `${SITE}/assets/logo.png` } } },
+            { "@type": "BreadcrumbList", itemListElement: [["होम", "/"], ["पूजा", "/pujas"], [c.name, path]].map(([name, item], k) => ({ "@type": "ListItem", position: k + 1, name, item: SITE + item })) },
+            { "@type": "FAQPage", mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+        ],
+    }));
+    for (const code of CODES) if (code !== "hi" && C[p.id][code] && UI[code]) { writeDict(p.slug, code, article(p, code).blocks); dicts++; }
+    void cat;
+}
+{
+    const { body } = index("hi");
+    writeFileSync(join(OUT, "index.html"), page({
+        path: "/pujas", title: `${UI.hi.indexTitle} | AstroShrine`, description: UI.hi.indexDesc, body,
+        jsonld: [{ "@type": "ItemList", name: UI.hi.indexH1, itemListElement: PUJAS.map((p, k) => ({ "@type": "ListItem", position: k + 1, name: C[p.id].hi.name, url: SITE + pathOf(p) })) }],
+    }));
+    for (const code of CODES) if (code !== "hi" && UI[code]) { writeDict("index", code, index(code).blocks); dicts++; }
+}
+
+// the header menu's data, in every language there is
+const per = f => Object.fromEntries(CODES.map(code => [code, f(code)]).filter(([, v]) => v));
+writeFileSync(join(OUT, "menu.json"), JSON.stringify({
+    ui: Object.fromEntries(["temple", "menuTempleOpen", "allPujas"].map(k => [k, per(code => UI[code] && UI[code][k])])),
+    categories: CATS.map(([key]) => ({ key, names: per(code => UI[code] && UI[code]["cat_" + key]) })),
+    pujas: PUJAS.map(p => ({ slug: p.slug, cat: p.cat, price: p.price, names: per(code => C[p.id][code] && C[p.id][code].name) })),
+}) + "\n");
+
+// ─── sitemap ─────────────────────────────────────────────────────────────────────────
+const sitemapFile = join(ROOT, "sitemap.xml");
+let sitemap = readFileSync(sitemapFile, "utf8");
+const paths = ["/pujas", ...PUJAS.map(pathOf)];
+const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
+if (missing.length) {
+    const nl = sitemap.includes("\r\n") ? "\r\n" : "\n";
+    const anchor = `  <url>${nl}    <loc>${SITE}/panchang</loc>`;
+    if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the puja pages by hand");
+    const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-19</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/pujas" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
+    sitemap = sitemap.replace(anchor, entries + anchor);
+    writeFileSync(sitemapFile, sitemap);
+}
+const langs = Object.fromEntries(CODES.map(code => [code, PUJAS.filter(p => C[p.id][code]).length]));
+console.log(`pujas: wrote ${PUJAS.length + 1} pages, ${dicts} translation files, ${missing.length} new sitemap entries; articles per language:`, langs);
