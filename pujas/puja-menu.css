@@ -39,3 +39,6 @@
     .mega,.has-mega.open .mega{display:none}
     .nav-links li.has-mega>a .ph-caret-down{display:none}
 }
+/* the header's Gemstones menu (gemstones/gem-menu.js): the open state's highlight must not wipe the gradient the label text is made of */
+.nav-links li.has-mega.open>a.nav-gems{background:linear-gradient(90deg,#f2ca50,#fff3c4,#ffb95f,#f2ca50);background-size:300% 100%;-webkit-background-clip:text;background-clip:text}
+.nav-links li.has-mega>a.nav-gems .ph-caret-down{color:#f2ca50}

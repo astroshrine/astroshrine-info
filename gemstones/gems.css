@@ -5,9 +5,6 @@
 .gm-facts th{width:34%;color:#8a7a55;font-weight:600;background:#FBF8F0}
 .gm-facts td{color:#0C2340}
 
-/* the header's Gemstones menu: the open state's highlight must not wipe the gradient the label text is made of */
-.nav-links li.has-mega.open>a.nav-gems{background:linear-gradient(90deg,#f2ca50,#fff3c4,#ffb95f,#f2ca50);background-size:300% 100%;-webkit-background-clip:text;background-clip:text}
-.nav-links li.has-mega>a.nav-gems .ph-caret-down{color:#f2ca50}
 
 /* cards without a photo or store link */
 .gm-noimg{display:flex;align-items:center;justify-content:center;width:calc(100% + 32px);height:170px;margin:-16px -16px 6px;border-radius:14px 14px 0 0;background:linear-gradient(135deg,#0C2340,#24508f);color:#F2CA50;font-size:46px}

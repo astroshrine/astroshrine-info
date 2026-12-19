@@ -11,7 +11,7 @@
 
     const render = () => {
         if (!data) return;
-        const code = document.documentElement.lang === "en" ? "en" : "hi";
+        const lang = document.documentElement.lang, code = lang === "hi" ? "hi" : "en";   // names exist in Hindi and English for now
         if (openCat === null) openCat = (data.items.find(p => p.slug && "/gemstones/" + p.slug === here) || {}).cat || "";
         const html = `<a class="mg-temple" href="${data.store}" target="_blank" rel="noopener"><b>${esc(data.ui.store[code])}</b><em>${esc(data.ui.storeOpen[code])}</em></a>`
             + data.categories.map(c => {
