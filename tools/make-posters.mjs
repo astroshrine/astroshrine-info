@@ -1,7 +1,8 @@
 // Makes a 1200x630 AstroShrine poster for every blog post that has no picture, and puts it on the post.
 //
 //   npm run posters                     every post whose card still shows the sun logo in place of a picture
-//   npm run posters -- --only <slug>    one post (made again even if it has a poster)
+//   npm run posters -- --only <slug>    one post (made again even if it has a poster); several: --only a,b,c
+//   npm run posters -- --style comic    the comic style (cartoon planets, sunburst, outlined panel: tools/poster-comic.mjs)
 //   npm run posters -- --dry            list what would be made, change nothing
 //
 // A post "has no picture" when its card in blog/index.html uses /assets/logo-sun.jpg with the post's title as alt text
@@ -29,7 +30,10 @@ const W = 1200, H = 630;
 
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
-const ONLY = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
+const ONLY = args.includes("--only") ? args[args.indexOf("--only") + 1].split(",").filter(Boolean) : null;
+const STYLE = args.includes("--style") ? args[args.indexOf("--style") + 1] : "classic";
+if (!["classic", "comic"].includes(STYLE)) { console.error(`Unknown --style "${STYLE}": use classic or comic`); process.exit(1); }
+const { comicPoster } = STYLE === "comic" ? await import("./poster-comic.mjs") : {};
 
 // ---------- reading the blog ----------
 const decode = s => s.replace(/<[^>]+>/g, "").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&rarr;/g, "→")
@@ -46,8 +50,9 @@ const cards = [...index.matchAll(/<article class="b-card">([\s\S]*?)<\/article>/
     return { slug, src: img[1], alt: decode(img[2] || ""), title, category };
 }).filter(c => c.slug && existsSync(join(BLOG, `${c.slug}.html`)));
 
-const todo = cards.filter(c => ONLY ? c.slug === ONLY : c.src === PLACEHOLDER && c.alt === c.title);
-if (ONLY && !todo.length) { console.error(`No card for "${ONLY}" in blog/index.html`); process.exit(1); }
+const todo = cards.filter(c => ONLY ? ONLY.includes(c.slug) : c.src === PLACEHOLDER && c.alt === c.title);
+const missing = ONLY ? ONLY.filter(s => !todo.some(c => c.slug === s)) : [];
+if (missing.length) { console.error(`No card in blog/index.html for: ${missing.join(", ")}`); process.exit(1); }
 if (!todo.length) { console.log("Every post already has a picture."); process.exit(0); }
 console.log(`${todo.length} poster(s) to make:\n${todo.map(c => `  ${c.slug}`).join("\n")}`);
 if (DRY) process.exit(0);
@@ -204,7 +209,7 @@ async function draw(b, html, out) {
     await loaded;
     await b.send("Runtime.evaluate", { awaitPromise: true, expression:
         "new Promise(r => { const t = Date.now(); (function w(){ document.body.dataset.ready || Date.now() - t > 15000 ? r() : setTimeout(w, 50); })(); })" });
-    const shot = await b.send("Page.captureScreenshot", { format: "jpeg", quality: 90, clip: { x: 0, y: 0, width: W, height: H, scale: 1 } });
+    const shot = await b.send("Page.captureScreenshot", { format: "jpeg", quality: STYLE === "comic" ? 84 : 90, clip: { x: 0, y: 0, width: W, height: H, scale: 1 } });
     writeFileSync(out, Buffer.from(shot.data, "base64"));
     rmSync(file, { force: true });
 }
@@ -235,7 +240,7 @@ const logo = `data:image/jpeg;base64,${readFileSync(join(ROOT, "assets", "logo-s
 const browser = await openBrowser();
 try {
     for (const card of todo) {
-        await draw(browser, poster(card, logo), join(BLOG, "images", `${card.slug}.jpg`));
+        await draw(browser, STYLE === "comic" ? comicPoster(card, logo) : poster(card, logo), join(BLOG, "images", `${card.slug}.jpg`));
         wire(card);
         console.log(`  made blog/images/${card.slug}.jpg`);
     }
