@@ -127,7 +127,7 @@ const FONTS = panchang.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>
 if (!HEADER.includes('href="/horoscope"') || !HEADER.includes('href="/rashifal"')) throw new Error("panchang.html: the header needs both the Horoscope (/horoscope) and Rashifal (/rashifal) menu items");
 
 // Hindi pages open with the header in Hindi (data-default-lang, read by i18n.js) unless a language was chosen before
-const page = ({ L, path, twin, title, description, body, jsonld }) => `<!DOCTYPE html>
+const page = ({ L, path, twin, title, description, body, jsonld, sky }) => `<!DOCTYPE html>
 <html lang="${L.code}"${L.code === "hi" ? ' data-default-lang="hi"' : ""}>
 <head>
     ${HEAD_TOP}
@@ -175,8 +175,8 @@ ${FOOTER}
 
 <script src="/script.js"></script>
 <script src="/assets/gsap.min.js"></script>
-<script src="/panchang-hero.js"></script>
 <script src="/assets/astronomy.min.js"></script>
+${sky ? '<script src="/panchang.js"></script>\n' : ""}<script src="/panchang-hero.js"></script>
 <script src="/rashifal/rashifal.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/gemstones/gem-menu.js"></script>
@@ -195,6 +195,19 @@ const dayTabs = (L, D, today, tomorrow, yesterday) => `<nav class="rs-days" aria
             <a href="${today}"${D.key === "today" ? ' aria-current="page"' : ""}><i class="ph ph-sun" aria-hidden="true"></i>${L.code === "hi" ? "आज" : "Today"}</a>
             <a href="${tomorrow}"${D.key === "tomorrow" ? ' aria-current="page"' : ""}><i class="ph ph-moon-stars" aria-hidden="true"></i>${L.code === "hi" ? "कल" : "Tomorrow"}</a>
         </nav>`;
+// live orrery on the right of an index page's hero: the Sun and Moon where they are now (panchang.js + panchang-hero.js)
+const ORRERY = `<div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>`;
 // sign medallion on the right of a sign page's hero: drawn and animated by /panchang-hero.js
 const medal = (i, naks, label, small) => `<div class="pc-orrery rs-medal" aria-hidden="true" data-index="${i}" data-naks="${naks}">
         <div class="orb-tilt">
@@ -331,6 +344,7 @@ const EN = {
         ${dayTabs(this, D, B, `${B}/tomorrow`, `${B}/yesterday`)}
         <a class="rs-twin" href="${indexPath("/rashifal", D)}" lang="hi" hreflang="hi" data-no-i18n>हिंदी में पढ़ें: ${D.hiKa} राशिफल</a>
     </div>
+    ${ORRERY}
 </section>
 
 <section class="rs-index" data-day="${D.key}" aria-label="Choose your sign" data-no-i18n>
@@ -496,6 +510,7 @@ const HI = {
         ${dayTabs(this, D, B, `${B}/tomorrow`, `${B}/yesterday`)}
         <a class="rs-twin" href="${indexPath("/horoscope", D)}" lang="en" hreflang="en">Read in English: ${D.Days} Horoscope</a>
     </div>
+    ${ORRERY}
 </section>
 
 <section class="rs-index" data-day="${D.key}" data-lang="hi" aria-label="अपनी राशि चुनें" data-no-i18n>
@@ -547,7 +562,7 @@ for (const L of LANGS) {
             paths.push(path);
         });
         const path = indexPath(L.base, D);
-        writeFileSync(join(ROOT, L.dir, D.key === "today" ? "index.html" : `${D.key}.html`), page({ L, path, twin: indexPath(T.base, D), ...L.indexPage(D) }));
+        writeFileSync(join(ROOT, L.dir, D.key === "today" ? "index.html" : `${D.key}.html`), page({ L, path, twin: indexPath(T.base, D), sky: true, ...L.indexPage(D) }));
         paths.push(path);
     }
 }
