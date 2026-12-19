@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>Lo Shu grid for the date 14 August 1992: digits 1, 2, 4, 8 and 9 present, 3, 5, 6 and 7 missing</title>
+<rect width="480" height="480" rx="24" fill="#F8F4E9"/>
+
+<text x="240" y="40" font-size="18" fill="#0C2340" font-weight="700" text-anchor="middle">Lo Shu grid for 14-08-1992</text>
+<rect x="75" y="70" width="104" height="104" rx="14" fill="#FFFFFF" stroke="#D4A82A" stroke-width="2"/><text x="89" y="92" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">4</text><text x="127" y="136" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">4</text>
+<rect x="185" y="70" width="104" height="104" rx="14" fill="#FFFFFF" stroke="#D4A82A" stroke-width="2"/><text x="199" y="92" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">9</text><text x="237" y="136" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">99</text>
+<rect x="295" y="70" width="104" height="104" rx="14" fill="#FFFFFF" stroke="#D4A82A" stroke-width="2"/><text x="309" y="92" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">2</text><text x="347" y="136" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">2</text>
+<rect x="75" y="180" width="104" height="104" rx="14" fill="#EDE7D6" stroke="#EDE7D6" stroke-width="2"/><text x="89" y="202" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">3</text><text x="127" y="246" font-size="24" fill="#4F5D73" font-weight="700" text-anchor="middle">–</text>
+<rect x="185" y="180" width="104" height="104" rx="14" fill="#EDE7D6" stroke="#EDE7D6" stroke-width="2"/><text x="199" y="202" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">5</text><text x="237" y="246" font-size="24" fill="#4F5D73" font-weight="700" text-anchor="middle">–</text>
+<rect x="295" y="180" width="104" height="104" rx="14" fill="#EDE7D6" stroke="#EDE7D6" stroke-width="2"/><text x="309" y="202" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">7</text><text x="347" y="246" font-size="24" fill="#4F5D73" font-weight="700" text-anchor="middle">–</text>
+<rect x="75" y="290" width="104" height="104" rx="14" fill="#FFFFFF" stroke="#D4A82A" stroke-width="2"/><text x="89" y="312" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">8</text><text x="127" y="356" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">8</text>
+<rect x="185" y="290" width="104" height="104" rx="14" fill="#FFFFFF" stroke="#D4A82A" stroke-width="2"/><text x="199" y="312" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">1</text><text x="237" y="356" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">11</text>
+<rect x="295" y="290" width="104" height="104" rx="14" fill="#EDE7D6" stroke="#EDE7D6" stroke-width="2"/><text x="309" y="312" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="start">6</text><text x="347" y="356" font-size="24" fill="#4F5D73" font-weight="700" text-anchor="middle">–</text>
+<text x="240" y="418" font-size="14" fill="#0C2340" font-weight="400" text-anchor="middle">Present: 1 (twice), 2, 4, 8, 9 (twice). Missing: 3, 5, 6, 7.</text>
+<text x="240" y="446" font-size="12.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Zeros are left out. Some numerologists also add the Mulank and Bhagyank.</text>
+
+</svg>

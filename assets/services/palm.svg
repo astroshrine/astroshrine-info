@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 660" width="520" height="660" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>A palm with the heart, head, life and fate lines and the mounts under each finger</title>
+<rect width="520" height="660" rx="24" fill="#F8F4E9"/>
+
+<text x="260" y="38" font-size="18" fill="#0C2340" font-weight="700" text-anchor="middle">The four main lines and the mounts</text>
+<g transform="translate(70,60)">
+<path d="M70 250 L70 120 Q70 100 88 100 Q106 100 106 120 L106 210 L112 210 L112 50 Q112 30 132 30 Q152 30 152 50 L152 200 L160 200 L160 30 Q160 10 180 10 Q200 10 200 30 L200 200 L208 200 L208 50 Q208 30 228 30 Q248 30 248 50 L248 215 L256 220 L256 95 Q256 77 273 77 Q290 77 290 95 L290 300 Q292 330 290 360 Q280 440 220 480 L120 480 Q60 440 40 380 Q30 340 10 300 Q -2 278 8 266 Q22 252 44 270 L70 300 Z" fill="#FFFFFF" stroke="#0C2340" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M288 268 Q240 236 196 250 Q160 262 120 240" fill="none" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>
+<path d="M82 300 Q150 300 196 316 Q232 330 262 352" fill="none" stroke="#0C2340" stroke-width="4" stroke-linecap="round"/>
+<path d="M86 304 Q60 360 84 420 Q100 456 130 474" fill="none" stroke="#2E6B3C" stroke-width="4" stroke-linecap="round"/>
+<path d="M190 474 Q186 380 182 250" fill="none" stroke="#D4A82A" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 0"/>
+<text x="130" y="222" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Jupiter</text><text x="180" y="222" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Saturn</text><text x="229" y="230" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Sun</text><text x="272" y="222" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Mercury</text><text x="112" y="400" font-size="12" fill="#4F5D73" font-weight="400" text-anchor="middle">Venus</text>
+</g>
+<line x1="120" y1="560" x2="144" y2="560" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/><text x="154" y="565" font-size="13" fill="#0C2340" font-weight="400" text-anchor="start">Heart line: emotional style</text><line x1="120" y1="584" x2="144" y2="584" stroke="#0C2340" stroke-width="4" stroke-linecap="round"/><text x="154" y="589" font-size="13" fill="#0C2340" font-weight="400" text-anchor="start">Head line: thinking style</text><line x1="120" y1="608" x2="144" y2="608" stroke="#2E6B3C" stroke-width="4" stroke-linecap="round"/><text x="154" y="613" font-size="13" fill="#0C2340" font-weight="400" text-anchor="start">Life line: vitality, life changes (not lifespan)</text><line x1="120" y1="632" x2="144" y2="632" stroke="#D4A82A" stroke-width="4" stroke-linecap="round"/><text x="154" y="637" font-size="13" fill="#0C2340" font-weight="400" text-anchor="start">Fate line: direction; often absent</text>
+
+</svg>

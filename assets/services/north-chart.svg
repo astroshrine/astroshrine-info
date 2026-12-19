@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" width="480" height="500" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>North Indian kundli: the twelve houses and what each is about</title>
+<rect width="480" height="500" rx="24" fill="#F8F4E9"/>
+
+<text x="240" y="38" font-size="18" fill="#0C2340" font-weight="700" text-anchor="middle">The 12 houses of a North Indian kundli</text>
+<rect x="40" y="60" width="400" height="400" fill="#FFFFFF" stroke="#0C2340" stroke-width="2"/>
+<path d="M40 60L440 460M440 60L40 460M240 60L440 260L240 460L40 260Z" fill="none" stroke="#0C2340" stroke-width="1.5"/>
+<path d="M240 60L340 160L240 260L140 160Z" fill="#F0C43A" fill-opacity=".18"/>
+<text x="240" y="164" font-size="24" fill="#C45C26" font-weight="700" text-anchor="middle">1</text><text x="240" y="186" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Self, body</text>
+<text x="140" y="103" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">2</text><text x="140" y="118" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Wealth</text>
+<text x="85" y="158" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">3</text><text x="85" y="173" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Courage</text>
+<text x="150" y="254" font-size="24" fill="#0C2340" font-weight="700" text-anchor="middle">4</text><text x="150" y="276" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Home, mother</text>
+<text x="85" y="358" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">5</text><text x="85" y="373" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Children</text>
+<text x="140" y="413" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">6</text><text x="140" y="428" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Health, rivals</text>
+<text x="240" y="344" font-size="24" fill="#0C2340" font-weight="700" text-anchor="middle">7</text><text x="240" y="366" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Marriage</text>
+<text x="340" y="413" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">8</text><text x="340" y="428" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Longevity</text>
+<text x="395" y="358" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">9</text><text x="395" y="373" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Fortune</text>
+<text x="330" y="254" font-size="24" fill="#0C2340" font-weight="700" text-anchor="middle">10</text><text x="330" y="276" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Career</text>
+<text x="395" y="158" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">11</text><text x="395" y="173" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Gains</text>
+<text x="340" y="103" font-size="16" fill="#0C2340" font-weight="700" text-anchor="middle">12</text><text x="340" y="118" font-size="10.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Expenses</text>
+<text x="240" y="484" font-size="12.5" fill="#4F5D73" font-weight="400" text-anchor="middle">House 1 (top centre) is the lagna, the sign rising at birth; the houses run anticlockwise.</text>
+
+</svg>

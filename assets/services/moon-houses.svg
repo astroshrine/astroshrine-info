@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" width="500" height="560" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>The Moon's house counted from your rashi, and how a day is traditionally rated</title>
+<rect width="500" height="560" rx="24" fill="#F8F4E9"/>
+
+<text x="250" y="32" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Where is the Moon today, counted from your rashi?</text>
+<g transform="translate(0,20)"><path d="M198.2 56.8A200 200 0 0 1 301.8 56.8L278.5 143.7A110 110 0 0 0 221.5 143.7Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="250" y="102" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<path d="M301.8 56.8A200 200 0 0 1 391.4 108.6L327.8 172.2A110 110 0 0 0 278.5 143.7Z" fill="#D4A82A" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="327.5" y="122.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<path d="M391.4 108.6A200 200 0 0 1 443.2 198.2L356.3 221.5A110 110 0 0 0 327.8 172.2Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="384.2" y="179.5" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<path d="M443.2 198.2A200 200 0 0 1 443.2 301.8L356.3 278.5A110 110 0 0 0 356.3 221.5Z" fill="#C45C26" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="405" y="257" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<path d="M443.2 301.8A200 200 0 0 1 391.4 391.4L327.8 327.8A110 110 0 0 0 356.3 278.5Z" fill="#D4A82A" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="384.2" y="334.5" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<path d="M391.4 391.4A200 200 0 0 1 301.8 443.2L278.5 356.3A110 110 0 0 0 327.8 327.8Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="327.5" y="391.2" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<path d="M301.8 443.2A200 200 0 0 1 198.2 443.2L221.5 356.3A110 110 0 0 0 278.5 356.3Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="250" y="412" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<path d="M198.2 443.2A200 200 0 0 1 108.6 391.4L172.2 327.8A110 110 0 0 0 221.5 356.3Z" fill="#C45C26" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="172.5" y="391.2" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<path d="M108.6 391.4A200 200 0 0 1 56.8 301.8L143.7 278.5A110 110 0 0 0 172.2 327.8Z" fill="#D4A82A" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="115.8" y="334.5" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">9</text>
+<path d="M56.8 301.8A200 200 0 0 1 56.8 198.2L143.7 221.5A110 110 0 0 0 143.7 278.5Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="95" y="257" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">10</text>
+<path d="M56.8 198.2A200 200 0 0 1 108.6 108.6L172.2 172.2A110 110 0 0 0 143.7 221.5Z" fill="#2E6B3C" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="115.8" y="179.5" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">11</text>
+<path d="M108.6 108.6A200 200 0 0 1 198.2 56.8L221.5 143.7A110 110 0 0 0 172.2 172.2Z" fill="#C45C26" fill-opacity=".85" stroke="#F8F4E9" stroke-width="3"/><text x="172.5" y="122.8" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">12</text>
+<circle cx="250" cy="250" r="104" fill="#FFFFFF"/>
+<text x="250" y="242" font-size="15" fill="#0C2340" font-weight="700" text-anchor="middle">1 = your own</text><text x="250" y="264" font-size="15" fill="#0C2340" font-weight="700" text-anchor="middle">rashi; count on</text><text x="250" y="286" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">in zodiac order</text></g>
+<rect x="70" y="500" width="16" height="16" rx="4" fill="#2E6B3C"/><text x="92" y="513" font-size="14" fill="#0C2340" font-weight="400" text-anchor="start">Favourable</text><rect x="200" y="500" width="16" height="16" rx="4" fill="#D4A82A"/><text x="222" y="513" font-size="14" fill="#0C2340" font-weight="400" text-anchor="start">Mixed</text><rect x="330" y="500" width="16" height="16" rx="4" fill="#C45C26"/><text x="352" y="513" font-size="14" fill="#0C2340" font-weight="400" text-anchor="start">Take care</text>
+<text x="250" y="548" font-size="12.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Classical gochar teaching; sources differ on some houses.</text>
+
+</svg>

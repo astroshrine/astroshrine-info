@@ -12,6 +12,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
+import { FIGURES, SVGS } from "./service-figures.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://www.astroshrine.in";
@@ -207,6 +208,29 @@ ${FOOTER}
 const crumbsLd = (name, path) => ({ "@type": "BreadcrumbList", itemListElement: [["Home", "/"], [name, path]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: SITE + u })) });
 const crumbs = name => `<nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>${name}</span></nav>`;
 
+// images placed at the end of a body section (tools/service-figures.mjs)
+const figure = f => `<figure class="sv-fig sv-fig--${f.kind}">
+        <img src="${f.src}" alt="${f.alt}"${f.w ? ` width="${f.w}" height="${f.h}"` : ""} loading="lazy" decoding="async">
+        <figcaption>${f.caption}</figcaption>
+    </figure>`;
+const withFigures = p => p.body.map((sec, i) => {
+    const figs = (FIGURES[p.path] ?? []).filter(f => f.after === i);
+    if (!figs.length) return sec;
+    assert(/<\/section>\s*$/.test(sec), `${p.path}: body section ${i} does not end in </section>`);
+    return sec.replace(/<\/section>\s*$/, `    <div class="sv-figs">${figs.map(figure).join("")}</div>\n</section>`);
+});
+mkdirSync(join(ROOT, "assets/services"), { recursive: true });
+for (const [name, svg] of Object.entries(SVGS)) writeFileSync(join(ROOT, `assets/services/${name}.svg`), svg);
+for (const [path, figs] of Object.entries(FIGURES)) {
+    const p = PAGES.find(p => p.path === path);
+    assert(p, `service-figures: no page ${path}`);
+    for (const f of figs) {
+        assert(f.after < p.body.length, `${path}: no body section ${f.after}`);
+        assert(!f.svg || SVGS[f.svg], `${path}: no diagram ${f.svg}`);
+        if (!f.svg) readFileSync(join(ROOT, f.src.slice(1))); // the image exists
+    }
+}
+
 const page = p => {
     const name = plain(p.nav); // breadcrumb and FAQ heading: the short menu name, not the long headline
     const slug = p.path.slice(1);
@@ -220,7 +244,7 @@ const page = p => {
     ${p.intro.map(t => `<p>${t}</p>`).join("\n    ")}
 </section>
 
-${p.body.join("\n\n")}
+${withFigures(p).join("\n\n")}
 
 ${section(`${slug}-examples`, p.examples.kicker, p.examples.h2, p.examples.lead ?? "", `<div class="sv-examples">
         ${p.examples.items.map(([t, x]) => `<div class="sv-example"><b>${t}</b><p>${x}</p></div>`).join("\n        ")}

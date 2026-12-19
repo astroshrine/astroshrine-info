@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>The usual order in which an astrologer reads a kundli</title>
+<rect width="660" height="300" rx="24" fill="#F8F4E9"/>
+
+<text x="330" y="44" font-size="18" fill="#0C2340" font-weight="700" text-anchor="middle">The usual order of a chart reading</text>
+<path d="M132 110L158 110" stroke="#D4A82A" stroke-width="2"/><path d="M150 105L158 110L150 115" fill="none" stroke="#D4A82A" stroke-width="2"/>
+<path d="M282 110L308 110" stroke="#D4A82A" stroke-width="2"/><path d="M300 105L308 110L300 115" fill="none" stroke="#D4A82A" stroke-width="2"/>
+<path d="M432 110L458 110" stroke="#D4A82A" stroke-width="2"/><path d="M450 105L458 110L450 115" fill="none" stroke="#D4A82A" stroke-width="2"/>
+<path d="M520 144C520 190 145 150 145 196" fill="none" stroke="#D4A82A" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M207 230L233 230" stroke="#D4A82A" stroke-width="2"/><path d="M225 225L233 230L225 235" fill="none" stroke="#D4A82A" stroke-width="2"/>
+<path d="M357 230L383 230" stroke="#D4A82A" stroke-width="2"/><path d="M375 225L383 230L375 235" fill="none" stroke="#D4A82A" stroke-width="2"/>
+
+<rect x="10" y="78" width="120" height="64" rx="16" fill="#0C2340" stroke="#0C2340" stroke-opacity=".25"/><text x="26" y="98" font-size="12" fill="#F0C43A" font-weight="700" text-anchor="start">1</text><text x="70" y="113" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Lagna</text><text x="70" y="131" font-size="11.5" fill="#EDE7D6" font-weight="400" text-anchor="middle">the rising sign</text>
+<rect x="160" y="78" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="176" y="98" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">2</text><text x="220" y="113" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Houses</text><text x="220" y="131" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">12 areas of life</text>
+<rect x="310" y="78" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="326" y="98" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">3</text><text x="370" y="113" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Planets</text><text x="370" y="131" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">where each sits</text>
+<rect x="460" y="78" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="476" y="98" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">4</text><text x="520" y="113" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Yogas</text><text x="520" y="131" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">key combinations</text>
+<rect x="85" y="198" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="101" y="218" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">5</text><text x="145" y="233" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Dasha</text><text x="145" y="251" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">which period runs</text>
+<rect x="235" y="198" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="251" y="218" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">6</text><text x="295" y="233" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">Transits</text><text x="295" y="251" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">today's sky</text>
+<rect x="385" y="198" width="120" height="64" rx="16" fill="#FFFFFF" stroke="#0C2340" stroke-opacity=".25"/><text x="401" y="218" font-size="12" fill="#C45C26" font-weight="700" text-anchor="start">7</text><text x="445" y="233" font-size="17" fill="#0C2340" font-weight="700" text-anchor="middle">D9 / D10</text><text x="445" y="251" font-size="11.5" fill="#4F5D73" font-weight="400" text-anchor="middle">marriage, career</text>
+<text x="330" y="290" font-size="12.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Astrologers differ in how much weight each step gets; this is the common sequence.</text>
+
+</svg>
