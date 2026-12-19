@@ -35,6 +35,8 @@
     // Newest 48 cards first; "Show more posts" reveals the next 48. Every card stays in the HTML for search engines.
     // The cards of the chosen language are moved to the front, so the newest of them is the featured card.
     const all = [...grid.querySelectorAll(".b-card")];
+    const count = document.querySelector(".b-count");
+    if (count) { count.textContent = `${all.length.toLocaleString("en-IN")} articles`; count.hidden = false; }
     const PAGE = 48;
     let shown = PAGE;
     const more = document.createElement("button");
