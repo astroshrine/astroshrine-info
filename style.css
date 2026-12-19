@@ -2507,9 +2507,11 @@ html.is-hi:not([lang="hi"]):not([lang="mr"]) body,html.is-hi:not([lang="hi"]):no
 .nav-links .nav-sub a{display:flex;align-items:center;gap:8px;white-space:nowrap;border-radius:12px}
 .nav-links .nav-sub a:hover{background:rgba(242,202,80,.1)}
 .nav-sub i{color:#f2ca50}
+.nav-sub-wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:560px}
 @media (max-width:960px){
     .nav-sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;padding:0 0 0 14px;background:none;border:0;box-shadow:none}
     .nav-sub::before{content:none}
+    .nav-sub-wide{display:block;min-width:0}
 }
 /* Laptop widths with the Horoscope menu: one-line labels, tighter as the window narrows */
 @media (min-width:961px) and (max-width:1440px){
