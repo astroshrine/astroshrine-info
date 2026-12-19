@@ -28,7 +28,11 @@
             a.classList.add("nav-me");
             a.textContent = "";
             const icon = document.createElement("i"); icon.className = "ph-fill ph-user-circle"; icon.setAttribute("aria-hidden", "true");
-            const label = document.createElement("span"); label.setAttribute("data-no-i18n", ""); label.textContent = "Namaste, " + signedName;
+            const label = document.createElement("span"); label.setAttribute("data-no-i18n", "");
+            // "Namaste," drops out on laptop widths (style.css) so the header stays on one line
+            const hello = document.createElement("span"); hello.className = "nav-me-hello"; hello.textContent = "Namaste, ";
+            const name = document.createElement("span"); name.className = "nav-me-name"; name.textContent = signedName;
+            label.append(hello, name);
             a.append(icon, " ", label);
         });
     }
