@@ -107,6 +107,7 @@
 
     // ─── Page ───────────────────────────────────────────────────────────────────────────
     const $ = s => document.querySelector(s);
+    if (!$("#pc-date")) return; // service pages load this file only for pcSkyNow (their hero orrery)
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     const en = s => s.split("|")[0], hi = s => s.split("|")[1];
     const fmt = (d, base) => {

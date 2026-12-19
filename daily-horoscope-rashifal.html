@@ -163,6 +163,19 @@
         <p>Two apps can give you two different signs. Here is how Vedic rashifal works, how to find your rashi, and how to use a daily forecast without over-reading it.</p>
         <div class="sv-hero-btns"><a class="btn btn-gold" href="/rashifal"><i class="ph ph-sun-horizon" aria-hidden="true"></i> Today's rashifal</a><a class="btn btn-outline sv-btn-light" href="/rashifal/tomorrow"><i class="ph ph-calendar-dots" aria-hidden="true"></i> Tomorrow's rashifal</a></div>
     </div>
+    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>
 </section>
 
 <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Daily Horoscope & Rashifal</span></nav>
@@ -373,6 +386,8 @@
 
 <script src="/script.js"></script>
 <script src="/assets/gsap.min.js"></script>
+<script src="/assets/astronomy.min.js"></script>
+<script src="/panchang.js"></script>
 <script src="/panchang-hero.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/i18n.js"></script>

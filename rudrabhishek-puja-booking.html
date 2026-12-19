@@ -171,6 +171,19 @@
         <p>The meaning of Rudrabhishek, what each offering stands for, how a Parthiv Rudrabhishek differs, which days are considered auspicious, and how booking works.</p>
         <div class="sv-hero-btns"><a class="btn btn-gold" href="https://shrimahakaldham.com/front_controller" target="_blank" rel="noopener"><i class="ph ph-drop" aria-hidden="true"></i> Book Rudrabhishek</a><a class="btn btn-outline sv-btn-light" href="/pujas/parthiv-rudrabhishek"><i class="ph ph-book-open-text" aria-hidden="true"></i> Read the Parthiv vidhi</a></div>
     </div>
+    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>
 </section>
 
 <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Rudrabhishek Puja Booking</span></nav>
@@ -381,6 +394,8 @@
 
 <script src="/script.js"></script>
 <script src="/assets/gsap.min.js"></script>
+<script src="/assets/astronomy.min.js"></script>
+<script src="/panchang.js"></script>
 <script src="/panchang-hero.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/i18n.js"></script>

@@ -179,6 +179,19 @@ ${HEADER}
         <p>${p.sub}</p>
         <div class="sv-hero-btns">${p.heroButtons.join("")}</div>
     </div>
+    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>
 </section>
 
 <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>${name}</span></nav>
@@ -214,6 +227,8 @@ ${FOOTER}
 
 <script src="/script.js"></script>
 <script src="/assets/gsap.min.js"></script>
+<script src="/assets/astronomy.min.js"></script>
+<script src="/panchang.js"></script>
 <script src="/panchang-hero.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/i18n.js"></script>
