@@ -18,7 +18,7 @@
  "h_faq": "Questions and answers",
  "prev": "← Previous puja",
  "next": "Next puja →",
- "allPujas": "All 45 pujas →",
+ "allPujas": "All pujas →",
  "note": "This article is based on traditional astrological beliefs. It is not a substitute for personal advice, and the results of a puja can differ from person to person.",
  "menuTempleOpen": "Open the temple website →",
  "menuNote": "45 pujas in all, the ones bookable now at Shri Mahakal Dham. Click a name to read about it.",
@@ -28,5 +28,11 @@
  "indexDesc": "A guide to the 45 pujas you can book at Shri Mahakal Dham, Amleshwar: Kaal Sarp, Manglik, Pitru dosh, planetary shanti, Rudrabhishek and more, with the meaning, vidhi and benefits of each.",
  "readMore": "Read more →",
  "templeSite": "Shri Mahakal Dham website →",
- "h_vidhiPlain": "How the puja is done"
+ "h_vidhiPlain": "How the puja is done",
+ "cat_info_puja": "Other Pujas and Rituals (information)",
+ "cat_info_dosh": "Kundali Doshas and Yogas (information)",
+ "infoPill": "Information only",
+ "relatedTitle": "A related puja you can book",
+ "relatedBtn": "See the puja →",
+ "infoNote": "This page is for information; this puja is not bookable online at Shri Mahakal Dham yet."
 }

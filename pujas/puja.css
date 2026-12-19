@@ -68,3 +68,7 @@ body.pj-body{background:#F8F4E9}
     .pj-hero-grid{grid-template-columns:1fr;gap:20px}
     .pj-fig{order:-1;max-width:320px}
 }
+/* "before you book" questions: the same look as the FAQ, with a gold edge */
+.pj-before details{border-left:3px solid #D4A82A}
+/* information pages (not bookable): the note above the related-puja band */
+.pj article p.pj-info-note{background:#fff6dd;border:1px solid #F0D58A;border-radius:12px;padding:10px 14px;color:#6b5a2a;margin-top:30px}

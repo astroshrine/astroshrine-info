@@ -10,7 +10,7 @@
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");
     let data = null;
-    const ORDER = ["graha", "purpose", "kundali"];
+    const ORDER = ["graha", "purpose", "kundali", "info_puja", "info_dosh"];
     let openCat = null;   // the category whose list is shown
 
     const render = () => {
@@ -26,7 +26,7 @@
                 return `<div class="mg-cat${open ? " open" : ""}"><button type="button" class="mg-cat-btn" data-cat="${c.key}" aria-expanded="${open}"><span>${esc(pick(c.names))}</span><small>${list.length}</small><i class="ph ph-caret-down" aria-hidden="true"></i></button>`
                     + `<div class="mg-list">${list.map(p => {
                         const name = pick(p.names), path = "/pujas/" + p.slug;
-                        return `<a class="mg-p" href="${path}" title="${esc(name)}"${path === here ? ' aria-current="page"' : ""}><span>${esc(name)}</span><small>${rs(p.price)}</small></a>`;
+                        return `<a class="mg-p" href="${path}" title="${esc(name)}"${path === here ? ' aria-current="page"' : ""}><span>${esc(name)}</span>${p.price ? `<small>${rs(p.price)}</small>` : ""}</a>`;
                     }).join("")}</div></div>`;
             }).join("")
             + `<a class="mg-all" href="/pujas">${esc(ui("allPujas"))}</a>`;
