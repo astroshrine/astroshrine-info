@@ -2530,6 +2530,12 @@ html.is-hi:not([lang="hi"]):not([lang="mr"]) body,html.is-hi:not([lang="hi"]):no
 }
 @media (min-width:961px) and (max-width:1040px){
   .nav-cta a.btn-gold i{display:none}
+  /* Horoscope and Rashifal are both in the menu: a little tighter still */
+  .nav-links a{padding:6px 5px;font-size:13px}
+}
+@media (min-width:961px) and (max-width:1000px){
+  .nav-links a{padding:6px 4px;font-size:12.5px}
+  .navbar{gap:6px}
 }
 /* Tamil, Malayalam and Kannada labels run longest: smaller header text on laptops, and below 1180px the Login button
    gives way (it stays in the page's own sign-in buttons) */

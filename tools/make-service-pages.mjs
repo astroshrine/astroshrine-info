@@ -96,18 +96,18 @@ for (const p of PAGES) {
     assert(!/live video/i.test(p.body.join("") + p.faqs.flat().join("") + p.sub), `${f}: pujas send photos and video afterwards, not live video`);
 }
 
-// ─── Services menu in the two hand-written headers ──────────────────────────────────────
+// ─── Services menu in the two hand-written headers: the link goes to the /services hub ──
 const SUB = `<ul class="nav-sub nav-sub-wide">
 ${PAGES.map(p => `                    <li><a href="${p.path}"><i class="ph ph-${p.icon}" aria-hidden="true"></i>${p.nav}</a></li>`).join("\n")}
+                    <li><a href="/services"><i class="ph ph-squares-four" aria-hidden="true"></i>All Services</a></li>
                 </ul>`;
-for (const [file, href] of [["index.html", "#services"], ["panchang.html", "/#services"]]) {
+for (const file of ["index.html", "panchang.html"]) {
     const fp = join(ROOT, file);
     const s = readFileSync(fp, "utf8");
-    const head = `<li class="nav-drop"><a href="${href}">Services</a>\n                `;
-    const a = s.indexOf(head);
-    assert(a > 0 && s.indexOf(head, a + 1) < 0, `${file}: Services menu item not found once`);
-    const from = a + head.length, to = s.indexOf("</ul>", from) + "</ul>".length;
-    writeFileSync(fp, s.slice(0, from) + SUB + s.slice(to));
+    const m = [...s.matchAll(/<li class="nav-drop"><a href="(?:\/?#services|\/services)">Services<\/a>\n {16}/g)];
+    assert.equal(m.length, 1, `${file}: Services menu item not found once`);
+    const from = m[0].index + m[0][0].length, to = s.indexOf("</ul>", from) + "</ul>".length;
+    writeFileSync(fp, s.slice(0, m[0].index) + `<li class="nav-drop"><a href="/services">Services</a>\n                ` + SUB + s.slice(to));
 }
 
 // ─── shared header and footer, from panchang.html (read after the menu above is updated) ─
@@ -124,23 +124,36 @@ const related = current => `<nav class="sv-related" aria-label="More from AstroS
         ${PAGES.filter(p => p.path !== current).map(p => `<a href="${p.path}">${p.nav}</a>`).join("")}
     </nav>`;
 
-const page = p => {
-    const name = plain(p.nav); // breadcrumb and FAQ heading: the short menu name, not the long headline
-    const slug = p.path.slice(1);
-    return `<!DOCTYPE html>
+/** The live orrery for the right of the hero (panchang.js + panchang-hero.js draw it). */
+const ORRERY = `    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>`;
+
+/** A whole page: head, header, hero, the given sections, footer and scripts. */
+const doc = ({ path, title, description, ogType, graph, source, hero, main }) => `<!DOCTYPE html>
 <html lang="en">
 <head>
     ${HEAD_TOP}
-    <title>${esc(p.title)}</title>
+    <title>${esc(title)}</title>
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <link rel="apple-touch-icon" href="/assets/logo.png" />
-    <meta name="description" content="${esc(p.description)}">
-    <link rel="canonical" href="${SITE}${p.path}">
-    <meta property="og:type" content="article">
+    <meta name="description" content="${esc(description)}">
+    <link rel="canonical" href="${SITE}${path}">
+    <meta property="og:type" content="${ogType}">
     <meta property="og:site_name" content="AstroShrine">
-    <meta property="og:url" content="${SITE}${p.path}">
-    <meta property="og:title" content="${esc(p.title)}">
-    <meta property="og:description" content="${esc(p.description)}">
+    <meta property="og:url" content="${SITE}${path}">
+    <meta property="og:title" content="${esc(title)}">
+    <meta property="og:description" content="${esc(description)}">
     <meta property="og:image" content="${SITE}/assets/logo.png">
     <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,47 +167,53 @@ const page = p => {
     <!-- hide the hero until GSAP plays its entrance; shown anyway after 2.5 s if the script never runs -->
     <script>document.documentElement.classList.add("pc-anim");setTimeout(function(){document.documentElement.classList.remove("pc-anim")},2500)</script>
     <script type="application/ld+json">
-${ld({
-    "@context": "https://schema.org",
-    "@graph": [
-        { "@type": "BreadcrumbList", itemListElement: [["Home", "/"], [name, p.path]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: SITE + u })) },
-        { "@type": "FAQPage", mainEntity: p.faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
-        ...(p.extraLd ?? []),
-    ],
-})}
+${ld({ "@context": "https://schema.org", "@graph": graph })}
     </script>
 </head>
 
 <body>
 
-<!-- Generated by tools/make-service-pages.mjs from tools/service-pages/${p.file}: edit that file, then run npm run services. -->
+<!-- Generated by tools/make-service-pages.mjs${source ? ` from tools/service-pages/${source}: edit that file` : ": edit it"}, then run npm run services. -->
 ${HEADER}
 
 <main id="top" class="pc-page sv-page">
-<section class="pc-hero sv-hero" aria-labelledby="sv-h1" data-accent="${p.accent}">
+<section class="pc-hero sv-hero" aria-labelledby="sv-h1" data-accent="${hero.accent}">
     <canvas class="pc-liquid" aria-hidden="true"></canvas>
     <div class="pc-hero-in">
-        <span class="kicker">&bull; ${p.kicker}</span>
-        <h1 id="sv-h1">${p.h1}</h1>
-        <p>${p.sub}</p>
-        <div class="sv-hero-btns">${p.heroButtons.join("")}</div>
+        <span class="kicker">&bull; ${hero.kicker}</span>
+        <h1 id="sv-h1">${hero.h1}</h1>
+        <p>${hero.sub}</p>
+        <div class="sv-hero-btns">${hero.buttons.join("")}</div>
     </div>
-    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
-    <div class="pc-orrery" aria-hidden="true">
-        <div class="orb-tilt">
-            <div class="orb-halo"></div>
-            <div class="orb-wheel">
-                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
-                <div class="orb-layer orb-glyphs"></div>
-            </div>
-            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
-            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
-            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
-        </div>
-    </div>
+${ORRERY}
 </section>
 
-<nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>${name}</span></nav>
+${main}
+</main>
+
+${FOOTER}
+
+<script src="/script.js"></script>
+<script src="/assets/gsap.min.js"></script>
+<script src="/assets/astronomy.min.js"></script>
+<script src="/panchang.js"></script>
+<script src="/panchang-hero.js"></script>
+<script src="/pujas/puja-menu.js"></script>
+<script src="/i18n.js"></script>
+</body>
+</html>
+`;
+const crumbsLd = (name, path) => ({ "@type": "BreadcrumbList", itemListElement: [["Home", "/"], [name, path]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: SITE + u })) });
+const crumbs = name => `<nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>${name}</span></nav>`;
+
+const page = p => {
+    const name = plain(p.nav); // breadcrumb and FAQ heading: the short menu name, not the long headline
+    const slug = p.path.slice(1);
+    return doc({
+        path: p.path, title: p.title, description: p.description, ogType: "article", source: p.file,
+        graph: [crumbsLd(name, p.path), { "@type": "FAQPage", mainEntity: p.faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }, ...(p.extraLd ?? [])],
+        hero: { accent: p.accent, kicker: p.kicker, h1: p.h1, sub: p.sub, buttons: p.heroButtons },
+        main: `${crumbs(name)}
 
 <section class="sv-sec sv-intro">
     ${p.intro.map(t => `<p>${t}</p>`).join("\n    ")}
@@ -220,30 +239,60 @@ ${section(`${slug}-outro`, p.outro.kicker ?? "In short", p.outro.h2, "", p.outro
 <section class="sv-sec">
     ${related(p.path)}
     <p class="pc-note">Astrology, palmistry, numerology, Vastu and Vedic remedies are traditional guidance for reflection. They are not medical, legal or financial advice, and no result is guaranteed.</p>
-</section>
-</main>
-
-${FOOTER}
-
-<script src="/script.js"></script>
-<script src="/assets/gsap.min.js"></script>
-<script src="/assets/astronomy.min.js"></script>
-<script src="/panchang.js"></script>
-<script src="/panchang-hero.js"></script>
-<script src="/pujas/puja-menu.js"></script>
-<script src="/i18n.js"></script>
-</body>
-</html>
-`;
+</section>`,
+    });
 };
 
 for (const p of PAGES) writeFileSync(join(ROOT, `${p.path.slice(1)}.html`), page(p));
+
+// ─── /services: the hub the menu's "Services" link opens ────────────────────────────────
+const GROUPS = [
+    ["consult", "Talk to an expert", "Consultations", "Astrologers, palmists, numerologists and Vastu experts on chat or call, with the per-minute rate shown before you start.",
+        ["/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/online-vastu-consultant", "/best-astrology-app-india"]],
+    ["charts", "Kundli &amp; horoscope", "Your chart and your day", "Make your birth chart, understand what it says, and read the day ahead for your rashi.",
+        ["/free-online-kundli", "/kundli-analysis", "/daily-horoscope-rashifal", "/panchang-shubh-muhurat"]],
+    ["puja", "Puja &amp; spiritual", "Pujas and spiritual practice", "Pujas performed by Vedic pundits in your name and gotra, and practices for a steadier mind.",
+        ["/online-puja-booking", "/rudrabhishek-puja-booking", "/vedic-healers", "/spiritual-guidance"]],
+];
+{
+    const grouped = GROUPS.flatMap(g => g[4]);
+    for (const p of PAGES) assert(grouped.includes(p.path), `/services: ${p.path} is in no group; add it to GROUPS`);
+    const by = Object.fromEntries(PAGES.map(p => [p.path, p]));
+    const card = p => `<a class="sv-card sv-hub-card" href="${p.path}"><span class="sv-ic"><i class="ph ph-${p.icon}" aria-hidden="true"></i></span><h3>${p.nav}</h3><p>${p.description}</p><span class="sv-link">Read more <i class="ph ph-arrow-right" aria-hidden="true"></i></span></a>`;
+    const main = `${crumbs("Services")}
+
+<section class="sv-sec sv-intro">
+    <p>Some questions need a person, some need a chart, and some need a quiet half hour with a mantra. AstroShrine brings these together: consultations with astrologers, free Kundli and daily rashifal, and pujas performed at Shri Mahakal Dham.</p>
+    <p>Each page below explains one service in plain words, what it can and cannot do, and how to use it on AstroShrine.</p>
+</section>
+
+${GROUPS.map(([id, kicker, h2, lead, paths]) => section(`services-${id}`, kicker, h2, lead, `<div class="sv-cards sv-hub-cards">
+        ${paths.map(p => card(by[p])).join("\n        ")}
+    </div>`)).join("\n\n")}
+
+<section class="sv-sec">
+    <div class="pc-cta sv-cta">
+        <div><b>Not sure where to start?</b><p>Make your free Kundli, then talk to an astrologer about it. You see each astrologer's rate before the chat or call begins.</p></div>
+        <div class="sv-cta-btns">${btn(`${APP}/login?next=/kundli`, "circles-three-plus", "Free Kundli")}${btnOutline(`${APP}/astrologers`, "chats-circle", "Talk to an astrologer")}</div>
+    </div>
+    <p class="pc-note">Astrology, palmistry, numerology, Vastu and Vedic remedies are traditional guidance for reflection. They are not medical, legal or financial advice, and no result is guaranteed.</p>
+</section>`;
+    writeFileSync(join(ROOT, "services.html"), doc({
+        path: "/services",
+        title: "AstroShrine Services: Astrology, Kundli, Vastu & Pujas",
+        description: "All AstroShrine services in one place: astrologer consultation, free Kundli, daily rashifal, palmistry, numerology, Vastu, Panchang, puja booking and Vedic remedies.",
+        ogType: "website",
+        graph: [crumbsLd("Services", "/services"), { "@type": "ItemList", itemListElement: grouped.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: plain(by[p].nav), url: SITE + p })) }],
+        hero: { accent: ".86,.55,.12", kicker: "Services &bull; AstroShrine", h1: "Everything AstroShrine Offers", sub: "Consultations, charts, daily guidance and pujas: pick what you need, read how it works, then try it in the app.", buttons: [btn(`${APP}/astrologers`, "chats-circle", "Talk to an astrologer"), btnLight("/pujas", "flame", "Book a puja")] },
+        main,
+    }));
+}
 
 // ─── sitemap ────────────────────────────────────────────────────────────────────────────
 const sitemapFile = join(ROOT, "sitemap.xml");
 let sitemap = readFileSync(sitemapFile, "utf8");
 const today = new Date().toISOString().slice(0, 10);
-const missing = PAGES.map(p => p.path).filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
+const missing = ["/services", ...PAGES.map(p => p.path)].filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
 if (missing.length) {
     const anchor = `  <url>\n    <loc>${SITE}/panchang</loc>`;
     assert(sitemap.includes(anchor), "sitemap.xml: /panchang entry not found, add the service pages by hand");

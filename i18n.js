@@ -122,7 +122,8 @@
         document.addEventListener("click", e => { if (!m.contains(e.target)) close(); });
     });
 
-    let lang = "en";
+    // a page written in Hindi (the Rashifal pages) opens with the menu in Hindi until a language is chosen
+    let lang = CODES.includes(document.documentElement.dataset.defaultLang) ? document.documentElement.dataset.defaultLang : "en";
     try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
     choose(lang);
 })();

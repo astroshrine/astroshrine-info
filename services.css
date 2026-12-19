@@ -71,3 +71,6 @@
 .sv-example{padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--chandan)}
 .sv-example b{display:block;margin-bottom:6px}
 .sv-example p{color:var(--muted);font-size:15px}
+.sv-hub-card{color:inherit;text-decoration:none}
+.sv-hub-card:hover .sv-link{text-decoration:underline}
+.sv-hub-cards{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
