@@ -176,4 +176,21 @@ writeFileSync(join(OUT, "menu.json"), JSON.stringify({
     categories: CATS.filter(([k]) => ITEMS.some(p => p.cat === k)).map(([key, hi, ce]) => ({ key, names: { hi, en: en[key] || ce } })),
     items: ITEMS.map(p => ({ cat: p.cat, slug: C[p.id] ? p.slug : null, shop: shopUrl(p), names: { hi: nameOf(p), en: p.en } })),
 }) + "\n");
+
+// sitemap: /gemstones and every article, added once (same way as the puja pages)
+{
+    const sitemapFile = join(ROOT, "sitemap.xml");
+    let sitemap = readFileSync(sitemapFile, "utf8");
+    const paths = ["/gemstones", ...ARTICLES.map(pathOf)];
+    const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
+    if (missing.length) {
+        const nl = sitemap.includes("\r\n") ? "\r\n" : "\n";
+        const anchor = `  <url>${nl}    <loc>${SITE}/panchang</loc>`;
+        if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the gemstone pages by hand");
+        const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-19</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/gemstones" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
+        sitemap = sitemap.replace(anchor, entries + anchor);
+        writeFileSync(sitemapFile, sitemap);
+    }
+    console.log(`gems: ${missing.length} new sitemap entries`);
+}
 console.log(`gems: wrote ${ARTICLES.length + 1} pages (${ITEMS.length} items listed)`);
