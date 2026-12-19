@@ -9,7 +9,8 @@
     "posters": "node tools/make-posters.mjs",
     "blog:seo": "node tools/blog-seo.mjs",
     "rashifal": "node tools/make-rashifal.mjs",
-    "pujas": "node tools/make-pujas.mjs"
+    "pujas": "node tools/make-pujas.mjs",
+    "services": "node tools/make-service-pages.mjs && node tools/make-rashifal.mjs && node tools/make-pujas.mjs"
   },
   "dependencies": {
     "serve": "^14.2.0"

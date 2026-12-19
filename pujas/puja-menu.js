@@ -10,7 +10,7 @@
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");
     let data = null;
-    const ORDER = ["graha", "purpose", "kundali", "info_puja", "info_dosh"];
+    const ORDER = ["graha", "purpose", "kundali", "info_puja", "info_dosh", "info_nakshatra"];
     let openCat = null;   // the category whose list is shown
 
     const render = () => {
