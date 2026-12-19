@@ -2550,3 +2550,16 @@ html.is-hi:not([lang="hi"]):not([lang="mr"]) body,html.is-hi:not([lang="hi"]):no
 @media (min-width:961px) and (max-width:1000px){
   html:is([lang="ta"],[lang="ml"],[lang="kn"]) .nav-links a{padding:6px 4px;font-size:13px}
 }
+/* Signed-in greeting in the header (i18n.js): a long name is cut with an ellipsis, and on laptop widths only the
+   name shows so the menu and the button never overlap */
+.nav-cta a.nav-me>span{white-space:nowrap}
+.nav-me-name{display:inline-block;vertical-align:bottom}
+.nav-me-name{max-width:14ch;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:961px) and (max-width:1500px){.nav-me-hello{display:none}.nav-me-name{max-width:10ch}}
+/* Ten menu items (Gemstones has its own drop-down) plus the language and sign-in buttons: a wider bar on big
+   screens, then tighter steps as the window narrows; below 1100px the logo keeps only its sun */
+@media (min-width:961px){.navbar{max-width:max(var(--maxw),1680px)}}
+@media (min-width:1441px) and (max-width:1760px){.nav-links a{padding:7px 12px}}
+@media (min-width:961px) and (max-width:1440px){.navbar .logo small{display:none}.navbar{gap:10px}.nav-links a{padding:6px 9px;font-size:14.5px}}
+@media (min-width:961px) and (max-width:1240px){.nav-links{gap:0}.nav-links a{padding:6px 6px;font-size:13.5px}.navbar{padding-left:14px}}
+@media (min-width:961px) and (max-width:1100px){.navbar .logo>span:not(.logo-img){display:none}.nav-links a{padding:6px 5px;font-size:13px}.nav-cta a.btn-gold i{display:none}}
