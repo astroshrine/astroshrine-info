@@ -1,0 +1,2776 @@
+{
+ "_note": "Built by tools/gems/build-catalog.cjs from store-items.json and catalog.txt. shop is the path on the store (null: not sold there, information card only); img is the store's own photo in /gemstones/img (null: no photo).",
+ "store": "https://astrogems.astroshrine.in",
+ "categories": [
+  [
+   "navratna",
+   "नवरत्न (ग्रहों के मुख्य रत्न)",
+   "Navratna (main planetary gems)"
+  ],
+  [
+   "upratna",
+   "उपरत्न एवं अन्य रत्न",
+   "Upratna and other gemstones"
+  ],
+  [
+   "crystal",
+   "क्रिस्टल एवं हीलिंग स्टोन",
+   "Crystals and healing stones"
+  ],
+  [
+   "jewellery",
+   "रत्न अंगूठी, लॉकेट एवं ब्रेसलेट",
+   "Gem rings, lockets and bracelets"
+  ],
+  [
+   "rudraksha",
+   "रुद्राक्ष, माला एवं जपमाला",
+   "Rudraksha and malas"
+  ],
+  [
+   "yantra",
+   "यंत्र",
+   "Yantras"
+  ],
+  [
+   "vastu",
+   "वास्तु एवं फेंगशुई",
+   "Vastu and Feng Shui"
+  ],
+  [
+   "puja",
+   "रक्षा सूत्र, शिवलिंग, मूर्ति एवं पूजा सामग्री",
+   "Raksha items, Shivlings, idols and puja items"
+  ]
+ ],
+ "items": [
+  {
+   "id": 1,
+   "slug": "pukhraj-yellow-sapphire",
+   "cat": "navratna",
+   "hi": "पुखराज (Yellow Sapphire)",
+   "en": "Pukhraj (Yellow Sapphire)",
+   "shop": "product/natural-pukhraj-5-25-ct-ceylon",
+   "img": [
+    "natural-pukhraj-5-25-ct-ceylon.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "manik-ruby",
+   "cat": "navratna",
+   "hi": "माणिक (Ruby)",
+   "en": "Manik (Ruby)",
+   "shop": "product/natural-ruby-manik",
+   "img": [
+    "natural-ruby-manik.jpg",
+    421,
+    420
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "moti-pearl",
+   "cat": "navratna",
+   "hi": "मोती (Pearl)",
+   "en": "Moti (Pearl)",
+   "shop": "product/south-sea-moti-5-5-ct",
+   "img": [
+    "south-sea-moti-5-5-ct.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "moonga-red-coral",
+   "cat": "navratna",
+   "hi": "मूंगा (Red Coral)",
+   "en": "Moonga (Red Coral)",
+   "shop": "product/natural-moonga-6-ct-italian",
+   "img": [
+    "natural-moonga-6-ct-italian.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "panna-emerald",
+   "cat": "navratna",
+   "hi": "पन्ना (Emerald)",
+   "en": "Panna (Emerald)",
+   "shop": "product/natural-panna-4-5-ct-zambian",
+   "img": [
+    "natural-panna-4-5-ct-zambian.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "neelam-blue-sapphire",
+   "cat": "navratna",
+   "hi": "नीलम (Blue Sapphire)",
+   "en": "Neelam (Blue Sapphire)",
+   "shop": "product/natural-neelam-4-10-ct-ceylon",
+   "img": [
+    "natural-neelam-4-10-ct-ceylon.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "heera-diamond",
+   "cat": "navratna",
+   "hi": "हीरा (Diamond)",
+   "en": "Heera (Diamond)",
+   "shop": "product/natural-diamond-heera",
+   "img": [
+    "natural-diamond-heera.jpg",
+    422,
+    420
+   ]
+  },
+  {
+   "id": 8,
+   "slug": "gomed-hessonite",
+   "cat": "navratna",
+   "hi": "गोमेद (Hessonite)",
+   "en": "Gomed (Hessonite)",
+   "shop": "product/natural-hessonite-gomed",
+   "img": [
+    "natural-hessonite-gomed.jpg",
+    426,
+    421
+   ]
+  },
+  {
+   "id": 9,
+   "slug": "lahsuniya-cats-eye",
+   "cat": "navratna",
+   "hi": "लहसुनिया (Cat's Eye)",
+   "en": "Lahsuniya (Cat's Eye)",
+   "shop": "product/natural-cat-s-eye-lehsunia",
+   "img": [
+    "natural-cat-s-eye-lehsunia.jpg",
+    431,
+    421
+   ]
+  },
+  {
+   "id": 1000,
+   "slug": "sunela-citrine",
+   "cat": "upratna",
+   "hi": "सुनैला (Citrine)",
+   "en": "Sunela (Citrine)",
+   "shop": "product/natural-citrine-sunela",
+   "img": [
+    "natural-citrine-sunela.jpg",
+    433,
+    421
+   ]
+  },
+  {
+   "id": 1001,
+   "slug": "katela-amethyst",
+   "cat": "upratna",
+   "hi": "कटैला (Amethyst)",
+   "en": "Katela (Amethyst)",
+   "shop": "product/natural-amethyst-katela",
+   "img": [
+    "natural-amethyst-katela.jpg",
+    430,
+    421
+   ]
+  },
+  {
+   "id": 1002,
+   "slug": "garnet",
+   "cat": "upratna",
+   "hi": "गार्नेट (Garnet)",
+   "en": "Garnet",
+   "shop": "product/natural-garnet",
+   "img": [
+    "natural-garnet.jpg",
+    425,
+    420
+   ]
+  },
+  {
+   "id": 1003,
+   "slug": "opal",
+   "cat": "upratna",
+   "hi": "ओपल (Opal)",
+   "en": "Opal",
+   "shop": "product/natural-opal",
+   "img": [
+    "natural-opal.jpg",
+    425,
+    421
+   ]
+  },
+  {
+   "id": 1004,
+   "slug": "fire-opal",
+   "cat": "upratna",
+   "hi": "फायर ओपल (Fire Opal)",
+   "en": "Fire Opal",
+   "shop": "product/natural-fire-opal",
+   "img": [
+    "natural-fire-opal.jpg",
+    421,
+    424
+   ]
+  },
+  {
+   "id": 1005,
+   "slug": "black-opal",
+   "cat": "upratna",
+   "hi": "ब्लैक ओपल (Black Opal)",
+   "en": "Black Opal",
+   "shop": "product/natural-black-opal",
+   "img": [
+    "natural-black-opal.jpg",
+    421,
+    425
+   ]
+  },
+  {
+   "id": 1006,
+   "slug": "blue-topaz",
+   "cat": "upratna",
+   "hi": "ब्लू टोपाज (Blue Topaz)",
+   "en": "Blue Topaz",
+   "shop": "product/natural-blue-topaz-swiss-sky",
+   "img": [
+    "natural-blue-topaz-swiss-sky.jpg",
+    428,
+    421
+   ]
+  },
+  {
+   "id": 1007,
+   "slug": "london-blue-topaz",
+   "cat": "upratna",
+   "hi": "लंदन ब्लू टोपाज (London Blue Topaz)",
+   "en": "London Blue Topaz",
+   "shop": "product/natural-london-blue-topaz",
+   "img": [
+    "natural-london-blue-topaz.jpg",
+    422,
+    420
+   ]
+  },
+  {
+   "id": 1008,
+   "slug": "beruj-aquamarine",
+   "cat": "upratna",
+   "hi": "बेरुज (Aquamarine)",
+   "en": "Beruj (Aquamarine)",
+   "shop": "product/natural-aquamarine-beruj",
+   "img": [
+    "natural-aquamarine-beruj.jpg",
+    433,
+    420
+   ]
+  },
+  {
+   "id": 1009,
+   "slug": "peridot",
+   "cat": "upratna",
+   "hi": "पेरिडॉट (Peridot)",
+   "en": "Peridot",
+   "shop": "product/natural-peridot",
+   "img": [
+    "natural-peridot.jpg",
+    424,
+    420
+   ]
+  },
+  {
+   "id": 1010,
+   "slug": "blue-zircon",
+   "cat": "upratna",
+   "hi": "ब्लू जिरकॉन (Blue Zircon)",
+   "en": "Blue Zircon",
+   "shop": "product/natural-blue-zircon",
+   "img": [
+    "natural-blue-zircon.jpg",
+    426,
+    420
+   ]
+  },
+  {
+   "id": 1011,
+   "slug": "spinel",
+   "cat": "upratna",
+   "hi": "स्पिनेल (Spinel)",
+   "en": "Spinel",
+   "shop": "product/natural-spinel",
+   "img": [
+    "natural-spinel.jpg",
+    424,
+    420
+   ]
+  },
+  {
+   "id": 1012,
+   "slug": "tanzanite",
+   "cat": "upratna",
+   "hi": "तंज़ानाइट (Tanzanite)",
+   "en": "Tanzanite",
+   "shop": "product/natural-tanzanite",
+   "img": [
+    "natural-tanzanite.jpg",
+    422,
+    420
+   ]
+  },
+  {
+   "id": 1013,
+   "slug": "tourmaline",
+   "cat": "upratna",
+   "hi": "टूमलाइन (Tourmaline)",
+   "en": "Tourmaline",
+   "shop": "product/natural-tourmaline",
+   "img": [
+    "natural-tourmaline.jpg",
+    449,
+    422
+   ]
+  },
+  {
+   "id": 1014,
+   "slug": "pink-tourmaline",
+   "cat": "upratna",
+   "hi": "पिंक टूमलाइन (Rubellite)",
+   "en": "Pink Tourmaline (Rubellite)",
+   "shop": "product/natural-rubellite-tourmaline",
+   "img": [
+    "natural-rubellite-tourmaline.jpg",
+    421,
+    420
+   ]
+  },
+  {
+   "id": 1015,
+   "slug": "green-tourmaline",
+   "cat": "upratna",
+   "hi": "ग्रीन टूमलाइन (Verdelite)",
+   "en": "Green Tourmaline (Verdelite)",
+   "shop": "product/natural-verdelite-green-tourmaline",
+   "img": [
+    "natural-verdelite-green-tourmaline.jpg",
+    430,
+    420
+   ]
+  },
+  {
+   "id": 1016,
+   "slug": "blue-tourmaline",
+   "cat": "upratna",
+   "hi": "ब्लू टूमलाइन (Indicolite)",
+   "en": "Blue Tourmaline (Indicolite)",
+   "shop": "product/natural-indicolite-blue-tourmaline",
+   "img": [
+    "natural-indicolite-blue-tourmaline.jpg",
+    426,
+    420
+   ]
+  },
+  {
+   "id": 1017,
+   "slug": "alexandrite",
+   "cat": "upratna",
+   "hi": "अलेक्जेंड्राइट (Alexandrite)",
+   "en": "Alexandrite",
+   "shop": "product/natural-alexandrite",
+   "img": [
+    "natural-alexandrite.jpg",
+    427,
+    421
+   ]
+  },
+  {
+   "id": 1018,
+   "slug": "padparadscha-sapphire",
+   "cat": "upratna",
+   "hi": "पैडपराडशा सैफायर (Padparadscha)",
+   "en": "Padparadscha Sapphire",
+   "shop": "product/natural-padparadscha-sapphire",
+   "img": [
+    "natural-padparadscha-sapphire.jpg",
+    425,
+    421
+   ]
+  },
+  {
+   "id": 1019,
+   "slug": "morganite",
+   "cat": "upratna",
+   "hi": "मॉर्गनाइट (Morganite)",
+   "en": "Morganite",
+   "shop": "product/natural-morganite",
+   "img": [
+    "natural-morganite.jpg",
+    425,
+    420
+   ]
+  },
+  {
+   "id": 1020,
+   "slug": "kunzite",
+   "cat": "upratna",
+   "hi": "कुनज़ाइट (Kunzite)",
+   "en": "Kunzite",
+   "shop": "product/natural-kunzite",
+   "img": [
+    "natural-kunzite.jpg",
+    434,
+    421
+   ]
+  },
+  {
+   "id": 1021,
+   "slug": "heliodor-golden-beryl",
+   "cat": "upratna",
+   "hi": "गोल्डन बेरिल (Heliodor)",
+   "en": "Golden Beryl (Heliodor)",
+   "shop": "product/natural-heliodor-golden-beryl",
+   "img": [
+    "natural-heliodor-golden-beryl.jpg",
+    434,
+    421
+   ]
+  },
+  {
+   "id": 1022,
+   "slug": "green-amethyst",
+   "cat": "upratna",
+   "hi": "ग्रीन अमेथिस्ट (Prasiolite)",
+   "en": "Green Amethyst (Prasiolite)",
+   "shop": "product/natural-green-amethyst-prasiolite",
+   "img": [
+    "natural-green-amethyst-prasiolite.jpg",
+    421,
+    420
+   ]
+  },
+  {
+   "id": 1023,
+   "slug": "demantoid-garnet",
+   "cat": "upratna",
+   "hi": "डिमांटोइड गार्नेट (Demantoid)",
+   "en": "Demantoid Garnet",
+   "shop": "product/natural-demantoid-garnet",
+   "img": [
+    "natural-demantoid-garnet.jpg",
+    428,
+    421
+   ]
+  },
+  {
+   "id": 1024,
+   "slug": "spessartite-garnet",
+   "cat": "upratna",
+   "hi": "स्पेसर्टाइट गार्नेट (Spessartite)",
+   "en": "Spessartite Garnet",
+   "shop": "product/natural-spessartine-garnet",
+   "img": [
+    "natural-spessartine-garnet.jpg",
+    424,
+    421
+   ]
+  },
+  {
+   "id": 1025,
+   "slug": "green-garnet",
+   "cat": "upratna",
+   "hi": "ग्रीन गार्नेट (Tsavorite)",
+   "en": "Green Garnet (Tsavorite)",
+   "shop": "product/natural-tsavorite",
+   "img": [
+    "natural-tsavorite.jpg",
+    429,
+    421
+   ]
+  },
+  {
+   "id": 1026,
+   "slug": "red-garnet",
+   "cat": "upratna",
+   "hi": "रेड गार्नेट (Rhodolite)",
+   "en": "Red Garnet (Rhodolite)",
+   "shop": "product/natural-rhodolite-garnet",
+   "img": [
+    "natural-rhodolite-garnet.jpg",
+    424,
+    421
+   ]
+  },
+  {
+   "id": 1075,
+   "slug": "turquoise-firoza",
+   "cat": "upratna",
+   "hi": "फ़िरोज़ा (Turquoise)",
+   "en": "Firoza (Turquoise)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1076,
+   "slug": "topaz",
+   "cat": "upratna",
+   "hi": "टोपाज (Topaz)",
+   "en": "Topaz",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1077,
+   "slug": "white-topaz",
+   "cat": "upratna",
+   "hi": "व्हाइट टोपाज (White Topaz)",
+   "en": "White Topaz",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1078,
+   "slug": "white-zircon",
+   "cat": "upratna",
+   "hi": "व्हाइट जिरकॉन (White Zircon)",
+   "en": "White Zircon",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1079,
+   "slug": "cubic-zirconia",
+   "cat": "upratna",
+   "hi": "क्यूबिक जिरकोनिया (Cubic Zirconia)",
+   "en": "Cubic Zirconia",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1080,
+   "slug": "moonstone",
+   "cat": "upratna",
+   "hi": "मूनस्टोन (Moonstone)",
+   "en": "Moonstone",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1081,
+   "slug": "jade",
+   "cat": "upratna",
+   "hi": "जेड (Jade)",
+   "en": "Jade",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1082,
+   "slug": "amber",
+   "cat": "upratna",
+   "hi": "एम्बर (Amber)",
+   "en": "Amber",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1083,
+   "slug": "white-opal",
+   "cat": "upratna",
+   "hi": "व्हाइट ओपल (White Opal)",
+   "en": "White Opal",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1084,
+   "slug": "pink-opal",
+   "cat": "upratna",
+   "hi": "पिंक ओपल (Pink Opal)",
+   "en": "Pink Opal",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1085,
+   "slug": "star-ruby",
+   "cat": "upratna",
+   "hi": "स्टार रूबी (Star Ruby)",
+   "en": "Star Ruby",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1086,
+   "slug": "star-sapphire",
+   "cat": "upratna",
+   "hi": "स्टार सैफायर (Star Sapphire)",
+   "en": "Star Sapphire",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1087,
+   "slug": "pink-sapphire",
+   "cat": "upratna",
+   "hi": "पिंक सैफायर (Pink Sapphire)",
+   "en": "Pink Sapphire",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1088,
+   "slug": "white-sapphire",
+   "cat": "upratna",
+   "hi": "व्हाइट सैफायर (White Sapphire)",
+   "en": "White Sapphire",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1089,
+   "slug": "green-sapphire",
+   "cat": "upratna",
+   "hi": "ग्रीन सैफायर (Green Sapphire)",
+   "en": "Green Sapphire",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1090,
+   "slug": "purple-sapphire",
+   "cat": "upratna",
+   "hi": "पर्पल सैफायर (Purple Sapphire)",
+   "en": "Purple Sapphire",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1091,
+   "slug": "black-star-diopside",
+   "cat": "upratna",
+   "hi": "ब्लैक स्टार (Black Star Diopside)",
+   "en": "Black Star Diopside",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1092,
+   "slug": "chrysoberyl",
+   "cat": "upratna",
+   "hi": "क्राइसोबेरील (Chrysoberyl)",
+   "en": "Chrysoberyl",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1093,
+   "slug": "black-diamond",
+   "cat": "upratna",
+   "hi": "ब्लैक डायमंड (Black Diamond)",
+   "en": "Black Diamond",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1094,
+   "slug": "chocolate-diamond",
+   "cat": "upratna",
+   "hi": "चॉकलेट डायमंड (Chocolate Diamond)",
+   "en": "Chocolate Diamond",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1095,
+   "slug": "fancy-diamond",
+   "cat": "upratna",
+   "hi": "फैंसी डायमंड (Fancy Diamond)",
+   "en": "Fancy Diamond",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1096,
+   "slug": "blue-diamond",
+   "cat": "upratna",
+   "hi": "ब्लू डायमंड (Blue Diamond)",
+   "en": "Blue Diamond",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1097,
+   "slug": "yellow-diamond",
+   "cat": "upratna",
+   "hi": "येलो डायमंड (Yellow Diamond)",
+   "en": "Yellow Diamond",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1027,
+   "slug": "sunstone",
+   "cat": "crystal",
+   "hi": "सनस्टोन (Sunstone)",
+   "en": "Sunstone",
+   "shop": "product/natural-sunstone",
+   "img": [
+    "natural-sunstone.jpg",
+    420,
+    421
+   ]
+  },
+  {
+   "id": 1028,
+   "slug": "bloodstone",
+   "cat": "crystal",
+   "hi": "ब्लडस्टोन (Bloodstone)",
+   "en": "Bloodstone",
+   "shop": "product/natural-bloodstone-pitoniya",
+   "img": [
+    "natural-bloodstone-pitoniya.jpg",
+    421,
+    420
+   ]
+  },
+  {
+   "id": 1029,
+   "slug": "carnelian",
+   "cat": "crystal",
+   "hi": "कार्नेलियन (Carnelian)",
+   "en": "Carnelian",
+   "shop": "product/natural-carnelian-rakt-hakik",
+   "img": [
+    "natural-carnelian-rakt-hakik.jpg",
+    420,
+    420
+   ]
+  },
+  {
+   "id": 1030,
+   "slug": "agate",
+   "cat": "crystal",
+   "hi": "अगेट (Agate)",
+   "en": "Agate",
+   "shop": "product/natural-agate",
+   "img": [
+    "natural-agate.jpg",
+    420,
+    421
+   ]
+  },
+  {
+   "id": 1031,
+   "slug": "blue-lace-agate",
+   "cat": "crystal",
+   "hi": "ब्लू लेस अगेट (Blue Lace Agate)",
+   "en": "Blue Lace Agate",
+   "shop": "product/blue-lace-agate-bracelet",
+   "img": [
+    "blue-lace-agate-bracelet.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1032,
+   "slug": "moss-agate",
+   "cat": "crystal",
+   "hi": "मॉस अगेट (Moss Agate)",
+   "en": "Moss Agate",
+   "shop": "product/moss-agate-pyramid",
+   "img": [
+    "moss-agate-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1033,
+   "slug": "onyx",
+   "cat": "crystal",
+   "hi": "ओनिक्स (Onyx)",
+   "en": "Onyx",
+   "shop": "product/natural-black-onyx",
+   "img": [
+    "natural-black-onyx.jpg",
+    421,
+    422
+   ]
+  },
+  {
+   "id": 1034,
+   "slug": "lapis-lazuli",
+   "cat": "crystal",
+   "hi": "लैपिस लाजुली (Lapis Lazuli)",
+   "en": "Lapis Lazuli",
+   "shop": "product/lapis-lazuli-tumble-stone",
+   "img": [
+    "lapis-lazuli-tumble-stone.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1035,
+   "slug": "tiger-eye",
+   "cat": "crystal",
+   "hi": "टाइगर आई (Tiger's Eye)",
+   "en": "Tiger's Eye",
+   "shop": "product/tiger-eye-tumble-stone",
+   "img": [
+    "tiger-eye-tumble-stone.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1036,
+   "slug": "malachite",
+   "cat": "crystal",
+   "hi": "मालाकाइट (Malachite)",
+   "en": "Malachite",
+   "shop": "product/natural-malachite",
+   "img": [
+    "natural-malachite.jpg",
+    423,
+    420
+   ]
+  },
+  {
+   "id": 1037,
+   "slug": "labradorite",
+   "cat": "crystal",
+   "hi": "लैब्राडोराइट (Labradorite)",
+   "en": "Labradorite",
+   "shop": "product/natural-labradorite",
+   "img": [
+    "natural-labradorite.jpg",
+    422,
+    431
+   ]
+  },
+  {
+   "id": 1038,
+   "slug": "fluorite",
+   "cat": "crystal",
+   "hi": "फ्लोराइट (Fluorite)",
+   "en": "Fluorite",
+   "shop": "product/natural-fluorite",
+   "img": [
+    "natural-fluorite.jpg",
+    423,
+    419
+   ]
+  },
+  {
+   "id": 1039,
+   "slug": "apatite",
+   "cat": "crystal",
+   "hi": "एपेटाइट (Apatite)",
+   "en": "Apatite",
+   "shop": "product/natural-apatite",
+   "img": [
+    "natural-apatite.jpg",
+    420,
+    420
+   ]
+  },
+  {
+   "id": 1040,
+   "slug": "kyanite",
+   "cat": "crystal",
+   "hi": "क्यानाइट (Kyanite)",
+   "en": "Kyanite",
+   "shop": "product/natural-blue-kyanite",
+   "img": [
+    "natural-blue-kyanite.jpg",
+    421,
+    436
+   ]
+  },
+  {
+   "id": 1041,
+   "slug": "pyrite",
+   "cat": "crystal",
+   "hi": "पायराइट (Pyrite)",
+   "en": "Pyrite",
+   "shop": "product/pyrite-pyramid",
+   "img": [
+    "pyrite-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1042,
+   "slug": "hematite",
+   "cat": "crystal",
+   "hi": "हेमेटाइट (Hematite)",
+   "en": "Hematite",
+   "shop": "product/natural-hematite",
+   "img": [
+    "natural-hematite.jpg",
+    419,
+    419
+   ]
+  },
+  {
+   "id": 1043,
+   "slug": "charoite",
+   "cat": "crystal",
+   "hi": "चारोइट (Charoite)",
+   "en": "Charoite",
+   "shop": "product/natural-charoite",
+   "img": [
+    "natural-charoite.jpg",
+    423,
+    421
+   ]
+  },
+  {
+   "id": 1044,
+   "slug": "sugilite",
+   "cat": "crystal",
+   "hi": "सुगिलाइट (Sugilite)",
+   "en": "Sugilite",
+   "shop": "product/natural-sugilite",
+   "img": [
+    "natural-sugilite.jpg",
+    420,
+    422
+   ]
+  },
+  {
+   "id": 1045,
+   "slug": "prehnite",
+   "cat": "crystal",
+   "hi": "प्रीहनाइट (Prehnite)",
+   "en": "Prehnite",
+   "shop": "product/natural-prehnite",
+   "img": [
+    "natural-prehnite.jpg",
+    421,
+    428
+   ]
+  },
+  {
+   "id": 1046,
+   "slug": "rhodonite",
+   "cat": "crystal",
+   "hi": "रोडोनाइट (Rhodonite)",
+   "en": "Rhodonite",
+   "shop": "product/rhodonite-pyramid",
+   "img": [
+    "rhodonite-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1047,
+   "slug": "howlite",
+   "cat": "crystal",
+   "hi": "हाउलाइट (Howlite)",
+   "en": "Howlite",
+   "shop": "product/howlite-pyramid",
+   "img": [
+    "howlite-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1048,
+   "slug": "ruby-zoisite",
+   "cat": "crystal",
+   "hi": "रूबी ज़ोइसाइट (Ruby Zoisite)",
+   "en": "Ruby Zoisite",
+   "shop": "product/natural-ruby-zoisite-anyolite",
+   "img": [
+    "natural-ruby-zoisite-anyolite.jpg",
+    424,
+    421
+   ]
+  },
+  {
+   "id": 1049,
+   "slug": "rose-quartz",
+   "cat": "crystal",
+   "hi": "रोज क्वार्ट्ज (Rose Quartz)",
+   "en": "Rose Quartz",
+   "shop": "product/natural-rose-quartz",
+   "img": [
+    "natural-rose-quartz.jpg",
+    424,
+    419
+   ]
+  },
+  {
+   "id": 1050,
+   "slug": "smoky-quartz",
+   "cat": "crystal",
+   "hi": "स्मोकी क्वार्ट्ज (Smoky Quartz)",
+   "en": "Smoky Quartz",
+   "shop": "product/natural-smoky-quartz",
+   "img": [
+    "natural-smoky-quartz.jpg",
+    423,
+    420
+   ]
+  },
+  {
+   "id": 1051,
+   "slug": "rock-crystal-clear-quartz",
+   "cat": "crystal",
+   "hi": "रॉक क्रिस्टल (Clear Quartz)",
+   "en": "Rock Crystal (Clear Quartz)",
+   "shop": "product/clear-quartz-tumble-stone",
+   "img": [
+    "clear-quartz-tumble-stone.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1052,
+   "slug": "rutilated-quartz",
+   "cat": "crystal",
+   "hi": "रुटिलेटेड क्वार्ट्ज (Rutilated Quartz)",
+   "en": "Rutilated Quartz",
+   "shop": "product/natural-rutilated-quartz",
+   "img": [
+    "natural-rutilated-quartz.jpg",
+    425,
+    420
+   ]
+  },
+  {
+   "id": 1053,
+   "slug": "lemon-quartz",
+   "cat": "crystal",
+   "hi": "लेमन क्वार्ट्ज (Lemon Quartz)",
+   "en": "Lemon Quartz",
+   "shop": "product/natural-lemon-quartz",
+   "img": [
+    "natural-lemon-quartz.jpg",
+    421,
+    429
+   ]
+  },
+  {
+   "id": 1054,
+   "slug": "black-tourmaline",
+   "cat": "crystal",
+   "hi": "ब्लैक टूमलाइन (Black Tourmaline)",
+   "en": "Black Tourmaline",
+   "shop": "product/black-tourmaline-bracelet",
+   "img": [
+    "black-tourmaline-bracelet.jpg",
+    620,
+    620
+   ]
+  },
+  {
+   "id": 1055,
+   "slug": "picture-jasper",
+   "cat": "crystal",
+   "hi": "पिक्चर जैस्पर (Picture Jasper)",
+   "en": "Picture Jasper",
+   "shop": "product/natural-picture-jasper",
+   "img": [
+    "natural-picture-jasper.jpg",
+    421,
+    423
+   ]
+  },
+  {
+   "id": 1056,
+   "slug": "red-jasper",
+   "cat": "crystal",
+   "hi": "रेड जैस्पर (Red Jasper)",
+   "en": "Red Jasper",
+   "shop": "product/natural-red-jasper",
+   "img": [
+    "natural-red-jasper.jpg",
+    421,
+    421
+   ]
+  },
+  {
+   "id": 1057,
+   "slug": "green-aventurine",
+   "cat": "crystal",
+   "hi": "ग्रीन एवेंचुरिन (Green Aventurine)",
+   "en": "Green Aventurine",
+   "shop": "product/green-aventurine-tumble-stone",
+   "img": [
+    "green-aventurine-tumble-stone.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1058,
+   "slug": "seven-chakra-stones",
+   "cat": "crystal",
+   "hi": "सेवन चक्र स्टोन सेट",
+   "en": "Seven Chakra Stone Set",
+   "shop": "product/7-chakra-tumble-stone-set",
+   "img": [
+    "7-chakra-tumble-stone-set.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1098,
+   "slug": "rhodochrosite",
+   "cat": "crystal",
+   "hi": "रोडोक्रोसाइट (Rhodochrosite)",
+   "en": "Rhodochrosite",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1099,
+   "slug": "selenite",
+   "cat": "crystal",
+   "hi": "सेलेनाइट (Selenite)",
+   "en": "Selenite",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1100,
+   "slug": "magnesite",
+   "cat": "crystal",
+   "hi": "मैग्नेसाइट (Magnesite)",
+   "en": "Magnesite",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1101,
+   "slug": "angelite",
+   "cat": "crystal",
+   "hi": "एंजेलाइट (Angelite)",
+   "en": "Angelite",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1102,
+   "slug": "obsidian",
+   "cat": "crystal",
+   "hi": "ओब्सीडियन (Obsidian)",
+   "en": "Obsidian",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1103,
+   "slug": "snowflake-obsidian",
+   "cat": "crystal",
+   "hi": "स्नोफ्लेक ओब्सीडियन (Snowflake Obsidian)",
+   "en": "Snowflake Obsidian",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1104,
+   "slug": "yellow-jasper",
+   "cat": "crystal",
+   "hi": "येलो जैस्पर (Yellow Jasper)",
+   "en": "Yellow Jasper",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1105,
+   "slug": "dendritic-agate",
+   "cat": "crystal",
+   "hi": "डेंड्राइटिक अगेट (Dendritic Agate)",
+   "en": "Dendritic Agate",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1106,
+   "slug": "fire-agate",
+   "cat": "crystal",
+   "hi": "फायर अगेट (Fire Agate)",
+   "en": "Fire Agate",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1107,
+   "slug": "chrysocolla",
+   "cat": "crystal",
+   "hi": "क्राइसोकोला (Chrysocolla)",
+   "en": "Chrysocolla",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1108,
+   "slug": "milky-quartz",
+   "cat": "crystal",
+   "hi": "मिल्की क्वार्ट्ज (Milky Quartz)",
+   "en": "Milky Quartz",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1109,
+   "slug": "green-quartz",
+   "cat": "crystal",
+   "hi": "ग्रीन क्वार्ट्ज (Green Quartz)",
+   "en": "Green Quartz",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1110,
+   "slug": "blue-apatite",
+   "cat": "crystal",
+   "hi": "ब्लू एपेटाइट (Blue Apatite)",
+   "en": "Blue Apatite",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1059,
+   "slug": "rashi-ratna-bracelet",
+   "cat": "jewellery",
+   "hi": "राशि रत्न ब्रेसलेट",
+   "en": "Rashi Ratna (Zodiac) Bracelet",
+   "shop": "product/aries-zodiac-bracelet",
+   "img": [
+    "aries-zodiac-bracelet.jpg",
+    512,
+    502
+   ]
+  },
+  {
+   "id": 1060,
+   "slug": "chakra-balancing-bracelet",
+   "cat": "jewellery",
+   "hi": "चक्र बैलेंसिंग ब्रेसलेट",
+   "en": "Chakra Balancing Bracelet",
+   "shop": "product/7-chakra-healing-bracelet",
+   "img": [
+    "7-chakra-healing-bracelet.jpg",
+    814,
+    750
+   ]
+  },
+  {
+   "id": 1061,
+   "slug": "ratna-locket",
+   "cat": "jewellery",
+   "hi": "रत्न लॉकेट एवं पेंडेंट",
+   "en": "Gemstone Lockets and Pendants",
+   "shop": "product/gemstone-sphere-cage-locket",
+   "img": [
+    "gemstone-sphere-cage-locket.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1111,
+   "slug": "ratna-ring",
+   "cat": "jewellery",
+   "hi": "रत्न अंगूठी",
+   "en": "Gemstone Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1112,
+   "slug": "ratna-pendant",
+   "cat": "jewellery",
+   "hi": "रत्न पेंडेंट",
+   "en": "Gemstone Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1113,
+   "slug": "ratna-bracelet",
+   "cat": "jewellery",
+   "hi": "रत्न ब्रेसलेट",
+   "en": "Gemstone Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1114,
+   "slug": "navgrah-bracelet",
+   "cat": "jewellery",
+   "hi": "नवग्रह ब्रेसलेट",
+   "en": "Navgrah Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1115,
+   "slug": "navgrah-ring",
+   "cat": "jewellery",
+   "hi": "नवग्रह अंगूठी",
+   "en": "Navgrah Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1116,
+   "slug": "navgrah-pendant",
+   "cat": "jewellery",
+   "hi": "नवग्रह पेंडेंट",
+   "en": "Navgrah Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1117,
+   "slug": "rashi-ratna-pendant",
+   "cat": "jewellery",
+   "hi": "राशि रत्न पेंडेंट",
+   "en": "Rashi Ratna Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1118,
+   "slug": "rashi-ratna-ring",
+   "cat": "jewellery",
+   "hi": "राशि रत्न अंगूठी",
+   "en": "Rashi Ratna Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1119,
+   "slug": "janmaratna-locket",
+   "cat": "jewellery",
+   "hi": "जन्मरत्न लॉकेट",
+   "en": "Birthstone Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1120,
+   "slug": "janmaratna-bracelet",
+   "cat": "jewellery",
+   "hi": "जन्मरत्न ब्रेसलेट",
+   "en": "Birthstone Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1121,
+   "slug": "panchdhatu-ring",
+   "cat": "jewellery",
+   "hi": "पंचधातु अंगूठी",
+   "en": "Panchdhatu Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1122,
+   "slug": "ashtadhatu-ring",
+   "cat": "jewellery",
+   "hi": "अष्टधातु अंगूठी",
+   "en": "Ashtadhatu Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1123,
+   "slug": "silver-ring",
+   "cat": "jewellery",
+   "hi": "चांदी की अंगूठी",
+   "en": "Silver Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1124,
+   "slug": "gold-ring",
+   "cat": "jewellery",
+   "hi": "सोने की अंगूठी",
+   "en": "Gold Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1125,
+   "slug": "copper-ring",
+   "cat": "jewellery",
+   "hi": "तांबे की अंगूठी",
+   "en": "Copper Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1126,
+   "slug": "iron-ring",
+   "cat": "jewellery",
+   "hi": "लोहे की अंगूठी",
+   "en": "Iron Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1127,
+   "slug": "serpent-ring",
+   "cat": "jewellery",
+   "hi": "सर्पाकार अंगूठी",
+   "en": "Serpent Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1128,
+   "slug": "tortoise-ring",
+   "cat": "jewellery",
+   "hi": "कछुआ अंगूठी",
+   "en": "Tortoise Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1129,
+   "slug": "horseshoe-ring",
+   "cat": "jewellery",
+   "hi": "घोड़े की नाल की अंगूठी",
+   "en": "Horseshoe Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1130,
+   "slug": "neelam-ring",
+   "cat": "jewellery",
+   "hi": "नीलम अंगूठी",
+   "en": "Neelam (Blue Sapphire) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1131,
+   "slug": "pukhraj-ring",
+   "cat": "jewellery",
+   "hi": "पुखराज अंगूठी",
+   "en": "Pukhraj (Yellow Sapphire) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1132,
+   "slug": "panna-ring",
+   "cat": "jewellery",
+   "hi": "पन्ना अंगूठी",
+   "en": "Panna (Emerald) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1133,
+   "slug": "moonga-ring",
+   "cat": "jewellery",
+   "hi": "मूंगा अंगूठी",
+   "en": "Moonga (Coral) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1134,
+   "slug": "moti-ring",
+   "cat": "jewellery",
+   "hi": "मोती अंगूठी",
+   "en": "Moti (Pearl) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1135,
+   "slug": "manik-ring",
+   "cat": "jewellery",
+   "hi": "माणिक अंगूठी",
+   "en": "Manik (Ruby) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1136,
+   "slug": "gomed-ring",
+   "cat": "jewellery",
+   "hi": "गोमेद अंगूठी",
+   "en": "Gomed (Hessonite) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1137,
+   "slug": "lahsuniya-ring",
+   "cat": "jewellery",
+   "hi": "लहसुनिया अंगूठी",
+   "en": "Lahsuniya (Cat's Eye) Ring",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1138,
+   "slug": "mahamrityunjay-locket",
+   "cat": "jewellery",
+   "hi": "महामृत्युंजय लॉकेट",
+   "en": "Mahamrityunjay Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1139,
+   "slug": "shiv-locket",
+   "cat": "jewellery",
+   "hi": "शिव लॉकेट",
+   "en": "Shiv Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1140,
+   "slug": "ganesh-locket",
+   "cat": "jewellery",
+   "hi": "गणेश लॉकेट",
+   "en": "Ganesh Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1141,
+   "slug": "hanuman-locket",
+   "cat": "jewellery",
+   "hi": "हनुमान लॉकेट",
+   "en": "Hanuman Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1142,
+   "slug": "surya-locket",
+   "cat": "jewellery",
+   "hi": "सूर्य लॉकेट",
+   "en": "Surya Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1143,
+   "slug": "chandra-locket",
+   "cat": "jewellery",
+   "hi": "चंद्र लॉकेट",
+   "en": "Chandra Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1144,
+   "slug": "shani-locket",
+   "cat": "jewellery",
+   "hi": "शनि लॉकेट",
+   "en": "Shani Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1145,
+   "slug": "rahu-locket",
+   "cat": "jewellery",
+   "hi": "राहु लॉकेट",
+   "en": "Rahu Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1146,
+   "slug": "ketu-locket",
+   "cat": "jewellery",
+   "hi": "केतु लॉकेट",
+   "en": "Ketu Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1147,
+   "slug": "navgrah-locket",
+   "cat": "jewellery",
+   "hi": "नवग्रह लॉकेट",
+   "en": "Navgrah Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1148,
+   "slug": "shri-yantra-locket",
+   "cat": "jewellery",
+   "hi": "श्रीयंत्र लॉकेट",
+   "en": "Shri Yantra Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1149,
+   "slug": "mantra-locket",
+   "cat": "jewellery",
+   "hi": "मंत्र लॉकेट",
+   "en": "Mantra Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1150,
+   "slug": "seven-chakra-pendant",
+   "cat": "jewellery",
+   "hi": "सात चक्र पेंडेंट",
+   "en": "Seven Chakra Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1151,
+   "slug": "surya-chakra-locket",
+   "cat": "jewellery",
+   "hi": "सूर्य चक्र लॉकेट",
+   "en": "Surya Chakra Locket",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1152,
+   "slug": "dragon-pendant",
+   "cat": "jewellery",
+   "hi": "ड्रैगन पेंडेंट",
+   "en": "Dragon Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1153,
+   "slug": "lotus-pendant",
+   "cat": "jewellery",
+   "hi": "कमल पेंडेंट",
+   "en": "Lotus Pendant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1154,
+   "slug": "chinese-coin-bracelet",
+   "cat": "jewellery",
+   "hi": "चीनी सिक्कों का ब्रेसलेट",
+   "en": "Chinese Coin Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1155,
+   "slug": "tiger-eye-bracelet",
+   "cat": "jewellery",
+   "hi": "टाइगर आई ब्रेसलेट",
+   "en": "Tiger's Eye Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1156,
+   "slug": "black-tourmaline-bracelet",
+   "cat": "jewellery",
+   "hi": "ब्लैक टूरमलीन ब्रेसलेट",
+   "en": "Black Tourmaline Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1157,
+   "slug": "amethyst-bracelet",
+   "cat": "jewellery",
+   "hi": "अमेथिस्ट ब्रेसलेट",
+   "en": "Amethyst Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1158,
+   "slug": "citrine-bracelet",
+   "cat": "jewellery",
+   "hi": "सिट्रीन ब्रेसलेट",
+   "en": "Citrine Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1159,
+   "slug": "green-aventurine-bracelet",
+   "cat": "jewellery",
+   "hi": "ग्रीन एवेंचुरिन ब्रेसलेट",
+   "en": "Green Aventurine Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1160,
+   "slug": "lava-stone-bracelet",
+   "cat": "jewellery",
+   "hi": "लावा स्टोन ब्रेसलेट",
+   "en": "Lava Stone Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1161,
+   "slug": "silver-chhalla",
+   "cat": "jewellery",
+   "hi": "चांदी का छल्ला",
+   "en": "Silver Chhalla (Ring)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1162,
+   "slug": "black-horseshoe-ring",
+   "cat": "jewellery",
+   "hi": "काला घोड़ा नाल",
+   "en": "Black Horseshoe (Ghoda Naal)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 301,
+   "slug": "saat-mukhi-rudraksha",
+   "cat": "rudraksha",
+   "hi": "सप्तमुखी रुद्राक्ष",
+   "en": "Saat Mukhi Rudraksha",
+   "shop": "product/nepal-7-mukhi-rudraksha-18-22mm",
+   "img": [
+    "nepal-7-mukhi-rudraksha-18-22mm.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 302,
+   "slug": "sphatik-mala",
+   "cat": "rudraksha",
+   "hi": "स्फटिक माला",
+   "en": "Sphatik Mala",
+   "shop": "product/clear-quartz-sphatik-mala-12mm-108-beads",
+   "img": [
+    "clear-quartz-sphatik-mala-12mm-108-beads.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1062,
+   "slug": "panchmukhi-rudraksha-mala",
+   "cat": "rudraksha",
+   "hi": "पंचमुखी रुद्राक्ष माला",
+   "en": "Panchmukhi Rudraksha Mala",
+   "shop": "product/5-mukhi-rudraksha-mala-108-beads",
+   "img": [
+    "5-mukhi-rudraksha-mala-108-beads.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1063,
+   "slug": "rudraksha-bracelet",
+   "cat": "rudraksha",
+   "hi": "रुद्राक्ष ब्रेसलेट",
+   "en": "Rudraksha Bracelet",
+   "shop": "product/7-mukhi-rudraksha-bracelet-nepal",
+   "img": [
+    "7-mukhi-rudraksha-bracelet-nepal.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1064,
+   "slug": "rudraksha-pendant",
+   "cat": "rudraksha",
+   "hi": "रुद्राक्ष पेंडेंट",
+   "en": "Rudraksha Pendant",
+   "shop": "product/adiyogi-shiv-7-mukhi-pendant",
+   "img": [
+    "adiyogi-shiv-7-mukhi-pendant.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1163,
+   "slug": "rudraksha-mala",
+   "cat": "rudraksha",
+   "hi": "रुद्राक्ष माला",
+   "en": "Rudraksha Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1164,
+   "slug": "ek-mukhi-rudraksha",
+   "cat": "rudraksha",
+   "hi": "एकमुखी रुद्राक्ष",
+   "en": "Ek Mukhi Rudraksha",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1165,
+   "slug": "gyarah-mukhi-rudraksha",
+   "cat": "rudraksha",
+   "hi": "ग्यारहमुखी रुद्राक्ष",
+   "en": "Gyarah (11) Mukhi Rudraksha",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1166,
+   "slug": "gauri-shankar-rudraksha",
+   "cat": "rudraksha",
+   "hi": "गौरीशंकर रुद्राक्ष",
+   "en": "Gauri Shankar Rudraksha",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1167,
+   "slug": "sphatik-bracelet",
+   "cat": "rudraksha",
+   "hi": "स्फटिक ब्रेसलेट",
+   "en": "Sphatik Bracelet",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1168,
+   "slug": "chandan-mala",
+   "cat": "rudraksha",
+   "hi": "चंदन माला",
+   "en": "Chandan (Sandalwood) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1169,
+   "slug": "kamalgatta-mala",
+   "cat": "rudraksha",
+   "hi": "कमलगट्टा माला",
+   "en": "Kamalgatta (Lotus Seed) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1170,
+   "slug": "hakik-mala",
+   "cat": "rudraksha",
+   "hi": "हकीक माला",
+   "en": "Hakik (Agate) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1171,
+   "slug": "moonga-mala",
+   "cat": "rudraksha",
+   "hi": "मूंगा माला",
+   "en": "Moonga (Coral) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1172,
+   "slug": "navgrah-mala",
+   "cat": "rudraksha",
+   "hi": "नवग्रह माला",
+   "en": "Navgrah Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1173,
+   "slug": "parad-mala",
+   "cat": "rudraksha",
+   "hi": "पारद माला",
+   "en": "Parad (Mercury) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1174,
+   "slug": "dhyan-mala",
+   "cat": "rudraksha",
+   "hi": "ध्यान माला",
+   "en": "Dhyan (Meditation) Mala",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 401,
+   "slug": "kuber-yantra",
+   "cat": "yantra",
+   "hi": "कुबेर यंत्र",
+   "en": "Kuber Yantra",
+   "shop": "product/kuber-yantra",
+   "img": [
+    "kuber-yantra.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1065,
+   "slug": "shri-yantra",
+   "cat": "yantra",
+   "hi": "श्री यंत्र",
+   "en": "Shri Yantra",
+   "shop": "product/shree-yantra-on-raw-pyrite-frame",
+   "img": [
+    "shree-yantra-on-raw-pyrite-frame.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1066,
+   "slug": "mahalakshmi-yantra",
+   "cat": "yantra",
+   "hi": "महालक्ष्मी यंत्र",
+   "en": "Mahalakshmi Yantra",
+   "shop": "product/mahalaxmi-yantra-copper-3x3-inch",
+   "img": [
+    "mahalaxmi-yantra-copper-3x3-inch.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1067,
+   "slug": "kanakdhara-yantra",
+   "cat": "yantra",
+   "hi": "कनकधारा यंत्र",
+   "en": "Kanakdhara Yantra",
+   "shop": "product/kanakdhara-yantra-copper-3x3-inch",
+   "img": [
+    "kanakdhara-yantra-copper-3x3-inch.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1068,
+   "slug": "navgrah-yantra",
+   "cat": "yantra",
+   "hi": "नवग्रह यंत्र",
+   "en": "Navgrah Yantra",
+   "shop": "product/navgraha-yantra",
+   "img": [
+    "navgraha-yantra.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1069,
+   "slug": "mahamrityunjay-yantra",
+   "cat": "yantra",
+   "hi": "महामृत्युंजय यंत्र",
+   "en": "Mahamrityunjay Yantra",
+   "shop": "product/maha-mrityunjaya-yantra",
+   "img": [
+    "maha-mrityunjaya-yantra.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1070,
+   "slug": "ketu-yantra",
+   "cat": "yantra",
+   "hi": "केतु यंत्र",
+   "en": "Ketu Yantra",
+   "shop": "product/ketu-yantra-copper-3x3-inch",
+   "img": [
+    "ketu-yantra-copper-3x3-inch.jpg",
+    760,
+    760
+   ]
+  },
+  {
+   "id": 1071,
+   "slug": "vastu-dosh-nivaran-yantra",
+   "cat": "yantra",
+   "hi": "वास्तु दोष निवारण यंत्र",
+   "en": "Vastu Dosh Nivaran Yantra",
+   "shop": "product/vastu-dosh-nivaran-yantra",
+   "img": [
+    "vastu-dosh-nivaran-yantra.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1072,
+   "slug": "vastu-yantra",
+   "cat": "yantra",
+   "hi": "वास्तु यंत्र (वास्तु पुरुष)",
+   "en": "Vastu (Vastu Purush) Yantra",
+   "shop": "product/vastu-purush-yantra",
+   "img": [
+    "vastu-purush-yantra.jpg",
+    520,
+    520
+   ]
+  },
+  {
+   "id": 1175,
+   "slug": "mangal-yantra",
+   "cat": "yantra",
+   "hi": "मंगल यंत्र",
+   "en": "Mangal Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1176,
+   "slug": "budh-yantra",
+   "cat": "yantra",
+   "hi": "बुध यंत्र",
+   "en": "Budh Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1177,
+   "slug": "guru-yantra",
+   "cat": "yantra",
+   "hi": "गुरु यंत्र",
+   "en": "Guru Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1178,
+   "slug": "shukra-yantra",
+   "cat": "yantra",
+   "hi": "शुक्र यंत्र",
+   "en": "Shukra Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1179,
+   "slug": "shani-yantra",
+   "cat": "yantra",
+   "hi": "शनि यंत्र",
+   "en": "Shani Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1180,
+   "slug": "rahu-yantra",
+   "cat": "yantra",
+   "hi": "राहु यंत्र",
+   "en": "Rahu Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1181,
+   "slug": "surya-yantra",
+   "cat": "yantra",
+   "hi": "सूर्य यंत्र",
+   "en": "Surya Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1182,
+   "slug": "chandra-yantra",
+   "cat": "yantra",
+   "hi": "चंद्र यंत्र",
+   "en": "Chandra Yantra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1183,
+   "slug": "vyapar-vriddhi-yantra",
+   "cat": "yantra",
+   "hi": "व्यापार वृद्धि यंत्र",
+   "en": "Vyapar Vriddhi Yantra",
+   "shop": "product/vyapar-vriddhi-yantra-frame",
+   "img": null
+  },
+  {
+   "id": 1184,
+   "slug": "vastu-dosh-yantra",
+   "cat": "yantra",
+   "hi": "वास्तु दोष निवारण यंत्र (प्लेट)",
+   "en": "Vastu Dosh Nivaran Yantra Plate",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 501,
+   "slug": "vastu-pyramid",
+   "cat": "vastu",
+   "hi": "वास्तु पिरामिड",
+   "en": "Vastu Pyramid",
+   "shop": "product/pyrite-pyramid",
+   "img": [
+    "pyrite-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1073,
+   "slug": "crystal-pyramid",
+   "cat": "vastu",
+   "hi": "क्रिस्टल पिरामिड",
+   "en": "Crystal Pyramid",
+   "shop": "product/crystal-quartz-pyramid",
+   "img": [
+    "crystal-quartz-pyramid.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1074,
+   "slug": "vastu-copper-coil",
+   "cat": "vastu",
+   "hi": "वास्तु कॉपर कॉइल",
+   "en": "Vastu Copper Coil",
+   "shop": "product/copper-spiral-coil-4-5-cm",
+   "img": [
+    "copper-spiral-coil-4-5-cm.jpg",
+    400,
+    400
+   ]
+  },
+  {
+   "id": 1185,
+   "slug": "copper-pyramid",
+   "cat": "vastu",
+   "hi": "कॉपर पिरामिड",
+   "en": "Copper Pyramid",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1186,
+   "slug": "metal-pyramid",
+   "cat": "vastu",
+   "hi": "मेटल पिरामिड",
+   "en": "Metal Pyramid",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1187,
+   "slug": "vastu-strip",
+   "cat": "vastu",
+   "hi": "वास्तु स्ट्रिप / पिरामिड स्ट्रिप",
+   "en": "Vastu Strip (Pyramid Strip)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1188,
+   "slug": "copper-strip-rod-plate",
+   "cat": "vastu",
+   "hi": "कॉपर रॉड, प्लेट, स्ट्रिप एवं टेप",
+   "en": "Copper Rod, Plate, Strip and Tape",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1189,
+   "slug": "vastu-swastik",
+   "cat": "vastu",
+   "hi": "वास्तु स्वस्तिक (कॉपर)",
+   "en": "Vastu Swastik (Copper)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1190,
+   "slug": "vastu-map-grid",
+   "cat": "vastu",
+   "hi": "वास्तु मैप एवं ग्रिड",
+   "en": "Vastu Map and Grid",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1191,
+   "slug": "vastu-crystal",
+   "cat": "vastu",
+   "hi": "वास्तु क्रिस्टल एवं स्टोन",
+   "en": "Vastu Crystals and Stones",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1192,
+   "slug": "crystal-ball",
+   "cat": "vastu",
+   "hi": "क्रिस्टल बॉल",
+   "en": "Crystal Ball",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1193,
+   "slug": "rose-quartz-heart",
+   "cat": "vastu",
+   "hi": "रोज क्वार्ट्ज हार्ट",
+   "en": "Rose Quartz Heart",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1194,
+   "slug": "amethyst-cluster",
+   "cat": "vastu",
+   "hi": "अमेथिस्ट क्लस्टर",
+   "en": "Amethyst Cluster",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1195,
+   "slug": "vastu-crystal-tree",
+   "cat": "vastu",
+   "hi": "वास्तु क्रिस्टल ट्री / जेमस्टोन ट्री",
+   "en": "Vastu Crystal Tree",
+   "shop": "product/citrine-dome-tree",
+   "img": null
+  },
+  {
+   "id": 1196,
+   "slug": "money-plant-crystal",
+   "cat": "vastu",
+   "hi": "मनी प्लांट क्रिस्टल",
+   "en": "Money Plant Crystal",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1197,
+   "slug": "crystal-tortoise",
+   "cat": "vastu",
+   "hi": "धातु / क्रिस्टल कछुआ",
+   "en": "Metal and Crystal Tortoise",
+   "shop": "product/vastu-pyrite-tortoise-kachhua",
+   "img": null
+  },
+  {
+   "id": 1198,
+   "slug": "feng-shui-tortoise",
+   "cat": "vastu",
+   "hi": "फेंगशुई कछुआ",
+   "en": "Feng Shui Tortoise",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1199,
+   "slug": "laughing-buddha",
+   "cat": "vastu",
+   "hi": "लाफिंग बुद्धा",
+   "en": "Laughing Buddha",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1200,
+   "slug": "wind-chime",
+   "cat": "vastu",
+   "hi": "विंड चाइम",
+   "en": "Wind Chime",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1201,
+   "slug": "feng-shui-coins",
+   "cat": "vastu",
+   "hi": "फेंगशुई सिक्के / चीनी सिक्के",
+   "en": "Feng Shui (Chinese) Coins",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1202,
+   "slug": "money-frog",
+   "cat": "vastu",
+   "hi": "मनी फ्रॉग / थ्री लेग्ड टोड",
+   "en": "Money Frog (Three-Legged Toad)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1203,
+   "slug": "dragon-murti",
+   "cat": "vastu",
+   "hi": "ड्रैगन मूर्ति",
+   "en": "Dragon Figurine",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1204,
+   "slug": "horse-murti",
+   "cat": "vastu",
+   "hi": "घोड़े की मूर्ति",
+   "en": "Horse Figurine",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1205,
+   "slug": "seven-horses-painting",
+   "cat": "vastu",
+   "hi": "सात घोड़ों की पेंटिंग / मूर्ति",
+   "en": "Seven Horses Painting",
+   "shop": "product/7-horses-on-raw-pyrite-frame",
+   "img": null
+  },
+  {
+   "id": 1206,
+   "slug": "elephant-murti",
+   "cat": "vastu",
+   "hi": "हाथी की मूर्ति",
+   "en": "Elephant Figurine",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1207,
+   "slug": "kuber-murti",
+   "cat": "vastu",
+   "hi": "कुबेर मूर्ति",
+   "en": "Kuber Murti",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1208,
+   "slug": "vastu-pendulum",
+   "cat": "vastu",
+   "hi": "वास्तु / रेडिएस्थीसिया पेंडुलम",
+   "en": "Vastu (Radiesthesia) Pendulum",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1209,
+   "slug": "vastu-compass",
+   "cat": "vastu",
+   "hi": "वास्तु एवं फेंगशुई कंपास",
+   "en": "Vastu and Feng Shui Compass",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1210,
+   "slug": "bagua-mirror",
+   "cat": "vastu",
+   "hi": "बगुआ मिरर",
+   "en": "Bagua Mirror",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1211,
+   "slug": "convex-concave-mirror",
+   "cat": "vastu",
+   "hi": "उत्तल / अवतल दर्पण",
+   "en": "Convex and Concave Mirror",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1212,
+   "slug": "vastu-door-items",
+   "cat": "vastu",
+   "hi": "वास्तु डोर स्टॉपर, मेन डोर स्ट्रिप, एंट्रेंस एवं नेम प्लेट",
+   "en": "Vastu Door Stopper, Strip, Entrance and Name Plate",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1213,
+   "slug": "mangal-kalash",
+   "cat": "vastu",
+   "hi": "वास्तु कलश / मंगल कलश / तांबे का कलश",
+   "en": "Vastu Mangal Kalash (Copper)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1214,
+   "slug": "salt-lamp",
+   "cat": "vastu",
+   "hi": "हिमालयन साल्ट लैंप / वास्तु नमक लैंप",
+   "en": "Himalayan Salt Lamp",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1215,
+   "slug": "rock-salt-bowl",
+   "cat": "vastu",
+   "hi": "रॉक सॉल्ट बाउल",
+   "en": "Rock Salt Bowl",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1216,
+   "slug": "camphor-diffuser",
+   "cat": "vastu",
+   "hi": "कपूर / सुगंध / चंदन डिफ्यूजर एवं कपूरदानी",
+   "en": "Camphor, Fragrance and Sandal Diffusers",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1217,
+   "slug": "tulsi-plant",
+   "cat": "vastu",
+   "hi": "तुलसी पौधा",
+   "en": "Tulsi Plant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1218,
+   "slug": "money-plant",
+   "cat": "vastu",
+   "hi": "मनी प्लांट",
+   "en": "Money Plant",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1219,
+   "slug": "lucky-bamboo",
+   "cat": "vastu",
+   "hi": "बांस का पौधा / लकी बैम्बू",
+   "en": "Lucky Bamboo",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1220,
+   "slug": "crystal-lotus",
+   "cat": "vastu",
+   "hi": "क्रिस्टल एवं मेटल लोटस",
+   "en": "Crystal and Metal Lotus",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1221,
+   "slug": "vastu-remedy-kits",
+   "cat": "vastu",
+   "hi": "वास्तु रेमेडी किट (किचन, बेडरूम, ऑफिस, शॉप, एंट्रेंस)",
+   "en": "Vastu Remedy Kits (Kitchen, Bedroom, Office, Shop, Entrance)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1222,
+   "slug": "vastu-remedy-strip",
+   "cat": "vastu",
+   "hi": "वास्तु रेमेडी स्ट्रिप, स्टिकर एवं एनर्जी प्लेट",
+   "en": "Vastu Remedy Strips, Stickers and Energy Plates",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1223,
+   "slug": "brahmasthan-pyramid",
+   "cat": "vastu",
+   "hi": "वास्तु ब्रह्मस्थान पिरामिड",
+   "en": "Vastu Brahmasthan Pyramid",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1224,
+   "slug": "toilet-remedy-strip",
+   "cat": "vastu",
+   "hi": "वास्तु टॉयलेट रेमेडी स्ट्रिप",
+   "en": "Vastu Toilet Remedy Strip",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1225,
+   "slug": "hanuman-chalisa",
+   "cat": "puja",
+   "hi": "हनुमान चालीसा",
+   "en": "Hanuman Chalisa",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1226,
+   "slug": "shani-raksha-kavach",
+   "cat": "puja",
+   "hi": "शनि रक्षा कवच",
+   "en": "Shani Raksha Kavach",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1227,
+   "slug": "navgrah-raksha-kavach",
+   "cat": "puja",
+   "hi": "नवग्रह रक्षा कवच",
+   "en": "Navgrah Raksha Kavach",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1228,
+   "slug": "taweez",
+   "cat": "puja",
+   "hi": "ताबीज",
+   "en": "Taweez (Amulet)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1229,
+   "slug": "raksha-sutra",
+   "cat": "puja",
+   "hi": "रक्षा सूत्र",
+   "en": "Raksha Sutra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1230,
+   "slug": "mauli",
+   "cat": "puja",
+   "hi": "मौली",
+   "en": "Mauli (Sacred Thread)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1231,
+   "slug": "black-thread",
+   "cat": "puja",
+   "hi": "काला धागा",
+   "en": "Black Thread",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1232,
+   "slug": "red-thread",
+   "cat": "puja",
+   "hi": "लाल धागा",
+   "en": "Red Thread",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1233,
+   "slug": "yellow-thread",
+   "cat": "puja",
+   "hi": "पीला धागा",
+   "en": "Yellow Thread",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1234,
+   "slug": "gomti-chakra",
+   "cat": "puja",
+   "hi": "गोमती चक्र",
+   "en": "Gomti Chakra",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1235,
+   "slug": "dakshinavarti-shankh",
+   "cat": "puja",
+   "hi": "दक्षिणावर्ती शंख",
+   "en": "Dakshinavarti Shankh",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1236,
+   "slug": "kaudi",
+   "cat": "puja",
+   "hi": "कौड़ी / समुद्री कौड़ी",
+   "en": "Kaudi (Cowrie)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1237,
+   "slug": "samudri-shankh",
+   "cat": "puja",
+   "hi": "समुद्री शंख",
+   "en": "Samudri Shankh",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1238,
+   "slug": "ekakshi-nariyal",
+   "cat": "puja",
+   "hi": "एकाक्षी नारियल",
+   "en": "Ekakshi Nariyal",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1239,
+   "slug": "kamalgatta",
+   "cat": "puja",
+   "hi": "कमलगट्टा",
+   "en": "Kamalgatta (Lotus Seeds)",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1240,
+   "slug": "parad-shivling",
+   "cat": "puja",
+   "hi": "पारद शिवलिंग",
+   "en": "Parad Shivling",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1241,
+   "slug": "parad-gutika",
+   "cat": "puja",
+   "hi": "पारद गुटिका",
+   "en": "Parad Gutika",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1242,
+   "slug": "shiv-parivar-murti",
+   "cat": "puja",
+   "hi": "शिव परिवार मूर्ति",
+   "en": "Shiv Parivar Murti",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1243,
+   "slug": "ganesh-murti",
+   "cat": "puja",
+   "hi": "गणेश मूर्ति",
+   "en": "Ganesh Murti",
+   "shop": "product/rose-quartz-ganesha-idol",
+   "img": null
+  },
+  {
+   "id": 1244,
+   "slug": "lakshmi-ganesh-murti",
+   "cat": "puja",
+   "hi": "लक्ष्मी-गणेश मूर्ति",
+   "en": "Lakshmi-Ganesh Murti",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1245,
+   "slug": "narmadeshwar-shivling",
+   "cat": "puja",
+   "hi": "नर्मदेश्वर शिवलिंग",
+   "en": "Narmadeshwar Shivling",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1246,
+   "slug": "banlinga",
+   "cat": "puja",
+   "hi": "बाणलिंग",
+   "en": "Banlinga",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1247,
+   "slug": "sphatik-shivling",
+   "cat": "puja",
+   "hi": "स्फटिक शिवलिंग",
+   "en": "Sphatik Shivling",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1248,
+   "slug": "puja-aasan",
+   "cat": "puja",
+   "hi": "पूजा आसन",
+   "en": "Puja Aasan",
+   "shop": null,
+   "img": null
+  },
+  {
+   "id": 1249,
+   "slug": "tulsi-mala",
+   "cat": "puja",
+   "hi": "तुलसी माला",
+   "en": "Tulsi Mala",
+   "shop": "product/tulsi-mala-with-silver-caps",
+   "img": null
+  },
+  {
+   "id": 1250,
+   "slug": "dhan-yog-bracelet",
+   "cat": "puja",
+   "hi": "धन योग ब्रेसलेट",
+   "en": "Dhan Yog Bracelet",
+   "shop": "product/dhan-yog-bracelet-lab-certified",
+   "img": null
+  }
+ ]
+}

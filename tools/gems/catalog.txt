@@ -1,0 +1,178 @@
+# Items from the owner's lists that the AstroGems store does not sell (yet): information-only cards, no Buy button.
+# cat | slug | hindi name | english name        (items the store sells are in tools/gems/store-items.json)
+upratna|turquoise-firoza|फ़िरोज़ा (Turquoise)|Firoza (Turquoise)
+upratna|topaz|टोपाज (Topaz)|Topaz
+upratna|white-topaz|व्हाइट टोपाज (White Topaz)|White Topaz
+upratna|white-zircon|व्हाइट जिरकॉन (White Zircon)|White Zircon
+upratna|cubic-zirconia|क्यूबिक जिरकोनिया (Cubic Zirconia)|Cubic Zirconia
+upratna|moonstone|मूनस्टोन (Moonstone)|Moonstone
+upratna|jade|जेड (Jade)|Jade
+upratna|amber|एम्बर (Amber)|Amber
+upratna|white-opal|व्हाइट ओपल (White Opal)|White Opal
+upratna|pink-opal|पिंक ओपल (Pink Opal)|Pink Opal
+upratna|star-ruby|स्टार रूबी (Star Ruby)|Star Ruby
+upratna|star-sapphire|स्टार सैफायर (Star Sapphire)|Star Sapphire
+upratna|pink-sapphire|पिंक सैफायर (Pink Sapphire)|Pink Sapphire
+upratna|white-sapphire|व्हाइट सैफायर (White Sapphire)|White Sapphire
+upratna|green-sapphire|ग्रीन सैफायर (Green Sapphire)|Green Sapphire
+upratna|purple-sapphire|पर्पल सैफायर (Purple Sapphire)|Purple Sapphire
+upratna|black-star-diopside|ब्लैक स्टार (Black Star Diopside)|Black Star Diopside
+upratna|chrysoberyl|क्राइसोबेरील (Chrysoberyl)|Chrysoberyl
+upratna|black-diamond|ब्लैक डायमंड (Black Diamond)|Black Diamond
+upratna|chocolate-diamond|चॉकलेट डायमंड (Chocolate Diamond)|Chocolate Diamond
+upratna|fancy-diamond|फैंसी डायमंड (Fancy Diamond)|Fancy Diamond
+upratna|blue-diamond|ब्लू डायमंड (Blue Diamond)|Blue Diamond
+upratna|yellow-diamond|येलो डायमंड (Yellow Diamond)|Yellow Diamond
+crystal|rhodochrosite|रोडोक्रोसाइट (Rhodochrosite)|Rhodochrosite
+crystal|selenite|सेलेनाइट (Selenite)|Selenite
+crystal|magnesite|मैग्नेसाइट (Magnesite)|Magnesite
+crystal|angelite|एंजेलाइट (Angelite)|Angelite
+crystal|obsidian|ओब्सीडियन (Obsidian)|Obsidian
+crystal|snowflake-obsidian|स्नोफ्लेक ओब्सीडियन (Snowflake Obsidian)|Snowflake Obsidian
+crystal|yellow-jasper|येलो जैस्पर (Yellow Jasper)|Yellow Jasper
+crystal|dendritic-agate|डेंड्राइटिक अगेट (Dendritic Agate)|Dendritic Agate
+crystal|fire-agate|फायर अगेट (Fire Agate)|Fire Agate
+crystal|chrysocolla|क्राइसोकोला (Chrysocolla)|Chrysocolla
+crystal|milky-quartz|मिल्की क्वार्ट्ज (Milky Quartz)|Milky Quartz
+crystal|green-quartz|ग्रीन क्वार्ट्ज (Green Quartz)|Green Quartz
+crystal|blue-apatite|ब्लू एपेटाइट (Blue Apatite)|Blue Apatite
+jewellery|ratna-ring|रत्न अंगूठी|Gemstone Ring
+jewellery|ratna-pendant|रत्न पेंडेंट|Gemstone Pendant
+jewellery|ratna-bracelet|रत्न ब्रेसलेट|Gemstone Bracelet
+jewellery|navgrah-bracelet|नवग्रह ब्रेसलेट|Navgrah Bracelet
+jewellery|navgrah-ring|नवग्रह अंगूठी|Navgrah Ring
+jewellery|navgrah-pendant|नवग्रह पेंडेंट|Navgrah Pendant
+jewellery|rashi-ratna-pendant|राशि रत्न पेंडेंट|Rashi Ratna Pendant
+jewellery|rashi-ratna-ring|राशि रत्न अंगूठी|Rashi Ratna Ring
+jewellery|janmaratna-locket|जन्मरत्न लॉकेट|Birthstone Locket
+jewellery|janmaratna-bracelet|जन्मरत्न ब्रेसलेट|Birthstone Bracelet
+jewellery|panchdhatu-ring|पंचधातु अंगूठी|Panchdhatu Ring
+jewellery|ashtadhatu-ring|अष्टधातु अंगूठी|Ashtadhatu Ring
+jewellery|silver-ring|चांदी की अंगूठी|Silver Ring
+jewellery|gold-ring|सोने की अंगूठी|Gold Ring
+jewellery|copper-ring|तांबे की अंगूठी|Copper Ring
+jewellery|iron-ring|लोहे की अंगूठी|Iron Ring
+jewellery|serpent-ring|सर्पाकार अंगूठी|Serpent Ring
+jewellery|tortoise-ring|कछुआ अंगूठी|Tortoise Ring
+jewellery|horseshoe-ring|घोड़े की नाल की अंगूठी|Horseshoe Ring
+jewellery|neelam-ring|नीलम अंगूठी|Neelam (Blue Sapphire) Ring
+jewellery|pukhraj-ring|पुखराज अंगूठी|Pukhraj (Yellow Sapphire) Ring
+jewellery|panna-ring|पन्ना अंगूठी|Panna (Emerald) Ring
+jewellery|moonga-ring|मूंगा अंगूठी|Moonga (Coral) Ring
+jewellery|moti-ring|मोती अंगूठी|Moti (Pearl) Ring
+jewellery|manik-ring|माणिक अंगूठी|Manik (Ruby) Ring
+jewellery|gomed-ring|गोमेद अंगूठी|Gomed (Hessonite) Ring
+jewellery|lahsuniya-ring|लहसुनिया अंगूठी|Lahsuniya (Cat's Eye) Ring
+jewellery|mahamrityunjay-locket|महामृत्युंजय लॉकेट|Mahamrityunjay Locket
+jewellery|shiv-locket|शिव लॉकेट|Shiv Locket
+jewellery|ganesh-locket|गणेश लॉकेट|Ganesh Locket
+jewellery|hanuman-locket|हनुमान लॉकेट|Hanuman Locket
+jewellery|surya-locket|सूर्य लॉकेट|Surya Locket
+jewellery|chandra-locket|चंद्र लॉकेट|Chandra Locket
+jewellery|shani-locket|शनि लॉकेट|Shani Locket
+jewellery|rahu-locket|राहु लॉकेट|Rahu Locket
+jewellery|ketu-locket|केतु लॉकेट|Ketu Locket
+jewellery|navgrah-locket|नवग्रह लॉकेट|Navgrah Locket
+jewellery|shri-yantra-locket|श्रीयंत्र लॉकेट|Shri Yantra Locket
+jewellery|mantra-locket|मंत्र लॉकेट|Mantra Locket
+jewellery|seven-chakra-pendant|सात चक्र पेंडेंट|Seven Chakra Pendant
+jewellery|surya-chakra-locket|सूर्य चक्र लॉकेट|Surya Chakra Locket
+jewellery|dragon-pendant|ड्रैगन पेंडेंट|Dragon Pendant
+jewellery|lotus-pendant|कमल पेंडेंट|Lotus Pendant
+jewellery|chinese-coin-bracelet|चीनी सिक्कों का ब्रेसलेट|Chinese Coin Bracelet
+jewellery|tiger-eye-bracelet|टाइगर आई ब्रेसलेट|Tiger's Eye Bracelet
+jewellery|black-tourmaline-bracelet|ब्लैक टूरमलीन ब्रेसलेट|Black Tourmaline Bracelet
+jewellery|amethyst-bracelet|अमेथिस्ट ब्रेसलेट|Amethyst Bracelet
+jewellery|citrine-bracelet|सिट्रीन ब्रेसलेट|Citrine Bracelet
+jewellery|green-aventurine-bracelet|ग्रीन एवेंचुरिन ब्रेसलेट|Green Aventurine Bracelet
+jewellery|lava-stone-bracelet|लावा स्टोन ब्रेसलेट|Lava Stone Bracelet
+jewellery|silver-chhalla|चांदी का छल्ला|Silver Chhalla (Ring)
+jewellery|black-horseshoe-ring|काला घोड़ा नाल|Black Horseshoe (Ghoda Naal)
+rudraksha|rudraksha-mala|रुद्राक्ष माला|Rudraksha Mala
+rudraksha|ek-mukhi-rudraksha|एकमुखी रुद्राक्ष|Ek Mukhi Rudraksha
+rudraksha|gyarah-mukhi-rudraksha|ग्यारहमुखी रुद्राक्ष|Gyarah (11) Mukhi Rudraksha
+rudraksha|gauri-shankar-rudraksha|गौरीशंकर रुद्राक्ष|Gauri Shankar Rudraksha
+rudraksha|sphatik-bracelet|स्फटिक ब्रेसलेट|Sphatik Bracelet
+rudraksha|chandan-mala|चंदन माला|Chandan (Sandalwood) Mala
+rudraksha|kamalgatta-mala|कमलगट्टा माला|Kamalgatta (Lotus Seed) Mala
+rudraksha|hakik-mala|हकीक माला|Hakik (Agate) Mala
+rudraksha|moonga-mala|मूंगा माला|Moonga (Coral) Mala
+rudraksha|navgrah-mala|नवग्रह माला|Navgrah Mala
+rudraksha|parad-mala|पारद माला|Parad (Mercury) Mala
+rudraksha|dhyan-mala|ध्यान माला|Dhyan (Meditation) Mala
+yantra|mangal-yantra|मंगल यंत्र|Mangal Yantra
+yantra|budh-yantra|बुध यंत्र|Budh Yantra
+yantra|guru-yantra|गुरु यंत्र|Guru Yantra
+yantra|shukra-yantra|शुक्र यंत्र|Shukra Yantra
+yantra|shani-yantra|शनि यंत्र|Shani Yantra
+yantra|rahu-yantra|राहु यंत्र|Rahu Yantra
+yantra|surya-yantra|सूर्य यंत्र|Surya Yantra
+yantra|chandra-yantra|चंद्र यंत्र|Chandra Yantra
+yantra|vyapar-vriddhi-yantra|व्यापार वृद्धि यंत्र|Vyapar Vriddhi Yantra
+yantra|vastu-dosh-yantra|वास्तु दोष निवारण यंत्र (प्लेट)|Vastu Dosh Nivaran Yantra Plate
+vastu|copper-pyramid|कॉपर पिरामिड|Copper Pyramid
+vastu|metal-pyramid|मेटल पिरामिड|Metal Pyramid
+vastu|vastu-strip|वास्तु स्ट्रिप / पिरामिड स्ट्रिप|Vastu Strip (Pyramid Strip)
+vastu|copper-strip-rod-plate|कॉपर रॉड, प्लेट, स्ट्रिप एवं टेप|Copper Rod, Plate, Strip and Tape
+vastu|vastu-swastik|वास्तु स्वस्तिक (कॉपर)|Vastu Swastik (Copper)
+vastu|vastu-map-grid|वास्तु मैप एवं ग्रिड|Vastu Map and Grid
+vastu|vastu-crystal|वास्तु क्रिस्टल एवं स्टोन|Vastu Crystals and Stones
+vastu|crystal-ball|क्रिस्टल बॉल|Crystal Ball
+vastu|rose-quartz-heart|रोज क्वार्ट्ज हार्ट|Rose Quartz Heart
+vastu|amethyst-cluster|अमेथिस्ट क्लस्टर|Amethyst Cluster
+vastu|vastu-crystal-tree|वास्तु क्रिस्टल ट्री / जेमस्टोन ट्री|Vastu Crystal Tree
+vastu|money-plant-crystal|मनी प्लांट क्रिस्टल|Money Plant Crystal
+vastu|crystal-tortoise|धातु / क्रिस्टल कछुआ|Metal and Crystal Tortoise
+vastu|feng-shui-tortoise|फेंगशुई कछुआ|Feng Shui Tortoise
+vastu|laughing-buddha|लाफिंग बुद्धा|Laughing Buddha
+vastu|wind-chime|विंड चाइम|Wind Chime
+vastu|feng-shui-coins|फेंगशुई सिक्के / चीनी सिक्के|Feng Shui (Chinese) Coins
+vastu|money-frog|मनी फ्रॉग / थ्री लेग्ड टोड|Money Frog (Three-Legged Toad)
+vastu|dragon-murti|ड्रैगन मूर्ति|Dragon Figurine
+vastu|horse-murti|घोड़े की मूर्ति|Horse Figurine
+vastu|seven-horses-painting|सात घोड़ों की पेंटिंग / मूर्ति|Seven Horses Painting
+vastu|elephant-murti|हाथी की मूर्ति|Elephant Figurine
+vastu|kuber-murti|कुबेर मूर्ति|Kuber Murti
+vastu|vastu-pendulum|वास्तु / रेडिएस्थीसिया पेंडुलम|Vastu (Radiesthesia) Pendulum
+vastu|vastu-compass|वास्तु एवं फेंगशुई कंपास|Vastu and Feng Shui Compass
+vastu|bagua-mirror|बगुआ मिरर|Bagua Mirror
+vastu|convex-concave-mirror|उत्तल / अवतल दर्पण|Convex and Concave Mirror
+vastu|vastu-door-items|वास्तु डोर स्टॉपर, मेन डोर स्ट्रिप, एंट्रेंस एवं नेम प्लेट|Vastu Door Stopper, Strip, Entrance and Name Plate
+vastu|mangal-kalash|वास्तु कलश / मंगल कलश / तांबे का कलश|Vastu Mangal Kalash (Copper)
+vastu|salt-lamp|हिमालयन साल्ट लैंप / वास्तु नमक लैंप|Himalayan Salt Lamp
+vastu|rock-salt-bowl|रॉक सॉल्ट बाउल|Rock Salt Bowl
+vastu|camphor-diffuser|कपूर / सुगंध / चंदन डिफ्यूजर एवं कपूरदानी|Camphor, Fragrance and Sandal Diffusers
+vastu|tulsi-plant|तुलसी पौधा|Tulsi Plant
+vastu|money-plant|मनी प्लांट|Money Plant
+vastu|lucky-bamboo|बांस का पौधा / लकी बैम्बू|Lucky Bamboo
+vastu|crystal-lotus|क्रिस्टल एवं मेटल लोटस|Crystal and Metal Lotus
+vastu|vastu-remedy-kits|वास्तु रेमेडी किट (किचन, बेडरूम, ऑफिस, शॉप, एंट्रेंस)|Vastu Remedy Kits (Kitchen, Bedroom, Office, Shop, Entrance)
+vastu|vastu-remedy-strip|वास्तु रेमेडी स्ट्रिप, स्टिकर एवं एनर्जी प्लेट|Vastu Remedy Strips, Stickers and Energy Plates
+vastu|brahmasthan-pyramid|वास्तु ब्रह्मस्थान पिरामिड|Vastu Brahmasthan Pyramid
+vastu|toilet-remedy-strip|वास्तु टॉयलेट रेमेडी स्ट्रिप|Vastu Toilet Remedy Strip
+puja|hanuman-chalisa|हनुमान चालीसा|Hanuman Chalisa
+puja|shani-raksha-kavach|शनि रक्षा कवच|Shani Raksha Kavach
+puja|navgrah-raksha-kavach|नवग्रह रक्षा कवच|Navgrah Raksha Kavach
+puja|taweez|ताबीज|Taweez (Amulet)
+puja|raksha-sutra|रक्षा सूत्र|Raksha Sutra
+puja|mauli|मौली|Mauli (Sacred Thread)
+puja|black-thread|काला धागा|Black Thread
+puja|red-thread|लाल धागा|Red Thread
+puja|yellow-thread|पीला धागा|Yellow Thread
+puja|gomti-chakra|गोमती चक्र|Gomti Chakra
+puja|dakshinavarti-shankh|दक्षिणावर्ती शंख|Dakshinavarti Shankh
+puja|kaudi|कौड़ी / समुद्री कौड़ी|Kaudi (Cowrie)
+puja|samudri-shankh|समुद्री शंख|Samudri Shankh
+puja|ekakshi-nariyal|एकाक्षी नारियल|Ekakshi Nariyal
+puja|kamalgatta|कमलगट्टा|Kamalgatta (Lotus Seeds)
+puja|parad-shivling|पारद शिवलिंग|Parad Shivling
+puja|parad-gutika|पारद गुटिका|Parad Gutika
+puja|shiv-parivar-murti|शिव परिवार मूर्ति|Shiv Parivar Murti
+puja|ganesh-murti|गणेश मूर्ति|Ganesh Murti
+puja|lakshmi-ganesh-murti|लक्ष्मी-गणेश मूर्ति|Lakshmi-Ganesh Murti
+puja|narmadeshwar-shivling|नर्मदेश्वर शिवलिंग|Narmadeshwar Shivling
+puja|banlinga|बाणलिंग|Banlinga
+puja|sphatik-shivling|स्फटिक शिवलिंग|Sphatik Shivling
+puja|puja-aasan|पूजा आसन|Puja Aasan
+puja|tulsi-mala|तुलसी माला|Tulsi Mala
+puja|dhan-yog-bracelet|धन योग ब्रेसलेट|Dhan Yog Bracelet

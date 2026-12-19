@@ -1,0 +1,618 @@
+[
+ [
+  "manik-ruby",
+  "navratna",
+  "natural-ruby-manik",
+  "माणिक (Ruby)",
+  "Manik (Ruby)"
+ ],
+ [
+  "moti-pearl",
+  "navratna",
+  "south-sea-moti-5-5-ct",
+  "मोती (Pearl)",
+  "Moti (Pearl)"
+ ],
+ [
+  "moonga-red-coral",
+  "navratna",
+  "natural-moonga-6-ct-italian",
+  "मूंगा (Red Coral)",
+  "Moonga (Red Coral)"
+ ],
+ [
+  "panna-emerald",
+  "navratna",
+  "natural-panna-4-5-ct-zambian",
+  "पन्ना (Emerald)",
+  "Panna (Emerald)"
+ ],
+ [
+  "pukhraj-yellow-sapphire",
+  "navratna",
+  "natural-pukhraj-5-25-ct-ceylon",
+  "पुखराज (Yellow Sapphire)",
+  "Pukhraj (Yellow Sapphire)"
+ ],
+ [
+  "neelam-blue-sapphire",
+  "navratna",
+  "natural-neelam-4-10-ct-ceylon",
+  "नीलम (Blue Sapphire)",
+  "Neelam (Blue Sapphire)"
+ ],
+ [
+  "heera-diamond",
+  "navratna",
+  "natural-diamond-heera",
+  "हीरा (Diamond)",
+  "Heera (Diamond)"
+ ],
+ [
+  "gomed-hessonite",
+  "navratna",
+  "natural-hessonite-gomed",
+  "गोमेद (Hessonite)",
+  "Gomed (Hessonite)"
+ ],
+ [
+  "lahsuniya-cats-eye",
+  "navratna",
+  "natural-cat-s-eye-lehsunia",
+  "लहसुनिया (Cat's Eye)",
+  "Lahsuniya (Cat's Eye)"
+ ],
+ [
+  "sunela-citrine",
+  "upratna",
+  "natural-citrine-sunela",
+  "सुनैला (Citrine)",
+  "Sunela (Citrine)"
+ ],
+ [
+  "katela-amethyst",
+  "upratna",
+  "natural-amethyst-katela",
+  "कटैला (Amethyst)",
+  "Katela (Amethyst)"
+ ],
+ [
+  "garnet",
+  "upratna",
+  "natural-garnet",
+  "गार्नेट (Garnet)",
+  "Garnet"
+ ],
+ [
+  "opal",
+  "upratna",
+  "natural-opal",
+  "ओपल (Opal)",
+  "Opal"
+ ],
+ [
+  "fire-opal",
+  "upratna",
+  "natural-fire-opal",
+  "फायर ओपल (Fire Opal)",
+  "Fire Opal"
+ ],
+ [
+  "black-opal",
+  "upratna",
+  "natural-black-opal",
+  "ब्लैक ओपल (Black Opal)",
+  "Black Opal"
+ ],
+ [
+  "blue-topaz",
+  "upratna",
+  "natural-blue-topaz-swiss-sky",
+  "ब्लू टोपाज (Blue Topaz)",
+  "Blue Topaz"
+ ],
+ [
+  "london-blue-topaz",
+  "upratna",
+  "natural-london-blue-topaz",
+  "लंदन ब्लू टोपाज (London Blue Topaz)",
+  "London Blue Topaz"
+ ],
+ [
+  "beruj-aquamarine",
+  "upratna",
+  "natural-aquamarine-beruj",
+  "बेरुज (Aquamarine)",
+  "Beruj (Aquamarine)"
+ ],
+ [
+  "peridot",
+  "upratna",
+  "natural-peridot",
+  "पेरिडॉट (Peridot)",
+  "Peridot"
+ ],
+ [
+  "blue-zircon",
+  "upratna",
+  "natural-blue-zircon",
+  "ब्लू जिरकॉन (Blue Zircon)",
+  "Blue Zircon"
+ ],
+ [
+  "spinel",
+  "upratna",
+  "natural-spinel",
+  "स्पिनेल (Spinel)",
+  "Spinel"
+ ],
+ [
+  "tanzanite",
+  "upratna",
+  "natural-tanzanite",
+  "तंज़ानाइट (Tanzanite)",
+  "Tanzanite"
+ ],
+ [
+  "tourmaline",
+  "upratna",
+  "natural-tourmaline",
+  "टूमलाइन (Tourmaline)",
+  "Tourmaline"
+ ],
+ [
+  "pink-tourmaline",
+  "upratna",
+  "natural-rubellite-tourmaline",
+  "पिंक टूमलाइन (Rubellite)",
+  "Pink Tourmaline (Rubellite)"
+ ],
+ [
+  "green-tourmaline",
+  "upratna",
+  "natural-verdelite-green-tourmaline",
+  "ग्रीन टूमलाइन (Verdelite)",
+  "Green Tourmaline (Verdelite)"
+ ],
+ [
+  "blue-tourmaline",
+  "upratna",
+  "natural-indicolite-blue-tourmaline",
+  "ब्लू टूमलाइन (Indicolite)",
+  "Blue Tourmaline (Indicolite)"
+ ],
+ [
+  "alexandrite",
+  "upratna",
+  "natural-alexandrite",
+  "अलेक्जेंड्राइट (Alexandrite)",
+  "Alexandrite"
+ ],
+ [
+  "padparadscha-sapphire",
+  "upratna",
+  "natural-padparadscha-sapphire",
+  "पैडपराडशा सैफायर (Padparadscha)",
+  "Padparadscha Sapphire"
+ ],
+ [
+  "morganite",
+  "upratna",
+  "natural-morganite",
+  "मॉर्गनाइट (Morganite)",
+  "Morganite"
+ ],
+ [
+  "kunzite",
+  "upratna",
+  "natural-kunzite",
+  "कुनज़ाइट (Kunzite)",
+  "Kunzite"
+ ],
+ [
+  "heliodor-golden-beryl",
+  "upratna",
+  "natural-heliodor-golden-beryl",
+  "गोल्डन बेरिल (Heliodor)",
+  "Golden Beryl (Heliodor)"
+ ],
+ [
+  "green-amethyst",
+  "upratna",
+  "natural-green-amethyst-prasiolite",
+  "ग्रीन अमेथिस्ट (Prasiolite)",
+  "Green Amethyst (Prasiolite)"
+ ],
+ [
+  "demantoid-garnet",
+  "upratna",
+  "natural-demantoid-garnet",
+  "डिमांटोइड गार्नेट (Demantoid)",
+  "Demantoid Garnet"
+ ],
+ [
+  "spessartite-garnet",
+  "upratna",
+  "natural-spessartine-garnet",
+  "स्पेसर्टाइट गार्नेट (Spessartite)",
+  "Spessartite Garnet"
+ ],
+ [
+  "green-garnet",
+  "upratna",
+  "natural-tsavorite",
+  "ग्रीन गार्नेट (Tsavorite)",
+  "Green Garnet (Tsavorite)"
+ ],
+ [
+  "red-garnet",
+  "upratna",
+  "natural-rhodolite-garnet",
+  "रेड गार्नेट (Rhodolite)",
+  "Red Garnet (Rhodolite)"
+ ],
+ [
+  "sunstone",
+  "crystal",
+  "natural-sunstone",
+  "सनस्टोन (Sunstone)",
+  "Sunstone"
+ ],
+ [
+  "bloodstone",
+  "crystal",
+  "natural-bloodstone-pitoniya",
+  "ब्लडस्टोन (Bloodstone)",
+  "Bloodstone"
+ ],
+ [
+  "carnelian",
+  "crystal",
+  "natural-carnelian-rakt-hakik",
+  "कार्नेलियन (Carnelian)",
+  "Carnelian"
+ ],
+ [
+  "agate",
+  "crystal",
+  "natural-agate",
+  "अगेट (Agate)",
+  "Agate"
+ ],
+ [
+  "blue-lace-agate",
+  "crystal",
+  "blue-lace-agate-bracelet",
+  "ब्लू लेस अगेट (Blue Lace Agate)",
+  "Blue Lace Agate"
+ ],
+ [
+  "moss-agate",
+  "crystal",
+  "moss-agate-pyramid",
+  "मॉस अगेट (Moss Agate)",
+  "Moss Agate"
+ ],
+ [
+  "onyx",
+  "crystal",
+  "natural-black-onyx",
+  "ओनिक्स (Onyx)",
+  "Onyx"
+ ],
+ [
+  "lapis-lazuli",
+  "crystal",
+  "lapis-lazuli-tumble-stone",
+  "लैपिस लाजुली (Lapis Lazuli)",
+  "Lapis Lazuli"
+ ],
+ [
+  "tiger-eye",
+  "crystal",
+  "tiger-eye-tumble-stone",
+  "टाइगर आई (Tiger's Eye)",
+  "Tiger's Eye"
+ ],
+ [
+  "malachite",
+  "crystal",
+  "natural-malachite",
+  "मालाकाइट (Malachite)",
+  "Malachite"
+ ],
+ [
+  "labradorite",
+  "crystal",
+  "natural-labradorite",
+  "लैब्राडोराइट (Labradorite)",
+  "Labradorite"
+ ],
+ [
+  "fluorite",
+  "crystal",
+  "natural-fluorite",
+  "फ्लोराइट (Fluorite)",
+  "Fluorite"
+ ],
+ [
+  "apatite",
+  "crystal",
+  "natural-apatite",
+  "एपेटाइट (Apatite)",
+  "Apatite"
+ ],
+ [
+  "kyanite",
+  "crystal",
+  "natural-blue-kyanite",
+  "क्यानाइट (Kyanite)",
+  "Kyanite"
+ ],
+ [
+  "pyrite",
+  "crystal",
+  "pyrite-pyramid",
+  "पायराइट (Pyrite)",
+  "Pyrite"
+ ],
+ [
+  "hematite",
+  "crystal",
+  "natural-hematite",
+  "हेमेटाइट (Hematite)",
+  "Hematite"
+ ],
+ [
+  "charoite",
+  "crystal",
+  "natural-charoite",
+  "चारोइट (Charoite)",
+  "Charoite"
+ ],
+ [
+  "sugilite",
+  "crystal",
+  "natural-sugilite",
+  "सुगिलाइट (Sugilite)",
+  "Sugilite"
+ ],
+ [
+  "prehnite",
+  "crystal",
+  "natural-prehnite",
+  "प्रीहनाइट (Prehnite)",
+  "Prehnite"
+ ],
+ [
+  "rhodonite",
+  "crystal",
+  "rhodonite-pyramid",
+  "रोडोनाइट (Rhodonite)",
+  "Rhodonite"
+ ],
+ [
+  "howlite",
+  "crystal",
+  "howlite-pyramid",
+  "हाउलाइट (Howlite)",
+  "Howlite"
+ ],
+ [
+  "ruby-zoisite",
+  "crystal",
+  "natural-ruby-zoisite-anyolite",
+  "रूबी ज़ोइसाइट (Ruby Zoisite)",
+  "Ruby Zoisite"
+ ],
+ [
+  "rose-quartz",
+  "crystal",
+  "natural-rose-quartz",
+  "रोज क्वार्ट्ज (Rose Quartz)",
+  "Rose Quartz"
+ ],
+ [
+  "smoky-quartz",
+  "crystal",
+  "natural-smoky-quartz",
+  "स्मोकी क्वार्ट्ज (Smoky Quartz)",
+  "Smoky Quartz"
+ ],
+ [
+  "rock-crystal-clear-quartz",
+  "crystal",
+  "clear-quartz-tumble-stone",
+  "रॉक क्रिस्टल (Clear Quartz)",
+  "Rock Crystal (Clear Quartz)"
+ ],
+ [
+  "rutilated-quartz",
+  "crystal",
+  "natural-rutilated-quartz",
+  "रुटिलेटेड क्वार्ट्ज (Rutilated Quartz)",
+  "Rutilated Quartz"
+ ],
+ [
+  "lemon-quartz",
+  "crystal",
+  "natural-lemon-quartz",
+  "लेमन क्वार्ट्ज (Lemon Quartz)",
+  "Lemon Quartz"
+ ],
+ [
+  "black-tourmaline",
+  "crystal",
+  "black-tourmaline-bracelet",
+  "ब्लैक टूमलाइन (Black Tourmaline)",
+  "Black Tourmaline"
+ ],
+ [
+  "picture-jasper",
+  "crystal",
+  "natural-picture-jasper",
+  "पिक्चर जैस्पर (Picture Jasper)",
+  "Picture Jasper"
+ ],
+ [
+  "red-jasper",
+  "crystal",
+  "natural-red-jasper",
+  "रेड जैस्पर (Red Jasper)",
+  "Red Jasper"
+ ],
+ [
+  "green-aventurine",
+  "crystal",
+  "green-aventurine-tumble-stone",
+  "ग्रीन एवेंचुरिन (Green Aventurine)",
+  "Green Aventurine"
+ ],
+ [
+  "seven-chakra-stones",
+  "crystal",
+  "7-chakra-tumble-stone-set",
+  "सेवन चक्र स्टोन सेट",
+  "Seven Chakra Stone Set"
+ ],
+ [
+  "rashi-ratna-bracelet",
+  "jewellery",
+  "aries-zodiac-bracelet",
+  "राशि रत्न ब्रेसलेट",
+  "Rashi Ratna (Zodiac) Bracelet"
+ ],
+ [
+  "chakra-balancing-bracelet",
+  "jewellery",
+  "7-chakra-healing-bracelet",
+  "चक्र बैलेंसिंग ब्रेसलेट",
+  "Chakra Balancing Bracelet"
+ ],
+ [
+  "ratna-locket",
+  "jewellery",
+  "gemstone-sphere-cage-locket",
+  "रत्न लॉकेट एवं पेंडेंट",
+  "Gemstone Lockets and Pendants"
+ ],
+ [
+  "panchmukhi-rudraksha-mala",
+  "rudraksha",
+  "5-mukhi-rudraksha-mala-108-beads",
+  "पंचमुखी रुद्राक्ष माला",
+  "Panchmukhi Rudraksha Mala"
+ ],
+ [
+  "saat-mukhi-rudraksha",
+  "rudraksha",
+  "nepal-7-mukhi-rudraksha-18-22mm",
+  "सप्तमुखी रुद्राक्ष",
+  "Saat Mukhi Rudraksha"
+ ],
+ [
+  "rudraksha-bracelet",
+  "rudraksha",
+  "7-mukhi-rudraksha-bracelet-nepal",
+  "रुद्राक्ष ब्रेसलेट",
+  "Rudraksha Bracelet"
+ ],
+ [
+  "rudraksha-pendant",
+  "rudraksha",
+  "adiyogi-shiv-7-mukhi-pendant",
+  "रुद्राक्ष पेंडेंट",
+  "Rudraksha Pendant"
+ ],
+ [
+  "sphatik-mala",
+  "rudraksha",
+  "clear-quartz-sphatik-mala-12mm-108-beads",
+  "स्फटिक माला",
+  "Sphatik Mala"
+ ],
+ [
+  "shri-yantra",
+  "yantra",
+  "shree-yantra-on-raw-pyrite-frame",
+  "श्री यंत्र",
+  "Shri Yantra"
+ ],
+ [
+  "kuber-yantra",
+  "yantra",
+  "kuber-yantra",
+  "कुबेर यंत्र",
+  "Kuber Yantra"
+ ],
+ [
+  "mahalakshmi-yantra",
+  "yantra",
+  "mahalaxmi-yantra-copper-3x3-inch",
+  "महालक्ष्मी यंत्र",
+  "Mahalakshmi Yantra"
+ ],
+ [
+  "kanakdhara-yantra",
+  "yantra",
+  "kanakdhara-yantra-copper-3x3-inch",
+  "कनकधारा यंत्र",
+  "Kanakdhara Yantra"
+ ],
+ [
+  "navgrah-yantra",
+  "yantra",
+  "navgraha-yantra",
+  "नवग्रह यंत्र",
+  "Navgrah Yantra"
+ ],
+ [
+  "mahamrityunjay-yantra",
+  "yantra",
+  "maha-mrityunjaya-yantra",
+  "महामृत्युंजय यंत्र",
+  "Mahamrityunjay Yantra"
+ ],
+ [
+  "ketu-yantra",
+  "yantra",
+  "ketu-yantra-copper-3x3-inch",
+  "केतु यंत्र",
+  "Ketu Yantra"
+ ],
+ [
+  "vastu-dosh-nivaran-yantra",
+  "yantra",
+  "vastu-dosh-nivaran-yantra",
+  "वास्तु दोष निवारण यंत्र",
+  "Vastu Dosh Nivaran Yantra"
+ ],
+ [
+  "vastu-yantra",
+  "yantra",
+  "vastu-purush-yantra",
+  "वास्तु यंत्र (वास्तु पुरुष)",
+  "Vastu (Vastu Purush) Yantra"
+ ],
+ [
+  "vastu-pyramid",
+  "vastu",
+  "pyrite-pyramid",
+  "वास्तु पिरामिड",
+  "Vastu Pyramid"
+ ],
+ [
+  "crystal-pyramid",
+  "vastu",
+  "crystal-quartz-pyramid",
+  "क्रिस्टल पिरामिड",
+  "Crystal Pyramid"
+ ],
+ [
+  "vastu-copper-coil",
+  "vastu",
+  "copper-spiral-coil-4-5-cm",
+  "वास्तु कॉपर कॉइल",
+  "Vastu Copper Coil"
+ ]
+]
