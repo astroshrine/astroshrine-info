@@ -1,0 +1,608 @@
+{
+ "_note": "The pujas live on shrimahakaldham.com (admin list of 19 Dec 2026). id and mahakalSlug make the booking link https://shrimahakaldham.com/product_details/<id>/<mahakalSlug>; price is the discount price charged there. slug is this site's page: /pujas/<slug>. plain: true leaves the temple out of the page's own words (heading and label); the booking band stays.",
+ "categories": [
+  [
+   "kundali",
+   "कुंडली दोष पूजा",
+   "Kundali Dosha Pujas"
+  ],
+  [
+   "graha",
+   "ग्रह शांति पूजा",
+   "Planetary Pujas"
+  ],
+  [
+   "purpose",
+   "उद्देश्य अनुसार पूजा",
+   "Pujas by Purpose"
+  ]
+ ],
+ "pujas": [
+  {
+   "id": 18,
+   "slug": "kaal-sarp-dosh-puja",
+   "mahakalSlug": "kaal-sarp-dosh-shanti-pujan",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "कालसर्प दोष शांति पूजा",
+   "en": "Kaal Sarp Dosh Shanti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 15,
+   "slug": "manglik-dosh-puja",
+   "mahakalSlug": "manglik-dosh-nivaran-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "मंगलीक दोष निवारण पूजा",
+   "en": "Manglik Dosh Nivaran Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 61,
+   "slug": "guru-chandal-yog-puja",
+   "mahakalSlug": "guru-chandal-yoga-shanti-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "गुरु चांडाल योग शांति पूजा",
+   "en": "Guru Chandal Yoga Shanti Puja",
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 20,
+   "slug": "narayan-nagbali-puja",
+   "mahakalSlug": "narayan-nag-bali-puja",
+   "cat": "kundali",
+   "price": 15001,
+   "hi": "नारायण नागबली पूजा",
+   "en": "Narayan Nagbali Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 59,
+   "slug": "tripindi-shraddh-puja",
+   "mahakalSlug": "tripindi-shraad-pujan",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "त्रिपिंडी श्राद्ध पूजन",
+   "en": "Tripindi Shraddh Pujan",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 16,
+   "slug": "shani-rahu-dosh-puja",
+   "mahakalSlug": "shani-rahu-dosh-nivaran-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "शनि-राहु दोष निवारण पूजा",
+   "en": "Shani-Rahu Dosh Nivaran Puja",
+   "img": [
+    768,
+    432
+   ]
+  },
+  {
+   "id": 21,
+   "slug": "ark-vivah-kumbh-vivah",
+   "mahakalSlug": "ark-vivah-kumbh-vivah",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "अर्क विवाह / कुंभ विवाह",
+   "en": "Ark Vivah / Kumbh Vivah",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 44,
+   "slug": "papakartari-yog-puja",
+   "mahakalSlug": "papakartari-yoga",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "पापकर्तरी योग पूजा",
+   "en": "Papakartari Yoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 68,
+   "slug": "vishkanya-yog-puja",
+   "mahakalSlug": "vishkanya-yoga-shanti-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "विषकन्या योग शांति पूजा",
+   "en": "Vishkanya Yoga Shanti Puja",
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 69,
+   "slug": "punarbhu-dosh-puja",
+   "mahakalSlug": "punarbhu-dosh",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "पुनर्भू दोष पूजा",
+   "en": "Punarbhu Dosh Puja",
+   "img": [
+    807,
+    450
+   ]
+  },
+  {
+   "id": 70,
+   "slug": "vaidhavya-yog-puja",
+   "mahakalSlug": "vaidhavy-yog",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "वैधव्य योग पूजा",
+   "en": "Vaidhavya Yoga Puja",
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 71,
+   "slug": "karkasha-yog-puja",
+   "mahakalSlug": "karkasha-yog",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "कर्कशा योग पूजा",
+   "en": "Karkasha Yoga Puja",
+   "img": [
+    807,
+    450
+   ]
+  },
+  {
+   "id": 72,
+   "slug": "dvivivah-yog-puja",
+   "mahakalSlug": "dvivivah-yog",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "द्विविवाह योग पूजा",
+   "en": "Dvivivah Yoga Puja",
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 45,
+   "slug": "daridra-yog-puja",
+   "mahakalSlug": "daridr-yog-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "दरिद्र योग पूजा",
+   "en": "Daridra Yoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 60,
+   "slug": "viparit-rajyog-puja",
+   "mahakalSlug": "viparit-rajayog-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "विपरीत राजयोग पूजा",
+   "en": "Viparit Rajyoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 51,
+   "slug": "neech-grah-yog-puja",
+   "mahakalSlug": "nich-grah-yog-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "नीच ग्रह योग पूजा",
+   "en": "Neech Grah Yoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 46,
+   "slug": "nadi-dosh-puja",
+   "mahakalSlug": "nari-dosh-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "नाड़ी दोष पूजा",
+   "en": "Nadi Dosh Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 53,
+   "slug": "bhakoot-dosh-puja",
+   "mahakalSlug": "bhakut-dosh-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "भकूट दोष पूजा",
+   "en": "Bhakoot Dosh Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 52,
+   "slug": "aayu-badha-yog-puja",
+   "mahakalSlug": "aayu-badha-yog-puja",
+   "cat": "kundali",
+   "price": 5100,
+   "hi": "आयु बाधा योग पूजा",
+   "en": "Aayu Badha Yoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "surya-shanti-puja",
+   "mahakalSlug": "surya-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "सूर्य शांति पूजा",
+   "en": "Surya Shanti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 9,
+   "slug": "chandra-shanti-puja",
+   "mahakalSlug": "chandra-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "चंद्र शांति पूजा",
+   "en": "Chandra Shanti Puja",
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 8,
+   "slug": "mangal-shanti-puja",
+   "mahakalSlug": "mangal-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "मंगल शांति पूजा",
+   "en": "Mangal Shanti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 23,
+   "slug": "budh-shanti-puja",
+   "mahakalSlug": "budh-graha-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "बुध ग्रह शांति पूजा",
+   "en": "Budh Grah Shanti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 11,
+   "slug": "shani-shanti-puja",
+   "mahakalSlug": "shani-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "शनि शांति पूजा",
+   "en": "Shani Shanti Puja",
+   "img": [
+    1000,
+    650
+   ]
+  },
+  {
+   "id": 13,
+   "slug": "rahu-shanti-puja",
+   "mahakalSlug": "rahu-puja",
+   "cat": "graha",
+   "price": 11500,
+   "hi": "राहु पूजा",
+   "en": "Rahu Puja",
+   "img": [
+    497,
+    575
+   ]
+  },
+  {
+   "id": 14,
+   "slug": "ketu-shanti-puja",
+   "mahakalSlug": "ketu-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "केतु पूजा",
+   "en": "Ketu Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 22,
+   "slug": "mool-nakshatra-shanti-puja",
+   "mahakalSlug": "mool-nakshatra-shanti-puja",
+   "cat": "graha",
+   "price": 5100,
+   "hi": "मूल नक्षत्र शांति पूजा",
+   "en": "Mool Nakshatra Shanti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "parthiv-rudrabhishek",
+   "mahakalSlug": "parthiv-rudrabhishek",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "पार्थिव रुद्राभिषेक",
+   "en": "Parthiv Rudrabhishek",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 36,
+   "slug": "maha-mrityunjay-puja",
+   "mahakalSlug": "maha-mrityunjay-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "महामृत्युंजय पूजा",
+   "en": "Maha Mrityunjay Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 33,
+   "slug": "maha-shivratri-puja",
+   "mahakalSlug": "maha-shivratri-mahapuja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "महाशिवरात्रि महापूजा",
+   "en": "Maha Shivratri Mahapuja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 67,
+   "slug": "kuldevta-dosh-puja",
+   "mahakalSlug": "kuldevta-dosha-nivaran-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "कुलदेवता दोष निवारण पूजा",
+   "en": "Kuldevta Dosh Nivaran Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 34,
+   "slug": "santan-gopal-puja",
+   "mahakalSlug": "santan-gopal-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "संतान गोपाल पूजा",
+   "en": "Santan Gopal Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "gauri-shankar-puja",
+   "mahakalSlug": "gauri-shankar-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "गौरी शंकर पूजा",
+   "en": "Gauri Shankar Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 27,
+   "slug": "rin-mukti-puja",
+   "mahakalSlug": "rin-mukti-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "ऋण मुक्ति पूजा",
+   "en": "Rin Mukti Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 30,
+   "slug": "lakshmi-puja",
+   "mahakalSlug": "laxmi-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "लक्ष्मी पूजा",
+   "en": "Lakshmi Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "tanav-mukti-shukra-puja",
+   "mahakalSlug": "tanav-mukti-sukra-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "तनाव मुक्ति शुक्र पूजा",
+   "en": "Tanav Mukti Shukra Puja",
+   "img": [
+    500,
+    550
+   ]
+  },
+  {
+   "id": 47,
+   "slug": "marak-yog-puja",
+   "mahakalSlug": "marak-prabhav-yog-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "मारक प्रभाव योग पूजा",
+   "en": "Marak Prabhav Yoga Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 37,
+   "slug": "shani-hanuman-puja",
+   "mahakalSlug": "shani-shanti-hanuman-puja",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "शनि शांति हनुमान पूजा",
+   "en": "Shani Shanti Hanuman Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1,
+   "slug": "nakshatra-puja",
+   "mahakalSlug": "nakshatra-puja",
+   "cat": "purpose",
+   "price": 7100,
+   "hi": "नक्षत्र पूजा",
+   "en": "Nakshatra Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 29,
+   "slug": "das-mahavidya-puja",
+   "mahakalSlug": "das-mahavidya-puja",
+   "cat": "purpose",
+   "price": 11000,
+   "hi": "दस महाविद्या पूजा",
+   "en": "Das Mahavidya Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "durga-saptashati-path",
+   "mahakalSlug": "durga-shaptsati-paath",
+   "cat": "purpose",
+   "price": 5100,
+   "hi": "दुर्गा सप्तशती पाठ",
+   "en": "Durga Saptashati Path",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 31,
+   "slug": "saraswati-puja",
+   "mahakalSlug": "saraswati-puja",
+   "cat": "purpose",
+   "price": 2100,
+   "hi": "सरस्वती पूजा",
+   "en": "Saraswati Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 32,
+   "slug": "satyanarayan-puja",
+   "mahakalSlug": "satyanarayan-puja",
+   "cat": "purpose",
+   "price": 2500,
+   "hi": "सत्यनारायण पूजा",
+   "en": "Satyanarayan Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 35,
+   "slug": "janmdin-puja",
+   "mahakalSlug": "janm-divas-puja",
+   "cat": "purpose",
+   "price": 3000,
+   "hi": "जन्मदिवस पूजा",
+   "en": "Janmdivas (Birthday) Puja",
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "griha-pravesh-puja",
+   "mahakalSlug": "grih-pravesh-pujan",
+   "cat": "purpose",
+   "price": 19000,
+   "hi": "गृह प्रवेश पूजन",
+   "en": "Grih Pravesh Pujan",
+   "img": [
+    1000,
+    1000
+   ],
+   "plain": true
+  }
+ ]
+}

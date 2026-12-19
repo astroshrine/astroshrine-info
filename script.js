@@ -23,9 +23,12 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
 // live celestial clock
 const clock = document.querySelector("#clock");
-const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
-tick();
-setInterval(tick, 1000);
+// (pages without a clock, like the puja articles, skip it)
+if (clock) {
+    const tick = () => clock.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    tick();
+    setInterval(tick, 1000);
+}
 
 // hero slider — Astrology · Temples · Wisdom, advances every 10 s.
 // The active tab's progress bar IS the timer: when its CSS fill animation
