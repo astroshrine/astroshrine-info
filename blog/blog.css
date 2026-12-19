@@ -24,6 +24,7 @@ a{color:var(--sindoor-d)}
 .b-links a:hover,.b-links a.on{opacity:1;color:var(--chandan)}
 .b-btn{background:var(--chandan);color:var(--shila);text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
 .b-btn:hover{background:var(--chandan-soft)}
+@media (max-width:900px){.b-links{gap:14px}.b-links a{font-size:15px}}
 @media (max-width:760px){.b-links{display:none}.b-btn{margin-left:auto}.b-logo small{display:none}}
 
 /* index */
