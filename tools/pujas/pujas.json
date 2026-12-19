@@ -25,6 +25,11 @@
    "info_dosh",
    "कुंडली दोष एवं योग (जानकारी)",
    "Kundali Doshas and Yogas (information)"
+  ],
+  [
+   "info_nakshatra",
+   "नक्षत्र शांति (जानकारी)",
+   "Nakshatra Shanti (information)"
   ]
  ],
  "pujas": [
@@ -897,6 +902,16 @@
    ]
   },
   {
+   "id": 1029,
+   "slug": "purnima-shanti-puja",
+   "cat": "info_puja",
+   "related": 32,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
    "id": 1101,
    "slug": "kalpash-yog",
    "cat": "info_dosh",
@@ -1171,6 +1186,386 @@
    "slug": "dhan-yog-bhang",
    "cat": "info_dosh",
    "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1129,
+   "slug": "mrityu-yog",
+   "cat": "info_dosh",
+   "related": 36,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1130,
+   "slug": "arisht-yog",
+   "cat": "info_dosh",
+   "related": 52,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1131,
+   "slug": "ketu-mahadasha-shanti",
+   "cat": "info_dosh",
+   "related": 14,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1132,
+   "slug": "mangal-mahadasha-peeda",
+   "cat": "info_dosh",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1133,
+   "slug": "chandra-peeda-yog",
+   "cat": "info_dosh",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1134,
+   "slug": "shashtashtak-dosh",
+   "cat": "info_dosh",
+   "related": 53,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1135,
+   "slug": "vivah-vilamb-yog",
+   "cat": "info_dosh",
+   "related": 3,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1136,
+   "slug": "panchak-mrityu-dosh",
+   "cat": "info_dosh",
+   "related": 59,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1137,
+   "slug": "rinanubandh-dosh",
+   "cat": "info_dosh",
+   "related": 27,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1138,
+   "slug": "rajyog-bhang",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1139,
+   "slug": "lakshmi-dosh",
+   "cat": "info_dosh",
+   "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1140,
+   "slug": "chakra-dosh",
+   "cat": "info_dosh",
+   "related": 4,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1201,
+   "slug": "ashwini-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1202,
+   "slug": "bharani-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1203,
+   "slug": "krittika-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1204,
+   "slug": "rohini-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1205,
+   "slug": "mrigashira-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1206,
+   "slug": "ardra-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1207,
+   "slug": "punarvasu-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1208,
+   "slug": "pushya-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1209,
+   "slug": "ashlesha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1210,
+   "slug": "magha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1211,
+   "slug": "purva-phalguni-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1212,
+   "slug": "uttara-phalguni-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1213,
+   "slug": "hasta-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1214,
+   "slug": "chitra-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1215,
+   "slug": "swati-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1216,
+   "slug": "vishakha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1217,
+   "slug": "anuradha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1218,
+   "slug": "jyeshtha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1219,
+   "slug": "purvashadha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1220,
+   "slug": "uttarashadha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1221,
+   "slug": "shravana-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1222,
+   "slug": "dhanishtha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1223,
+   "slug": "shatabhisha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1224,
+   "slug": "purva-bhadrapada-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1225,
+   "slug": "uttara-bhadrapada-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1226,
+   "slug": "revati-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
    "img": [
     1000,
     1000
