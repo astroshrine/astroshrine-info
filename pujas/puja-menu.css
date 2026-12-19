@@ -1,7 +1,9 @@
 /* Pujas menu in the header (built by /pujas/puja-menu.js): every puja bookable at Shri Mahakal Dham, by category.
    Click "Pujas" to open it; on phones the link opens /pujas instead. */
 .nav-links li.has-mega{position:relative}
-.nav-links li.has-mega>a{display:inline-flex;align-items:center;gap:4px;cursor:pointer}
+/* every header label stays on one line on wide screens too (the Pujas caret made "Our Mobile App" wrap above 1440px) */
+@media (min-width:961px){ .nav-links a{white-space:nowrap} }
+.nav-links li.has-mega>a{display:inline-flex;align-items:center;gap:3px;cursor:pointer}
 .nav-links li.has-mega>a .ph-caret-down{font-size:12px;transition:transform .15s}
 .nav-links li.has-mega.open>a{background:rgba(242,202,80,.16)}
 .nav-links li.has-mega.open>a .ph-caret-down{transform:rotate(180deg)}
