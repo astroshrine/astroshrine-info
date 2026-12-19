@@ -110,7 +110,6 @@ SIGNS.forEach((sign, r) => {
     const body = `<nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">होम</a> <span>/</span> <a href="/2027-predictions">2027 भविष्यवाणी</a> <span>/</span> <span>${sign} राशिफल 2027</span></nav>
 
 <section class="sv-sec sv-intro gc-prose">
-    <p class="gc-byline"><b>${AUTHOR.name}</b> · ${AUTHOR.role} · अपडेट: 19 दिसंबर 2026</p>
     ${paras(t.intro)}
     <p class="gc-when"><span><i class="ph ph-sun" aria-hidden="true"></i> अनुकूल: ${esc(t.best)}</span><span><i class="ph ph-warning-circle" aria-hidden="true"></i> सावधानी: ${esc(t.caution)}</span></p>
 </section>
