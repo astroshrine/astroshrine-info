@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" width="620" height="320" role="img" font-family="Mukta, 'Segoe UI', Arial, sans-serif">
+<title>Working out Mulank and Bhagyank for the date 14 August 1992</title>
+<rect width="620" height="320" rx="24" fill="#F8F4E9"/>
+
+<text x="310" y="42" font-size="18" fill="#0C2340" font-weight="700" text-anchor="middle">Worked example: born 14-08-1992</text>
+<rect x="30" y="70" width="270" height="200" rx="18" fill="#FFFFFF" stroke="#EDE7D6" stroke-width="2"/>
+<text x="165" y="104" font-size="15" fill="#C45C26" font-weight="700" text-anchor="middle">Mulank (psychic number)</text>
+<text x="165" y="132" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Day of birth only</text>
+<text x="165" y="182" font-size="30" fill="#0C2340" font-weight="700" text-anchor="middle">1 + 4 = 5</text>
+<text x="165" y="236" font-size="18" fill="#2E6B3C" font-weight="700" text-anchor="middle">Mulank 5</text>
+<rect x="320" y="70" width="270" height="200" rx="18" fill="#FFFFFF" stroke="#EDE7D6" stroke-width="2"/>
+<text x="455" y="104" font-size="15" fill="#C45C26" font-weight="700" text-anchor="middle">Bhagyank (destiny number)</text>
+<text x="455" y="132" font-size="13" fill="#4F5D73" font-weight="400" text-anchor="middle">Every digit of the date</text>
+<text x="455" y="172" font-size="20" fill="#0C2340" font-weight="700" text-anchor="middle">1+4+0+8+1+9+9+2 = 34</text>
+<text x="455" y="204" font-size="22" fill="#0C2340" font-weight="700" text-anchor="middle">3 + 4 = 7</text>
+<text x="455" y="236" font-size="18" fill="#2E6B3C" font-weight="700" text-anchor="middle">Bhagyank 7</text>
+<text x="310" y="302" font-size="12.5" fill="#4F5D73" font-weight="400" text-anchor="middle">Keep adding the digits until one digit is left. Schools differ on master numbers like 11 and 22.</text>
+
+</svg>
