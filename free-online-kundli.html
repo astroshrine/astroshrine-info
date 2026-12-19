@@ -171,6 +171,19 @@
         <p>Your janam kundli is a map of the sky at the minute you were born. Here is how it is drawn, what each part means, and how to make one free.</p>
         <div class="sv-hero-btns"><a class="btn btn-gold" href="https://app.astroshrine.in/en/login?next=/kundli" target="_blank" rel="noopener"><i class="ph ph-circles-three-plus" aria-hidden="true"></i> Make my free kundli</a><a class="btn btn-outline sv-btn-light" href="https://app.astroshrine.in/en/login?next=/kundli" target="_blank" rel="noopener"><i class="ph ph-heart" aria-hidden="true"></i> Match two kundlis</a></div>
     </div>
+    <!-- live orrery: the Sun and Moon where they are in the sidereal zodiac now (panchang.js + panchang-hero.js) -->
+    <div class="pc-orrery" aria-hidden="true">
+        <div class="orb-tilt">
+            <div class="orb-halo"></div>
+            <div class="orb-wheel">
+                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
+                <div class="orb-layer orb-glyphs"></div>
+            </div>
+            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
+            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
+            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
+        </div>
+    </div>
 </section>
 
 <nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span>Free Online Kundli</span></nav>
@@ -382,6 +395,8 @@
 
 <script src="/script.js"></script>
 <script src="/assets/gsap.min.js"></script>
+<script src="/assets/astronomy.min.js"></script>
+<script src="/panchang.js"></script>
 <script src="/panchang-hero.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/i18n.js"></script>
