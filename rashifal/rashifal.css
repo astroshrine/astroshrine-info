@@ -153,3 +153,6 @@
     .rs-days{display:flex;flex-wrap:nowrap;width:100%}
     .rs-days a{flex:1;justify-content:center;gap:5px;padding:8px 6px;font-size:13.5px}
 }
+/* link to the same reading in the other language (Horoscope English <-> Rashifal Hindi) */
+.rs-twin{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:14px;font-weight:600;color:var(--chandan);text-decoration:underline;text-underline-offset:3px}
+.rs-twin:hover{color:#fff}
