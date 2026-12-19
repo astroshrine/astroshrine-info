@@ -96,6 +96,7 @@ ${FOOTER}
 
 <script src="/script.js"></script>
 <script src="/pujas/puja-menu.js"></script>
+<script src="/gemstones/gem-menu.js"></script>
 <script src="/pujas/puja-i18n.js"></script>
 </body>
 </html>

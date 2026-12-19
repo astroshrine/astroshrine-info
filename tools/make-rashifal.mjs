@@ -179,6 +179,7 @@ ${FOOTER}
 <script src="/assets/astronomy.min.js"></script>
 <script src="/rashifal/rashifal.js"></script>
 <script src="/pujas/puja-menu.js"></script>
+<script src="/gemstones/gem-menu.js"></script>
 <script src="/i18n.js"></script>
 </body>
 </html>
