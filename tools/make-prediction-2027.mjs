@@ -140,12 +140,29 @@ const sec = (id, kicker, h2, html) => `<section class="sv-sec" aria-labelledby="
     </div>
 </section>`;
 
+// Hub of every 2027 page: the 12 yearly horoscopes and the topic articles (tools/make-horoscope-2027.mjs).
+const HZ_SIGNS = ["मेष", "वृषभ", "मिथुन", "कर्क", "सिंह", "कन्या", "तुला", "वृश्चिक", "धनु", "मकर", "कुंभ", "मीन"];
+const HZ_TOPICS = JSON.parse(readFileSync(join(ROOT, "tools", "horoscope-2027", "topics.json"), "utf8"))
+    .map(([slug, icon, short]) => ({ slug, icon, short, ...JSON.parse(readFileSync(join(ROOT, "tools", "horoscope-2027", "topics", `${slug}.json`), "utf8")) }));
+const hub = `<section class="sv-sec" aria-labelledby="gc-hub">
+    <span class="kicker">&bull; 2027 राशिफल और लेख</span>
+    <h2 id="gc-hub">2027 के सभी राशिफल और लेख</h2>
+    <h3>राशि अनुसार वार्षिक राशिफल 2027</h3>
+    <p class="hz-signs">${HZ_SIGNS.map((n, i) => `<a class="hz-sign" href="/horoscope-2027/${HOROSCOPE_EN[i]}">${n} राशिफल 2027</a>`).join("")}</p>
+    <h3>विषय अनुसार: 2027 में किन राशियों का ...</h3>
+    <div class="sv-cards sv-hub-cards">
+        ${HZ_TOPICS.map(t => `<a class="sv-card sv-hub-card" href="/horoscope-2027/${t.slug}"><span class="sv-ic"><i class="ph ${t.icon}" aria-hidden="true"></i></span><h3>${esc(t.short)}</h3><p>${esc(t.description)}</p><span class="sv-link">पूरा लेख पढ़ें <i class="ph ph-arrow-right" aria-hidden="true"></i></span></a>`).join("\n        ")}
+    </div>
+</section>`;
+
 const body = `<nav class="sv-crumbs" aria-label="Breadcrumb"><a href="/">होम</a> <span>/</span> <a href="/rashifal">राशिफल</a> <span>/</span> <span>2027 भविष्यवाणी</span></nav>
 
 <section class="sv-sec sv-intro gc-prose">
     <p>2027 वैदिक ज्योतिष की दृष्टि से बदलाव का वर्ष है। शनि लगभग सवा दो वर्ष मीन में बिताने के बाद जून में पहली बार मेष में कदम रखते हैं, जो उनकी नीच राशि है। गुरु साल की शुरुआत में अपनी उच्च राशि कर्क में लौटते हैं, फिर सिंह और वर्ष के अंत में कन्या में जाते हैं। राहु पूरे वर्ष मकर में और केतु कर्क में रहते हैं, और मंगल लगभग ढाई महीने वक्री रहकर कर्क में नीच के होते हैं।</p>
     <p>इस लेख में हम पहले इन ग्रहों की तिथियाँ देते हैं, फिर हर ग्रह के गोचर का शास्त्रीय अर्थ, भारत की वृषभ लग्न और विश्व की मेष लग्न कुंडली पर संकेत, और अंत में 12 राशियों का संक्षिप्त फल। सभी गणनाएँ निरयन राशि चक्र और लाहिड़ी अयनांश पर आधारित हैं।</p>
 </section>
+
+${hub}
 
 ${sec("gc-calendar", "गोचर पंचांग 2027", "2027 के प्रमुख ग्रह परिवर्तन", `<p>नीचे दी गई तिथियाँ AstroShrine की अपनी खगोलीय गणना से निकाली गई हैं (Astronomy Engine से ग्रहों की स्थिति, लाहिड़ी अयनांश)। समय भारतीय मानक समय में है। अलग-अलग पंचांगों में अयनांश के छोटे अंतर के कारण समय कुछ मिनट से कुछ घंटे तक आगे-पीछे हो सकता है; मुहूर्त के लिए अपने स्थानीय पंचांग से मिलान करें। अस्त और उदय की तिथियाँ सूर्य से पारंपरिक दूरी (शनि 15°, गुरु 11°, मंगल 17°) पर आधारित अनुमान हैं।</p>
     ${calendarTable}
