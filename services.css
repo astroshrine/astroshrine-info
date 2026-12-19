@@ -117,3 +117,4 @@
 .hz-sign{padding:6px 14px;border-radius:999px;background:#FFF6E5;border:1px solid var(--chandan-soft);text-decoration:none;color:inherit;font-size:15px}
 .hz-sign:hover{border-color:var(--sindoor);color:var(--sindoor)}
 .gc-rashi-card .sv-link{display:inline-block;margin-top:10px;font-weight:600}
+#gc-hub ~ h3{margin:1.4rem 0 .7rem;font-size:19px}
