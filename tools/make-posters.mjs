@@ -2,7 +2,7 @@
 //
 //   npm run posters                     every post whose card still shows the sun logo in place of a picture
 //   npm run posters -- --only <slug>    one post (made again even if it has a poster); several: --only a,b,c
-//   npm run posters -- --style comic    the comic style (cartoon planets, sunburst, outlined panel: tools/poster-comic.mjs)
+//   npm run posters -- --style comic    the niche style: NASA planet photos and a picture for the topic (tools/poster-comic.mjs)
 //   npm run posters -- --dry            list what would be made, change nothing
 //
 // A post "has no picture" when its card in blog/index.html uses /assets/logo-sun.jpg with the post's title as alt text
