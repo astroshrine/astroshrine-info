@@ -134,8 +134,12 @@ body{overflow-x:clip;container-type:inline-size}
 @media (min-width:1024px){
   .b-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   .b-card:first-child{flex-direction:row}
-  .b-card:first-child > a:first-child{flex:0 0 60%;aspect-ratio:auto;min-height:320px}
-  .b-card:first-child .b-card-in{padding:30px 36px;justify-content:center}
+  /* the picture keeps the posters' own shape (1200x630) and fills its side; the text is kept short enough to fit beside it */
+  .b-card:first-child > a:first-child{flex:0 0 62%;aspect-ratio:40/21;min-height:0}
+  .b-card:first-child > a:first-child img:not([src$="/logo-sun.jpg"]){object-fit:cover;object-position:30% 50%}
+  .b-card:first-child .b-card-in{padding:22px 30px;justify-content:center}
+  .b-card:first-child h2{font-size:clamp(20px,1.75vw,24px);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  .b-card:first-child p:not(.b-cat){font-size:15.5px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
   .b-card:nth-child(3n+2):last-child{grid-column:3 / span 2}
   .b-card:nth-child(3n+2):nth-last-child(2){grid-column:2 / span 2}
 }
