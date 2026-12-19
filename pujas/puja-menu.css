@@ -7,27 +7,35 @@
 .nav-links li.has-mega>a .ph-caret-down{font-size:12px;transition:transform .15s}
 .nav-links li.has-mega.open>a{background:rgba(242,202,80,.16)}
 .nav-links li.has-mega.open>a .ph-caret-down{transform:rotate(180deg)}
-.mega{display:none;position:absolute;right:-250px;top:calc(100% + 10px);z-index:70;width:min(720px,94vw);max-height:62vh;overflow:auto;
-    background:#fff;border-radius:14px;box-shadow:0 14px 40px rgba(12,35,64,.25);padding:12px 14px;
-    grid-template-columns:repeat(3,1fr);gap:4px 14px;text-align:left}
-.has-mega.open .mega{display:grid}
+.mega{display:none;position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 10px);z-index:70;width:min(360px,94vw);max-height:72vh;overflow:auto;
+    background:#fff;border-radius:14px;box-shadow:0 14px 40px rgba(12,35,64,.25);padding:10px;text-align:left}
+.has-mega.open .mega{display:block}
 .mega *{white-space:normal!important;font-family:Mukta,'Tiro Devanagari Hindi',sans-serif}
 .nav-links .mega a{border-radius:8px;box-shadow:none;background:none}
-.nav-links .mega a.mg-p{display:flex;justify-content:space-between;align-items:baseline;gap:6px;padding:3px 6px;color:#0C2340;font-weight:500;font-size:13px;line-height:1.5}
+.nav-links .mega a.mg-temple{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;
+    background:linear-gradient(120deg,#0C2340,#1d4278);color:#fff;margin-bottom:6px}
+.nav-links .mega a.mg-temple:hover{background:linear-gradient(120deg,#0C2340,#24508f);color:#fff}
+.mg-temple b{font:700 14px Martel,'Tiro Devanagari Hindi',serif}
+.mg-temple em{font-style:normal;font-weight:600;color:#F8E08F;font-size:12.5px}
+/* a category: a row to click, then its pujas under it */
+.mg-cat{border-bottom:1px solid #EDE7D6}
+.mg-cat-btn{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;padding:10px 10px;border-radius:8px;cursor:pointer;color:#0C2340;font:700 14.5px Mukta,'Tiro Devanagari Hindi',sans-serif}
+.mg-cat-btn:hover,.mg-cat.open .mg-cat-btn{background:#F8F4E9}
+.mg-cat-btn:focus-visible{outline:2px solid #C45C26;outline-offset:1px}
+.mg-cat-btn span{flex:1}
+.mg-cat-btn small{background:#F8F4E9;color:#8a7a55;border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:600}
+.mg-cat.open .mg-cat-btn small{background:#fff}
+.mg-cat-btn .ph-caret-down{color:#C45C26;transition:transform .15s}
+.mg-cat.open .mg-cat-btn .ph-caret-down{transform:rotate(180deg)}
+.mg-list{display:none;padding:4px 0 8px 6px}
+.mg-cat.open .mg-list{display:block}
+.nav-links .mega a.mg-p{display:flex;justify-content:space-between;align-items:baseline;gap:6px;padding:4px 8px;color:#0C2340;font-weight:500;font-size:13.5px;line-height:1.5}
 .nav-links .mega a.mg-p span{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
 .nav-links .mega a.mg-p:hover,.nav-links .mega a.mg-p[aria-current]{background:#F8F4E9;color:#0C2340}
 .nav-links .mega a.mg-p[aria-current]{font-weight:700;box-shadow:inset 3px 0 0 #C45C26}
 .nav-links .mega a.mg-p small{color:#8a7a55;font-weight:400;font-size:11px;flex:none}
-.nav-links .mega a.mg-temple{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;
-    background:linear-gradient(120deg,#0C2340,#1d4278);color:#fff;margin-bottom:4px}
-.nav-links .mega a.mg-temple:hover{background:linear-gradient(120deg,#0C2340,#24508f);color:#fff}
-.mg-temple b{font:700 14px Martel,'Tiro Devanagari Hindi',serif}
-.mg-temple em{font-style:normal;font-weight:600;color:#F8E08F;font-size:12.5px}
-.mega h4{font-size:11.5px;font-weight:700;color:#C45C26;letter-spacing:.04em;margin:6px 0 2px;padding:0 6px}
-.mega .mg-note{grid-column:1/-1;font-size:11.5px;color:#4F5D73;margin:6px 0 0;padding:0 6px}
-.nav-links .mega a.mg-all{grid-column:1/-1;justify-self:start;color:#C45C26;font-weight:700;font-size:13px;padding:2px 6px}
+.nav-links .mega a.mg-all{display:inline-block;color:#C45C26;font-weight:700;font-size:13px;padding:8px 10px 2px}
 @media (max-width:960px){
     .mega,.has-mega.open .mega{display:none}
     .nav-links li.has-mega>a .ph-caret-down{display:none}
 }
-@media (min-width:961px) and (max-width:1200px){ .mega{right:-200px} }
