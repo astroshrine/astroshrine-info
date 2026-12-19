@@ -7,6 +7,7 @@
 // Sources, in tools/pujas/:
 //   pujas.json            the pujas live on shrimahakaldham.com: id + mahakalSlug (booking link), category, price
 //   content/<id>.hi.json  the article, in Hindi (the pages' own language)
+//                         (optional "beforeHeading" + "before": [[q, a]]: the owner's "before you book" questions, answered)
 //   content/<id>.<code>.json  the same article in another of the site's 12 languages
 //   ui.<code>.json        the pages' shared words (headings, buttons, menu) per language
 // It writes the pages, their translations pujas/i18n/<page>.<code>.json (read by pujas/puja-i18n.js), the header
@@ -30,9 +31,13 @@ const txt = s => esc(s).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
 const rs = n => "₹" + Number(n).toLocaleString("en-IN");
 const ld = o => JSON.stringify({ "@context": "https://schema.org", "@graph": o }, null, 2).replace(/</g, "\\u003c");
 
-const { pujas: PUJAS, categories: CATS } = json(join(SRC, "pujas.json"));
+const { pujas: BOOKABLE, categories: CATS, info: INFO_ALL = [] } = json(join(SRC, "pujas.json"));
 const UI = Object.fromEntries(CODES.filter(c => existsSync(join(SRC, `ui.${c}.json`))).map(c => [c, json(join(SRC, `ui.${c}.json`))]));
 const content = (id, code) => { const f = join(SRC, "content", `${id}.${code}.json`); return existsSync(f) ? json(f) : null; };
+// information pages (not bookable) are built once their Hindi article exists
+const INFO = INFO_ALL.filter(p => existsSync(join(SRC, "content", `${p.id}.hi.json`)));
+const PUJAS = [...BOOKABLE, ...INFO];
+const isInfo = p => p.related !== undefined;
 const C = Object.fromEntries(PUJAS.map(p => [p.id, Object.fromEntries(CODES.map(c => [c, content(p.id, c)]).filter(([, v]) => v))]));
 for (const p of PUJAS) if (!C[p.id].hi) throw new Error(`tools/pujas/content/${p.id}.hi.json is missing (${p.en})`);
 // a puja's name in a language: its article's, else the Hindi one
@@ -110,6 +115,7 @@ const article = (p, code) => {
     const c = C[p.id][code], u = UI[code], { blocks, t } = renderer();
     const cat = CATS.find(x => x[0] === p.cat);
     const same = PUJAS.filter(x => x.cat === p.cat);
+    const rel = isInfo(p) ? BOOKABLE.find(x => x.id === p.related) : null;
     const i = PUJAS.indexOf(p), prev = PUJAS[(i - 1 + PUJAS.length) % PUJAS.length], next = PUJAS[(i + 1) % PUJAS.length];
     const name = txt(c.name), price = rs(p.price);
     const bookIcon = `<i class="ph ph-calendar-check" aria-hidden="true"></i> `;
@@ -118,18 +124,20 @@ const article = (p, code) => {
     <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "a", esc(u.pujas), ' href="/pujas"')} <span>›</span> ${t("cr.cat", "a", esc(u["cat_" + p.cat]), ` href="/pujas#${p.cat}"`)}</nav>
     ${t("h1", "h1", name)}
     ${t("lead", "p", txt(c.lead), ' class="pj-lead"')}
-    <div class="pj-meta">${t("m.price", "span", `${esc(u.dakshina)} ${price}`)}${p.plain ? "" : t("m.temple", "span", esc(u.temple))}${t("m.pv", "span", esc(u.photoVideo))}</div>
-    ${t("book1", "a", bookIcon + esc(u.bookTop), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}
+    ${isInfo(p) ? `<div class="pj-meta">${t("m.info", "span", esc(u.infoPill))}</div>` : `<div class="pj-meta">${t("m.price", "span", `${esc(u.dakshina)} ${price}`)}${p.plain ? "" : t("m.temple", "span", esc(u.temple))}${t("m.pv", "span", esc(u.photoVideo))}</div>
+    ${t("book1", "a", bookIcon + esc(u.bookTop), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}`}
 </div>
     <figure class="pj-fig"><img src="${imgOf(p)}" alt="${esc(c.name)}" width="${p.img[0]}" height="${p.img[1]}"></figure>
 </div></section>
 <div class="pj-main">
 <article>
     ${t("h.what", "h2", esc(u.h_what))}
-    ${c.what.map((s, k) => t(`what.${k}`, "p", txt(s))).join("\n    ")}
+    ${c.what.map((s, k) => t(`what.${k}`, "p", txt(s))).join("\n    ")}${c.before ? `
+    ${t("h.before", "h2", txt(c.beforeHeading))}
+    <div class="pj-faq pj-before">${c.before.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`before.${k}.q`, "summary", txt(q))}${t(`before.${k}.a`, "p", txt(a))}</details>`).join("")}</div>` : ""}
     ${t("h.who", "h2", txt(c.whoHeading))}
     <ul>${c.who.map((s, k) => t(`who.${k}`, "li", txt(s))).join("")}</ul>
-    ${t("h.vidhi", "h2", esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
+    ${t("h.vidhi", "h2", isInfo(p) ? txt(c.vidhiHeading) : esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
     <ol class="pj-steps">${c.vidhi.map((s, k) => t(`vidhi.${k}`, "li", txt(s))).join("")}</ol>
     ${t("h.benefits", "h2", esc(u.h_benefits))}
     <ul>${c.benefits.map((s, k) => t(`ben.${k}`, "li", txt(s))).join("")}</ul>
@@ -137,8 +145,10 @@ const article = (p, code) => {
     ${t("when", "p", txt(c.when))}
     ${t("h.faq", "h2", esc(u.h_faq))}
     <div class="pj-faq">${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
-    <div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
-        ${t("book2", "a", bookIcon + esc(u.bookBtn), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}</div>
+    ${isInfo(p) ? `${t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
+    <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(nameOf(rel, code)))}</div>
+        ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${pathOf(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
+        ${t("book2", "a", bookIcon + esc(u.bookBtn), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}</div>`}
     <nav class="pj-pn" aria-label="More pujas">
         <a href="${pathOf(prev)}">${t("pn.prev", "span", esc(u.prev))}${t("pn.prevName", "small", txt(nameOf(prev, code)))}</a>
         <a class="pj-next" href="${pathOf(next)}">${t("pn.next", "span", esc(u.next))}${t("pn.nextName", "small", txt(nameOf(next, code)))}</a>
@@ -168,12 +178,12 @@ const index = (code) => {
     ${t("temple", "a", esc(u.templeSite), ' class="pj-temple" href="https://shrimahakaldham.com/temple" target="_blank" rel="noopener"')}
 </div></section>
 <div class="pj-list">
-${CATS.map(([key]) => `    <section id="${key}">
+${CATS.filter(([key]) => PUJAS.some(p => p.cat === key)).map(([key]) => `    <section id="${key}">
     ${t(`h.${key}`, "h2", esc(u["cat_" + key]))}
     <div class="pj-cards">
 ${PUJAS.filter(p => p.cat === key).map(p => {
         const c = C[p.id][code] || C[p.id].hi;
-        return `        <a class="pj-card" href="${pathOf(p)}"><img src="${imgOf(p)}" alt="" width="${p.img[0]}" height="${p.img[1]}" loading="lazy">${t(`n.${p.id}`, "h3", txt(c.name))}${t(`l.${p.id}`, "p", txt(c.lead))}<small>${t(`more.${p.id}`, "span", esc(u.readMore))}<b>${rs(p.price)}</b></small></a>`;
+        return `        <a class="pj-card" href="${pathOf(p)}"><img src="${imgOf(p)}" alt="" width="${p.img[0]}" height="${p.img[1]}" loading="lazy">${t(`n.${p.id}`, "h3", txt(c.name))}${t(`l.${p.id}`, "p", txt(c.lead))}<small>${t(`more.${p.id}`, "span", esc(u.readMore))}${isInfo(p) ? t(`info.${p.id}`, "b", esc(u.infoPill)) : `<b>${rs(p.price)}</b>`}</small></a>`;
     }).join("\n")}
     </div>
     </section>`).join("\n")}
@@ -198,7 +208,7 @@ for (const p of PUJAS) {
             { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + path, image: SITE + imgOf(p),
               author: { "@type": "Organization", name: "AstroShrine" }, publisher: { "@type": "Organization", name: "AstroShrine", logo: { "@type": "ImageObject", url: `${SITE}/assets/logo.png` } } },
             { "@type": "BreadcrumbList", itemListElement: [["होम", "/"], ["पूजा", "/pujas"], [c.name, path]].map(([name, item], k) => ({ "@type": "ListItem", position: k + 1, name, item: SITE + item })) },
-            { "@type": "FAQPage", mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+            { "@type": "FAQPage", mainEntity: [...(c.before || []), ...c.faq].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
         ],
     }));
     for (const code of CODES) if (code !== "hi" && C[p.id][code] && UI[code]) { writeDict(p.slug, code, article(p, code).blocks); dicts++; }
@@ -217,8 +227,8 @@ for (const p of PUJAS) {
 const per = f => Object.fromEntries(CODES.map(code => [code, f(code)]).filter(([, v]) => v));
 writeFileSync(join(OUT, "menu.json"), JSON.stringify({
     ui: Object.fromEntries(["temple", "menuTempleOpen", "allPujas"].map(k => [k, per(code => UI[code] && UI[code][k])])),
-    categories: CATS.map(([key]) => ({ key, names: per(code => UI[code] && UI[code]["cat_" + key]) })),
-    pujas: PUJAS.map(p => ({ slug: p.slug, cat: p.cat, price: p.price, names: per(code => C[p.id][code] && C[p.id][code].name) })),
+    categories: CATS.filter(([key]) => PUJAS.some(p => p.cat === key)).map(([key]) => ({ key, names: per(code => UI[code] && UI[code]["cat_" + key]) })),
+    pujas: PUJAS.map(p => ({ slug: p.slug, cat: p.cat, price: p.price || null, names: per(code => C[p.id][code] && C[p.id][code].name) })),
 }) + "\n");
 
 // ─── sitemap ─────────────────────────────────────────────────────────────────────────

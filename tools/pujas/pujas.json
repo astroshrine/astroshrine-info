@@ -1,5 +1,5 @@
 {
- "_note": "The pujas live on shrimahakaldham.com (admin list of 19 Dec 2026). id and mahakalSlug make the booking link https://shrimahakaldham.com/product_details/<id>/<mahakalSlug>; price is the discount price charged there. slug is this site's page: /pujas/<slug>. plain: true leaves the temple out of the page's own words (heading and label); the booking band stays.",
+ "_note": "The pujas live on shrimahakaldham.com (admin list of 19 Dec 2026). id and mahakalSlug make the booking link https://shrimahakaldham.com/product_details/<id>/<mahakalSlug>; price is the discount price charged there. slug is this site's page: /pujas/<slug>. plain: true leaves the temple out of the page's own words (heading and label); the booking band stays. info: pages for pujas, doshas and yogas NOT bookable at Shri Mahakal Dham; no Book button, they point to the related bookable puja. Their photos reuse Mahakal Dham's own (a live puja's or the temple site's).",
  "categories": [
   [
    "kundali",
@@ -15,6 +15,21 @@
    "purpose",
    "उद्देश्य अनुसार पूजा",
    "Pujas by Purpose"
+  ],
+  [
+   "info_puja",
+   "अन्य पूजा एवं अनुष्ठान (जानकारी)",
+   "Other Pujas and Rituals (information)"
+  ],
+  [
+   "info_dosh",
+   "कुंडली दोष एवं योग (जानकारी)",
+   "Kundali Doshas and Yogas (information)"
+  ],
+  [
+   "info_nakshatra",
+   "नक्षत्र शांति (जानकारी)",
+   "Nakshatra Shanti (information)"
   ]
  ],
  "pujas": [
@@ -603,6 +618,958 @@
     1000
    ],
    "plain": true
+  }
+ ],
+ "info": [
+  {
+   "id": 1001,
+   "slug": "guru-grah-shanti-puja",
+   "cat": "info_puja",
+   "related": 61,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1002,
+   "slug": "navgrah-shanti-puja",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1003,
+   "slug": "navgrah-havan",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    1000,
+    563
+   ]
+  },
+  {
+   "id": 1004,
+   "slug": "navgrah-mantra-jaap",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    666,
+    1000
+   ]
+  },
+  {
+   "id": 1005,
+   "slug": "navgrah-kavach-path",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    562,
+    1000
+   ]
+  },
+  {
+   "id": 1006,
+   "slug": "navgrah-stotra-path",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    1000,
+    563
+   ]
+  },
+  {
+   "id": 1007,
+   "slug": "surya-arghya",
+   "cat": "info_puja",
+   "related": 7,
+   "img": [
+    560,
+    315
+   ]
+  },
+  {
+   "id": 1008,
+   "slug": "aditya-hriday-stotra",
+   "cat": "info_puja",
+   "related": 7,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1009,
+   "slug": "surya-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 7,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1010,
+   "slug": "chandra-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1011,
+   "slug": "mangal-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1012,
+   "slug": "budh-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 23,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1013,
+   "slug": "guru-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 61,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1014,
+   "slug": "shukra-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 2,
+   "img": [
+    500,
+    550
+   ]
+  },
+  {
+   "id": 1015,
+   "slug": "shani-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 11,
+   "img": [
+    1000,
+    650
+   ]
+  },
+  {
+   "id": 1016,
+   "slug": "rahu-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 13,
+   "img": [
+    497,
+    575
+   ]
+  },
+  {
+   "id": 1017,
+   "slug": "ketu-beej-mantra-jaap",
+   "cat": "info_puja",
+   "related": 14,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1018,
+   "slug": "pitru-dosh-puja",
+   "cat": "info_puja",
+   "related": 20,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1019,
+   "slug": "pitru-tarpan",
+   "cat": "info_puja",
+   "related": 59,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1020,
+   "slug": "amavasya-shanti-puja",
+   "cat": "info_puja",
+   "related": 59,
+   "img": [
+    1000,
+    563
+   ]
+  },
+  {
+   "id": 1021,
+   "slug": "grahan-dosh-puja",
+   "cat": "info_puja",
+   "related": 7,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1022,
+   "slug": "surya-grahan-dosh",
+   "cat": "info_puja",
+   "related": 7,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1023,
+   "slug": "chandra-grahan-dosh",
+   "cat": "info_puja",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1024,
+   "slug": "grah-peeda-nivaran-puja",
+   "cat": "info_puja",
+   "related": 51,
+   "img": [
+    1000,
+    563
+   ]
+  },
+  {
+   "id": 1025,
+   "slug": "shani-tailabhishek",
+   "cat": "info_puja",
+   "related": 11,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1026,
+   "slug": "angarak-yog",
+   "cat": "info_dosh",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1027,
+   "slug": "vish-yog",
+   "cat": "info_dosh",
+   "related": 11,
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 1028,
+   "slug": "kemdrum-yog",
+   "cat": "info_dosh",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1029,
+   "slug": "purnima-shanti-puja",
+   "cat": "info_puja",
+   "related": 32,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1101,
+   "slug": "kalpash-yog",
+   "cat": "info_dosh",
+   "related": 18,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1102,
+   "slug": "shakat-yog",
+   "cat": "info_dosh",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1103,
+   "slug": "nirdhan-yog",
+   "cat": "info_dosh",
+   "related": 45,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1104,
+   "slug": "balarisht-dosh",
+   "cat": "info_dosh",
+   "related": 52,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1105,
+   "slug": "kaldand-yog",
+   "cat": "info_dosh",
+   "related": 47,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1106,
+   "slug": "brahmahatya-dosh",
+   "cat": "info_dosh",
+   "related": 20,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1107,
+   "slug": "stri-shap-dosh",
+   "cat": "info_dosh",
+   "related": 16,
+   "img": [
+    768,
+    432
+   ]
+  },
+  {
+   "id": 1108,
+   "slug": "matru-shap-dosh",
+   "cat": "info_dosh",
+   "related": 16,
+   "img": [
+    768,
+    432
+   ]
+  },
+  {
+   "id": 1109,
+   "slug": "guru-shap-dosh",
+   "cat": "info_dosh",
+   "related": 61,
+   "img": [
+    750,
+    1000
+   ]
+  },
+  {
+   "id": 1110,
+   "slug": "matru-dosh",
+   "cat": "info_dosh",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1111,
+   "slug": "bhratru-dosh",
+   "cat": "info_dosh",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1112,
+   "slug": "stri-purush-dosh",
+   "cat": "info_dosh",
+   "related": 21,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1113,
+   "slug": "guru-dosh",
+   "cat": "info_dosh",
+   "related": 61,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1114,
+   "slug": "grah-yuddh-dosh",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1115,
+   "slug": "kendradhipati-dosh",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1116,
+   "slug": "trik-bhav-dosh",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1117,
+   "slug": "shani-mangal-yog",
+   "cat": "info_dosh",
+   "related": 11,
+   "img": [
+    1000,
+    650
+   ]
+  },
+  {
+   "id": 1118,
+   "slug": "grah-badha-yog",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1119,
+   "slug": "gan-dosh",
+   "cat": "info_dosh",
+   "related": 53,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1120,
+   "slug": "yoni-dosh",
+   "cat": "info_dosh",
+   "related": 53,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1121,
+   "slug": "grah-maitri-dosh",
+   "cat": "info_dosh",
+   "related": 46,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1122,
+   "slug": "panchak-dosh",
+   "cat": "info_dosh",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1123,
+   "slug": "dishashool-dosh",
+   "cat": "info_dosh",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1124,
+   "slug": "bhaum-dosh",
+   "cat": "info_dosh",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1125,
+   "slug": "bhumi-dosh",
+   "cat": "info_dosh",
+   "related": 6,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1126,
+   "slug": "vyapar-badha-yog",
+   "cat": "info_dosh",
+   "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1127,
+   "slug": "bhagya-badha-yog",
+   "cat": "info_dosh",
+   "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1128,
+   "slug": "dhan-yog-bhang",
+   "cat": "info_dosh",
+   "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1129,
+   "slug": "mrityu-yog",
+   "cat": "info_dosh",
+   "related": 36,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1130,
+   "slug": "arisht-yog",
+   "cat": "info_dosh",
+   "related": 52,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1131,
+   "slug": "ketu-mahadasha-shanti",
+   "cat": "info_dosh",
+   "related": 14,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1132,
+   "slug": "mangal-mahadasha-peeda",
+   "cat": "info_dosh",
+   "related": 8,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1133,
+   "slug": "chandra-peeda-yog",
+   "cat": "info_dosh",
+   "related": 9,
+   "img": [
+    225,
+    225
+   ]
+  },
+  {
+   "id": 1134,
+   "slug": "shashtashtak-dosh",
+   "cat": "info_dosh",
+   "related": 53,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1135,
+   "slug": "vivah-vilamb-yog",
+   "cat": "info_dosh",
+   "related": 3,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1136,
+   "slug": "panchak-mrityu-dosh",
+   "cat": "info_dosh",
+   "related": 59,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1137,
+   "slug": "rinanubandh-dosh",
+   "cat": "info_dosh",
+   "related": 27,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1138,
+   "slug": "rajyog-bhang",
+   "cat": "info_dosh",
+   "related": 51,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1139,
+   "slug": "lakshmi-dosh",
+   "cat": "info_dosh",
+   "related": 30,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1140,
+   "slug": "chakra-dosh",
+   "cat": "info_dosh",
+   "related": 4,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1201,
+   "slug": "ashwini-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1202,
+   "slug": "bharani-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1203,
+   "slug": "krittika-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1204,
+   "slug": "rohini-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1205,
+   "slug": "mrigashira-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1206,
+   "slug": "ardra-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1207,
+   "slug": "punarvasu-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1208,
+   "slug": "pushya-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1209,
+   "slug": "ashlesha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1210,
+   "slug": "magha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1211,
+   "slug": "purva-phalguni-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1212,
+   "slug": "uttara-phalguni-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1213,
+   "slug": "hasta-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1214,
+   "slug": "chitra-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1215,
+   "slug": "swati-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1216,
+   "slug": "vishakha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1217,
+   "slug": "anuradha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1218,
+   "slug": "jyeshtha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1219,
+   "slug": "purvashadha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1220,
+   "slug": "uttarashadha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1221,
+   "slug": "shravana-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1222,
+   "slug": "dhanishtha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1223,
+   "slug": "shatabhisha-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1224,
+   "slug": "purva-bhadrapada-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1225,
+   "slug": "uttara-bhadrapada-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 1,
+   "img": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "id": 1226,
+   "slug": "revati-nakshatra-shanti",
+   "cat": "info_nakshatra",
+   "related": 22,
+   "img": [
+    1000,
+    1000
+   ]
   }
  ]
 }
