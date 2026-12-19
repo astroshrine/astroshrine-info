@@ -160,3 +160,6 @@ body{overflow-x:clip;container-type:inline-size}
   .b-index-head *,.b-index-head *::before,.b-card,.b-card *,.b-card::before,.b-card::after,.b-card *::before,.b-card *::after{animation:none!important;transition:none!important}
   .b-index-head h1{background-position:50% 0}
 }
+.b-index-head .b-count{display:inline-block;margin:18px auto 0;padding:6px 16px;border:1px solid rgba(240,193,75,.45);border-radius:999px;background:rgba(240,193,75,.1);color:#f0c14b;font-weight:600;font-size:14px;letter-spacing:.02em}
+.b-index-head .b-count::before{content:none}
+.b-index-head .b-count[hidden]{display:none}
