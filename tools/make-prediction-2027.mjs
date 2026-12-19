@@ -75,6 +75,7 @@ const RASHIS = ["मेष", "वृषभ", "मिथुन", "कर्क", 
 const house = (planetSign, rashi) => (planetSign - rashi + 12) % 12 + 1;
 const SADE = { 10: "अंतिम चरण", 11: "मध्य चरण", 0: "प्रथम चरण" }; // Saturn in Meen
 const SADE_MESH = { 11: "अंतिम चरण", 0: "मध्य चरण", 1: "प्रथम चरण" }; // Saturn in Mesh
+const HOROSCOPE_EN = ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces"]; // /horoscope-2027/<sign>, from make-horoscope-2027.mjs
 const READING = [
     ["मेष", "वर्ष के मध्य में शनि आपकी ही राशि में आएँगे (जून-अक्टूबर) और यहाँ वे नीच के होते हैं, इसलिए धैर्य, सेहत की नियमितता और ज़िम्मेदारी की परीक्षा का समय माना जाता है। अच्छी बात यह है कि उच्च के गुरु चौथे भाव से घर, वाहन और माता से जुड़े सुख को और सिंह में पाँचवें भाव से पढ़ाई, संतान और प्रेम को सहारा देते हैं। दसवें भाव का राहु करियर में महत्वाकांक्षा बढ़ाता है।", "जनवरी-जून और जुलाई-नवंबर (गुरु)", "जून-अक्टूबर (शनि लग्न पर)"],
     ["वृषभ", "शनि साल के बड़े हिस्से में ग्यारहवें भाव से लाभ, बड़े नेटवर्क और पुरानी मेहनत का फल देते हैं। जून-अक्टूबर में शनि बारहवें भाव में आते हैं, जिससे साढ़ेसाती का पहला चरण शुरू होता है: खर्च और विदेश से जुड़े काम बढ़ सकते हैं। गुरु तीसरे से चौथे और नवंबर से पाँचवें भाव में आते हैं, जो घर-परिवार और फिर पढ़ाई व संतान के लिए अनुकूल माना जाता है।", "जनवरी-मई और नवंबर-दिसंबर", "जून-अक्टूबर (खर्च पर नियंत्रण)"],
@@ -123,10 +124,11 @@ const rashiTable = `<div class="gc-table-wrap"><table class="gc-table gc-rashi">
     </table></div>`;
 
 const rashiCards = `<div class="gc-rashis">
-        ${READING.map(([name, text, good, care]) => `<article class="gc-rashi-card">
+        ${READING.map(([name, text, good, care], i) => `<article class="gc-rashi-card">
             <h3>${name}</h3>
             <p>${text}</p>
             <p class="gc-when"><span><i class="ph ph-sun" aria-hidden="true"></i> अनुकूल: ${good}</span><span><i class="ph ph-warning-circle" aria-hidden="true"></i> सावधानी: ${care}</span></p>
+            <a class="sv-link" href="/horoscope-2027/${HOROSCOPE_EN[i]}">${name} राशिफल 2027 विस्तार से &rarr;</a>
         </article>`).join("\n        ")}
     </div>`;
 

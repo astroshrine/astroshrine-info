@@ -3775,6 +3775,11 @@
       "source": "/blog/your-time-is-going",
       "destination": "/blog/chandrayaan-the-rise-of-the-moon-in-pisces-and-the-factors-of-mental-disturbance",
       "type": 301
+    },
+    {
+      "source": "/horoscope-2027",
+      "destination": "/2027-predictions#gc-rashi",
+      "type": 301
     }
   ]
 }

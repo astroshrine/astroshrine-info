@@ -106,3 +106,14 @@
 .gc-author i{font-size:44px;color:var(--sindoor)}
 .gc-author b{display:block}
 .gc-author small{color:var(--muted)}
+
+/* /horoscope-2027/<sign> (tools/make-horoscope-2027.mjs) */
+.hz-months td:nth-child(2),.hz-months td:nth-child(3),.hz-months td:nth-child(4){text-align:center}
+.hz-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.hz-good{background:#E7F6EC;color:#1E6B3A}
+.hz-mixed{background:#FFF6E5;color:#8A5A00}
+.hz-care{background:#FDECEA;color:#9B2C22}
+.hz-signs{display:flex;flex-wrap:wrap;gap:8px}
+.hz-sign{padding:6px 14px;border-radius:999px;background:#FFF6E5;border:1px solid var(--chandan-soft);text-decoration:none;color:inherit;font-size:15px}
+.hz-sign:hover{border-color:var(--sindoor);color:var(--sindoor)}
+.gc-rashi-card .sv-link{display:inline-block;margin-top:10px;font-weight:600}
