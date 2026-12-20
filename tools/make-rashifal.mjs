@@ -160,6 +160,7 @@ const page = ({ L, path, twin, title, description, body, jsonld, sky }) => `<!DO
     <script type="application/ld+json">
 ${ld(jsonld)}
     </script>
+    <script src="/track.js" defer></script>
 </head>
 
 <body>

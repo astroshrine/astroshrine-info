@@ -170,6 +170,7 @@ const doc = ({ path, title, description, ogType, graph, source, hero, main }) =>
     <script type="application/ld+json">
 ${ld({ "@context": "https://schema.org", "@graph": graph })}
     </script>
+    <script src="/track.js" defer></script>
 </head>
 
 <body>
