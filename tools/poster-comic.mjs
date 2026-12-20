@@ -398,7 +398,38 @@ function palmArt(line) {
 }
 
 // the pictures for these niches; null when the title is none of them
+// Gemstones (रत्न): a faceted stone in its own colour; pearl, coral and cat's eye as smooth cabochons
+const GEM = { "माणिक": ["#D8193A", "sun"], "मोती": ["pearl", "moon"], "मूंगा": ["coral", "mars"], "पन्ना": ["#1FA35F", "mercury"], "पुखराज": ["#F4C430", "jupiter"],
+    "हीरा": ["#EAF7FF", "venus"], "नीलम": ["#2456D6", "saturn"], "लहसुनिया": ["cat", "ketu"] };
+function gem(x, y, k, col) {
+    const g = `<g transform="translate(${x} ${y}) scale(${k})">`;
+    if (col === "pearl") return `${g}<circle r="95" fill="#FBF6EC" stroke="${INK}" stroke-width="6"/><circle r="95" fill="url(#pearlSheen)"/><ellipse cx="-32" cy="-38" rx="30" ry="18" fill="#fff" opacity=".9"/><defs><radialGradient id="pearlSheen" cx=".35" cy=".3"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#E9D9C2" stop-opacity=".8"/></radialGradient></defs></g>`;
+    if (col === "coral" || col === "cat") {
+        const fill = col === "coral" ? "#E8603C" : "#B7A15A";
+        return `${g}<ellipse rx="120" ry="88" fill="${fill}" stroke="${INK}" stroke-width="6"/><ellipse cx="-38" cy="-36" rx="38" ry="18" fill="#fff" opacity=".45"/>${col === "cat" ? `<path d="M0 -84 Q-14 0 0 84" fill="none" stroke="#FFF7D6" stroke-width="10" stroke-linecap="round" opacity=".95"/>` : ""}</g>`;
+    }
+    const facets = "M-120 -30 L-70 -90 L70 -90 L120 -30 L0 120Z";
+    return `${g}<path d="${facets}" fill="${col}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M-120 -30 L120 -30 M-70 -90 L-40 -30 L0 -90 L40 -30 L70 -90 M-40 -30 L0 120 L40 -30" fill="none" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round" opacity=".55"/>
+      <path d="M-70 -90 L-40 -30 L-120 -30Z" fill="#fff" opacity=".35"/><path d="M0 -90 L40 -30 L-40 -30Z" fill="#fff" opacity=".2"/></g>`;
+}
+// Mulank (अंक ज्योतिष): the number in a big gold disc beside its planet
+const MULANK = ["sun", "moon", "jupiter", "rahu", "mercury", "venus", "ketu", "saturn", "mars"];
+const bigNum = (x, y, n) => `<g transform="translate(${x} ${y})"><circle r="100" fill="#F5C542" stroke="${INK}" stroke-width="6"/><circle r="84" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="3 9"/><text y="6" text-anchor="middle" dominant-baseline="central" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="120" fill="${INK}">${n}</text></g>`;
+// Pancha Mahapurusha: the planet in a kendra of the chart, crowned
+const MAHAPURUSH = [[/^रुचक योग/, "mars"], [/^भद्र योग/, "mercury"], [/^हंस योग/, "jupiter"], [/^मालव्य योग/, "venus"], [/^शश योग/, "saturn"]];
+
 function nicheArt(card, title, has) {
+    const KOOTA = [[/^वर्ण कूट/, 1], [/^वश्य कूट/, 2], [/^तारा कूट/, 3], [/^योनि कूट/, 4], [/^ग्रह मैत्री कूट/, 5], [/^गण कूट/, 6], [/^भकूट/, 7], [/^नाड़ी/, 8]];
+    for (const [re, pts] of KOOTA) if (re.test(title)) return { label: "कुंडली मिलान", svg: `${rings(-40, -10, 2.6)}${tag(150, 140, `${pts}/36`, "गुण")}${sparkle(-200, -165, 16)}${sparkle(180, -160, 12)}${sparkle(-190, 175, 10)}` };
+    for (const [re, p] of MAHAPURUSH) if (re.test(title)) return { label: "महापुरुष योग", svg: `${chartAt([1, 4, 7, 10])}${planet(p, 150, 120, 78)}${crown(165, -150, 55)}${sparkle(-205, -170, 14)}` };
+    const mk = title.match(/^मूलांक (\d)/);
+    if (mk) { const n = +mk[1]; return { label: "अंक ज्योतिष", svg: `${bigNum(-55, -25, n)}${planet(MULANK[n - 1], 125, 125, 78)}${sparkle(-205, 160, 14)}${sparkle(190, -170, 16)}` }; }
+    if (/^मूलांक और भाग्यांक/.test(title)) return { label: "अंक ज्योतिष", svg: `${bigNum(-95, -60, 1)}${bigNum(95, 85, 9)}${sparkle(170, -170, 16)}${sparkle(-200, 170, 12)}` };
+    const gk = Object.keys(GEM).find(k => title.startsWith(k + " रत्न"));
+    if (gk) { const [col, p] = GEM[gk]; return { label: "रत्न गाइड", svg: `${gem(-25, -10, 1.25, col)}${planet(p, 150, 140, 62)}${sparkle(-200, -165, 16)}${sparkle(185, -150, 12)}${sparkle(-190, 175, 10)}` }; }
+    if (/^उपरत्न/.test(title)) return { label: "रत्न गाइड", svg: `${gem(-110, -40, 0.75, "#8E5BD6")}${gem(95, -60, 0.7, "#3FC1C9")}${gem(0, 110, 0.8, "#F08A24")}${sparkle(185, 150, 14)}${sparkle(-195, 160, 12)}` };
+    if (/^असली रत्न/.test(title)) return { label: "रत्न गाइड", svg: `${gem(-40, -10, 1.15, "#2456D6")}${tag(150, 140, "✓", "असली")}${sparkle(-200, -165, 16)}${sparkle(185, -150, 12)}` };
     for (const [re, draw] of YOGA_ART) if (re.test(title)) return { label: "योग गाइड", svg: draw() };
     if (/^तिथि क्या है/.test(title)) {
         const fs = [0.06, 0.25, 0.5, 0.75, 1];
