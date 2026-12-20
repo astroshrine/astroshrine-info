@@ -52,6 +52,11 @@
       "type": 302
     },
     {
+      "source": "/horoscope-2027",
+      "destination": "/2027-predictions#gc-rashi",
+      "type": 301
+    },
+    {
       "source": "/blog/aarti-of-lord-shri-badrinath-ji",
       "destination": "/blog/including-the-aarti-of-shri-durga-ji-here-are-the-10-aartis",
       "type": 301
@@ -3774,11 +3779,6 @@
     {
       "source": "/blog/your-time-is-going",
       "destination": "/blog/chandrayaan-the-rise-of-the-moon-in-pisces-and-the-factors-of-mental-disturbance",
-      "type": 301
-    },
-    {
-      "source": "/horoscope-2027",
-      "destination": "/2027-predictions#gc-rashi",
       "type": 301
     }
   ]

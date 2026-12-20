@@ -4,6 +4,8 @@
 // bodies, are drawn as an eclipse and a comet.
 // The picture and the small label above the title come from the title:
 //   "<ग्रह> <n> भाव में" → a Kundli chart with that house lit and the planet sitting in it   label "ग्रह और भाव"
+//   "लग्नेश <n> भाव में" → the chart with लग्न in the top house and a crown in house n          label "लग्नेश और भाव"
+//   "कुंडली का <n> भाव" → the chart with that house lit and numbered, and the house's karaka    label "भाव गाइड"
 //   नक्षत्र  → the Moon, the nakshatra's ruling planet, its stars and its number (n / 27)       label "नक्षत्र गाइड"
 //   लग्न     → the sign's badge and the Sun rising over the horizon                             label "लग्न गाइड"
 //   महादशा   → the planet and its Vimshottari years                                             label "महादशा गाइड"
@@ -40,6 +42,14 @@ const NAKSHATRAS = ["अश्विनी", "भरणी", "कृत्ति
 const ORDINALS = [["पहले", "प्रथम"], ["दूसरे", "द्वितीय"], ["तीसरे", "तृतीय"], ["चौथे", "चतुर्थ"], ["पांचवें", "पाँचवें", "पंचम"],
     ["छठे", "षष्ठ"], ["सातवें", "सप्तम"], ["आठवें", "अष्टम"], ["नौवें", "नवम"], ["दसवें", "दशम"], ["ग्यारहवें", "एकादश"], ["बारहवें", "द्वादश"]];
 const LORDS = ["ketu", "venus", "sun", "moon", "mars", "rahu", "jupiter", "saturn", "mercury"];
+// "कुंडली का पहला भाव" and so on, and the main karaka of each house (1 Sun, 2 Jupiter, 3 Mars, 4 Moon, 5 Jupiter,
+// 6 Mars, 7 Venus, 8 Saturn, 9 Jupiter, 10 Sun, 11 Jupiter, 12 Saturn)
+const BHAV = [["पहला"], ["दूसरा"], ["तीसरा"], ["चौथा"], ["पांचवां", "पाँचवाँ", "पांचवाँ"], ["छठा"], ["सातवां", "सातवाँ"],
+    ["आठवां", "आठवाँ"], ["नौवां", "नौवाँ"], ["दसवां", "दसवाँ"], ["ग्यारहवां", "ग्यारहवाँ"], ["बारहवां", "बारहवाँ"]];
+const KARAKA = ["sun", "jupiter", "mars", "moon", "jupiter", "mars", "venus", "saturn", "jupiter", "sun", "jupiter", "saturn"];
+// the Lagna lord's mark: a small gold crown, centred at (x, y) and about 2r wide
+const crown = (x, y, r) => `<g transform="translate(${x} ${y + r * 0.05}) scale(${r / 125})"><path d="M-120 40 L-120 -60 L-60 -10 L0 -90 L60 -10 L120 -60 L120 40Z" fill="#F5C542" stroke="${INK}" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="-125" y="40" width="250" height="38" rx="8" fill="#FF9F1C" stroke="${INK}" stroke-width="10"/>${[[-120, -60], [0, -90], [120, -60]].map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="16" fill="#EF5B35" stroke="${INK}" stroke-width="7"/>`).join("")}</g>`;
 
 function find(title) {
     const planets = [];
@@ -88,11 +98,12 @@ function photoPlanet(key, x, y, r) {
     return `<g transform="translate(${x} ${y})">${key === "sun" ? `<circle r="${r * 1.75}" fill="url(#sglow)"/>` : `<circle r="${r * 1.35}" fill="url(#pglow)"/>`}
       <image href="${PHOTO[key]}" x="${-r * k}" y="${-r * k}" width="${2 * r * k}" height="${2 * r * k}"/></g>`;
 }
-// Rahu as an eclipse (the dark disk with the corona round it), Ketu as a comet
-function shadowPlanet(key, x, y, r) {
+// Rahu as an eclipse (the dark disk with the corona round it), Ketu as a comet whose tail points at `deg` (up and to
+// the right unless given) and is `len` radii long
+function shadowPlanet(key, x, y, r, deg = -35, len = 3.2) {
     if (key === "rahu") return `<g transform="translate(${x} ${y})"><circle r="${r * 1.6}" fill="url(#corona)"/><circle r="${r}" fill="#05070f"/>
       <circle r="${r}" fill="none" stroke="#fff6d8" stroke-width="${Math.max(2, r * 0.04)}" opacity=".9"/></g>`;
-    return `<g transform="translate(${x} ${y}) rotate(-35)"><path d="M0 ${-r * 0.5} L${r * 3.2} ${-r * 0.12} L${r * 3.2} ${r * 0.12} L0 ${r * 0.5}Z" fill="url(#tail)"/>
+    return `<g transform="translate(${x} ${y}) rotate(${deg})"><path d="M0 ${-r * 0.5} L${r * len} ${-r * 0.12} L${r * len} ${r * 0.12} L0 ${r * 0.5}Z" fill="url(#tail)"/>
       <circle r="${r * 0.75}" fill="url(#coma)"/><circle r="${r * 0.22}" fill="#fff"/></g>`;
 }
 
@@ -165,27 +176,41 @@ const badge = (glyph, r = 140) => `<circle r="${r}" fill="#F5C542" stroke="${INK
   <text y="6" font-size="${r * 1.1}" fill="${INK}" text-anchor="middle" dominant-baseline="central" font-family="'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif">${glyph}${VS}</text>`;
 
 // a North Indian chart, houses counted anticlockwise from the top diamond; `hi` houses are filled gold and numbered,
-// or, with `on` (a planet key), the planet sits in them
-function chart(s, hi = [], tilt = 0, on = null) {
+// or, with `on`, something sits in them: a planet key, or a function (x, y, r) that draws a mark (the Lagna lord's
+// crown). With `lagna`, the word लग्न is written in the top house when that house is not lit.
+function chart(s, hi = [], tilt = 0, on = null, lagna = false) {
     const T = [0, -s], R = [s, 0], B = [0, s], L = [-s, 0], C = [0, 0], TL = [-s, -s], TR = [s, -s], BR = [s, s], BL = [-s, s];
     const a = [-s / 2, -s / 2], b = [s / 2, -s / 2], c = [s / 2, s / 2], d = [-s / 2, s / 2];
     const HS = [[T, b, C, a], [TL, T, a], [TL, a, L], [L, a, C, d], [L, d, BL], [BL, d, B], [B, d, C, c], [B, c, BR], [BR, c, R], [R, c, C, b], [R, b, TR], [TR, b, T]];
     const mid = h => { const p = HS[h - 1]; return [p.reduce((x, q) => x + q[0], 0) / p.length, p.reduce((y, q) => y + q[1], 0) / p.length]; };
     const lit = hi.map(h => `<polygon points="${HS[h - 1].map(p => p.join(",")).join(" ")}" fill="#F5C542" opacity=".9"/>`).join("");
-    // A planet in a house: the diamond houses take it at 0.36 of s; in the small triangle houses it is drawn smaller, at
-    // the triangle's incentre, and every planet is kept inside the chart (Saturn's rings reach further left than right).
+    // Something in a house: in the diamond houses at the centre, in the small triangle houses smaller and at the
+    // triangle's incentre, and always kept inside the chart. Saturn's rings reach further left than right, so
+    // Saturn is drawn smaller where they would not fit.
     const seat = h => {
-        const p = HS[h - 1];
-        if (p.length === 4) return [...mid(h), s * 0.36];
-        const r = s * (on === "saturn" ? 0.2 : 0.24), len = (u, v) => Math.hypot(u[0] - v[0], u[1] - v[1]);
-        const wa = len(p[1], p[2]), wb = len(p[0], p[2]), wc = len(p[0], p[1]), sum = wa + wb + wc;
-        let x = (wa * p[0][0] + wb * p[1][0] + wc * p[2][0]) / sum, y = (wa * p[0][1] + wb * p[1][1] + wc * p[2][1]) / sum;
+        const p = HS[h - 1], tri = p.length === 3, side = h === 4 || h === 10;
+        const k = on === "saturn" ? (tri ? 0.2 : side ? 0.28 : 0.36) : on === "ketu" ? (tri ? 0.2 : 0.27)
+            : typeof on === "function" ? (tri ? 0.2 : 0.3) : (tri ? 0.24 : 0.36);
+        const r = s * k, len = (u, v) => Math.hypot(u[0] - v[0], u[1] - v[1]);
+        let [x, y] = mid(h);
+        if (tri) {
+            const wa = len(p[1], p[2]), wb = len(p[0], p[2]), wc = len(p[0], p[1]), sum = wa + wb + wc;
+            x = (wa * p[0][0] + wb * p[1][0] + wc * p[2][0]) / sum; y = (wa * p[0][1] + wb * p[1][1] + wc * p[2][1]) / sum;
+        }
         const [el, er, et, eb] = on === "saturn" ? [2.17 * r, 1.71 * r, 0.92 * r, 0.61 * r] : [r, r, r, r];
         x = Math.min(Math.max(x, -s + el + 6), s - er - 6);
         y = Math.min(Math.max(y, -s + et + 6), s - eb - 6);
         return [x, y, r];
     };
-    const nums = hi.map(h => { const [x, y] = mid(h); return on ? planet(on, ...seat(h)) : `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="${s * 0.2}" fill="${INK}">${h}</text>`; }).join("");
+    const put = h => {
+        const [x, y, r] = seat(h);
+        if (typeof on === "function") return on(x, y, r);
+        // Ketu's comet: the head stays in its house and the tail points at the chart's centre, so it never leaves the chart
+        if (on === "ketu") return shadowPlanet("ketu", x, y, r * 0.8, Math.atan2(-y, -x) * 180 / Math.PI, Math.min(3, 0.8 * Math.hypot(x, y) / (r * 0.8)));
+        return planet(on, x, y, r);
+    };
+    const note = lagna && !hi.includes(1) ? `<text x="0" y="${-s * 0.5}" text-anchor="middle" dominant-baseline="central" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="${s * 0.15}" fill="#F5C542">लग्न</text>` : "";
+    const nums = note + hi.map(h => { const [x, y] = mid(h); return on ? put(h) : `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="${s * 0.2}" fill="${INK}">${h}</text>`; }).join("");
     return `<g transform="rotate(${tilt})"><rect x="${-s}" y="${-s}" width="${2 * s}" height="${2 * s}" rx="12" fill="#22408f" stroke="#F5C542" stroke-width="5"/>${lit}
       <g stroke="#F5C542" stroke-width="3" fill="none" opacity=".9"><path d="M${-s} ${-s} L${s} ${s} M${s} ${-s} L${-s} ${s}"/><path d="M0 ${-s} L${s} 0 L0 ${s} L${-s} 0Z"/></g>${nums}</g>`;
 }
@@ -208,6 +233,11 @@ function art(card) {
     const ph = title.match(/^(\S+) (\S+) भाव में/), hk = ph && Object.keys(PLANETS).find(k => PLANETS[k].hi.some(w => ph[1].startsWith(w)));
     const hn = ph && ORDINALS.findIndex(o => o.includes(ph[2])) + 1;
     if (hk && hn > 0) return { label: "ग्रह और भाव", svg: `<g transform="translate(-45 15)">${chart(160, [hn], 0, hk)}</g>${tag(170, -170, String(hn), "भाव")}${sparkle(190, 185, 14)}${sparkle(-205, -205, 12)}` };
+    // "लग्नेश <n> भाव में: …" → the chart with लग्न written in the top house and a crown (the Lagna's lord) in house n
+    if (ph && ph[1] === "लग्नेश" && hn > 0) return { label: "लग्नेश और भाव", svg: `<g transform="translate(-45 15)">${chart(160, [hn], 0, crown, true)}</g>${tag(170, -170, String(hn), "भाव")}${sparkle(190, 185, 14)}${sparkle(-205, -205, 12)}` };
+    // "कुंडली का <n> भाव: …" → the chart with that house lit and numbered, and the house's main karaka beside it
+    const bh = title.match(/^कुंडली का (\S+) भाव/), bn = bh ? BHAV.findIndex(o => o.includes(bh[1])) + 1 : 0;
+    if (bn > 0) return { label: "भाव गाइड", svg: `<g transform="translate(-45 15)">${chart(160, [bn])}</g>${tag(170, -170, String(bn), "भाव")}${planet(KARAKA[bn - 1], 172, 158, 44)}${sparkle(-205, -205, 12)}` };
     if (has(/नक्षत्र|nakshatra/i) && nak) {
         const lord = LORDS[(nak.n - 1) % 9];
         return { label: "नक्षत्र गाइड", svg: `${constellation(card.slug, [-215, -215, 230, 110])}${planet("moon", -40, 55, 128)}
