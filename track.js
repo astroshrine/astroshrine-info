@@ -5,7 +5,7 @@
   // skip bots, crawlers, headless browsers and link previews
   var ua = navigator.userAgent || '';
   if (navigator.webdriver ||
-      /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|facebookexternalhit|whatsapp|telegram|twitter|discord|slack|curl|wget|python|axios|node-fetch|go-http|java\//i.test(ua) ||
+      /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|facebookexternalhit|whatsapp|curl|wget|python|axios|node-fetch|go-http|java\//i.test(ua) ||
       !navigator.languages || navigator.languages.length === 0) return;
   var URL_ = 'https://enyjwovvnsctgsxfigyo.supabase.co/rest/v1/site_events';
   var KEY = 'sb_publishable_MlzpVxucvIBMmjY3eW9ssw_1KO9F_CZ';
@@ -14,7 +14,7 @@
   var device = matchMedia('(max-width: 768px)').matches ? 'mobile' : 'desktop';
   var cut = function (s, n) { return s ? String(s).slice(0, n) : null; };
   function send(type, extra) {
-    var body = Object.assign({ site: SITE, type: type, path: cut(location.pathname, 300), visitor_id: vid, device: device,
+    var body = Object.assign({ site: SITE, type: type, path: cut(location.pathname, 300), visitor_id: vid, device: device, ua: cut(ua, 300),
       referrer: type === 'pageview' ? cut(document.referrer, 500) : null }, extra || {});
     fetch(URL_, { method: 'POST', keepalive: true,
       headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
