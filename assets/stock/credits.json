@@ -1,0 +1,296 @@
+{
+ "the-emperor-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
+  "license": "Public domain"
+ },
+ "the-hierophant-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
+  "license": "Public domain"
+ },
+ "the-chariot-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
+  "license": "Public domain"
+ },
+ "strength-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
+  "license": "Public domain"
+ },
+ "the-hermit-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
+  "license": "Public domain"
+ },
+ "justice-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
+  "license": "Public domain"
+ },
+ "the-hanged-man-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+  "license": "Public domain"
+ },
+ "temperance-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
+  "license": "Public domain"
+ },
+ "the-devil-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
+  "license": "Public domain"
+ },
+ "the-moon-tarot-card": {
+  "mode": "card",
+  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
+  "license": "Public domain"
+ },
+ "sapne-mein-hathi-dekhna": {
+  "mode": "cover",
+  "credit": "Manojk, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:916_Cheru_Pooram_Choorakkottukaavu_By_ManojK.JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "sapne-mein-paisa-dekhna": {
+  "mode": "cover",
+  "credit": "Moneysha26, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Diwali_worship2.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-bandar-dekhna": {
+  "mode": "cover",
+  "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Mandir_Darbar.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-mandir-dekhna": {
+  "mode": "cover",
+  "credit": "Shivam Kumar 766, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-baarish-dekhna": {
+  "mode": "cover",
+  "credit": "Arpandhar, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Essence_of_rain.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-udna": {
+  "mode": "cover",
+  "credit": "Gerd Eichmann, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Budhanilkantha-Vishnu-30-gje.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-machli-dekhna": {
+  "mode": "cover",
+  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Matsya_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "rasoi-ghar-vastu": {
+  "mode": "cover",
+  "credit": "सीमा1, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:INDIAN_KITCHEN.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "bedroom-vastu": {
+  "mode": "cover",
+  "credit": "Ahmet Düz, Dreiländer- &amp; Obe…, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:2023-07-30_Vogtsbauernhof_Ortenauhaus_006.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "main-gate-vastu": {
+  "mode": "cover",
+  "credit": "Bernard Gagnon, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Rumtek_Monastery_07.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "toilet-bathroom-vastu": {
+  "mode": "cover",
+  "credit": "Missvain, CC0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Airport_Marriott_Waterfront_-_August_2025_-_Sarah_Stierch_04.jpg",
+  "license": "CC0"
+ },
+ "seedhi-vastu": {
+  "mode": "cover",
+  "credit": "Frank Vincentz, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Bunde_-_Steinhausstra%C3%9Fe_-_64Steinhaus_in_02_ies.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "dukaan-vastu": {
+  "mode": "cover",
+  "credit": "Mehak madan, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Sweet_shop_opposite_Dagdusheth_Halwai_Ganpati_Temple,_Pune.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "sapne-mein-gaay-dekhna": {
+  "mode": "cover",
+  "credit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Anjuna,_Goa,_India,_Holy_Hindu_cow.jpg",
+  "license": "CC BY 4.0"
+ },
+ "sapne-mein-daant-tootna": {
+  "mode": "cover",
+  "credit": "Middayexpress, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Miswak001.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "ghar-mein-paudhe-vastu": {
+  "mode": "cover",
+  "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Dharmadham_Jiruna_Chitwan_Nepal_Rajesh_Dhungana_(19).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "study-room-vastu": {
+  "mode": "cover",
+  "credit": "Martinvl, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Daphne_du_Maurier%27s_study.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "sapne-mein-saanp-dekhna": {
+  "mode": "cover",
+  "credit": "Pankajkatware, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Nagpanchami_(5).JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "puja-ghar-vastu": {
+  "mode": "cover",
+  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_15.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "somvar-vrat": {
+  "mode": "cover",
+  "credit": "Marie-Lan Taÿ Pamart, Public domain, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Uma-Maheshvara_from_India_MAO_Torino.jpg",
+  "license": "Public domain"
+ },
+ "budhvar-vrat": {
+  "mode": "cover",
+  "credit": "AmanAgrahari01, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Gudi_Padwa_Festival_(1348)_34.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "guruvar-vrat": {
+  "mode": "cover",
+  "credit": "Prabirghose, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Kumbhmela_Nashik_2015_-_Idol_of_Lord_Vishnu.JPG",
+  "license": "CC BY-SA 4.0"
+ },
+ "solah-somvar-vrat": {
+  "mode": "cover",
+  "credit": "Daderot, Public domain, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Uma_Maheshvara,_central_India,_probably_late_1000s_to_1100s_AD,_buff_sandstone_-_Dallas_Museum_of_Art_-_DSC05053.jpg",
+  "license": "Public domain"
+ },
+ "ekadashi-vrat": {
+  "mode": "cover",
+  "credit": "Pratish Khedekar, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Anantasayana_Vishnu.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "pradosh-vrat": {
+  "mode": "cover",
+  "credit": "Philip Nalangan, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "purnima-vrat": {
+  "mode": "cover",
+  "credit": "Rolf-Hempel, CC BY 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_Vollmond_LRGB.jpg",
+  "license": "CC BY 3.0"
+ },
+ "amavasya-ke-upay": {
+  "mode": "cover",
+  "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Deep_Jyoti_Stambh,_Ujjain.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "sankashti-chaturthi-vrat": {
+  "mode": "cover",
+  "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapur_4.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "satyanarayan-katha": {
+  "mode": "cover",
+  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_18.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "hora-kundli-d2": {
+  "mode": "cover",
+  "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_West_view.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "drekkana-kundli-d3": {
+  "mode": "cover",
+  "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_East_view.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "chaturthamsha-kundli-d4": {
+  "mode": "cover",
+  "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_1.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "saptamsha-kundli-d7": {
+  "mode": "cover",
+  "credit": "Kasyap, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat_Varanasi.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "dashamsha-kundli-d10": {
+  "mode": "cover",
+  "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_9.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "dwadashamsha-kundli-d12": {
+  "mode": "cover",
+  "credit": "Ajenkya.shinde, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Exciting_Jantar_Mantar_01.JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "vimshamsha-kundli-d20": {
+  "mode": "cover",
+  "credit": "Wikimedia Commons, CC BY-SA 3.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "trimshamsha-kundli-d30": {
+  "mode": "cover",
+  "credit": "Fer, Nicolas de (1647?-1720). Ca…, Public domain, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Atlas_ou_rec%C3%BCeil_de_cartes_geographiques,_dress%C3%A9es_sur_les_nouvelles_observations_de_M(essieu)rs_de_l%27Academie_Royale_des_Sciences,_par_N._de_Fer_geographe_de_sa_Majest%C3%A9_Catolique_et_Monseigneur_le..._-_btv1b53247486x_(016_of_328).jpg",
+  "license": "Public domain"
+ },
+ "shashtiamsha-kundli-d60": {
+  "mode": "cover",
+  "credit": "Navneet Sharma, CC BY-SA 4.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Star_trail_in_Rishikesh.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "shodashvarga-kya-hai": {
+  "mode": "cover",
+  "credit": "Jan van Loon, Public domain, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg",
+  "license": "Public domain"
+ }
+}
