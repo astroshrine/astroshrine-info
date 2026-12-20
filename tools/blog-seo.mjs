@@ -217,26 +217,26 @@ for (const p of posts) {
 // ---------- redirects for removed posts ----------
 // blog/redirects.json maps a removed post to the post that replaces it. Each becomes a permanent (301) redirect in
 // serve.json, so old links and search results land on the post that stays. A chain (a -> b, then b removed -> c)
-// goes straight to the end.
+// goes straight to the end. "" sends the post to the blog page (posts removed with no replacement).
 const redirectWarnings = [];
 {
     const file = join(BLOG, "redirects.json");
     const map = existsSync(file) ? Object.fromEntries(Object.entries(readJson(file)).filter(([k]) => !k.startsWith("_"))) : {};
     const finalOf = slug => {
         const seen = new Set();
-        while (map[slug] && !seen.has(slug)) { seen.add(slug); slug = map[slug]; }
+        while (slug in map && !seen.has(slug)) { seen.add(slug); slug = map[slug]; }
         return slug;
     };
     const redirects = Object.keys(map).sort().map(from => {
         const to = finalOf(from);
-        if (!existsSync(join(BLOG, `${to}.html`))) redirectWarnings.push(`blog/redirects.json: ${from} goes to ${to}, which is not a post`);
+        if (to && !existsSync(join(BLOG, `${to}.html`))) redirectWarnings.push(`blog/redirects.json: ${from} goes to ${to}, which is not a post`);
         if (existsSync(join(BLOG, `${from}.html`))) redirectWarnings.push(`blog/redirects.json: ${from} is still a post; remove it or its redirect`);
-        return { source: `/blog/${from}`, destination: `/blog/${to}`, type: 301 };
+        return { source: `/blog/${from}`, destination: to ? `/blog/${to}` : "/blog", type: 301 };
     });
     const serveFile = join(ROOT, "serve.json");
     const raw = read(serveFile);
     const serve = JSON.parse(raw);
-    const blogRedirect = r => /^\/blog\/[a-z0-9-]+$/.test(r.source) && /^\/blog\/[a-z0-9-]+$/.test(r.destination);
+    const blogRedirect = r => /^\/blog\/[a-z0-9-]+$/.test(r.source) && /^\/blog(\/[a-z0-9-]+)?$/.test(r.destination);
     serve.redirects = [...(serve.redirects || []).filter(r => !blogRedirect(r)), ...redirects];
     const out = JSON.stringify(serve, null, 2) + "\n";
     writeFileSync(serveFile, eolOf(raw) === "\r\n" ? out.replace(/\n/g, "\r\n") : out);
