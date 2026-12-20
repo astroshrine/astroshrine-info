@@ -11572,11 +11572,6 @@
       "type": 301
     },
     {
-      "source": "/blog/office-vastu",
-      "destination": "/blog",
-      "type": 301
-    },
-    {
       "source": "/blog/om-namo-narayanay-ashtaksharamahatmya",
       "destination": "/blog",
       "type": 301
