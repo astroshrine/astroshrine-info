@@ -329,6 +329,16 @@ const TAROT_PIC = {
       <rect x="-12" y="-20" width="24" height="34" rx="12" fill="#FF8A00" stroke="${INK}" stroke-width="3"/>${ink("M70 -100 L35 -40 L55 -38 L20 20 L80 -52 L58 -54Z", "#FFD43B", 4)}`,
     star: () => `<g transform="translate(0 -38)">${ink(starPath(8, 56, 24), "#F5C542", 4)}</g>${[[-70, -80], [70, -82], [-78, 0], [78, 2], [-55, 52], [55, 50], [0, 40]].map(([x, y]) => `<g transform="translate(${x} ${y})"><path d="${starPath(8, 14, 6)}" fill="#fff"/></g>`).join("")}
       <path d="M-92 82 Q-60 68 -30 82 T30 82 T92 82 L92 100 L-92 100Z" fill="#4FC3F7" stroke="${INK}" stroke-width="3"/>`,
+    emperor: () => `${ink("M-62 100 L-62 -40 L-40 -40 L-40 -70 L40 -70 L40 -40 L62 -40 L62 100Z", "#C8562B", 5)}<g transform="translate(0 -30)">${crown(0, -2, 50)}</g><circle cx="-62" cy="-40" r="12" fill="#F5C542" stroke="${INK}" stroke-width="3"/><circle cx="62" cy="-40" r="12" fill="#F5C542" stroke="${INK}" stroke-width="3"/>`,
+    hierophant: () => `<path d="M0 -92 L0 96 M-40 -60 L40 -60 M-30 -30 L30 -30 M-20 0 L20 0" stroke="${INK}" stroke-width="14" stroke-linecap="round"/><path d="M0 -92 L0 96 M-40 -60 L40 -60 M-30 -30 L30 -30 M-20 0 L20 0" stroke="#F5C542" stroke-width="7" stroke-linecap="round"/>`,
+    chariot: () => `${ink("M-80 -10 L80 -10 L64 50 L-64 50Z", "#9AA3B8", 5)}<path d="M-86 -60 Q0 -100 86 -60" fill="none" stroke="#F5C542" stroke-width="7"/>${[-50, 50].map(x => `<circle cx="${x}" cy="66" r="28" fill="#F5C542" stroke="${INK}" stroke-width="5"/><circle cx="${x}" cy="66" r="8" fill="${INK}"/>`).join("")}${sparkle(-40, -60, 9, "#fff")}${sparkle(40, -62, 9, "#fff")}`,
+    strength: () => `<path d="M-52 -60 C-82 -60 -82 -20 -52 -20 C-22 -20 22 -60 52 -60 C82 -60 82 -20 52 -20 C22 -20 -22 -60 -52 -60Z" fill="none" stroke="#F5C542" stroke-width="7"/><circle cy="44" r="46" fill="#FF9F1C" stroke="${INK}" stroke-width="5"/><circle cy="44" r="30" fill="#FFD43B" stroke="${INK}" stroke-width="3"/><circle cx="-10" cy="38" r="4" fill="${INK}"/><circle cx="10" cy="38" r="4" fill="${INK}"/>`,
+    hermit: () => `<path d="M-50 -80 L-50 100" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><path d="M-50 -80 L-50 100" stroke="#8B5A2B" stroke-width="6" stroke-linecap="round"/>${ink("M18 -40 L62 -40 L70 30 L10 30Z", "#FFE27A", 5)}<path d="M40 -40 L40 -70" stroke="${INK}" stroke-width="5"/><g transform="translate(40 -5)"><path d="${starPath(6, 20, 9)}" fill="#fff"/></g>`,
+    justice: () => `<path d="M0 -84 L0 92 M-70 -50 L70 -50 M-34 92 L34 92" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="M0 -84 L0 92 M-70 -50 L70 -50" stroke="#F5C542" stroke-width="5" stroke-linecap="round"/>${[-70, 70].map(x => `<path d="M${x} -50 L${x - 26} 10 M${x} -50 L${x + 26} 10" stroke="#F5C542" stroke-width="3"/>${ink(`M${x - 34} 10 L${x + 34} 10 Q${x} 44 ${x - 34} 10Z`, "#F5C542", 4)}`).join("")}`,
+    hanged: () => `<path d="M-70 -90 L70 -90 M0 -90 L0 -50" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><path d="M-70 -90 L70 -90" stroke="#3CCBA6" stroke-width="6" stroke-linecap="round"/><circle cy="46" r="40" fill="none" stroke="#F5C542" stroke-width="10"/><circle cy="46" r="22" fill="#FFD9B8" stroke="${INK}" stroke-width="4"/>${sparkle(-60, 30, 10, "#fff")}${sparkle(60, 60, 8, "#fff")}`,
+    temperance: () => `${ink("M-80 -30 L-36 -30 L-42 30 L-74 30Z", "#F5C542", 4)}${ink("M36 10 L80 10 L74 70 L42 70Z", "#F5C542", 4)}<path d="M-46 -26 Q0 -80 50 8" fill="none" stroke="#4FC3F7" stroke-width="9" stroke-linecap="round"/><circle cy="-80" r="14" fill="#FFE27A"/>`,
+    devil: () => `${[-36, 36].map(x => `<circle cx="${x}" cy="40" r="26" fill="none" stroke="${INK}" stroke-width="12"/><circle cx="${x}" cy="40" r="26" fill="none" stroke="#9AA3B8" stroke-width="6"/>`).join("")}<circle cy="40" r="20" fill="none" stroke="${INK}" stroke-width="11"/><circle cy="40" r="20" fill="none" stroke="#9AA3B8" stroke-width="5"/><g transform="translate(0 -40)">${flame(0, 0, 0.5)}</g>`,
+    moon: () => `${phase(0, -40, 46, 0.3)}${ink("M-92 100 L-92 -10 L-64 -10 L-64 100Z", "#9AA3B8", 4)}${ink("M64 100 L64 -10 L92 -10 L92 100Z", "#9AA3B8", 4)}<path d="M-92 84 Q-46 70 0 84 T92 84 L92 100 L-92 100Z" fill="#4FC3F7" stroke="${INK}" stroke-width="3"/>`,
 };
 function tarotCard(x, y, rot, numeral, pic, w = 230) {
     const h = w * 1.6, k = w / 230;
@@ -341,7 +351,9 @@ const cardBack = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot
   <rect x="-97" y="-166" width="194" height="332" rx="12" fill="none" stroke="rgba(245,197,66,.6)" stroke-width="3"/><g transform="translate(0 0)">${ink(starPath(8, 46, 18), "#F5C542", 4)}</g>
   ${[[-60, -110], [60, -110], [-60, 110], [60, 110]].map(([cx, cy]) => `<g transform="translate(${cx} ${cy})"><path d="${starPath(4, 14, 5)}" fill="#F5C542"/></g>`).join("")}</g>`;
 const TAROT = [[/^द फूल/, "0", "fool"], [/^द मैजिशियन/, "I", "magician"], [/^द हाई प्रीस्टेस/, "II", "priestess"], [/^द एम्प्रेस/, "III", "empress"],
-    [/^द लवर्स/, "VI", "lovers"], [/^व्हील ऑफ फॉर्च्यून/, "X", "wheel"], [/^डेथ टैरो/, "XIII", "death"], [/^द टावर/, "XVI", "tower"], [/^द स्टार/, "XVII", "star"]];
+    [/^द लवर्स/, "VI", "lovers"], [/^व्हील ऑफ फॉर्च्यून/, "X", "wheel"], [/^डेथ टैरो/, "XIII", "death"], [/^द टावर/, "XVI", "tower"], [/^द स्टार/, "XVII", "star"],
+    [/^द एम्परर/, "IV", "emperor"], [/^द हायरोफैंट/, "V", "hierophant"], [/^द चैरियट/, "VII", "chariot"], [/^स्ट्रेंथ टैरो/, "VIII", "strength"], [/^द हर्मिट/, "IX", "hermit"],
+    [/^जस्टिस टैरो/, "XI", "justice"], [/^द हैंग्ड मैन/, "XII", "hanged"], [/^टेम्परेंस टैरो/, "XIV", "temperance"], [/^द डेविल/, "XV", "devil"], [/^द मून टैरो/, "XVIII", "moon"]];
 // the four Minor Arcana suits: wands, cups, swords and pentacles
 const SUIT = {
     wand: `<rect x="-8" y="-62" width="16" height="124" rx="8" fill="#C8862B" stroke="${INK}" stroke-width="4"/>${ink("M8 -40 C30 -52 34 -30 8 -26Z", "#3CCBA6", 3)}${ink("M-8 0 C-30 -12 -34 10 -8 14Z", "#3CCBA6", 3)}`,
@@ -361,6 +373,16 @@ const MUHURAT_ICON = [
 ];
 
 const DREAM_PIC = [
+    [/सांप|साँप|नाग/, () => `<path d="M-70 50 C-40 0 -10 80 20 30 S60 -40 40 -56" fill="none" stroke="${INK}" stroke-width="30" stroke-linecap="round"/><path d="M-70 50 C-40 0 -10 80 20 30 S60 -40 40 -56" fill="none" stroke="#3CCBA6" stroke-width="20" stroke-linecap="round"/><circle cx="36" cy="-58" r="4" fill="${INK}"/>`],
+    [/मछली/, () => `${ink("M-60 0 C-30 -40 30 -40 50 0 C30 40 -30 40 -60 0Z", "#FF9F1C", 5)}${ink("M50 0 L80 -28 L80 28Z", "#FF9F1C", 5)}<circle cx="-34" cy="-6" r="6" fill="${INK}"/>`],
+    [/हाथी/, () => `<circle cx="-46" cy="-4" r="30" fill="#B8C2D8" stroke="${INK}" stroke-width="4"/><circle cx="46" cy="-4" r="30" fill="#B8C2D8" stroke="${INK}" stroke-width="4"/><circle cy="-10" r="44" fill="#CBD3E6" stroke="${INK}" stroke-width="5"/><path d="M0 20 C0 50 -6 66 14 72" fill="none" stroke="${INK}" stroke-width="20" stroke-linecap="round"/><path d="M0 20 C0 50 -6 66 14 72" fill="none" stroke="#CBD3E6" stroke-width="11" stroke-linecap="round"/><circle cx="-16" cy="-18" r="5" fill="${INK}"/><circle cx="16" cy="-18" r="5" fill="${INK}"/>`],
+    [/गाय|गौ/, () => `<path d="M-34 -40 Q-60 -70 -40 -76 M34 -40 Q60 -70 40 -76" fill="none" stroke="${INK}" stroke-width="9" stroke-linecap="round"/><ellipse cy="0" rx="40" ry="48" fill="#FFFBF0" stroke="${INK}" stroke-width="5"/><ellipse cy="30" rx="30" ry="20" fill="#FFB3CD" stroke="${INK}" stroke-width="3"/><circle cx="-16" cy="-12" r="5" fill="${INK}"/><circle cx="16" cy="-12" r="5" fill="${INK}"/>`],
+    [/मंदिर/, () => `${ink("M-56 60 L-56 0 L56 0 L56 60Z", "#FFC83D", 5)}${ink("M-40 0 L0 -70 L40 0Z", "#FF9F1C", 5)}${ink("M-14 60 L-14 26 Q0 12 14 26 L14 60Z", "#8B5A2B", 4)}<path d="M0 -70 L0 -92 L18 -86 L0 -80" fill="#EF5B35" stroke="${INK}" stroke-width="3"/>`],
+    [/दांत|दाँत/, () => `${ink("M-40 -40 C-40 -64 -10 -56 0 -50 C10 -56 40 -64 40 -40 C40 -10 30 10 26 50 C20 64 10 40 0 20 C-10 40 -20 64 -26 50 C-30 10 -40 -10 -40 -40Z", "#FFFBF0", 5)}<path d="M-6 -30 L6 -14 L-4 0" fill="none" stroke="${INK}" stroke-width="4"/>`],
+    [/उड़/, () => `${[[-1], [1]].map(([d]) => ink(`M0 10 C${d * 20} -40 ${d * 70} -50 ${d * 86} -30 C${d * 60} -20 ${d * 50} 0 ${d * 30} 10Z`, "#FFFBF0", 5)).join("")}<ellipse cy="14" rx="16" ry="22" fill="#F5C542" stroke="${INK}" stroke-width="4"/>`],
+    [/पैसा|पैसे|धन|नोट/, () => `${ink("M-70 -30 L50 -30 L50 30 L-70 30Z", "#7FD68A", 5)}<circle cx="-10" r="16" fill="none" stroke="${INK}" stroke-width="4"/>${coin(50, 40, 24)}${coin(72, 22, 20)}`],
+    [/बंदर/, () => `<circle cx="-46" cy="-6" r="18" fill="#C8862B" stroke="${INK}" stroke-width="4"/><circle cx="46" cy="-6" r="18" fill="#C8862B" stroke="${INK}" stroke-width="4"/><circle r="44" fill="#A86A2C" stroke="${INK}" stroke-width="5"/><ellipse cy="12" rx="30" ry="26" fill="#FFD9B8"/><circle cx="-14" cy="-10" r="5" fill="${INK}"/><circle cx="14" cy="-10" r="5" fill="${INK}"/><path d="M-10 24 Q0 32 10 24" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`],
+    [/बारिश|वर्षा/, () => `${[[-50, -20], [-16, 10], [20, -26], [52, 4], [-30, 50], [30, 46]].map(([x, y]) => ink(`M${x} ${y - 22} C${x + 8} ${y - 8} ${x + 12} ${y} ${x + 12} ${y + 6} A12 12 0 0 1 ${x - 12} ${y + 6} C${x - 12} ${y} ${x - 8} ${y - 8} ${x} ${y - 22}Z`, "#4FC3F7", 3)).join("")}`],
     [/पानी/, () => `${ink("M0 -62 C25 -25 45 0 45 22 A45 45 0 0 1 -45 22 C-45 0 -25 -25 0 -62Z", "#4FC3F7", 5)}<ellipse cx="-14" cy="12" rx="8" ry="16" fill="#fff" opacity=".7"/>`],
     [/मौत|मृत्यु/, () => `${[[-1], [1]].map(([s]) => `${ink(`M0 -6 C${s * 30} -70 ${s * 84} -50 ${s * 62} -6 C${s * 52} 10 ${s * 20} 6 0 -6Z`, "#B39DDB", 4)}${ink(`M0 2 C${s * 20} 8 ${s * 56} 22 ${s * 38} 50 C${s * 24} 64 ${s * 6} 36 0 2Z`, "#FFB3CD", 4)}`).join("")}
       <rect x="-6" y="-30" width="12" height="70" rx="6" fill="${INK}"/><path d="M-3 -30 Q-14 -50 -22 -54 M3 -30 Q14 -50 22 -54" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`],
@@ -420,6 +442,27 @@ const bigNum = (x, y, n) => `<g transform="translate(${x} ${y})"><circle r="100"
 const MAHAPURUSH = [[/^रुचक योग/, "mars"], [/^भद्र योग/, "mercury"], [/^हंस योग/, "jupiter"], [/^मालव्य योग/, "venus"], [/^शश योग/, "saturn"]];
 
 function nicheArt(card, title, has) {
+    // run 7: Vastu rooms, varga charts, extra vrats and kathas, Navagraha mantras
+    if (/^(रसोई घर|बेडरूम|पूजा घर|मुख्य द्वार|टॉयलेट|सीढ़ियों|ऑफिस|दुकान|पढ़ाई के कमरे|घर में पौधों) /.test(title)) {
+        const rose = ["उ", "पू", "द", "प"].map((t, i) => { const a = -Math.PI / 2 + i * Math.PI / 2; return `<text x="${Math.cos(a) * 178}" y="${Math.sin(a) * 178}" text-anchor="middle" dominant-baseline="central" font-family="Mukta,sans-serif" font-weight="800" font-size="34" fill="#F5C542">${t}</text>`; }).join("");
+        return { label: "वास्तु गाइड", svg: `<circle r="205" fill="none" stroke="rgba(245,197,66,.55)" stroke-width="3" stroke-dasharray="3 10"/>${rose}
+          ${ink("M-110 120 L-110 -10 L0 -100 L110 -10 L110 120Z", "#FFF4C9", 7)}${ink("M-30 120 L-30 50 L30 50 L30 120Z", "#C8562B", 5)}${ink("M50 10 L86 10 L86 46 L50 46Z", "#4FC3F7", 4)}${ink("M-86 10 L-50 10 L-50 46 L-86 46Z", "#4FC3F7", 4)}
+          <path d="M0 -150 L14 -118 L0 -126 L-14 -118Z" fill="#EF5B35" stroke="${INK}" stroke-width="3"/>${sparkle(185, -175, 14)}${sparkle(-195, 185, 11)}` };
+    }
+    const dv = title.match(/^\S+ कुंडली \(D(\d+)\)/);
+    if (dv || /^षोडशवर्ग/.test(title)) return { label: "वर्ग कुंडली", svg: `<g transform="translate(-45 15)">${chart(160, [1])}</g>${tag(170, -170, dv ? `D${dv[1]}` : "16", dv ? "वर्ग" : "वर्ग")}${sparkle(190, 185, 14)}${sparkle(-205, -205, 12)}` };
+    const VRAT2 = [[/^सोलह सोमवार/, () => `${planet("moon", 0, -95, 96)}${tag(150, 120, "16", "सोमवार")}${diya(-40, 165, 1)}`],
+        [/^एकादशी/, () => `${phase(0, -80, 110, 0.85)}${tag(150, 130, "11", "तिथि")}${diya(-40, 165, 1)}`],
+        [/^प्रदोष/, () => `${planet("sun", 0, 40, 120)}<rect x="-235" y="70" width="470" height="200" fill="#1b2f6e"/><path d="M-235 70 L235 70" stroke="#F5C542" stroke-width="5"/>${tag(150, -140, "13", "तिथि")}${diya(-30, 165, 1)}`],
+        [/^पूर्णिमा/, () => `${phase(0, -40, 150, 1)}${tag(150, 150, "15", "तिथि")}`],
+        [/^अमावस्या/, () => `${phase(0, -60, 140, 0)}${diya(-40, 165, 1.05)}${tag(150, 140, "30", "तिथि")}`],
+        [/^संकष्टी/, () => `${phase(0, -80, 110, 0.6)}${tag(150, 130, "4", "चतुर्थी")}${diya(-40, 165, 1)}`],
+        [/^सत्यनारायण/, () => `<g transform="translate(0 120)">${lotus("#FFB3CD")}</g>${kalash(0, -10, 1.1)}${tag(160, -150, "5", "अध्याय")}`]];
+    for (const [re, draw] of VRAT2) if (re.test(title)) return { label: /^सत्यनारायण/.test(title) ? "कथा गाइड" : "व्रत गाइड", svg: `${draw()}${sparkle(-195, -170, 14)}${sparkle(195, 40, 11, "#fff")}` };
+    const MANTRA = { "सूर्य": "sun", "चंद्र": "moon", "मंगल": "mars", "बुध": "mercury", "गुरु": "jupiter", "शुक्र": "venus", "शनि": "saturn", "राहु": "rahu", "केतु": "ketu" };
+    const mm = title.match(/^(\S+) मंत्र/);
+    if (mm && MANTRA[mm[1]]) return { label: "मंत्र गाइड", svg: `${planet(MANTRA[mm[1]], -30, -10, 140)}${tag(155, 150, "ॐ", "")}${sparkle(-200, -170, 16)}${sparkle(185, -160, 12)}` };
+    if (mm && mm[1] === "नवग्रह") return { label: "मंत्र गाइड", svg: `${["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu"].map((k, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 9; return planet(k, Math.cos(a) * 165, Math.sin(a) * 165, 42); }).join("")}<g>${tag(0, 0, "ॐ", "")}</g>` };
     const KOOTA = [[/^वर्ण कूट/, 1], [/^वश्य कूट/, 2], [/^तारा कूट/, 3], [/^योनि कूट/, 4], [/^ग्रह मैत्री कूट/, 5], [/^गण कूट/, 6], [/^भकूट/, 7], [/^नाड़ी/, 8]];
     for (const [re, pts] of KOOTA) if (re.test(title)) return { label: "कुंडली मिलान", svg: `${rings(-40, -10, 2.6)}${tag(150, 140, `${pts}/36`, "गुण")}${sparkle(-200, -165, 16)}${sparkle(180, -160, 12)}${sparkle(-190, 175, 10)}` };
     for (const [re, p] of MAHAPURUSH) if (re.test(title)) return { label: "महापुरुष योग", svg: `${chartAt([1, 4, 7, 10])}${planet(p, 150, 120, 78)}${crown(165, -150, 55)}${sparkle(-205, -170, 14)}` };
