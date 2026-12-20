@@ -84,6 +84,14 @@ const PHOTO = Object.fromEntries(["sun", "moon", "mars", "mercury", "jupiter", "
     return [k, existsSync(u) ? `data:image/webp;base64,${readFileSync(u).toString("base64")}` : null];
 }));
 let usedPhoto = false;
+// real photos for a post: assets/stock/<slug>.jpg, with its source and licence in assets/stock/credits.json.
+// mode "cover" fills the right side with the photo; mode "card" shows a tall picture (a tarot card) as a tilted card.
+const STOCK_DIR = new URL("../assets/stock/", import.meta.url);
+const STOCK = existsSync(new URL("credits.json", STOCK_DIR)) ? JSON.parse(readFileSync(new URL("credits.json", STOCK_DIR), "utf8")) : {};
+function stockFor(slug) {
+    const c = STOCK[slug], u = new URL(`${slug}.jpg`, STOCK_DIR);
+    return c && existsSync(u) ? { ...c, src: `data:image/jpeg;base64,${readFileSync(u).toString("base64")}` } : null;
+}
 const GRADIENTS = `<defs>
   <radialGradient id="pglow"><stop offset=".7" stop-color="#a9c4ff" stop-opacity=".32"/><stop offset="1" stop-color="#a9c4ff" stop-opacity="0"/></radialGradient>
   <radialGradient id="sglow"><stop offset=".55" stop-color="#FFC24D" stop-opacity=".6"/><stop offset="1" stop-color="#FF9F1C" stop-opacity="0"/></radialGradient>
@@ -609,6 +617,7 @@ export function comicPoster(card, logo) {
     const [t1, t2] = colon > 0 ? [title.slice(0, colon), title.slice(colon + 2)]
         : ask > 0 ? [title.slice(0, ask + 1), title.slice(ask + 2)] : [title, ""];
     const { label, svg } = art(card);
+    const stock = stockFor(card.slug);
     return `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@500;600;700;800&display=block" rel="stylesheet">
 <style>
@@ -635,15 +644,20 @@ body{position:relative;font-family:Mukta,'Nirmala UI',sans-serif;color:#fff;back
 .brand b{display:block;font-size:25px;font-weight:800;letter-spacing:.17em;line-height:1.05}
 .brand span{display:block;font-size:17px;color:#F5C542;margin-top:4px;font-weight:600}
 .url{margin-left:auto;font-weight:700;font-size:21px;color:rgba(255,255,255,.85);letter-spacing:.02em;text-align:right}
+.photo{position:absolute;right:0;top:0;width:660px;height:630px;background-size:cover}
+.shade{position:absolute;right:0;top:0;width:660px;height:630px;background:linear-gradient(90deg,#0c1c4a 0%,rgba(12,28,74,.75) 16%,rgba(12,28,74,0) 46%),linear-gradient(0deg,rgba(8,18,50,.92) 0%,rgba(8,18,50,0) 26%)}
+.tcard{position:absolute;left:820px;top:40px;height:460px;transform:rotate(4deg);border-radius:16px;background:#FFFBF0;padding:10px;box-shadow:0 26px 50px -10px rgba(0,0,0,.7),0 0 0 4px #F5C542}
+.tcard img{display:block;height:440px;border-radius:8px}
 .url small{display:block;font-size:14px;font-weight:600;color:rgba(255,255,255,.55);margin-top:2px;letter-spacing:0}
 </style></head><body>
 <div class="glow"></div><div class="rays"></div><div class="stars"></div>
-<svg class="art" viewBox="-240 -240 480 480">${GRADIENTS}${svg}</svg>
+${stock && stock.mode === "cover" ? `<div class="photo" style="background-image:url(${stock.src});background-position:${stock.pos || "center"}"></div><div class="shade"></div>`
+  : stock ? `<div class="tcard"><img src="${stock.src}" alt=""></div>` : `<svg class="art" viewBox="-240 -240 480 480">${GRADIENTS}${svg}</svg>`}
 <div class="card"><div class="in"><span class="label">${esc(label)}</span>
   <div class="t1">${esc(t1)}</div>${t2 ? `<div class="rule"></div><div class="t2">${esc(t2)}</div>` : ""}
 </div></div>
 <div class="foot"><img src="${logo}" alt=""><div class="brand"><b>ASTROSHRINE</b><span>Divine Guidance • Cosmic Wisdom</span></div>
-  <div class="url">www.astroshrine.in${usedPhoto ? "<small>ग्रहों के चित्र: NASA</small>" : ""}</div></div>
+  <div class="url">www.astroshrine.in${stock ? `<small>चित्र: ${esc(stock.credit)}</small>` : usedPhoto ? "<small>ग्रहों के चित्र: NASA</small>" : ""}</div></div>
 <script>
 document.fonts.ready.then(() => {
   const box = document.querySelector(".card"), inner = document.querySelector(".in");
