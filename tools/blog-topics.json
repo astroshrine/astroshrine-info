@@ -195,6 +195,7 @@
   "vivah-muhurat-2027": ["vivah-muhurat", "shubh-muhurat", "marriage", "panchang"],
   "annaprashan-muhurat": ["shubh-muhurat", "children", "panchang"],
   "mundan-muhurat-2027": ["shubh-muhurat", "children", "puja"],
+  "namkaran-muhurat-2027": ["shubh-muhurat", "children", "puja"],
   "bhoomi-pujan-muhurat": ["shubh-muhurat", "property", "vastu", "puja"],
   "griha-pravesh-muhurat-2027": ["shubh-muhurat", "property", "vastu", "puja"],
   "vyapar-shuru-karne-ka-muhurat": ["shubh-muhurat", "business", "career", "money"],
