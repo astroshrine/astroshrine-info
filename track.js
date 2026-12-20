@@ -2,6 +2,11 @@
   var SITE = { 'futureforyou.co': 1, 'www.futureforyou.co': 'futureforyou.co', 'app.astroshrine.in': 1, 'www.astroshrine.in': 1, 'astroshrine.in': 'www.astroshrine.in' }[location.hostname];
   if (!SITE) return;
   if (SITE === 1) SITE = location.hostname;
+  // skip bots, crawlers, headless browsers and link previews
+  var ua = navigator.userAgent || '';
+  if (navigator.webdriver ||
+      /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|facebookexternalhit|whatsapp|telegram|twitter|discord|slack|curl|wget|python|axios|node-fetch|go-http|java\//i.test(ua) ||
+      !navigator.languages || navigator.languages.length === 0) return;
   var URL_ = 'https://enyjwovvnsctgsxfigyo.supabase.co/rest/v1/site_events';
   var KEY = 'sb_publishable_MlzpVxucvIBMmjY3eW9ssw_1KO9F_CZ';
   var vid = localStorage.getItem('_sevid');
