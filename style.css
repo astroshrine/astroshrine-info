@@ -432,6 +432,8 @@ input::placeholder{color:#8A97A8}
         background:var(--paper);
         border:1px solid var(--line);border-radius:var(--r-arch);padding:14px;
         box-shadow:var(--shadow-h);
+        /* the open menu is taller than a phone screen and the header is fixed: scroll inside it */
+        max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior:contain;
     }
     .nav-links.open{display:flex}
     .nav-links a{display:block;padding:8px}
