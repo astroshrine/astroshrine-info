@@ -83,6 +83,7 @@ const page = ({ path, title, description, body, jsonld, image = "/assets/logo.pn
     <script type="application/ld+json">
 ${ld(jsonld)}
     </script>
+    <script src="/track.js" defer></script>
 </head>
 
 <body class="pj-body">

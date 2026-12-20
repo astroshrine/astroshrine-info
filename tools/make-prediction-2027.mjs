@@ -277,6 +277,7 @@ const html = `<!DOCTYPE html>
     <script type="application/ld+json">
 ${ld(jsonld)}
     </script>
+    <script src="/track.js" defer></script>
 </head>
 
 <body>

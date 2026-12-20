@@ -106,6 +106,7 @@ function writePage({ PATH, title, description, H1, kicker, buttons, jsonld, body
     <script type="application/ld+json">
 ${ld(jsonld)}
     </script>
+    <script src="/track.js" defer></script>
 </head>
 
 <body>
