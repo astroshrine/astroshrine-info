@@ -178,6 +178,7 @@ const index = (code) => {
     ${t("h1", "h1", esc(u.indexH1))}
     ${t("lead", "p", esc(u.indexLead), ' class="pj-lead"')}
     ${t("temple", "a", esc(u.templeSite), ' class="pj-temple" href="https://shrimahakaldham.com/temple" target="_blank" rel="noopener"')}
+    <a class="pj-temple pj-blogs-link" href="/pujas/blogs" data-no-i18n>पूजा ब्लॉग / Puja Blogs →</a>
 </div></section>
 <div class="pj-list">
 ${CATS.filter(([key]) => PUJAS.some(p => p.cat === key)).map(([key]) => `    <section id="${key}">

@@ -1,0 +1,26 @@
+/* Puja Blogs page (/pujas/blogs), on top of puja.css */
+.pb-wrap{padding:34px 0 60px}
+.pb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px}
+.pb-card{background:#fff;border:1px solid #ECE3D2;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(12,35,64,.07);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pb-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(12,35,64,.12)}
+.pb-img{display:block;aspect-ratio:16/10;background:linear-gradient(160deg,#0C2340,#16355f);overflow:hidden}
+.pb-img img{width:100%;height:100%;object-fit:cover;display:block}
+.pb-img-logo img{object-fit:contain;padding:30%;padding-block:12%;opacity:.9}
+.pb-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.pb-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:#6B7280}
+.pb-tag{background:#FFF6E0;color:#B4531B;border:1px solid #F3DFB0;border-radius:20px;padding:1px 10px;font-size:12px;font-weight:600}
+.pb-card h2{font:700 19px/1.35 Martel,'Tiro Devanagari Hindi',serif;margin:8px 0 6px}
+.pb-card h2 a{color:#0C2340;text-decoration:none}
+.pb-card h2 a:hover{color:#C45C26}
+.pb-card p{color:#4B5563;font-size:15px;line-height:1.6;margin:0 0 14px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pb-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pb-read{color:#C45C26;font-weight:700;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.pb-book{display:inline-flex;gap:6px;align-items:center;background:linear-gradient(135deg,#F5C451,#E2A93B);color:#0C2340;font-weight:700;font-size:13.5px;border-radius:999px;padding:7px 14px;text-decoration:none}
+.pb-book:hover{filter:brightness(1.05)}
+.pb-skel{min-height:360px;background:linear-gradient(100deg,#f4efe6 30%,#faf7f1 50%,#f4efe6 70%);background-size:300% 100%;animation:pbShimmer 1.3s linear infinite;border:0}
+@keyframes pbShimmer{to{background-position:-150% 0}}
+.pb-empty{grid-column:1/-1;text-align:center;padding:48px 18px;background:#fff;border:1px dashed #E5D9C3;border-radius:16px;color:#4B5563}
+.pb-empty i{font-size:40px;color:#E2A93B}
+.pb-retry{margin-top:6px;background:#0C2340;color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:600;cursor:pointer}
+.pb-foot{text-align:center;margin-top:30px}
+.pb-more{color:#C45C26;font-weight:700;text-decoration:none}

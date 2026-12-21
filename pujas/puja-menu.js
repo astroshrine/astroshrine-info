@@ -1,5 +1,5 @@
 // Pujas menu in the header: a "Pujas" item marked <li class="has-mega" data-puja-menu> gets a panel with the
-// Shri Mahakal Dham website and the categories of pujas bookable there; a click on a category opens its pujas (one
+// Shri Mahakal Dham website, a Puja Blogs link and the categories of pujas bookable there; a click on a category opens its pujas (one
 // category at a time), each opening its article on /pujas/<slug>. On a puja's page its category starts open.
 // Names come from /pujas/menu.json (made by tools/make-pujas.mjs) in the page's language (<html lang>), and follow it
 // when the visitor picks another language. On phones (the folded menu) the link just opens /pujas.
@@ -12,6 +12,9 @@
     let data = null;
     const ORDER = ["graha", "purpose", "kundali", "info_puja", "info_dosh", "info_nakshatra"];
     let openCat = null;   // the category whose list is shown
+    // the Puja Blogs link (/pujas/blogs); its posts live on shrimahakaldham.com, written in the blog dashboard
+    const BLOGS = { hi: "पूजा ब्लॉग", en: "Puja Blogs", bn: "পুজো ব্লগ", mr: "पूजा ब्लॉग", gu: "પૂજા બ્લોગ", pa: "ਪੂਜਾ ਬਲੌਗ", or: "ପୂଜା ବ୍ଲଗ୍", as: "পূজা ব্লগ", ta: "பூஜை வலைப்பதிவுகள்", te: "పూజ బ్లాగులు", kn: "ಪೂಜೆ ಬ್ಲಾಗ್‌ಗಳು", ml: "പൂജ ബ്ലോഗുകൾ" };
+    const BLOGS_SUB = { hi: "विधि, कथा, पर्व →", en: "Vidhi, katha, festivals →" };
 
     const render = () => {
         if (!data) return;
@@ -21,6 +24,7 @@
         if (openCat === null) openCat = (data.pujas.find(p => "/pujas/" + p.slug === here) || {}).cat || "";
         const cats = [...data.categories].sort((x, y) => ORDER.indexOf(x.key) - ORDER.indexOf(y.key));
         const html = `<a class="mg-temple" href="https://shrimahakaldham.com/temple" target="_blank" rel="noopener"><b>${esc(ui("temple"))}</b><em>${esc(ui("menuTempleOpen"))}</em></a>`
+            + `<a class="mg-blogs" href="/pujas/blogs"${here === "/pujas/blogs" ? ' aria-current="page"' : ""}><b>${esc(pick(BLOGS))}</b><em>${esc(pick(BLOGS_SUB))}</em></a>`
             + cats.map(c => {
                 const list = data.pujas.filter(p => p.cat === c.key), open = c.key === openCat;
                 return `<div class="mg-cat${open ? " open" : ""}"><button type="button" class="mg-cat-btn" data-cat="${c.key}" aria-expanded="${open}"><span>${esc(pick(c.names))}</span><small>${list.length}</small><i class="ph ph-caret-down" aria-hidden="true"></i></button>`
