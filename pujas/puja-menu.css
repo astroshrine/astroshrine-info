@@ -42,3 +42,8 @@
 /* the header's Gemstones menu (gemstones/gem-menu.js): the open state's highlight must not wipe the gradient the label text is made of */
 .nav-links li.has-mega.open>a.nav-gems{background:linear-gradient(90deg,#f2ca50,#fff3c4,#ffb95f,#f2ca50);background-size:300% 100%;-webkit-background-clip:text;background-clip:text}
 .nav-links li.has-mega>a.nav-gems .ph-caret-down{color:#f2ca50}
+/* Pujas menu: the Puja Blogs link under the temple link */
+.nav-links .mega a.mg-blogs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:6px 0 4px;padding:8px 12px;border-radius:10px;background:#FFF6E0;border:1px solid #F3DFB0;color:#0C2340;text-decoration:none}
+.nav-links .mega a.mg-blogs:hover{background:#FDEBC0}
+.mg-blogs b{font:700 14px Martel,'Tiro Devanagari Hindi',serif}
+.mg-blogs em{font-style:normal;font-weight:600;color:#C45C26;font-size:12.5px}
