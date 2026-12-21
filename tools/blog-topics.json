@@ -32,6 +32,8 @@
   "ekadashi-2027": ["puja", "tithi", "panchang"],
   "purnima-amavasya-2027": ["tithi", "moon-chandra", "amavasya", "panchang"],
   "pradosh-vrat-2027": ["puja", "tithi", "panchang"],
+  "which-deity-should-you-worship-according-to-your-zodiac-sign": ["puja", "shani-dev", "ganesh", "chalisa"],
+  "ffy-19742": ["festivals", "ekadashi"],
   "navagraha-understanding-the-9-planets-in-vedic-astrology": ["planets", "kundli"],
   "12-houses-in-vedic-astrology": ["kundli", "houses", "lagna", "birth-chart"],
   "face-reading-samudrik-shastra": ["palmistry", "face-reading", "moles", "kundli"],
