@@ -4497,11 +4497,6 @@
       "type": 301
     },
     {
-      "source": "/blog/ffy-19742",
-      "destination": "/blog",
-      "type": 301
-    },
-    {
       "source": "/blog/ffy-19747",
       "destination": "/blog",
       "type": 301
@@ -16183,11 +16178,6 @@
     },
     {
       "source": "/blog/which-deity-is-worshipped-during-pongal",
-      "destination": "/blog",
-      "type": 301
-    },
-    {
-      "source": "/blog/which-deity-should-you-worship-according-to-your-zodiac-sign",
       "destination": "/blog",
       "type": 301
     },
