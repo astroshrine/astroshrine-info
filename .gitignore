@@ -8,3 +8,6 @@ node_modules/
 # APK builds are too large for GitHub (100MB limit) - host externally
 *.apk
 *.aab
+
+# design checker output (screenshots, Chrome profile)
+software/.taste-skill/
