@@ -7072,11 +7072,6 @@
       "type": 301
     },
     {
-      "source": "/blog/ganesh-puja-vidhi",
-      "destination": "/blog",
-      "type": 301
-    },
-    {
       "source": "/blog/ganesh-puja-vidhi-2",
       "destination": "/blog",
       "type": 301
