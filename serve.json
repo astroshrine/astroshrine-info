@@ -77,6 +77,11 @@
       "type": 301
     },
     {
+      "source": "/blog/2027",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
       "source": "/blog/2027-aquarius-horoscope-wealth-career-love-and-health",
       "destination": "https://futureforyou.co/horoscope/2027-aquarius-horoscope-wealth-career-love-and-health",
       "type": 301
@@ -11902,6 +11907,1466 @@
       "type": 301
     },
     {
+      "source": "/blog/post-024f7084",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-02c4b919",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-049b742a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-04e7c579",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-05e7bd4c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-07206b08",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-083c1e62",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-08ddde62",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-09614049",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-099aa1b9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0aafe1c3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0b120141",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0bb38835",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0c6ec22e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0d0bc60f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-0f7ebd01",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-103df442",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-12f8a9da",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1425fe76",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-144fdb47",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1495c517",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-14f4892f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-15468aeb",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-15efc287",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-16f1fac1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-172a3bed",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1b4a74da",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1caffdb2",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1d77a351",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1d818c60",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1eda5754",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-1f6876a3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2117c59b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-21252960",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2183692b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-220d486b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-224f269c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2279a469",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-23089813",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-23fb7e55",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-25623984",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-27b8b4b9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2961f03e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2970cdf7",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2a317678",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2c8a2093",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2d198ace",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2ef050c0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-2f12950a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-31f92c7d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-320f6883",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3286a4ee",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-32ae5293",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-32bfb495",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-336cd728",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-343b6328",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3577fae7",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-38ddd0e1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-396b951f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3b057d54",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3d266460",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3e1d6e70",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3eae7db0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3efdfee3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3f4c2aa3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-3fd8ad94",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-404dcbd0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-40aea332",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4224a023",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4420de3a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-457b0ad9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4643c3bb",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4693e0b5",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-46b828ec",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-48090b45",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-48d33536",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-490c788c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4970de8a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-49e70013",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4da190fe",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4dbd350a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4debe073",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4e3fe71d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4ebd562e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-4ed2995a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-509b8efa",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-512d1ab1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-53f18f53",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-54f12a99",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-559bd946",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5644f6ba",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-577b4d25",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-57886f6d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5a0c9160",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5a719141",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5aaaee15",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5ab4e2dc",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5b4e4370",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5b811020",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5bf999fc",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5ce6b259",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5e94e547",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5e9f57b6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5e9f998c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5eb1dab0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5eccbb68",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-5f40afe5",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6065002d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-61eddc00",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-63472cd3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-639b028d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-63f188f0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-650f9318",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-65713951",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-65d34179",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6733f5d6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-677367b7",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6791cc89",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6889f7a9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-69f3d495",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6b1efd40",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6bf3b8fc",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6ca9f2f3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6e1f325e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6e8fabe2",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-6e9de9e6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-707ea4b1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-70e800e1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7130feaa",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-742a8687",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-74e8d054",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-76d64a33",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-770ea276",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-77ca13fa",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-793b8aab",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-79591976",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7b30feb9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7c5b470f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7d5ab030",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7e901861",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7ec8a0e8",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7f4c6997",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-7ffde1f9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-82139620",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-82fed30b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-83595978",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-835c4832",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-83ddb690",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8436b5ac",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-85398364",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-853f1afc",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-85b795b3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-86335cc4",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-871a52c6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-87a5e286",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8a54224d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8b025303",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8b857ef9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8b9a5c9e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8c57f3b9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8d40df61",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8da10913",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8eeae2ad",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-8f8dcef3",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-95a44712",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-961f27d0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-983975f0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-98ea8470",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-999b903b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-99d13b14",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-9bf04abe",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-9ce55842",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-9debb6c9",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-9fd594c5",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a1318221",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a13c0657",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a18c93a6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a47a2a09",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a5efa536",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a6945a36",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a6dfde97",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a773d336",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a7ffe15c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a83f7394",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a97098d1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a99dec40",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-a9c4ba54",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ab78d029",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ab88c944",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-abc1ff68",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-abf46ee6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ac300b6f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ad7365b7",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ad8217f4",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ae55b819",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-aeada6fd",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-aebc54f6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-af587b07",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b03da619",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b0a9fcac",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b15d062b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b2ac787a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b34f9b31",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b40e7404",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b41d6867",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b64e1fe4",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b65426d7",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b66c1bd6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b75973fc",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b7a94abe",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b7c9e4d5",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b8f71672",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b937cedb",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b942c0ab",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b969fc10",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-b9fbc0c6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-be467168",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-beacc83f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-bf4ebc62",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-bfa2688a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c03f6254",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c0fc1750",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c3642bce",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c3c45fad",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c417b120",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c5074ee6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c58b57a1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c779405a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-c91eecf8",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cb43e600",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cbb2ffaa",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cd2895c1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cd5277ed",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cd6d1c4c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-cfa3abc1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d01d8c35",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d5b2bd37",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d653581a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d7382e27",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d7bc5687",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d814a713",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d8197f5e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d81eb6c0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d91083ad",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d92d0007",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d95b66d2",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-d9cf8803",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-db08b18c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-dbd404f1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-dbeb0f51",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-dc37ce46",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-dc569268",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-df19bf69",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-df413ce8",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-dfbcd9ad",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e35fd570",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e3b009a2",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e42095ca",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e73780e0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e8618936",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-e9c0b45a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-eb55c0ba",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ec7dd14b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ecbc2d16",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ed8ff2f0",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ed9f28d2",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-edbf2b49",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-ef66c3cb",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-efd3faf5",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-eff0ec87",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f0429a7e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f07f9d35",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f256714d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f2ba9ee1",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f52ba574",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f52c007a",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f5c84160",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f79210b6",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f7a6922c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f9031613",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-f98a7bfd",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fa344858",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fa8a2050",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fc8d6963",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fcf9927e",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fd985b59",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fdd7ce1d",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fdddee2b",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fe5126ba",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fe910d8f",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-feb07739",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
+      "source": "/blog/post-fff2427c",
+      "destination": "/blog",
+      "type": 301
+    },
+    {
       "source": "/blog/poverty-alleviation-measures",
       "destination": "https://futureforyou.co/vastu/poverty-in-the-house-is-good-vastu-defect-doing-this-work-scarcity-like-far-away",
       "type": 301
@@ -12704,6 +14169,16 @@
     {
       "source": "/blog/santana-saptami-vrat-how-to-keep-santana-saptami-fast-learn",
       "destination": "https://futureforyou.co/fasts-and-festivals/santana-saptami-vrat-how-to-keep-santana-saptami-fast-learn",
+      "type": 301
+    },
+    {
+      "source": "/blog/sapne-mein-hathi-dekhna",
+      "destination": "/blog/if-you-see-an-elephant-in-a-dream-then-know-whether-it-is-auspicious-or-inauspicious",
+      "type": 301
+    },
+    {
+      "source": "/blog/sapne-mein-saanp-dekhna",
+      "destination": "/blog/swapna-shastra-if-you-see-a-snake-in-your-dream-then-know-its-meaning",
       "type": 301
     },
     {

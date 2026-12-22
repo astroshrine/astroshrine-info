@@ -153,6 +153,8 @@
     };
 
     const showError = (message, canRetry) => {
+        // the page was written with this day's readings (tools/daily-rashifal.mjs): keep them rather than an error
+        if ((reading || document.querySelector(".rs-index"))?.dataset.date === wanted) return;
         const box = el("div", "pc-error");
         box.append(el("p", null, message));
         if (canRetry) {

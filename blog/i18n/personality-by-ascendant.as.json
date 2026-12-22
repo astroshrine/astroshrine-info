@@ -3,7 +3,7 @@
  "লগ্ন অনুযায়ী ব্যক্তিত্ব: ১২টি লগ্নের লুকানো স্বভাব": "লগ্ন অনুসারে ব্যক্তিত্ব: ১২টি লগ্নের লুকানো স্বভাৱ",
  "মেষ থেকে মীন — ১২টি লগ্নের মূল স্বভাব, শক্তি, দুর্বলতা এবং লগ্নেশের প্রভাব। আপনার লগ্ন আপনার ব্যক্তিত্বের কোন লুকানো সত্য বলে?": "মেষ থেকে মীন — ১২টি লগ্নের মূল স্বভাৱ, শক্তি, দুৰ্বলতা আৰু লগ্নেশৰ প্ৰভাৱ। আপোনাৰ লগ্নে আপোনাৰ ব্যক্তিত্বৰ কি লুকানো সত্য প্ৰকাশ কৰে?",
  "লগ্ন অনুযায়ী ব্যক্তিত্ব: ১২টি লগ্নের লুকানো স্বভাব | Personality By Ascendant": "লগ্ন অনুসারে ব্যক্তিত্ব: ১২টি লগ্নের লুকানো স্বভাৱ | Personality By Ascendant",
- "Dr. Anju Singh · <time datetime=\"2026-12-21\">21 December 2026</time>": "Dr. Anju Singh · <time datetime=\"2026-12-21\">21 December 2026</time>",
+ "Dr. Anju Singh <time datetime=\"2026-12-21\">21 December 2026</time>": "Dr. Anju Singh <time datetime=\"2026-12-21\">21 December 2026</time>",
  "<strong>রাশিফল সাধারণত চন্দ্র রাশি দিয়ে দেখা হয়, কিন্তু বৈদিক জ্যোতিষে ব্যক্তিত্বের সবচেয়ে গভীর আয়না হলো লগ্ন — জন্মের মুহূর্তে পূর্ব দিগন্তে উদিত রাশি।</strong>": "<strong>ৰাশিফল সাধাৰণতে চন্দ্ৰ ৰাশিৰে চোৱা হয়, কিন্তু বৈদিক জ্যোতিষত ব্যক্তিত্বৰ সবচেয়ে গভীৰ দৰ্পণ হ'ল লগ্ন — জন্মৰ মুহূৰ্তত পূৰ্ব দিগন্তত উদয় হোৱা ৰাশি।</strong>",
  "লগ্ন শরীর, আচরণ, প্রথম ছাপ এবং জীবনের প্রতি দৃষ্টিভঙ্গি দেখায়। চন্দ্র দেখায় মন, আর লগ্ন দেখায় আপনি বাইরে কীভাবে প্রকাশ পান।": "লগ্নে শৰীৰ, আচৰণ, প্ৰথম ছাপ আৰু জীৱনৰ প্ৰতি দৃষ্টিভংগী দেখুৱায়। চন্দ্ৰে মন দেখুৱায়, আৰু লগ্নে দেখুৱায় আপুনি বাহিৰলৈ কেনেকৈ প্ৰকাশ পায়।",
  "১২ লগ্নের মূল স্বভাব": "১২ লগ্নৰ মূল স্বভাৱ",
@@ -67,5 +67,14 @@
  "/": "/",
  "Support": "সহায়",
  "Privacy Policy": "গোপনীয়তা নীতি",
- "Terms of Service": "সেৱাৰ শৰ্তাৱলী"
+ "Terms of Service": "সেৱাৰ শৰ্তাৱলী",
+ "এই লেখাগুলিও পড়ুন": "এই লেখাসমূহো পঢ়ক",
+ "<a href=\"/blog/face-reading-samudrik-shastra\">Face Reading in Samudrik Shastra: Understanding Personality Through Facial Features</a>": "<a href=\"/blog/face-reading-samudrik-shastra\">সামুদ্ৰিক শাস্ত্ৰত মুখাৱয়ব পাঠ: মুখৰ বৈশিষ্ট্যৰ জৰিয়তে ব্যক্তিত্ব বুজা</a>",
+ "<a href=\"/blog/30-35-40-50-life-changes-age-30-35-40-50\">30, 35, 40 आणि 50 व्या वर्षी आयुष्यात बदल का येतात? ज्योतिषीय कारणे | Life Changes Age 30 35 40 50</a>": "<a href=\"/blog/30-35-40-50-life-changes-age-30-35-40-50\">30, 35, 40 আৰু 50 বছৰ বয়সত জীৱনত পৰিৱৰ্তন কিয় আহে? জ্যোতিষীয় কাৰণ | 30, 35, 40, 50 বয়সত জীৱনৰ পৰিৱৰ্তন</a>",
+ "<a href=\"/blog/best-period-in-horoscope\">ஒருவர் தனது ஜாதகத்தில் வாழ்க்கையின் சிறந்த காலத்தை அறிய முடியுமா? | Best Period In Horoscope</a>": "<a href=\"/blog/best-period-in-horoscope\">জাতকৰ কুণ্ডলীত জীৱনৰ শ্ৰেষ্ঠ সময় জানিব পাৰি নেকি? | Best Period In Horoscope</a>",
+ "<a href=\"/blog/bhava-bala-life-areas\">ಭಾವ ಬಲದಿಂದ ಜೀವನ ಕ್ಷೇತ್ರಗಳ ವಿಶ್ಲೇಷಣೆ: ನಿಮ್ಮ ಜಾತಕದ ಅತ್ಯಂತ ಪ್ರಭಾವಶಾಲಿ ಭಾವ ಯಾವುದು? | Bhava Bala Life Areas</a>": "<a href=\"/blog/bhava-bala-life-areas\">ভাৱ বলৰ দ্বাৰা জীৱনৰ ক্ষেত্ৰসমূহৰ বিশ্লেষণ: আপোনাৰ কুণ্ডলীৰ আটাইতকৈ প্ৰভাৱশালী ভাৱ কোনটো? | Bhava Bala Life Areas</a>",
+ "<a href=\"/blog/d2-hora-d2-wealth-analysis\">হোরা কুণ্ডলী (D2) থেকে ধন বিশ্লেষণ: সূর্য হোরা না চন্দ্র হোরা? | Hora D2 Wealth Analysis</a>": "<a href=\"/blog/d2-hora-d2-wealth-analysis\">হোরা কুণ্ডলী (D2) থেকে ধন বিশ্লেষণ: সূর্য হোরা না চন্দ্র হোরা? | Hora D2 Wealth Analysis</a>",
+ "<a href=\"/blog/head-line-intelligence-palmistry\">মস্তিষ্ক রেখা থেকে বুদ্ধি ও সিদ্ধান্ত নেওয়ার ক্ষমতার ঐতিহ্যগত অধ্যয়ন | Head Line Intelligence Palmistry</a>": "<a href=\"/blog/head-line-intelligence-palmistry\">হাতৰ মস্তিষ্ক ৰেখাৰ পৰা বুদ্ধি আৰু সিদ্ধান্ত গ্ৰহণৰ ক্ষমতাৰ ঐতিহ্যগত অধ্যয়ন | Head Line Intelligence Palmistry</a>",
+ "<a href=\"/blog/mercury-jupiter-conjunction\">বুধ-বৃহস্পতি যুতি: বুদ্ধি ও প্রজ্ঞার মিলন | Mercury Jupiter Conjunction</a>": "<a href=\"/blog/mercury-jupiter-conjunction\">বুধ-বৃহষ্পতি যুতি: বুদ্ধি আৰু প্ৰজ্ঞাৰ মিলন | Mercury Jupiter Conjunction</a>",
+ "<a href=\"/blog/planetary-friendship-results\">গ্রহদের পারস্পরিক বন্ধুত্ব: দুই মিত্র গ্রহ একসঙ্গে বসলে কী ফল দেয়? | Planetary Friendship Results</a>": "<a href=\"/blog/planetary-friendship-results\">গ্ৰহসমূহৰ পাৰস্পৰিক বন্ধুত্ব: দুটা মিত্ৰ গ্ৰহ একেলগে থাকিলে কি ফল দিয়ে? | Planetary Friendship Results</a>"
 }

@@ -3,7 +3,7 @@
  "মস্তিষ্ক রেখা থেকে বুদ্ধি ও সিদ্ধান্ত নেওয়ার ক্ষমতার": "मस्तिष्क रेखा से बुद्धि और निर्णय लेने की क्षमता",
  "হাতের মস্তিষ্ক রেখা (শির রেখা) কোথা থেকে শুরু হয়, সোজা না বাঁকা, লম্বা না ছোট — এসব থেকে চিন্তার ধরন ও সিদ্ধান্ত নেওয়ার প্রবণতা নিয়ে ঐতিহ্যগত ব্যাখ্যা": "हाथ की मस्तिष्क रेखा (शिर रेखा) कहाँ से शुरू होती है, सीधी या टेढ़ी, लंबी या छोटी, इन बातों से सोचने के ढंग और निर्णय लेने की प्रवृत्ति पर पारंपरिक व्याख्या",
  "মস্তিষ্ক রেখা থেকে বুদ্ধি ও সিদ্ধান্ত নেওয়ার ক্ষমতার ঐতিহ্যগত অধ্যয়ন | Head Line Intelligence Palmistry": "मस्तिष्क रेखा से बुद्धि और निर्णय लेने की क्षमता का पारंपरिक अध्ययन | Head Line Intelligence Palmistry",
- "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>",
+ "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>",
  "<strong>কেউ দ্রুত সিদ্ধান্ত নেন, কেউ দশবার ভাবেন; কেউ যুক্তিতে চলেন, কেউ কল্পনায়। হস্তরেখা শাস্ত্রে এই চিন্তার ধরন পড়া হয় মস্তিষ্ক রেখা থেকে — যা তর্জনী ও বুড়ো আঙুলের মাঝখান থেকে শুরু হয়ে হাতের তালু জুড়ে আড়াআড়ি যায়।</strong>": "<strong>कोई जल्दी निर्णय लेता है, कोई दस बार सोचता है; कोई तर्क से चलता है, कोई कल्पना से। हस्तरेखा शास्त्र में इस सोचने के ढंग को मस्तिष्क रेखा से पढ़ा जाता है, जो तर्जनी और अंगूठे के बीच से शुरू होकर हथेली के आर-पार आड़ी जाती है।</strong>",
  "এটি ঐতিহ্যগত বিদ্যা, বিজ্ঞান নয়। বুদ্ধি মাপার জন্য রেখা নয়, শিক্ষা ও অভিজ্ঞতাই আসল মাপকাঠি।": "यह पारंपरिक विद्या है, विज्ञान नहीं। बुद्धि मापने के लिए रेखा नहीं, शिक्षा और अनुभव ही असली पैमाना हैं।",
  "রেখার আকার ও চিন্তার ধরন": "रेखा का आकार और सोचने का ढंग",
@@ -43,5 +43,14 @@
  "/": "/",
  "Support": "सहायता",
  "Privacy Policy": "गोपनीयता नीति",
- "Terms of Service": "सेवा की शर्तें"
+ "Terms of Service": "सेवा की शर्तें",
+ "এই লেখাগুলিও পড়ুন": "ये लेख भी पढ़ें",
+ "<a href=\"/blog/heart-line-love-palmistry\">हृदय रेखा और प्रेम संबंधों का विश्लेषण: हस्तरेखा शास्त्र का पारंपरिक दृष्टिकोण | Heart Line Love Palmistry</a>": "<a href=\"/blog/heart-line-love-palmistry\">हृदय रेखा और प्रेम संबंधों का विश्लेषण: हस्तरेखा शास्त्र का पारंपरिक दृष्टिकोण | हृदय रेखा प्रेम हस्तरेखा</a>",
+ "<a href=\"/blog/life-line-myths-palmistry\">زندگيءَ جي لڪير مان ڇا پتو پوي ٿو ۽ ڇا نه؟ | Life Line Myths Palmistry</a>": "<a href=\"/blog/life-line-myths-palmistry\">जीवन रेखा से क्या पता चलता है और क्या नहीं? | Life Line Myths Palmistry</a>",
+ "<a href=\"/blog/fate-line-career-palmistry\">قسمت کی لکیر اور کیریئر کا تعلق: دستِ شناسی کا روایتی مطالعہ | Fate Line Career Palmistry</a>": "<a href=\"/blog/fate-line-career-palmistry\">हथेली की रेखा और करियर का संबंध: हस्तरेखा शास्त्र का पारंपरिक अध्ययन | Fate Line Career Palmistry</a>",
+ "<a href=\"/blog/sun-line-fame-palmistry\">ସୂର୍ଯ୍ୟ ରେଖା ଓ ପ୍ରତିଷ୍ଠାର ସମ୍ପର୍କ: ହସ୍ତରେଖା ଶାସ୍ତ୍ର | Sun Line Fame Palmistry</a>": "<a href=\"/blog/sun-line-fame-palmistry\">सूर्य रेखा और प्रतिष्ठा का संबंध: हस्तरेखा शास्त्र | Sun Line Fame Palmistry</a>",
+ "<a href=\"/blog/child-education-intelligence-astrology\">সন্তানের শিক্ষা ও বুদ্ধিমত্তার জ্যোতিষীয় বিশ্লেষণ | Child Education Intelligence Astrology</a>": "<a href=\"/blog/child-education-intelligence-astrology\">बच्चे की शिक्षा और बुद्धिमत्ता का ज्योतिषीय विश्लेषण | बच्चे की शिक्षा और बुद्धि का ज्योतिष विश्लेषण</a>",
+ "<a href=\"/blog/d2-hora-d2-wealth-analysis\">হোরা কুণ্ডলী (D2) থেকে ধন বিশ্লেষণ: সূর্য হোরা না চন্দ্র হোরা? | Hora D2 Wealth Analysis</a>": "<a href=\"/blog/d2-hora-d2-wealth-analysis\">होरा कुंडली (D2) से धन विश्लेषण: सूर्य होरा या चंद्र होरा? | Hora D2 Wealth Analysis</a>",
+ "<a href=\"/blog/mercury-jupiter-conjunction\">বুধ-বৃহস্পতি যুতি: বুদ্ধি ও প্রজ্ঞার মিলন | Mercury Jupiter Conjunction</a>": "<a href=\"/blog/mercury-jupiter-conjunction\">बुध-बृहस्पति युति: बुद्धि और प्रज्ञा का मिलन | Mercury Jupiter Conjunction</a>",
+ "<a href=\"/blog/personality-by-ascendant\">লগ্ন অনুযায়ী ব্যক্তিত্ব: ১২টি লগ্নের লুকানো স্বভাব | Personality By Ascendant</a>": "<a href=\"/blog/personality-by-ascendant\">लग्न अनुसार व्यक्तित्व: ১২টি লগ্নের छिपे स्वभाव | Personality By Ascendant</a>"
 }

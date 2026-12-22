@@ -2,7 +2,7 @@
  "2027": "2027",
  "سج-زحل يوتي: ڪنڊلي ۾ اختيار ۽ نظم | Sun Saturn Conjunction": "સૂર્ય-શનિ યુતિ: કુંડળીમાં સત્તા અને શિસ્ત | Sun Saturn Conjunction",
  "سج ۽ زحل جي يوتي — اوچ نيچ، استَ زحل، لگن موجب اثر، پيءُ سان رشتو، D10، دشا-گوچر 2027 ۽ اپاءَ۔": "સૂર્ય અને શનિની યુતિ — ઉચ્ચ નીચ, અસ્ત શનિ, લગ્ન મુજબ અસર, પિતા સાથેનો સંબંધ, D10, દશા-ગોચર 2027 અને ઉપાય।",
- "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 ડિસેમ્બર 2026</time>",
+ "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 ડિસેમ્બર 2026</time>",
  "<strong>ليکڪ:</strong> ڊاڪٽر انجو سنگهه ۽ پريا شرن ترپاٺي | <strong>ڇپجڻ جي تاريخ:</strong> 21-12-2026": "<strong>લેખક:</strong> ડૉ. અંજુ સિંહ અને પ્રિયા શરણ ત્રિપાઠી | <strong>પ્રકાશનની તારીખ:</strong> 21-12-2026",
  "ڪجهه ماڻهو ننڍي عمر کان ئي ذميوارين جو بار کڻن ٿا؛ پيءُ سان رشتو يا ته پري پري رهي ٿو يا سخت نظم وارو، ۽ ڪم ۾ محنت گهڻي پر سڃاڻپ دير سان ملي ٿي۔ پر اهي ئي ماڻهو اڪثر ڏاڍا مضبوط، ايماندار ۽ ڊگهي عرصي تائين ٽڪڻ وارا ثابت ٿين ٿا۔ ڪنڊلي ۾ هن ڪيفيت جو هڪ اهم سبب آهي <strong>سج-زحل يوتي</strong> — سج (آتما، اختيار، پيءُ) ۽ زحل (نظم، ڪرم، دير) ساڳي راشي ۾۔ ٻئي سيارا هڪ ٻئي جا دشمن مڃيا وڃن ٿا، تنهنڪري هي يوتي ’پيءُ ۽ پٽ جي ڇڪتاڻ‘ جي علامت به سمجهي ويندي آهي۔ هي مضمون پڙهڻ کانپوءِ توهان پنهنجي ڪنڊلي ۾ هن يوتي جي طاقت ۽ ان جي فعال ٿيڻ جو وقت پاڻ پرکي سگهندا۔": "કેટલાક લોકો નાની ઉંમરથી જ જવાબદારીઓનો ભાર ઉઠાવે છે; પિતા સાથેનો સંબંધ કાં તો દૂર-દૂરનો રહે છે અથવા કડક શિસ્તવાળો હોય છે, અને કામમાં મહેનત ઘણી હોય છે પણ ઓળખ મોડેથી મળે છે। પરંતુ એવા જ લોકો મોટાભાગે ખૂબ મજબૂત, પ્રામાણિક અને લાંબા સમય સુધી ટકી રહેનારા સાબિત થાય છે। કુંડળીમાં આ સ્થિતિનું એક મહત્વપૂર્ણ કારણ છે <strong>સૂર્ય-શનિ યુતિ</strong> — સૂર્ય (આત્મા, સત્તા, પિતા) અને શનિ (શિસ્ત, કર્મ, વિલંબ) એક જ રાશિમાં। બંને ગ્રહોને એકબીજાના શત્રુ માનવામાં આવે છે, તેથી આ યુતિ ‘પિતા અને પુત્રની ખેંચતાણ’નું પ્રતીક પણ ગણાય છે। આ લેખ વાંચ્યા પછી તમે પોતાની કુંડળીમાં આ યુતિની શક્તિ અને તે સક્રિય થવાનો સમય પોતે પારખી શકશો।",
  "ڪنڊلي ۾ ڪهڙا گهر ڏسجن": "કુંડળીમાં કયા ભાવ જોવા",
@@ -56,5 +56,14 @@
  "/": "/",
  "Support": "સપોર્ટ",
  "Privacy Policy": "ગોપનીયતા નીતિ",
- "Terms of Service": "સેવાની શરતો"
+ "Terms of Service": "સેવાની શરતો",
+ "Related posts": "આ લેખો પણ વાંચો",
+ "<a href=\"/blog/mars-saturn-conjunction\">ମଙ୍ଗଳ-ଶନି ଯୁତି: କୁଣ୍ଡଳୀରେ ଅଗ୍ନି ଓ ଅନୁଶାସନ | Mars Saturn Conjunction</a>": "<a href=\"/blog/mars-saturn-conjunction\">મંગળ-શનિ યુતિ: કુંડળીમાં અગ્નિ અને અનુશાસન | Mars Saturn Conjunction</a>",
+ "<a href=\"/blog/venus-saturn-conjunction\">சுக்கிரன்-சனி சேர்க்கை: நீடித்த அழகும் உறவும் | Venus Saturn Conjunction</a>": "<a href=\"/blog/venus-saturn-conjunction\">શુક્ર-શનિ યુતિ: ટકાઉ સૌંદર્ય અને સંબંધ | Venus Saturn Conjunction</a>",
+ "<a href=\"/blog/jupiter-ketu-conjunction\">ਗੁਰੂ-ਕੇਤੂ ਯੁਤੀ: ਕੁੰਡਲੀ ਵਿੱਚ ਗਿਆਨ ਅਤੇ ਮੋਕਸ਼ | Jupiter Ketu Conjunction</a>": "<a href=\"/blog/jupiter-ketu-conjunction\">ગુરુ-કેતુ યુતિ: કુંડળીમાં જ્ઞાન અને મોક્ષ | Jupiter Ketu Conjunction</a>",
+ "<a href=\"/blog/jupiter-rahu-conjunction\">ഗുരു-രാഹു യോഗം: ജ്ഞാനത്തിന്റെ പുതുവഴിയും ഭ്രമവും | Jupiter Rahu Conjunction</a>": "<a href=\"/blog/jupiter-rahu-conjunction\">ગુરુ-રાહુ યોગ: જ્ઞાનનો નવો માર્ગ અને ભ્રમ | Jupiter Rahu Conjunction</a>",
+ "<a href=\"/blog/mars-ketu-conjunction\">مريخ-ڪيتو يوتي: ڪنڊلي ۾ اوچتي طاقت | Mars Ketu Conjunction</a>": "<a href=\"/blog/mars-ketu-conjunction\">મંગળ-કેતુ યુતિ: કુંડળીમાં અચાનક શક્તિ | Mars Ketu Conjunction</a>",
+ "<a href=\"/blog/d30-trimshamsha-d30-chart\">ترمشانش (D30) ڪنڊلي جو راز: زندگيءَ جا ڏکيا تجربا ڪيئن پڙهجن؟ | Trimshamsha D30 Chart</a>": "<a href=\"/blog/d30-trimshamsha-d30-chart\">ત્રિંશાંશ (D30) કુંડળીનું રહસ્ય: જીવનના કઠિન અનુભવો કેવી રીતે વાંચવા? | Trimshamsha D30 Chart</a>",
+ "<a href=\"/blog/indu-lagna-wealth\">اندو لگن: ڪنڊلي ۾ دولت جو خاص نقطو | Indu Lagna Wealth</a>": "<a href=\"/blog/indu-lagna-wealth\">ઇન્દુ લગ્ન: કુંડળીમાં ધનનો ખાસ બિંદુ | Indu Lagna Wealth</a>",
+ "<a href=\"/blog/life-direction-birth-chart\">جنم ڪنڊلي ۾ زندگيءَ جي بنيادي رخ: ڪهڙي طرف وڌڻ گهرجي؟ | Life Direction Birth Chart</a>": "<a href=\"/blog/life-direction-birth-chart\">જન્મ કુંડળીમાં જીવનની મૂળભૂત દિશા: કઈ તરફ આગળ વધવું? | Life Direction Birth Chart</a>"
 }

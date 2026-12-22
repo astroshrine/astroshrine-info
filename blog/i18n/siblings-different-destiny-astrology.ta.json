@@ -3,7 +3,7 @@
  "ഒരേ വീട്ടിൽ ജനിച്ച രണ്ട് കുട്ടികളുടെ ഭാവി എന്തുകൊണ്ട്": "ஒரே வீட்டில் பிறந்த இரண்டு குழந்தைகளின் எதிர்காலம் ஏன்",
  "ഒരേ മാതാപിതാക്കൾ, ഒരേ വീട്, ഒരേ സൗകര്യങ്ങൾ — എന്നിട്ടും സഹോദരങ്ങളുടെ ജീവിതം വ്യത്യസ്തം. ലഗ്നം, ദശ, ഗ്രഹസ്ഥിതി, ജനന ക്രമം, സ്വതന്ത്ര ഇച്ഛ എന്നിവയുടെ പങ്ക്.": "ஒரே பெற்றோர், ஒரே வீடு, ஒரே வசதிகள் — ஆனாலும் உடன்பிறந்தவர்களின் வாழ்க்கை வேறுபட்டது. லக்னம், தசை, கிரக நிலை, பிறப்பு வரிசை, சுதந்திர விருப்பம் ஆகியவற்றின் பங்கு.",
  "ഒരേ വീട്ടിൽ ജനിച്ച രണ്ട് കുട്ടികളുടെ ഭാവി എന്തുകൊണ്ട് വ്യത്യസ്തമാകുന്നു? | Siblings Different Destiny Astrology": "ஒரே வீட்டில் பிறந்த இரண்டு குழந்தைகளின் எதிர்காலம் ஏன் வேறுபடுகிறது? | Siblings Different Destiny Astrology",
- "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 டிசம்பர் 2026</time>",
+ "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 டிசம்பர் 2026</time>",
  "<strong>‘ഒരേ വയറ്റിൽ പിറന്നവർ, പക്ഷേ എത്ര വ്യത്യസ്തർ!’ — ഇത് പല കുടുംബങ്ങളിലെയും സാധാരണ സംഭാഷണമാണ്. ജ്യോതിഷത്തിൽ ഇതിന് വ്യക്തമായ വിശദീകരണമുണ്ട്.</strong>": "<strong>‘ஒரே வயிற்றில் பிறந்தவர்கள், ஆனால் எவ்வளவு வேறுபட்டவர்கள்!’ — இது பல குடும்பங்களில் சாதாரணமான உரையாடல். ஜோதிடத்தில் இதற்கு தெளிவான விளக்கம் உள்ளது.</strong>",
  "ജനനസമയം വ്യത്യസ്തമായതിനാൽ ഓരോ കുട്ടിയുടെയും ജാതകം പൂർണ്ണമായും വ്യത്യസ്തമാണ് — ലഗ്നം, ചന്ദ്ര നക്ഷത്രം, ദശാക്രമം, ഭാവസ്ഥിതി എല്ലാം.": "பிறந்த நேரம் வேறுபட்டிருப்பதால் ஒவ்வொரு குழந்தையின் ஜாதகமும் முழுமையாக வேறுபட்டது — லக்னம், சந்திர நட்சத்திரம், தசா வரிசை, பாவ நிலை எல்லாம்.",
  "പ്രധാന കാരണങ്ങൾ": "முக்கிய காரணங்கள்",
@@ -43,5 +43,14 @@
  "/": "/",
  "Support": "ஆதரவு",
  "Privacy Policy": "தனியுரிமைக் கொள்கை",
- "Terms of Service": "சேவை விதிமுறைகள்"
+ "Terms of Service": "சேவை விதிமுறைகள்",
+ "ഇവയും വായിക്കുക": "இவற்றையும் படியுங்கள்",
+ "<a href=\"/blog/karma-and-destiny-astrology\">జ్యోతిష్యంలో కర్మ మరియు భాగ్యం మధ్య సంబంధం | Karma And Destiny Astrology</a>": "<a href=\"/blog/karma-and-destiny-astrology\">ஜோதிடத்தில் கர்மா மற்றும் விதிக்கு இடையிலான தொடர்பு | Karma And Destiny Astrology</a>",
+ "<a href=\"/blog/parashari-vs-jaimini-astrology\">ପରାଶରୀ ଓ ଜୈମିନୀ ଜ୍ୟୋତିଷରେ ପାର୍ଥକ୍ୟ: ସରଳ ବୁଝାମଣା | Parashari Vs Jaimini Astrology</a>": "<a href=\"/blog/parashari-vs-jaimini-astrology\">பராசரி மற்றும் ஜைமினி ஜோதிடத்தின் வேறுபாடு: எளிய விளக்கம் | Parashari Vs Jaimini Astrology</a>",
+ "<a href=\"/blog/same-birthdate-different-lives\">ਇੱਕੋ ਜਨਮ ਤਰੀਕ ਵਾਲੇ ਦੋ ਲੋਕਾਂ ਦੀ ਜ਼ਿੰਦਗੀ ਵੱਖਰੀ ਕਿਉਂ ਹੁੰਦੀ ਹੈ? | Same Birthdate Different Lives</a>": "<a href=\"/blog/same-birthdate-different-lives\">ஒரே பிறந்த தேதி, வேறுபட்ட வாழ்க்கை ஏன்? | Same Birthdate Different Lives</a>",
+ "<a href=\"/blog/vastu-astrology-relationship\">વાસ્તુ અને જ્યોતિષનો પરસ્પર સંબંધ: દિશાઓ, ગ્રહો અને ઘર | Vastu Astrology Relationship</a>": "<a href=\"/blog/vastu-astrology-relationship\">வாஸ்துவும் ஜோதிடமும் இடையிலான உறவு: திசைகள், கிரகங்கள் மற்றும் வீடு | வாஸ்து-ஜோதிட உறவு</a>",
+ "<a href=\"/blog/2027-india-employment-2027-astrology\">ഇന്ത്യയിലെ തൊഴിലും തൊഴിലില്ലായ്മയും: 2027ലെ ജ്യോതിഷ വിശകലനം | India Employment 2027 Astrology</a>": "<a href=\"/blog/2027-india-employment-2027-astrology\">இந்தியாவின் வேலைவாய்ப்பும் வேலையின்மையும்: 2027க்கான ஜோதிட ஆய்வு | India Employment 2027 Astrology</a>",
+ "<a href=\"/blog/family-property-dispute-astrology\">കുടുംബ സ്വത്ത് തർക്കത്തിന്റെ ജ്യോതിഷ സൂചനകൾ | Family Property Dispute Astrology</a>": "<a href=\"/blog/family-property-dispute-astrology\">குடும்ப சொத்து தகராறின் ஜோதிட அறிகுறிகள் | குடும்ப சொத்து தகராறு ஜோதிடம்</a>",
+ "<a href=\"/blog/mars-accident-astrology\">ചൊവ്വയും അപകട സൂചനകളും: ജാതകത്തിലെ ജ്യോതിഷ ലക്ഷണങ്ങൾ | Mars Accident Astrology</a>": "<a href=\"/blog/mars-accident-astrology\">செவ்வாயும் விபத்து அறிகுறிகளும்: ஜாதகத்தில் உள்ள ஜோதிட அடையாளங்கள் | செவ்வாய் விபத்து ஜோதிடம்</a>",
+ "<a href=\"/blog/saturn-and-wealth-astrology\">ശനിയും ധനസമ്പത്തും തമ്മിലുള്ള ബന്ധം: വൈകിയെത്തുന്ന സ്ഥിരസമ്പത്ത് | Saturn And Wealth Astrology</a>": "<a href=\"/blog/saturn-and-wealth-astrology\">சனியும் செல்வமும் தொடர்பு: தாமதமாக வரும் நிலையான செல்வம் | Saturn And Wealth Astrology</a>"
 }

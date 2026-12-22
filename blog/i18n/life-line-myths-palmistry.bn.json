@@ -3,7 +3,7 @@
  "زندگيءَ جي لڪير مان ڇا پتو پوي ٿو ۽ ڇا نه؟": "জীবনরেখা থেকে কী জানা যায় এবং কী যায় না?",
  "دست شناسيءَ ۾ زندگيءَ جي لڪير جي باري ۾ سڀ کان وڏي غلط فهمي — ’ننڍي لڪير = ننڍي عمر‘.": "হস্তরেখাবিদ্যায় জীবনরেখা নিয়ে সবচেয়ে বড় ভুল ধারণা — ‘ছোট রেখা = কম আয়ু’।",
  "زندگيءَ جي لڪير مان ڇا پتو پوي ٿو ۽ ڇا نه؟ | Life Line Myths Palmistry": "জীবনরেখা থেকে কী জানা যায় এবং কী যায় না? | Life Line Myths Palmistry",
- "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi · <time datetime=\"2026-12-21\">21 December 2026</time>",
+ "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>": "Priya Sharan Tripathi <time datetime=\"2026-12-21\">21 December 2026</time>",
  "<strong>گهڻا ماڻهو پنهنجي هٿ تي زندگيءَ جي لڪير ڏسي ڊڄي ويندا آهن: ’منهنجي لڪير ته ننڍي آهي!‘ هي دست شناسيءَ جي سڀ کان عام ۽ سڀ کان غلط سمجهيل ڳالهه آهي.</strong>": "<strong>অনেকেই নিজের হাতে জীবনরেখা দেখে ভয় পেয়ে যান: ‘আমার রেখা তো ছোট!’ এটি হস্তরেখাবিদ্যার সবচেয়ে সাধারণ ও সবচেয়ে ভুলভাবে বোঝা ধারণা।</strong>",
  "زندگيءَ جي لڪير آڱوٺي ۽ پهرين آڱر جي وچ کان شروع ٿي آڱوٺي جي بنياد (زهره جي اڀار) جي چوڌاري ڪلائيءَ ڏانهن وڃي ٿي. روايتي دست شناسي به ان کي عمر جي ڊيگهه سان نه، پر جسماني توانائي ۽ زندگيءَ جي معيار سان ڳنڍي ٿي.": "জীবনরেখা তর্জনী ও বুড়ো আঙুলের মাঝ থেকে শুরু হয়ে বুড়ো আঙুলের গোড়ার উঁচু অংশ (শুক্রের টিলা) ঘিরে কব্জির দিকে যায়। ঐতিহ্যবাহী হস্তরেখাবিদ্যাও একে আয়ুর দৈর্ঘ্যের সঙ্গে নয়, বরং শারীরিক শক্তি ও জীবনের মানের সঙ্গে যুক্ত করে।",
  "زندگيءَ جي لڪير ڇا ٿي ڏيکاري؟ (روايتي نظر)": "জীবনরেখা কী নির্দেশ করে? (ঐতিহ্যগত দৃষ্টিভঙ্গি)",
@@ -43,5 +43,14 @@
  "/": "/",
  "Support": "সহায়তা",
  "Privacy Policy": "গোপনীয়তা নীতি",
- "Terms of Service": "পরিষেবার শর্তাবলি"
+ "Terms of Service": "পরিষেবার শর্তাবলি",
+ "Related posts": "এই লেখাগুলিও পড়ুন",
+ "<a href=\"/blog/head-line-intelligence-palmistry\">মস্তিষ্ক রেখা থেকে বুদ্ধি ও সিদ্ধান্ত নেওয়ার ক্ষমতার ঐতিহ্যগত অধ্যয়ন | Head Line Intelligence Palmistry</a>": "<a href=\"/blog/head-line-intelligence-palmistry\">মস্তিষ্ক রেখা থেকে বুদ্ধি ও সিদ্ধান্ত নেওয়ার ক্ষমতার ঐতিহ্যগত অধ্যয়ন | Head Line Intelligence Palmistry</a>",
+ "<a href=\"/blog/heart-line-love-palmistry\">हृदय रेखा और प्रेम संबंधों का विश्लेषण: हस्तरेखा शास्त्र का पारंपरिक दृष्टिकोण | Heart Line Love Palmistry</a>": "<a href=\"/blog/heart-line-love-palmistry\">হৃদয় রেখা ও প্রেম সম্পর্কের বিশ্লেষণ: হস্তরেখা শাস্ত্রের পারম্পরিক দৃষ্টিভঙ্গি | Heart Line Love Palmistry</a>",
+ "<a href=\"/blog/fate-line-career-palmistry\">قسمت کی لکیر اور کیریئر کا تعلق: دستِ شناسی کا روایتی مطالعہ | Fate Line Career Palmistry</a>": "<a href=\"/blog/fate-line-career-palmistry\">কর্মজীবন ও ভাগ্যরেখার সম্পর্ক: হস্তরেখার ঐতিহ্যবাহী পর্যালোচনা | Fate Line Career Palmistry</a>",
+ "<a href=\"/blog/sun-line-fame-palmistry\">ସୂର୍ଯ୍ୟ ରେଖା ଓ ପ୍ରତିଷ୍ଠାର ସମ୍ପର୍କ: ହସ୍ତରେଖା ଶାସ୍ତ୍ର | Sun Line Fame Palmistry</a>": "<a href=\"/blog/sun-line-fame-palmistry\">সূর্য রেখা ও খ্যাতির সম্পর্ক: হস্তরেখা শাস্ত্র | Sun Line Fame Palmistry</a>",
+ "<a href=\"/blog/life-direction-birth-chart\">جنم ڪنڊلي ۾ زندگيءَ جي بنيادي رخ: ڪهڙي طرف وڌڻ گهرجي؟ | Life Direction Birth Chart</a>": "<a href=\"/blog/life-direction-birth-chart\">জন্ম কুণ্ডলীতে জীবনের মূল দিশা: কোন দিকে এগোনো উচিত? | Life Direction Birth Chart</a>",
+ "<a href=\"/blog/d30-trimshamsha-d30-chart\">ترمشانش (D30) ڪنڊلي جو راز: زندگيءَ جا ڏکيا تجربا ڪيئن پڙهجن؟ | Trimshamsha D30 Chart</a>": "<a href=\"/blog/d30-trimshamsha-d30-chart\">D30 ত্রিমশাংশ (D30) কুণ্ডলীর রহস্য: জীবনের কঠিন অভিজ্ঞতা কীভাবে পড়বেন? | Trimshamsha D30 Chart</a>",
+ "<a href=\"/blog/indu-lagna-wealth\">اندو لگن: ڪنڊلي ۾ دولت جو خاص نقطو | Indu Lagna Wealth</a>": "<a href=\"/blog/indu-lagna-wealth\">ইন্দু লগ্ন: কুণ্ডলীতে সম্পদের বিশেষ বিন্দু | Indu Lagna Wealth</a>",
+ "<a href=\"/blog/mars-ketu-conjunction\">مريخ-ڪيتو يوتي: ڪنڊلي ۾ اوچتي طاقت | Mars Ketu Conjunction</a>": "<a href=\"/blog/mars-ketu-conjunction\">مریخ-کیتو یوتی: کنڈلی میں اچانک طاقت | Mars Ketu Conjunction</a>"
 }

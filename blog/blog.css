@@ -113,3 +113,5 @@ html:not([lang="en"]) .b-logo span{display:none}
 @keyframes b-zoom{from{transform:scale(1)}to{transform:scale(1.09)}}
 @keyframes b-glow{from{opacity:.3}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.b-body .b-hero-anim .b-hero,.b-hero-anim::after{animation:none}}
+/* author on one line, the date under it (the date stays on its own line even when Google Translate rewrites the line) */
+.b-meta time{display:block;margin-top:2px}

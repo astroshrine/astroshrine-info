@@ -3,7 +3,7 @@
  "ચંદ્ર લગ્ન અને માનસિક વ્યક્તિત્વ: મનની દુનિયા કુંડળીમાં": "চন্দ্ৰ লগ্ন আৰু মানসিক ব্যক্তিত্ব: কুণ্ডলীত মনৰ জগৎ",
  "ચંદ્ર લગ્ન એટલે ચંદ્ર જે રાશિમાં હોય તેને પ્રથમ ભાવ માનીને બનાવેલી કુંડળી.": "চন্দ্ৰ লগ্ন মানে চন্দ্ৰ যি ৰাশিত থাকে সেই ৰাশিক প্ৰথম ভাৱ ধৰি তৈয়াৰ কৰা কুণ্ডলী।",
  "ચંદ્ર લગ્ન અને માનસિક વ્યક્તિત્વ: મનની દુનિયા કુંડળીમાં | Chandra Lagna Mind": "চন্দ্ৰ লগ্ন আৰু মানসিক ব্যক্তিত্ব: কুণ্ডলীত মনৰ জগৎ | Chandra Lagna Mind",
- "Dr. Anju Singh · <time datetime=\"2026-12-21\">21 December 2026</time>": "Dr. Anju Singh · <time datetime=\"2026-12-21\">21 December 2026</time>",
+ "Dr. Anju Singh <time datetime=\"2026-12-21\">21 December 2026</time>": "Dr. Anju Singh <time datetime=\"2026-12-21\">21 December 2026</time>",
  "<strong>બહારથી શાંત દેખાતો માણસ અંદરથી ખૂબ બેચેન હોઈ શકે — અને ઊલટું પણ. જ્યોતિષમાં આ ‘અંદરની દુનિયા’ ચંદ્ર લગ્નથી વાંચવામાં આવે છે.</strong>": "<strong>বাহিৰৰ পৰা শান্ত দেখা মানুহ ভিতৰৰ পৰা অতি অস্থিৰ হ'ব পাৰে — আৰু বিপৰীতটোও। জ্যোতিষত এই 'ভিতৰৰ জগৎ' চন্দ্ৰ লগ্নৰ জৰিয়তে পঢ়া হয়।</strong>",
  "જન્મ લગ્ન શરીર અને બાહ્ય વ્યક્તિત્વ બતાવે છે, જ્યારે ચંદ્ર લગ્ન મન, લાગણીઓ અને જીવનને અનુભવવાની રીત. દક્ષિણ ભારતમાં અને ગોચર ફળમાં ચંદ્ર લગ્નને ખાસ મહત્વ અપાય છે.": "জন্ম লগ্নে শৰীৰ আৰু বাহ্যিক ব্যক্তিত্ব দেখুৱায়, আনহাতে চন্দ্ৰ লগ্নে মন, অনুভূতি আৰু জীৱনক অনুভৱ কৰাৰ ধৰন দেখুৱায়। দক্ষিণ ভাৰতত আৰু গোচৰ ফলত চন্দ্ৰ লগ্নক বিশেষ গুৰুত্ব দিয়া হয়।",
  "ચંદ્ર લગ્ન શું બતાવે છે": "চন্দ্ৰ লগ্নই কি দেখুৱায়",
@@ -62,5 +62,14 @@
  "/": "/",
  "Support": "সহায়",
  "Privacy Policy": "গোপনীয়তা নীতি",
- "Terms of Service": "সেৱাৰ চৰ্তাবলী"
+ "Terms of Service": "সেৱাৰ চৰ্তাবলী",
+ "આ લેખો પણ વાંચો": "এই লেখাসমূহো পঢ়ক",
+ "<a href=\"/blog/ghatika-lagna\">ଘଟିକା ଲଗ୍ନ: କୁଣ୍ଡଳୀରେ କ୍ଷମତା ଓ ପ୍ରଭାବ | Ghatika Lagna</a>": "<a href=\"/blog/ghatika-lagna\">ঘটিকা লগ্ন: কুণ্ডলীত ক্ষমতা আৰু প্ৰভাৱ | Ghatika Lagna</a>",
+ "<a href=\"/blog/indu-lagna-wealth\">اندو لگن: ڪنڊلي ۾ دولت جو خاص نقطو | Indu Lagna Wealth</a>": "<a href=\"/blog/indu-lagna-wealth\">ইন্দু লগ্ন: কুণ্ডলীত ধনৰ বিশেষ বিন্দু | Indu Lagna Wealth</a>",
+ "<a href=\"/blog/surya-lagna-confidence\">ಸೂರ್ಯ ಲಗ್ನ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ: ಜಾತಕದಲ್ಲಿ ಸೂರ್ಯನ ಸ್ಥಿತಿ | Surya Lagna Confidence</a>": "<a href=\"/blog/surya-lagna-confidence\">সূৰ্য লগ্ন আৰু আত্মবিশ্বাস: জন্মকুণ্ডলীত সূৰ্যৰ অৱস্থা | Surya Lagna Confidence</a>",
+ "<a href=\"/blog/varnada-lagna\">ورند لگن: زائچے میں کام اور کردار کا راز | Varnada Lagna</a>": "<a href=\"/blog/varnada-lagna\">ভাৰ্নদা লগ্ন: কুণ্ডলীত কাম আৰু চৰিত্ৰৰ ৰহস্য | Varnada Lagna</a>",
+ "<a href=\"/blog/dispositor-rashi-lord-bhava-lord\">રાશિ સ્વામી અને ભાવ સ્વામીનો સંબંધ: ગ્રહ જે રાશિમાં બેઠો છે તેનો સ્વામી કેટલો મહત્વનો? | Dispositor Rashi Lord Bhava Lord</a>": "<a href=\"/blog/dispositor-rashi-lord-bhava-lord\">ৰাশি স্বামী আৰু ভাৱ স্বামীৰ সম্পৰ্ক: গ্ৰহ যি ৰাশিত আছে তাৰ স্বামী কিমান গুৰুত্বপূৰ্ণ? | Dispositor Rashi Lord Bhava Lord</a>",
+ "<a href=\"/blog/mars-aggressive-energy\">મંગળની આક્રમક ઊર્જા: કુંડળીમાં સાહસ અને ક્રોધ | Mars Aggressive Energy</a>": "<a href=\"/blog/mars-aggressive-energy\">મંગળની આક્રમક ઊર્જા: કુંડળીમાં સાહસ અને ક્રોધ | Mars Aggressive Energy</a>",
+ "<a href=\"/blog/mercury-rahu-conjunction\">બુધ-રાહુ યુતિ: કુંડળીમાં ચતુર બુદ્ધિ અને ભ્રમ | Mercury Rahu Conjunction</a>": "<a href=\"/blog/mercury-rahu-conjunction\">বুধ-ৰাহু যুতি: কুণ্ডলীত চতুৰ বুদ্ধি আৰু ভ্ৰম | Mercury Rahu Conjunction</a>",
+ "<a href=\"/blog/moon-mercury-conjunction\">ચંદ્ર-બુધ યુતિ: કુંડળીમાં મન અને બુદ્ધિનો મેળ | Moon Mercury Conjunction</a>": "<a href=\"/blog/moon-mercury-conjunction\">চন্দ্ৰ-বুধ যুতি: কুণ্ডলীত মন আৰু বুদ্ধিৰ মিল | Moon Mercury Conjunction</a>"
 }
