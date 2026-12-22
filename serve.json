@@ -14172,6 +14172,16 @@
       "type": 301
     },
     {
+      "source": "/blog/sapne-mein-hathi-dekhna",
+      "destination": "/blog/if-you-see-an-elephant-in-a-dream-then-know-whether-it-is-auspicious-or-inauspicious",
+      "type": 301
+    },
+    {
+      "source": "/blog/sapne-mein-saanp-dekhna",
+      "destination": "/blog/swapna-shastra-if-you-see-a-snake-in-your-dream-then-know-its-meaning",
+      "type": 301
+    },
+    {
       "source": "/blog/sarvpitramavasya-do-shraddh-of-ancestors-whose-date-is-not-remembered",
       "destination": "/blog/purnima-amavasya-2027",
       "type": 301
