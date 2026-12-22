@@ -527,11 +527,6 @@
       "type": 301
     },
     {
-      "source": "/blog/anant-chaturdashi-vrat-katha",
-      "destination": "https://futureforyou.co/vrat-and-festivals/anant-chaturdashi-vrat-katha",
-      "type": 301
-    },
-    {
       "source": "/blog/anantashaktistva",
       "destination": "https://futureforyou.co/other/anantashaktistva",
       "type": 301
@@ -14437,11 +14432,6 @@
       "type": 301
     },
     {
-      "source": "/blog/shattila-ekadashi",
-      "destination": "/blog/ekadashi-2027",
-      "type": 301
-    },
-    {
       "source": "/blog/shiv-chalisa-path-right-way-and-its-significance",
       "destination": "https://futureforyou.co/blog/shiv-chalisa-path-right-way-and-its-significance",
       "type": 301
@@ -18308,7 +18298,7 @@
     },
     {
       "source": "/blog/worship-method-story-importance-of-shattila-ekadashi",
-      "destination": "/blog/ekadashi-2027",
+      "destination": "/blog/shattila-ekadashi",
       "type": 301
     },
     {
