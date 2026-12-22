@@ -8,6 +8,7 @@
     "dev": "node tools/dev-api-proxy.mjs & serve . -l 3000 --no-clipboard",
     "posters": "node tools/make-posters.mjs",
     "blog:seo": "node tools/blog-seo.mjs",
+    "indexnow": "node tools/indexnow.mjs",
     "rashifal": "node tools/make-rashifal.mjs",
     "pujas": "node tools/make-pujas.mjs",
     "services": "node tools/make-service-pages.mjs && node tools/make-rashifal.mjs && node tools/make-pujas.mjs && node tools/make-prediction-2027.mjs && node tools/make-horoscope-2027.mjs"
