@@ -45,7 +45,7 @@ const nameOf = (p, code) => (C[p.id][code] || C[p.id].hi).name;
 const bookUrl = p => `https://shrimahakaldham.com/product_details/${p.id}/${p.mahakalSlug}`;
 const pathOf = p => `/pujas/${p.slug}`;
 // the puja's photo, from Shri Mahakal Dham's own product images (tools/pujas/pujas.json has its size)
-const imgOf = p => `/pujas/img/${p.slug}.jpg`;
+const imgOf = p => `/pujas/img/${p.photo || p.slug}.jpg`;
 
 // ─── shared header and footer, from panchang.html ────────────────────────────────────
 const panchang = readFileSync(join(ROOT, "panchang.html"), "utf8");
@@ -116,7 +116,9 @@ const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k]);
 const article = (p, code) => {
     const c = C[p.id][code], u = UI[code], { blocks, t } = renderer();
     const cat = CATS.find(x => x[0] === p.cat);
-    const same = PUJAS.filter(x => x.cat === p.cat);
+    // the side list: the whole category, or the 20 around this puja when it is a long one
+    const all = PUJAS.filter(x => x.cat === p.cat), from = Math.max(0, Math.min(all.indexOf(p) - 9, all.length - 20));
+    const same = all.length > 45 ? all.slice(from, from + 20) : all;
     const rel = isInfo(p) ? BOOKABLE.find(x => x.id === p.related) : null;
     const i = PUJAS.indexOf(p), prev = PUJAS[(i - 1 + PUJAS.length) % PUJAS.length], next = PUJAS[(i + 1) % PUJAS.length];
     const name = txt(c.name), price = rs(p.price);
@@ -137,9 +139,9 @@ const article = (p, code) => {
     ${c.what.map((s, k) => t(`what.${k}`, "p", txt(s))).join("\n    ")}${c.before ? `
     ${t("h.before", "h2", txt(c.beforeHeading))}
     <div class="pj-faq pj-before">${c.before.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`before.${k}.q`, "summary", txt(q))}${t(`before.${k}.a`, "p", txt(a))}</details>`).join("")}</div>` : ""}
-    ${t("h.who", "h2", txt(c.whoHeading))}
+${c.who ? `    ${t("h.who", "h2", txt(c.whoHeading))}
     <ul>${c.who.map((s, k) => t(`who.${k}`, "li", txt(s))).join("")}</ul>
-    ${t("h.vidhi", "h2", isInfo(p) ? txt(c.vidhiHeading) : esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
+` : ""}    ${t("h.vidhi", "h2", isInfo(p) ? txt(c.vidhiHeading) : esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
     <ol class="pj-steps">${c.vidhi.map((s, k) => t(`vidhi.${k}`, "li", txt(s))).join("")}</ol>
     ${t("h.benefits", "h2", esc(u.h_benefits))}
     <ul>${c.benefits.map((s, k) => t(`ben.${k}`, "li", txt(s))).join("")}</ul>
@@ -147,7 +149,7 @@ const article = (p, code) => {
     ${t("when", "p", txt(c.when))}
     ${t("h.faq", "h2", esc(u.h_faq))}
     <div class="pj-faq">${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
-    ${isInfo(p) ? `${t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
+    ${isInfo(p) ? `${p.bookable ? "" : t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
     <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(nameOf(rel, code)))}</div>
         ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${pathOf(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
         ${t("book2", "a", bookIcon + esc(u.bookBtn), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}</div>`}
@@ -243,7 +245,7 @@ if (missing.length) {
     const nl = sitemap.includes("\r\n") ? "\r\n" : "\n";
     const anchor = `  <url>${nl}    <loc>${SITE}/panchang</loc>`;
     if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the puja pages by hand");
-    const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-19</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/pujas" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
+    const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-22</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/pujas" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
     sitemap = sitemap.replace(anchor, entries + anchor);
     writeFileSync(sitemapFile, sitemap);
 }
