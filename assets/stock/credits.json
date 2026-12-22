@@ -1,1190 +1,1790 @@
 {
- "the-emperor-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
-  "license": "Public domain"
- },
- "the-hierophant-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
-  "license": "Public domain"
- },
- "the-chariot-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
-  "license": "Public domain"
- },
- "strength-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
-  "license": "Public domain"
- },
- "the-hermit-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
-  "license": "Public domain"
- },
- "justice-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
-  "license": "Public domain"
- },
- "the-hanged-man-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
-  "license": "Public domain"
- },
- "temperance-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
-  "license": "Public domain"
- },
- "the-devil-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
-  "license": "Public domain"
- },
- "the-moon-tarot-card": {
-  "mode": "card",
-  "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
-  "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
-  "license": "Public domain"
- },
- "sapne-mein-hathi-dekhna": {
-  "mode": "cover",
-  "credit": "Manojk, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:916_Cheru_Pooram_Choorakkottukaavu_By_ManojK.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "sapne-mein-paisa-dekhna": {
-  "mode": "cover",
-  "credit": "Moneysha26, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Diwali_worship2.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-bandar-dekhna": {
-  "mode": "cover",
-  "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Mandir_Darbar.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-mandir-dekhna": {
-  "mode": "cover",
-  "credit": "Shivam Kumar 766, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-baarish-dekhna": {
-  "mode": "cover",
-  "credit": "Arpandhar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Essence_of_rain.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-udna": {
-  "mode": "cover",
-  "credit": "Gerd Eichmann, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Budhanilkantha-Vishnu-30-gje.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-machli-dekhna": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Matsya_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "rasoi-ghar-vastu": {
-  "mode": "cover",
-  "credit": "सीमा1, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:INDIAN_KITCHEN.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "bedroom-vastu": {
-  "mode": "cover",
-  "credit": "Ahmet Düz, Dreiländer- &amp; Obe…, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2023-07-30_Vogtsbauernhof_Ortenauhaus_006.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "main-gate-vastu": {
-  "mode": "cover",
-  "credit": "Bernard Gagnon, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Rumtek_Monastery_07.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "toilet-bathroom-vastu": {
-  "mode": "cover",
-  "credit": "Missvain, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Airport_Marriott_Waterfront_-_August_2025_-_Sarah_Stierch_04.jpg",
-  "license": "CC0"
- },
- "seedhi-vastu": {
-  "mode": "cover",
-  "credit": "Frank Vincentz, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bunde_-_Steinhausstra%C3%9Fe_-_64Steinhaus_in_02_ies.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "dukaan-vastu": {
-  "mode": "cover",
-  "credit": "Mehak madan, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sweet_shop_opposite_Dagdusheth_Halwai_Ganpati_Temple,_Pune.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "sapne-mein-gaay-dekhna": {
-  "mode": "cover",
-  "credit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Anjuna,_Goa,_India,_Holy_Hindu_cow.jpg",
-  "license": "CC BY 4.0"
- },
- "sapne-mein-daant-tootna": {
-  "mode": "cover",
-  "credit": "Middayexpress, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Miswak001.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "ghar-mein-paudhe-vastu": {
-  "mode": "cover",
-  "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dharmadham_Jiruna_Chitwan_Nepal_Rajesh_Dhungana_(19).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "study-room-vastu": {
-  "mode": "cover",
-  "credit": "Martinvl, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Daphne_du_Maurier%27s_study.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sapne-mein-saanp-dekhna": {
-  "mode": "cover",
-  "credit": "Pankajkatware, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Nagpanchami_(5).JPG",
-  "license": "CC BY-SA 3.0"
- },
- "puja-ghar-vastu": {
-  "mode": "cover",
-  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_15.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "somvar-vrat": {
-  "mode": "cover",
-  "credit": "Marie-Lan Taÿ Pamart, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Uma-Maheshvara_from_India_MAO_Torino.jpg",
-  "license": "Public domain"
- },
- "budhvar-vrat": {
-  "mode": "cover",
-  "credit": "AmanAgrahari01, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gudi_Padwa_Festival_(1348)_34.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "guruvar-vrat": {
-  "mode": "cover",
-  "credit": "Prabirghose, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kumbhmela_Nashik_2015_-_Idol_of_Lord_Vishnu.JPG",
-  "license": "CC BY-SA 4.0"
- },
- "solah-somvar-vrat": {
-  "mode": "cover",
-  "credit": "Daderot, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Uma_Maheshvara,_central_India,_probably_late_1000s_to_1100s_AD,_buff_sandstone_-_Dallas_Museum_of_Art_-_DSC05053.jpg",
-  "license": "Public domain"
- },
- "ekadashi-vrat": {
-  "mode": "cover",
-  "credit": "Pratish Khedekar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Anantasayana_Vishnu.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "pradosh-vrat": {
-  "mode": "cover",
-  "credit": "Philip Nalangan, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "purnima-vrat": {
-  "mode": "cover",
-  "credit": "Rolf-Hempel, CC BY 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_Vollmond_LRGB.jpg",
-  "license": "CC BY 3.0"
- },
- "amavasya-ke-upay": {
-  "mode": "cover",
-  "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Deep_Jyoti_Stambh,_Ujjain.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "sankashti-chaturthi-vrat": {
-  "mode": "cover",
-  "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapur_4.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "satyanarayan-katha": {
-  "mode": "cover",
-  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_18.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "hora-kundli-d2": {
-  "mode": "cover",
-  "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_West_view.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "drekkana-kundli-d3": {
-  "mode": "cover",
-  "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_East_view.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "chaturthamsha-kundli-d4": {
-  "mode": "cover",
-  "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_1.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "saptamsha-kundli-d7": {
-  "mode": "cover",
-  "credit": "Kasyap, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat_Varanasi.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "dashamsha-kundli-d10": {
-  "mode": "cover",
-  "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_9.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "dwadashamsha-kundli-d12": {
-  "mode": "cover",
-  "credit": "Ajenkya.shinde, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Exciting_Jantar_Mantar_01.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "vimshamsha-kundli-d20": {
-  "mode": "cover",
-  "credit": "Wikimedia Commons, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "trimshamsha-kundli-d30": {
-  "mode": "cover",
-  "credit": "Fer, Nicolas de (1647?-1720). Ca…, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Atlas_ou_rec%C3%BCeil_de_cartes_geographiques,_dress%C3%A9es_sur_les_nouvelles_observations_de_M(essieu)rs_de_l%27Academie_Royale_des_Sciences,_par_N._de_Fer_geographe_de_sa_Majest%C3%A9_Catolique_et_Monseigneur_le..._-_btv1b53247486x_(016_of_328).jpg",
-  "license": "Public domain"
- },
- "shashtiamsha-kundli-d60": {
-  "mode": "cover",
-  "credit": "Navneet Sharma, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Star_trail_in_Rishikesh.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shodashvarga-kya-hai": {
-  "mode": "cover",
-  "credit": "Jan van Loon, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg",
-  "license": "Public domain"
- },
- "somnath-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_02,_Prabhas_Patan_Gujarat.jpg",
-  "license": "CC0"
- },
- "omkareshwar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_01.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "kedarnath-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Rohit Sharma, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Devotees_at_Kedarnath_temple,_Uttrakhand_01.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "bhimashankar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Mechatron00, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Temple_front_view3.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "trimbakeshwar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Akshatha Inamdar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Nashik_temple_02.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-shailputri": {
-  "mode": "cover",
-  "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chalta_Bagan_Durga_Puja_2019.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-brahmacharini": {
-  "mode": "cover",
-  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kolkata%27s_Durga_Puja_2025_around_Purbo_Barisha_05.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-chandraghanta": {
-  "mode": "cover",
-  "credit": "Somdevu, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Banerjee_Works.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-kushmanda": {
-  "mode": "cover",
-  "credit": "দেবর্ষি রায় from Brno, Czech Rep…, CC BY-SA 2.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga_(34183234980).jpg",
-  "license": "CC BY-SA 2.0"
- },
- "maa-skandamata": {
-  "mode": "cover",
-  "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_2011.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "maa-katyayani": {
-  "mode": "cover",
-  "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "maa-kalratri": {
-  "mode": "cover",
-  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kali_Idols_%26_Diwali_celebration_03.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-mahagauri": {
-  "mode": "cover",
-  "credit": "Sumit Surai, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2016_Durga_Puja_Kolkata_Shobhabazar_Sarbojonin_(9).jpg",
-  "license": "CC BY-SA 3.0"
- },
- "maa-siddhidatri": {
-  "mode": "cover",
-  "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_low_angle_shot_of_Goddess_Durga_in_A_Mandap_in_North_Kolkata,_2017.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "navratri-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Debjani Das Gupta, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga_Dasavuja.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "durga-mantra": {
-  "mode": "cover",
-  "credit": "Unknown authorUnknown author, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga_Puja_at_Basuki_Bihari.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "durga-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8_%E0%A6%A6%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AA%E0%A7%82%E0%A6%9C%E0%A6%BE_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AD.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "laddu-gopal-seva-vidhi": {
-  "mode": "cover",
-  "credit": "HanumanSevak2025, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Silver-plated-blue-Laddu-Gopal-idol-baby-Krishna-crawling.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "solah-sanskar": {
-  "mode": "cover",
-  "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3_%E0%AE%9A%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%85%E0%AE%95%E0%AF%8D%E0%AE%A9%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%86%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AF%8D.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "garbhadhan-sanskar": {
-  "mode": "cover",
-  "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%95%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B3%E0%AE%BF_%E0%AE%85%E0%AE%A3%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B2%E0%AF%8D_%E0%AE%9A%E0%AF%88%E0%AE%B5%E0%AE%9A%E0%AE%AE%E0%AE%AF_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3_%E0%AE%9A%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "pumsavan-sanskar": {
-  "mode": "cover",
-  "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%AE%E0%AE%A3%E0%AE%AE%E0%AE%95%E0%AE%A9%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%95%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "simantonnayan-sanskar": {
-  "mode": "cover",
-  "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%B1_%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "rudrabhishek-vidhi": {
-  "mode": "cover",
-  "credit": "Harsha K R from Bangalore, India, CC BY-SA 2.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:From_Abhisheka_To_Panchamrutha.jpg",
-  "license": "CC BY-SA 2.0"
- },
- "ganesh-puja-vidhi": {
-  "mode": "cover",
-  "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapur_4.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "lakshmi-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Moneysha26, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Diwali_worship2.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "surya-arghya-vidhi": {
-  "mode": "cover",
-  "credit": "Tara Knand, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_Chhath_Pooja_in_Hindu_Culture.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "tulsi-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dharmadham_Jiruna_Chitwan_Nepal_Rajesh_Dhungana_(19).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "navgrah-shanti-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Ramireddy.y, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Navagraha_Devalayam.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "mahakaleshwar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Imakanksha, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple_in_Ujjain.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "nageshwar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "TeshTesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Nageshvar_jyotirlinga_temple_near_Dwarka,_west_of_Jamnagar_Gujarat.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "gayatri-mantra": {
-  "mode": "cover",
-  "credit": "Mrbhuian, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ashwamedh_Ghat_In_Varanasi_Uttar_Pradesh_India.jpg",
-  "license": "CC BY 4.0"
- },
- "mahamrityunjay-mantra": {
-  "mode": "cover",
-  "credit": "Nirmal Katariya3, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Galteshwar_Mahadev.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "om-namah-shivaya": {
-  "mode": "cover",
-  "credit": "Apoorva Ramesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Newly_built_Shiva_statue_Najangud.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "ganesh-mantra": {
-  "mode": "cover",
-  "credit": "vivekmangala, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kempfort_Shiva_-_panoramio_-_vivekmangala.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "lakshmi-mantra": {
-  "mode": "cover",
-  "credit": "Natesh Ramasamy from Bangalore, In, CC BY 2.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Hindu_Goddess_Lakshmi_in_home_temple.jpg",
-  "license": "CC BY 2.0"
- },
- "vishnu-mantra": {
-  "mode": "cover",
-  "credit": "Ksssshl, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lord_Bishnu-Shesh_Narayan.JPG",
-  "license": "CC BY-SA 4.0"
- },
- "hanuman-chalisa": {
-  "mode": "cover",
-  "credit": "Ingo Mehling, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Anjaneya_Hill_-_Hanuman_Figure_-_2.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "hanuman-puja-vidhi": {
-  "mode": "cover",
-  "credit": "Sashi hc, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:161_feet_hanumanta.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "krishna-mantra": {
-  "mode": "cover",
-  "credit": "Arnab Dutta, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Radhakanta_Barisha_Arnab_Dutta.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "jatakarma-sanskar": {
-  "mode": "cover",
-  "credit": "Tallapragada, CC BY 2.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:(A)_puja_in_progress_before_Yagam_Yajna.jpg",
-  "license": "CC BY 2.0"
- },
- "namkaran-sanskar": {
-  "mode": "cover",
-  "credit": "Vish79, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Arcana_Plate_for_Worship.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "nishkraman-sanskar": {
-  "mode": "cover",
-  "credit": "Amitbsws, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_%26_Panchadeep.jpg",
-  "license": "CC0"
- },
- "annaprashan-sanskar": {
-  "mode": "cover",
-  "credit": "Thehulla, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_ritual(puja_).JPG",
-  "license": "CC BY-SA 3.0"
- },
- "mundan-sanskar": {
-  "mode": "cover",
-  "credit": "vijay chennupati from sydney, aust, CC BY 2.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2_oil_lamps_for_Hindu_rituals.jpg",
-  "license": "CC BY 2.0"
- },
- "grishneshwar-jyotirlinga": {
-  "mode": "cover",
-  "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Grishneshwar_Shiva_temple_Maharashtra.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shakti-peeth": {
-  "mode": "cover",
-  "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "om-jai-jagdish-hare-aarti": {
-  "mode": "cover",
-  "credit": "Chainwit., CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Arulmigu_Sri_Rajakaliamman_Glass_Temple,_JB_(2025)_-_img_51.jpg",
-  "license": "CC BY 4.0"
- },
- "ganesh-aarti": {
-  "mode": "cover",
-  "credit": "Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ganapati_with_Mooshak.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shiv-aarti": {
-  "mode": "cover",
-  "credit": "Shivam Malhotra, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Hindu_God_Shiva.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "aarti-kunj-bihari-ki": {
-  "mode": "cover",
-  "credit": "This photograph is created by Sbb1, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gupta_Vrindavan_(28_August_2023)_2.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "aarti-kaise-kare": {
-  "mode": "cover",
-  "credit": "Mity05, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Priest_performing_Aarti.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "lakshmi-chalisa": {
-  "mode": "cover",
-  "credit": "Kumbharamit, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chalukya_era_sculptures_at_Kolhapur_Mahalaxmi_temple_12.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "krishna-chalisa": {
-  "mode": "cover",
-  "credit": "Aliva Sahoo, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sri_Krishna_Janmastami_(34478).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "aditya-hridaya-stotra": {
-  "mode": "cover",
-  "credit": "Souravdas1987, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_Beautiful_Architecture_of_Konark_Sun_Temple.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "lingashtakam": {
-  "mode": "cover",
-  "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ajayeshwar_Panchmukhi_Mahadev_Shivling.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kurma-avatar": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Kurma_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "varaha-avatar": {
-  "mode": "cover",
-  "credit": "Unknown, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Central_India,_Medieval_Period,_8th-9th_century_-_Vahara,_Boar_Incarnation_of_Vishnu_-_2011.148_-_Cleveland_Museum_of_Art.tif",
-  "license": "CC0"
- },
- "narasimha-avatar": {
-  "mode": "cover",
-  "credit": "Jakub Hałun, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:20171118_Pos%C4%85g_w_Parku_Buddy_w_Wientianie_3153_DxO.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "vamana-avatar": {
-  "mode": "cover",
-  "credit": "Digishagautam, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sculptures_on_walls_of_rani_ni_vav,_patan.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "kalki-avatar": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Kalki_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shiv-chalisa": {
-  "mode": "cover",
-  "credit": "Pramila murugan, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sivan_god.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shiv-tandav-stotram": {
-  "mode": "cover",
-  "credit": "Dhameliya Bhargav, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:LORD_SHIVA.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shiv-mahimna-stotra": {
-  "mode": "cover",
-  "credit": "Masterstrock1, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_Shiva_Lingam_found_during_Excavation_in_Koi_Village.jpg",
-  "license": "CC0"
- },
- "ganesh-chalisa": {
-  "mode": "cover",
-  "credit": "Katyare, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gajanan_%E0%A4%97%E0%A4%9C%E0%A4%A8%E0%A4%A8.JPG",
-  "license": "CC0"
- },
- "vishnu-chalisa": {
-  "mode": "cover",
-  "credit": "Gary Todd from Xinzheng, China, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vishnu,_14th_Cent.,_Ramkhamhaeng_Museum,_Sukhothai_(47648301791).jpg",
-  "license": "Public domain"
- },
- "sankat-mochan-hanuman-ashtak": {
-  "mode": "cover",
-  "credit": "Ingo Mehling, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Anjaneya_Hill_-_Hanuman_Figure_-_1.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "krishna-avatar": {
-  "mode": "cover",
-  "credit": "Arnab Dutta, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Radhakanta_Barisha_Arnab_Dutta.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "dashavatar": {
-  "mode": "cover",
-  "credit": "VasuVR, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:GJA25-54-Rani_ki_vav_Sculptures_right_wall_3_levels_down.jpg",
-  "license": "CC BY 4.0"
- },
- "hanuman-aarti": {
-  "mode": "cover",
-  "credit": "Alexkom000, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2024-03-22_Wooden_figure_of_Five_Headed_Maruti_in_Raja_Dinkar_Kelkar_Museum,_Pune.jpg",
-  "license": "CC BY 4.0"
- },
- "lakshmi-aarti": {
-  "mode": "cover",
-  "credit": "PATNAIKUNI AVINASH KUMAR, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:DIWALI_LAKSHMI_DEVI_POOJA.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "matsya-avatar": {
-  "mode": "cover",
-  "credit": "Tijden, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vishnu_Matsyavatara.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "durga-saptashati": {
-  "mode": "cover",
-  "credit": "Kishy-edits, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga_Puja_at_Chanakyapuri.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "char-dham-yatra": {
-  "mode": "cover",
-  "credit": "KRISHNA1106, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Mandir.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "durga-chalisa": {
-  "mode": "cover",
-  "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012_02.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "vaishno-devi": {
-  "mode": "cover",
-  "credit": "Erdeepakjangra, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg",
-  "license": "CC0"
- },
- "jagannath-puri-mandir": {
-  "mode": "cover",
-  "credit": "Kalyanpuranand, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "12-jyotirlinga-naam-sthan": {
-  "mode": "cover",
-  "credit": "Guptaumesh100, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:1001_shiva.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "durga-aarti": {
-  "mode": "cover",
-  "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012_03.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "tirupati-balaji": {
-  "mode": "cover",
-  "credit": "Phanidharvaranasi, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tirumala_View_from_srivari_padalu.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shani-chalisa": {
-  "mode": "cover",
-  "credit": "Shivashanky, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Shree_Shanidev_Temple,_Shani_Shingnapur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shani-aarti": {
-  "mode": "cover",
-  "credit": "K.Venkataramana, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Navagraha_Mandapam_at_Shani_temple,_Shani_Shingnarpur,_maharastra.jpg",
-  "license": "CC0"
- },
- "bhairav-chalisa": {
-  "mode": "cover",
-  "credit": "শক্তিশেল, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ancient_Indian_stone_sculpture_Indian_Museum_Kolkata_20.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "vishnu-sahasranama": {
-  "mode": "cover",
-  "credit": "P.K.Niyogi, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Yali_pillars_at_entrance_to_Padmanabhaswamy_temple_at_Thiruvanthapuram.jpg",
-  "license": "Public domain"
- },
- "parshuram-avatar": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Parashurama_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kanakadhara-stotram": {
-  "mode": "cover",
-  "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Diwali_Puja_2026.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "gayatri-chalisa": {
-  "mode": "cover",
-  "credit": "Amitbsws, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_%26_Panchadeep.jpg",
-  "license": "CC0"
- },
- "ram-raksha-stotra": {
-  "mode": "cover",
-  "credit": "Pierre André Leclercq, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bandarawela_Murugan_Kovil_en2015_(3).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "ram-avatar": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Rama_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "saraswati-aarti": {
-  "mode": "cover",
-  "credit": "Amitbsws, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_holy_smoke.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "saraswati-chalisa": {
-  "mode": "cover",
-  "credit": "Onlypapai, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:AARTI.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "makar-sankranti-2027": {
-  "mode": "cover",
-  "credit": "pradeep kumar chatte… (Panoramio), CC BY 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_kite_seller_say_sales_are_down_this_year._-_panoramio.jpg",
-  "license": "CC BY 3.0"
- },
- "lohri-2027": {
-  "mode": "cover",
-  "credit": "Sukhan saar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80_Lohri.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mauni-amavasya-2027": {
-  "mode": "cover",
-  "credit": "Shubhamkindia, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Holy_bath_in_kumbh_mela.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "basant-panchami-2027": {
-  "mode": "cover",
-  "credit": "Diganta Chowdhury, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:The_Departure_of_the_Goddess_of_Wisdom.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mahashivratri-2027": {
-  "mode": "cover",
-  "credit": "03Ani03, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Handmade_Shivling.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "holi-2027": {
-  "mode": "cover",
-  "credit": "Adam Whitlock devlife411, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Adam_Whitlock_2017-05-28_(Unsplash).jpg",
-  "license": "CC0"
- },
- "vrat-tyohar-2027": {
-  "mode": "cover",
-  "credit": "Keval Tank, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Diwali_celebration_India.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "ekadashi-2027": {
-  "mode": "cover",
-  "credit": "Narayanan Iyengar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ananathasayanam_in_Mamalapuram.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "purnima-amavasya-2027": {
-  "mode": "cover",
-  "credit": "The open draft, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ganga_river_in_haridwar.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "pradosh-vrat-2027": {
-  "mode": "cover",
-  "credit": "Philip Nalangan, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "vivah-muhurat-2027": {
-  "mode": "cover",
-  "credit": "Wikilover90, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_bride_and_groom_greeting_in_wedding_ceremony.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "griha-pravesh-muhurat-2027": {
-  "mode": "cover",
-  "credit": "Gpkp, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Shri_Varasiddhi_Vinayaka_Swamy_Temple_inauguration_(Aug,_2024)_21.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mundan-muhurat-2027": {
-  "mode": "cover",
-  "credit": "Tshrinivasan, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Head_shaving_for_a_kid.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "namkaran-muhurat-2027": {
-  "mode": "cover",
-  "credit": "Arghya Chanda, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80_%E0%A6%AA%E0%A7%82%E0%A6%9C%E0%A6%BE,_%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F,_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_140647_12.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kharmas-2026": {
-  "mode": "cover",
-  "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mayadevi_Temple,_Kon%C3%A2rak_01.jpg",
-  "license": "CC BY-SA 3.0"
- },
- "nirjala-ekadashi": {
-  "mode": "cover",
-  "credit": "Adbh266, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ananthasayi_Murthy.jpg",
-  "license": "CC0"
- },
- "devshayani-ekadashi": {
-  "mode": "cover",
-  "credit": "Narayanan Iyengar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ananathasayanam_in_Mamalapuram.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "devuthani-ekadashi": {
-  "mode": "cover",
-  "credit": "Art Projects MKCL KF, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Parshuram_Gangavane_paying_respect_in_front_of_a_traditional_sacred_Tulsi_Vrindavan_at_his_residence.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mokshada-ekadashi": {
-  "mode": "cover",
-  "credit": "V Karnathia, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Krishna_and_Arjuna_on_Chariot_Painting.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "putrada-ekadashi": {
-  "mode": "cover",
-  "credit": "PankajUt, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Laddu_Gopal_ji_in_a_beautiful_swing_(Jhula).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "varuthini-ekadashi": {
-  "mode": "cover",
-  "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Vamana_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "mohini-ekadashi": {
-  "mode": "cover",
-  "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:12th-century_sculpture_at_Belur_Hindu_temple,_Mohini_avatar_of_Vishnu.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "apara-ekadashi": {
-  "mode": "cover",
-  "credit": "Dr. Raju Kasambe, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vithoba_Vitthala_Panduranga_IMG_20230629_081153_(9)_01.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "griha-pravesh-vidhi": {
-  "mode": "cover",
-  "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chandi_Path_Yagna_08.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "bhoomi-pujan-vidhi": {
-  "mode": "cover",
-  "credit": "Zshohe, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bhoomi_Pujan_of_the_Project_being_performed.JPG",
-  "license": "CC BY-SA 4.0"
- },
- "havan-vidhi": {
-  "mode": "cover",
-  "credit": "Bhaskaranaidu, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Agni_gundam.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "kalash-sthapana-vidhi": {
-  "mode": "cover",
-  "credit": "Eniyavan Mano, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kalasam_Lord.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "tarpan-vidhi": {
-  "mode": "cover",
-  "credit": "Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tarpan_-_Jagannath_Ghat_-_Kolkata_2012-10-15_0573.JPG",
-  "license": "CC BY 3.0"
- },
- "pind-daan": {
-  "mode": "cover",
-  "credit": "Keymaker31, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:People_performing_rituals_an_Falgu_river-bed.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "sundarkand-path-vidhi": {
-  "mode": "cover",
-  "credit": "PVRMurty1944, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_-_Hindu_deity.jpg",
-  "license": "CC0"
- },
- "vivah-sanskar": {
-  "mode": "cover",
-  "credit": "Aasthap dsc, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pooja_during_Hindu_wedding.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "saptapadi-ke-saat-vachan": {
-  "mode": "cover",
-  "credit": "Bhumish143, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Saat_phere.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kanyadaan": {
-  "mode": "cover",
-  "credit": "Gagan Shridhrani, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kanyadaan_Ceremony_in_a_Gujarati,_Hindu_Wedding_Ceremony.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "bhagavad-gita-saar": {
-  "mode": "cover",
-  "credit": "IM3847, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Arjuna%27s_chariot_in_Geethopadesam_park,_Tirumala_(May_2019)_1.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "ramayan-saar": {
-  "mode": "cover",
-  "credit": "Unknown artist, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:MET_DP227596.jpg",
-  "license": "CC0"
- },
- "ramcharitmanas": {
-  "mode": "cover",
-  "credit": "Unknown artist, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Raja_Sansar_Chand_and_saint_Tulsidas_paying_homage_to_Rama_and_Sita.jpg",
-  "license": "Public domain"
- },
- "mahabharat-saar": {
-  "mode": "cover",
-  "credit": "Daswant and Kesho, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Arjun_hits_the_target.jpg",
-  "license": "Public domain"
- },
- "char-ved": {
-  "mode": "cover",
-  "credit": "Akashpraj87, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:The_four_Indian_Vedas.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "18-puran": {
-  "mode": "cover",
-  "credit": "Udaipur Style Rajasthan School, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:An_illustration_from_the_Bhagavata_Purana..jpg",
-  "license": "Public domain"
- },
- "shiv-puran": {
-  "mode": "cover",
-  "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baba_Manokamna_Nath_Mahadev_Shivling.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "garud-puran": {
-  "mode": "cover",
-  "credit": "Suraj Belbase, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Garud_Narayan_statue.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "devi-bhagavat-puran": {
-  "mode": "cover",
-  "credit": "Unknown artist, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:The_Gods_invoke_Devi.JPG",
-  "license": "Public domain"
- },
- "kaal-bhairav": {
-  "mode": "cover",
-  "credit": "Kritzolina, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dancing_Bhairava_in_the_Indian_Museum,_Kolkata_02.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-kali": {
-  "mode": "cover",
-  "credit": "Sayantan Sarkar, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kali_idol_at_Potuapara,_South_Kolkata.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "maa-baglamukhi": {
-  "mode": "cover",
-  "credit": "Work2win, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pitambara_Peeth_temple,_Datia_city.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "santoshi-mata": {
-  "mode": "cover",
-  "credit": "S.K.Upadhyay100, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Santoshi_Mata_Temple_Badauwan.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "shani-dev": {
-  "mode": "cover",
-  "credit": "K.Venkataramana, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Shani_Temple_at_Shani_Shingnapur,_Maharastra,_India.jpg",
-  "license": "CC0"
- },
- "kartikeya": {
-  "mode": "cover",
-  "credit": "Unknown artist, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:20190821_Batu_Caves_entrance-2.jpg",
-  "license": "CC0"
- },
- "maa-annapurna": {
-  "mode": "cover",
-  "credit": "Chore Bagan Art Studio, Public domain, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Annapurna_devi.jpg",
-  "license": "Public domain"
- },
- "vishwakarma-puja": {
-  "mode": "cover",
-  "credit": "Gaurav Dhwaj Khadka, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bishwakarma_Pooja.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kuber-dev": {
-  "mode": "cover",
-  "credit": "Rohini, CC BY-SA 3.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kuber_-_Hindu_god_of_wealth.JPG",
-  "license": "CC BY-SA 3.0"
- },
- "chaitra-maas": {
-  "mode": "cover",
-  "credit": "DesiBoy101, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Dagadusheth_Halwai_Ganapati_Temple_illuminated_on_Gudi_Padwa_2026.jpg",
-  "license": "CC BY 4.0"
- },
- "jyeshtha-maas": {
-  "mode": "cover",
-  "credit": "Government of Odisha, CC BY 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gajanana_Besha_of_Mahaprabhu_Lord_Jagannath,_Devi_Subhadra_and_Balabhadra.jpg",
-  "license": "CC BY 4.0"
- },
- "ashadh-maas": {
-  "mode": "cover",
-  "credit": "Sri Sankalpa Mishra, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baripada_Rath_Yatra.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "sawan-maas": {
-  "mode": "cover",
-  "credit": "Snipershanu, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:A_company_of_%27Kanwar_Yatra%27_devotee_raising_the_slogan_to_hail_the_mighty_Shiva.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "bhadrapad-maas": {
-  "mode": "cover",
-  "credit": "AmanAgrahari01, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ganesh_Chaturthi_Festival_(113).jpg",
-  "license": "CC BY-SA 4.0"
- },
- "kartik-maas": {
-  "mode": "cover",
-  "credit": "Buiobuione, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Buiobuione_Kartika_Purnima_in_Varanasi.jpg",
-  "license": "CC BY-SA 4.0"
- },
- "margashirsha-maas": {
-  "mode": "cover",
-  "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:009232022_Ambalaphuzha_Shri_Krishna_Swamy_Temple_Kerala_02.jpg",
-  "license": "CC0"
- },
- "magh-maas": {
-  "mode": "cover",
-  "credit": "Madhav Prabtani, CC BY-SA 4.0, Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:108_kumbh_temple.jpg",
-  "license": "CC BY-SA 4.0"
- }
+  "the-emperor-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
+    "license": "Public domain"
+  },
+  "the-hierophant-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
+    "license": "Public domain"
+  },
+  "the-chariot-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
+    "license": "Public domain"
+  },
+  "strength-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
+    "license": "Public domain"
+  },
+  "the-hermit-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
+    "license": "Public domain"
+  },
+  "justice-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
+    "license": "Public domain"
+  },
+  "the-hanged-man-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+    "license": "Public domain"
+  },
+  "temperance-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
+    "license": "Public domain"
+  },
+  "the-devil-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
+    "license": "Public domain"
+  },
+  "the-moon-tarot-card": {
+    "mode": "card",
+    "credit": "Rider–Waite टैरो (1909), पब्लिक डोमेन",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
+    "license": "Public domain"
+  },
+  "sapne-mein-hathi-dekhna": {
+    "mode": "cover",
+    "credit": "Manojk, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:916_Cheru_Pooram_Choorakkottukaavu_By_ManojK.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "sapne-mein-paisa-dekhna": {
+    "mode": "cover",
+    "credit": "Moneysha26, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_worship2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-bandar-dekhna": {
+    "mode": "cover",
+    "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Mandir_Darbar.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-mandir-dekhna": {
+    "mode": "cover",
+    "credit": "Shivam Kumar 766, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-baarish-dekhna": {
+    "mode": "cover",
+    "credit": "Arpandhar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Essence_of_rain.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-udna": {
+    "mode": "cover",
+    "credit": "Gerd Eichmann, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Budhanilkantha-Vishnu-30-gje.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-machli-dekhna": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Matsya_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "rasoi-ghar-vastu": {
+    "mode": "cover",
+    "credit": "सीमा1, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:INDIAN_KITCHEN.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bedroom-vastu": {
+    "mode": "cover",
+    "credit": "Ahmet Düz, Dreiländer- &amp; Obe…, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2023-07-30_Vogtsbauernhof_Ortenauhaus_006.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "main-gate-vastu": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Rumtek_Monastery_07.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "toilet-bathroom-vastu": {
+    "mode": "cover",
+    "credit": "Missvain, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Airport_Marriott_Waterfront_-_August_2025_-_Sarah_Stierch_04.jpg",
+    "license": "CC0"
+  },
+  "seedhi-vastu": {
+    "mode": "cover",
+    "credit": "Frank Vincentz, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bunde_-_Steinhausstra%C3%9Fe_-_64Steinhaus_in_02_ies.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "dukaan-vastu": {
+    "mode": "cover",
+    "credit": "Mehak madan, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sweet_shop_opposite_Dagdusheth_Halwai_Ganpati_Temple,_Pune.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "sapne-mein-gaay-dekhna": {
+    "mode": "cover",
+    "credit": "Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anjuna,_Goa,_India,_Holy_Hindu_cow.jpg",
+    "license": "CC BY 4.0"
+  },
+  "sapne-mein-daant-tootna": {
+    "mode": "cover",
+    "credit": "Middayexpress, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Miswak001.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "ghar-mein-paudhe-vastu": {
+    "mode": "cover",
+    "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dharmadham_Jiruna_Chitwan_Nepal_Rajesh_Dhungana_(19).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "study-room-vastu": {
+    "mode": "cover",
+    "credit": "Martinvl, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Daphne_du_Maurier%27s_study.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sapne-mein-saanp-dekhna": {
+    "mode": "cover",
+    "credit": "Pankajkatware, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nagpanchami_(5).JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "puja-ghar-vastu": {
+    "mode": "cover",
+    "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_15.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "somvar-vrat": {
+    "mode": "cover",
+    "credit": "Marie-Lan Taÿ Pamart, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Uma-Maheshvara_from_India_MAO_Torino.jpg",
+    "license": "Public domain"
+  },
+  "budhvar-vrat": {
+    "mode": "cover",
+    "credit": "AmanAgrahari01, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gudi_Padwa_Festival_(1348)_34.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "guruvar-vrat": {
+    "mode": "cover",
+    "credit": "Prabirghose, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumbhmela_Nashik_2015_-_Idol_of_Lord_Vishnu.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "solah-somvar-vrat": {
+    "mode": "cover",
+    "credit": "Daderot, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Uma_Maheshvara,_central_India,_probably_late_1000s_to_1100s_AD,_buff_sandstone_-_Dallas_Museum_of_Art_-_DSC05053.jpg",
+    "license": "Public domain"
+  },
+  "ekadashi-vrat": {
+    "mode": "cover",
+    "credit": "Pratish Khedekar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anantasayana_Vishnu.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "pradosh-vrat": {
+    "mode": "cover",
+    "credit": "Philip Nalangan, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "purnima-vrat": {
+    "mode": "cover",
+    "credit": "Rolf-Hempel, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_Vollmond_LRGB.jpg",
+    "license": "CC BY 3.0"
+  },
+  "amavasya-ke-upay": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Deep_Jyoti_Stambh,_Ujjain.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "sankashti-chaturthi-vrat": {
+    "mode": "cover",
+    "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapur_4.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "satyanarayan-katha": {
+    "mode": "cover",
+    "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Satyanarayan_puja_at_Sakher_Bazar_Kolkata_18.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hora-kundli-d2": {
+    "mode": "cover",
+    "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_West_view.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "drekkana-kundli-d3": {
+    "mode": "cover",
+    "credit": "Karthiknanda, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_-_Shastansh_Yantra_-_East_view.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chaturthamsha-kundli-d4": {
+    "mode": "cover",
+    "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "saptamsha-kundli-d7": {
+    "mode": "cover",
+    "credit": "Kasyap, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat_Varanasi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dashamsha-kundli-d10": {
+    "mode": "cover",
+    "credit": "Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Delhi_9.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dwadashamsha-kundli-d12": {
+    "mode": "cover",
+    "credit": "Ajenkya.shinde, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Exciting_Jantar_Mantar_01.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "vimshamsha-kundli-d20": {
+    "mode": "cover",
+    "credit": "Wikimedia Commons, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "trimshamsha-kundli-d30": {
+    "mode": "cover",
+    "credit": "Fer, Nicolas de (1647?-1720). Ca…, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Atlas_ou_rec%C3%BCeil_de_cartes_geographiques,_dress%C3%A9es_sur_les_nouvelles_observations_de_M(essieu)rs_de_l%27Academie_Royale_des_Sciences,_par_N._de_Fer_geographe_de_sa_Majest%C3%A9_Catolique_et_Monseigneur_le..._-_btv1b53247486x_(016_of_328).jpg",
+    "license": "Public domain"
+  },
+  "shashtiamsha-kundli-d60": {
+    "mode": "cover",
+    "credit": "Navneet Sharma, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Star_trail_in_Rishikesh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shodashvarga-kya-hai": {
+    "mode": "cover",
+    "credit": "Jan van Loon, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg",
+    "license": "Public domain"
+  },
+  "somnath-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Aerial_view_of_Somnath_temple_02,_Prabhas_Patan_Gujarat.jpg",
+    "license": "CC0"
+  },
+  "omkareshwar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_01.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "kedarnath-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Rohit Sharma, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Devotees_at_Kedarnath_temple,_Uttrakhand_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhimashankar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Mechatron00, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_front_view3.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "trimbakeshwar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Akshatha Inamdar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nashik_temple_02.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-shailputri": {
+    "mode": "cover",
+    "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chalta_Bagan_Durga_Puja_2019.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-brahmacharini": {
+    "mode": "cover",
+    "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kolkata%27s_Durga_Puja_2025_around_Purbo_Barisha_05.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-chandraghanta": {
+    "mode": "cover",
+    "credit": "Somdevu, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Banerjee_Works.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-kushmanda": {
+    "mode": "cover",
+    "credit": "দেবর্ষি রায় from Brno, Czech Rep…, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_(34183234980).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "maa-skandamata": {
+    "mode": "cover",
+    "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_2011.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "maa-katyayani": {
+    "mode": "cover",
+    "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "maa-kalratri": {
+    "mode": "cover",
+    "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kali_Idols_%26_Diwali_celebration_03.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-mahagauri": {
+    "mode": "cover",
+    "credit": "Sumit Surai, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Durga_Puja_Kolkata_Shobhabazar_Sarbojonin_(9).jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "maa-siddhidatri": {
+    "mode": "cover",
+    "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_low_angle_shot_of_Goddess_Durga_in_A_Mandap_in_North_Kolkata,_2017.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "navratri-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Debjani Das Gupta, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_Dasavuja.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durga-mantra": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_Puja_at_Basuki_Bihari.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durga-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Subhrajyoti07, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8_%E0%A6%A6%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A6%AA%E0%A7%82%E0%A6%9C%E0%A6%BE_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AD.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "laddu-gopal-seva-vidhi": {
+    "mode": "cover",
+    "credit": "HanumanSevak2025, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Silver-plated-blue-Laddu-Gopal-idol-baby-Krishna-crawling.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "solah-sanskar": {
+    "mode": "cover",
+    "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3_%E0%AE%9A%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%85%E0%AE%95%E0%AF%8D%E0%AE%A9%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%86%E0%AE%B5%E0%AE%BE%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AF%8D.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "garbhadhan-sanskar": {
+    "mode": "cover",
+    "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%95%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B3%E0%AE%BF_%E0%AE%85%E0%AE%A3%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B2%E0%AF%8D_%E0%AE%9A%E0%AF%88%E0%AE%B5%E0%AE%9A%E0%AE%AE%E0%AE%AF_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3_%E0%AE%9A%E0%AE%9F%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "pumsavan-sanskar": {
+    "mode": "cover",
+    "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%AE%E0%AE%A3%E0%AE%AE%E0%AE%95%E0%AE%A9%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%95%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%A9%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%8D.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "simantonnayan-sanskar": {
+    "mode": "cover",
+    "credit": "Jagadeeswarann99, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%AE%9A%E0%AF%88%E0%AE%B5_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%A3%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%B1_%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "rudrabhishek-vidhi": {
+    "mode": "cover",
+    "credit": "Harsha K R from Bangalore, India, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:From_Abhisheka_To_Panchamrutha.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "ganesh-puja-vidhi": {
+    "mode": "cover",
+    "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_India,_Singapur_4.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "lakshmi-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Moneysha26, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_worship2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "surya-arghya-vidhi": {
+    "mode": "cover",
+    "credit": "Tara Knand, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_Chhath_Pooja_in_Hindu_Culture.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "tulsi-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dharmadham_Jiruna_Chitwan_Nepal_Rajesh_Dhungana_(19).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "navgrah-shanti-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Ramireddy.y, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Navagraha_Devalayam.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "mahakaleshwar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Imakanksha, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple_in_Ujjain.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "nageshwar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "TeshTesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nageshvar_jyotirlinga_temple_near_Dwarka,_west_of_Jamnagar_Gujarat.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gayatri-mantra": {
+    "mode": "cover",
+    "credit": "Mrbhuian, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashwamedh_Ghat_In_Varanasi_Uttar_Pradesh_India.jpg",
+    "license": "CC BY 4.0"
+  },
+  "mahamrityunjay-mantra": {
+    "mode": "cover",
+    "credit": "Nirmal Katariya3, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Galteshwar_Mahadev.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "om-namah-shivaya": {
+    "mode": "cover",
+    "credit": "Apoorva Ramesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Newly_built_Shiva_statue_Najangud.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ganesh-mantra": {
+    "mode": "cover",
+    "credit": "vivekmangala, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kempfort_Shiva_-_panoramio_-_vivekmangala.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "lakshmi-mantra": {
+    "mode": "cover",
+    "credit": "Natesh Ramasamy from Bangalore, In, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hindu_Goddess_Lakshmi_in_home_temple.jpg",
+    "license": "CC BY 2.0"
+  },
+  "vishnu-mantra": {
+    "mode": "cover",
+    "credit": "Ksssshl, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Bishnu-Shesh_Narayan.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "hanuman-chalisa": {
+    "mode": "cover",
+    "credit": "Ingo Mehling, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Anjaneya_Hill_-_Hanuman_Figure_-_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hanuman-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Sashi hc, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:161_feet_hanumanta.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "krishna-mantra": {
+    "mode": "cover",
+    "credit": "Arnab Dutta, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Radhakanta_Barisha_Arnab_Dutta.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "jatakarma-sanskar": {
+    "mode": "cover",
+    "credit": "Tallapragada, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:(A)_puja_in_progress_before_Yagam_Yajna.jpg",
+    "license": "CC BY 2.0"
+  },
+  "namkaran-sanskar": {
+    "mode": "cover",
+    "credit": "Vish79, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arcana_Plate_for_Worship.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "nishkraman-sanskar": {
+    "mode": "cover",
+    "credit": "Amitbsws, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_%26_Panchadeep.jpg",
+    "license": "CC0"
+  },
+  "annaprashan-sanskar": {
+    "mode": "cover",
+    "credit": "Thehulla, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_ritual(puja_).JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "mundan-sanskar": {
+    "mode": "cover",
+    "credit": "vijay chennupati from sydney, aust, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2_oil_lamps_for_Hindu_rituals.jpg",
+    "license": "CC BY 2.0"
+  },
+  "grishneshwar-jyotirlinga": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Grishneshwar_Shiva_temple_Maharashtra.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shakti-peeth": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "om-jai-jagdish-hare-aarti": {
+    "mode": "cover",
+    "credit": "Chainwit., CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arulmigu_Sri_Rajakaliamman_Glass_Temple,_JB_(2025)_-_img_51.jpg",
+    "license": "CC BY 4.0"
+  },
+  "ganesh-aarti": {
+    "mode": "cover",
+    "credit": "Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganapati_with_Mooshak.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shiv-aarti": {
+    "mode": "cover",
+    "credit": "Shivam Malhotra, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hindu_God_Shiva.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "aarti-kunj-bihari-ki": {
+    "mode": "cover",
+    "credit": "This photograph is created by Sbb1, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gupta_Vrindavan_(28_August_2023)_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "aarti-kaise-kare": {
+    "mode": "cover",
+    "credit": "Mity05, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Priest_performing_Aarti.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "lakshmi-chalisa": {
+    "mode": "cover",
+    "credit": "Kumbharamit, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chalukya_era_sculptures_at_Kolhapur_Mahalaxmi_temple_12.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "krishna-chalisa": {
+    "mode": "cover",
+    "credit": "Aliva Sahoo, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Krishna_Janmastami_(34478).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "aditya-hridaya-stotra": {
+    "mode": "cover",
+    "credit": "Souravdas1987, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Beautiful_Architecture_of_Konark_Sun_Temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "lingashtakam": {
+    "mode": "cover",
+    "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ajayeshwar_Panchmukhi_Mahadev_Shivling.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kurma-avatar": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Kurma_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "varaha-avatar": {
+    "mode": "cover",
+    "credit": "Unknown, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_India,_Medieval_Period,_8th-9th_century_-_Vahara,_Boar_Incarnation_of_Vishnu_-_2011.148_-_Cleveland_Museum_of_Art.tif",
+    "license": "CC0"
+  },
+  "narasimha-avatar": {
+    "mode": "cover",
+    "credit": "Jakub Hałun, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:20171118_Pos%C4%85g_w_Parku_Buddy_w_Wientianie_3153_DxO.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vamana-avatar": {
+    "mode": "cover",
+    "credit": "Digishagautam, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sculptures_on_walls_of_rani_ni_vav,_patan.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "kalki-avatar": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Kalki_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shiv-chalisa": {
+    "mode": "cover",
+    "credit": "Pramila murugan, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sivan_god.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shiv-tandav-stotram": {
+    "mode": "cover",
+    "credit": "Dhameliya Bhargav, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:LORD_SHIVA.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shiv-mahimna-stotra": {
+    "mode": "cover",
+    "credit": "Masterstrock1, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Shiva_Lingam_found_during_Excavation_in_Koi_Village.jpg",
+    "license": "CC0"
+  },
+  "ganesh-chalisa": {
+    "mode": "cover",
+    "credit": "Katyare, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gajanan_%E0%A4%97%E0%A4%9C%E0%A4%A8%E0%A4%A8.JPG",
+    "license": "CC0"
+  },
+  "vishnu-chalisa": {
+    "mode": "cover",
+    "credit": "Gary Todd from Xinzheng, China, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vishnu,_14th_Cent.,_Ramkhamhaeng_Museum,_Sukhothai_(47648301791).jpg",
+    "license": "Public domain"
+  },
+  "sankat-mochan-hanuman-ashtak": {
+    "mode": "cover",
+    "credit": "Ingo Mehling, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Anjaneya_Hill_-_Hanuman_Figure_-_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "krishna-avatar": {
+    "mode": "cover",
+    "credit": "Arnab Dutta, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Radhakanta_Barisha_Arnab_Dutta.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dashavatar": {
+    "mode": "cover",
+    "credit": "VasuVR, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GJA25-54-Rani_ki_vav_Sculptures_right_wall_3_levels_down.jpg",
+    "license": "CC BY 4.0"
+  },
+  "hanuman-aarti": {
+    "mode": "cover",
+    "credit": "Alexkom000, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-03-22_Wooden_figure_of_Five_Headed_Maruti_in_Raja_Dinkar_Kelkar_Museum,_Pune.jpg",
+    "license": "CC BY 4.0"
+  },
+  "lakshmi-aarti": {
+    "mode": "cover",
+    "credit": "PATNAIKUNI AVINASH KUMAR, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:DIWALI_LAKSHMI_DEVI_POOJA.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "matsya-avatar": {
+    "mode": "cover",
+    "credit": "Tijden, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vishnu_Matsyavatara.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durga-saptashati": {
+    "mode": "cover",
+    "credit": "Kishy-edits, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_Puja_at_Chanakyapuri.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "char-dham-yatra": {
+    "mode": "cover",
+    "credit": "KRISHNA1106, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Mandir.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durga-chalisa": {
+    "mode": "cover",
+    "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012_02.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "vaishno-devi": {
+    "mode": "cover",
+    "credit": "Erdeepakjangra, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Maa_Vaishno_Devi_3.jpg",
+    "license": "CC0"
+  },
+  "jagannath-puri-mandir": {
+    "mode": "cover",
+    "credit": "Kalyanpuranand, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "12-jyotirlinga-naam-sthan": {
+    "mode": "cover",
+    "credit": "Guptaumesh100, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1001_shiva.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durga-aarti": {
+    "mode": "cover",
+    "credit": "Joydeep, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga,_Burdwan,_West_Bengal,_India_21_10_2012_03.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "tirupati-balaji": {
+    "mode": "cover",
+    "credit": "Phanidharvaranasi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tirumala_View_from_srivari_padalu.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shani-chalisa": {
+    "mode": "cover",
+    "credit": "Shivashanky, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shree_Shanidev_Temple,_Shani_Shingnapur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shani-aarti": {
+    "mode": "cover",
+    "credit": "K.Venkataramana, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Navagraha_Mandapam_at_Shani_temple,_Shani_Shingnarpur,_maharastra.jpg",
+    "license": "CC0"
+  },
+  "bhairav-chalisa": {
+    "mode": "cover",
+    "credit": "শক্তিশেল, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Indian_stone_sculpture_Indian_Museum_Kolkata_20.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vishnu-sahasranama": {
+    "mode": "cover",
+    "credit": "P.K.Niyogi, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yali_pillars_at_entrance_to_Padmanabhaswamy_temple_at_Thiruvanthapuram.jpg",
+    "license": "Public domain"
+  },
+  "parshuram-avatar": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Parashurama_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kanakadhara-stotram": {
+    "mode": "cover",
+    "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_Puja_2026.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gayatri-chalisa": {
+    "mode": "cover",
+    "credit": "Amitbsws, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_%26_Panchadeep.jpg",
+    "license": "CC0"
+  },
+  "ram-raksha-stotra": {
+    "mode": "cover",
+    "credit": "Pierre André Leclercq, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandarawela_Murugan_Kovil_en2015_(3).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ram-avatar": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Rama_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "saraswati-aarti": {
+    "mode": "cover",
+    "credit": "Amitbsws, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhunachi_holy_smoke.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "saraswati-chalisa": {
+    "mode": "cover",
+    "credit": "Onlypapai, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:AARTI.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "makar-sankranti-2027": {
+    "mode": "cover",
+    "credit": "pradeep kumar chatte… (Panoramio), CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_kite_seller_say_sales_are_down_this_year._-_panoramio.jpg",
+    "license": "CC BY 3.0"
+  },
+  "lohri-2027": {
+    "mode": "cover",
+    "credit": "Sukhan saar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A8%B2%E0%A9%8B%E0%A8%B9%E0%A9%9C%E0%A9%80_Lohri.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mauni-amavasya-2027": {
+    "mode": "cover",
+    "credit": "Shubhamkindia, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Holy_bath_in_kumbh_mela.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "basant-panchami-2027": {
+    "mode": "cover",
+    "credit": "Diganta Chowdhury, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Departure_of_the_Goddess_of_Wisdom.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahashivratri-2027": {
+    "mode": "cover",
+    "credit": "03Ani03, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Handmade_Shivling.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "holi-2027": {
+    "mode": "cover",
+    "credit": "Adam Whitlock devlife411, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Adam_Whitlock_2017-05-28_(Unsplash).jpg",
+    "license": "CC0"
+  },
+  "vrat-tyohar-2027": {
+    "mode": "cover",
+    "credit": "Keval Tank, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_celebration_India.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ekadashi-2027": {
+    "mode": "cover",
+    "credit": "Narayanan Iyengar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ananathasayanam_in_Mamalapuram.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "purnima-amavasya-2027": {
+    "mode": "cover",
+    "credit": "The open draft, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganga_river_in_haridwar.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "pradosh-vrat-2027": {
+    "mode": "cover",
+    "credit": "Philip Nalangan, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti_Varanasi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vivah-muhurat-2027": {
+    "mode": "cover",
+    "credit": "Wikilover90, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_bride_and_groom_greeting_in_wedding_ceremony.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "griha-pravesh-muhurat-2027": {
+    "mode": "cover",
+    "credit": "Gpkp, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shri_Varasiddhi_Vinayaka_Swamy_Temple_inauguration_(Aug,_2024)_21.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mundan-muhurat-2027": {
+    "mode": "cover",
+    "credit": "Tshrinivasan, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Head_shaving_for_a_kid.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "namkaran-muhurat-2027": {
+    "mode": "cover",
+    "credit": "Arghya Chanda, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80_%E0%A6%AA%E0%A7%82%E0%A6%9C%E0%A6%BE,_%E0%A6%B8%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%9F,_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_140647_12.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kharmas-2026": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayadevi_Temple,_Kon%C3%A2rak_01.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "nirjala-ekadashi": {
+    "mode": "cover",
+    "credit": "Adbh266, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ananthasayi_Murthy.jpg",
+    "license": "CC0"
+  },
+  "devshayani-ekadashi": {
+    "mode": "cover",
+    "credit": "Narayanan Iyengar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ananathasayanam_in_Mamalapuram.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "devuthani-ekadashi": {
+    "mode": "cover",
+    "credit": "Art Projects MKCL KF, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Parshuram_Gangavane_paying_respect_in_front_of_a_traditional_sacred_Tulsi_Vrindavan_at_his_residence.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mokshada-ekadashi": {
+    "mode": "cover",
+    "credit": "V Karnathia, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_and_Arjuna_on_Chariot_Painting.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "putrada-ekadashi": {
+    "mode": "cover",
+    "credit": "PankajUt, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Laddu_Gopal_ji_in_a_beautiful_swing_(Jhula).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "varuthini-ekadashi": {
+    "mode": "cover",
+    "credit": "iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Vamana_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mohini-ekadashi": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:12th-century_sculpture_at_Belur_Hindu_temple,_Mohini_avatar_of_Vishnu.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "apara-ekadashi": {
+    "mode": "cover",
+    "credit": "Dr. Raju Kasambe, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vithoba_Vitthala_Panduranga_IMG_20230629_081153_(9)_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "griha-pravesh-vidhi": {
+    "mode": "cover",
+    "credit": "Goutam1962, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandi_Path_Yagna_08.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhoomi-pujan-vidhi": {
+    "mode": "cover",
+    "credit": "Zshohe, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhoomi_Pujan_of_the_Project_being_performed.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "havan-vidhi": {
+    "mode": "cover",
+    "credit": "Bhaskaranaidu, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Agni_gundam.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "kalash-sthapana-vidhi": {
+    "mode": "cover",
+    "credit": "Eniyavan Mano, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalasam_Lord.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "tarpan-vidhi": {
+    "mode": "cover",
+    "credit": "Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarpan_-_Jagannath_Ghat_-_Kolkata_2012-10-15_0573.JPG",
+    "license": "CC BY 3.0"
+  },
+  "pind-daan": {
+    "mode": "cover",
+    "credit": "Keymaker31, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:People_performing_rituals_an_Falgu_river-bed.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "sundarkand-path-vidhi": {
+    "mode": "cover",
+    "credit": "PVRMurty1944, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_-_Hindu_deity.jpg",
+    "license": "CC0"
+  },
+  "vivah-sanskar": {
+    "mode": "cover",
+    "credit": "Aasthap dsc, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pooja_during_Hindu_wedding.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "saptapadi-ke-saat-vachan": {
+    "mode": "cover",
+    "credit": "Bhumish143, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Saat_phere.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kanyadaan": {
+    "mode": "cover",
+    "credit": "Gagan Shridhrani, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanyadaan_Ceremony_in_a_Gujarati,_Hindu_Wedding_Ceremony.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhagavad-gita-saar": {
+    "mode": "cover",
+    "credit": "IM3847, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjuna%27s_chariot_in_Geethopadesam_park,_Tirumala_(May_2019)_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ramayan-saar": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:MET_DP227596.jpg",
+    "license": "CC0"
+  },
+  "ramcharitmanas": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_Sansar_Chand_and_saint_Tulsidas_paying_homage_to_Rama_and_Sita.jpg",
+    "license": "Public domain"
+  },
+  "mahabharat-saar": {
+    "mode": "cover",
+    "credit": "Daswant and Kesho, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjun_hits_the_target.jpg",
+    "license": "Public domain"
+  },
+  "char-ved": {
+    "mode": "cover",
+    "credit": "Akashpraj87, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_four_Indian_Vedas.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "18-puran": {
+    "mode": "cover",
+    "credit": "Udaipur Style Rajasthan School, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:An_illustration_from_the_Bhagavata_Purana..jpg",
+    "license": "Public domain"
+  },
+  "shiv-puran": {
+    "mode": "cover",
+    "credit": "Sntshkumar750, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Baba_Manokamna_Nath_Mahadev_Shivling.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "garud-puran": {
+    "mode": "cover",
+    "credit": "Suraj Belbase, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Garud_Narayan_statue.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "devi-bhagavat-puran": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Gods_invoke_Devi.JPG",
+    "license": "Public domain"
+  },
+  "kaal-bhairav": {
+    "mode": "cover",
+    "credit": "Kritzolina, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dancing_Bhairava_in_the_Indian_Museum,_Kolkata_02.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-kali": {
+    "mode": "cover",
+    "credit": "Sayantan Sarkar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kali_idol_at_Potuapara,_South_Kolkata.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-baglamukhi": {
+    "mode": "cover",
+    "credit": "Work2win, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pitambara_Peeth_temple,_Datia_city.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "santoshi-mata": {
+    "mode": "cover",
+    "credit": "S.K.Upadhyay100, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Santoshi_Mata_Temple_Badauwan.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shani-dev": {
+    "mode": "cover",
+    "credit": "K.Venkataramana, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shani_Temple_at_Shani_Shingnapur,_Maharastra,_India.jpg",
+    "license": "CC0"
+  },
+  "kartikeya": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:20190821_Batu_Caves_entrance-2.jpg",
+    "license": "CC0"
+  },
+  "maa-annapurna": {
+    "mode": "cover",
+    "credit": "Chore Bagan Art Studio, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Annapurna_devi.jpg",
+    "license": "Public domain"
+  },
+  "vishwakarma-puja": {
+    "mode": "cover",
+    "credit": "Gaurav Dhwaj Khadka, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bishwakarma_Pooja.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kuber-dev": {
+    "mode": "cover",
+    "credit": "Rohini, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuber_-_Hindu_god_of_wealth.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "chaitra-maas": {
+    "mode": "cover",
+    "credit": "DesiBoy101, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagadusheth_Halwai_Ganapati_Temple_illuminated_on_Gudi_Padwa_2026.jpg",
+    "license": "CC BY 4.0"
+  },
+  "jyeshtha-maas": {
+    "mode": "cover",
+    "credit": "Government of Odisha, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gajanana_Besha_of_Mahaprabhu_Lord_Jagannath,_Devi_Subhadra_and_Balabhadra.jpg",
+    "license": "CC BY 4.0"
+  },
+  "ashadh-maas": {
+    "mode": "cover",
+    "credit": "Sri Sankalpa Mishra, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Baripada_Rath_Yatra.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sawan-maas": {
+    "mode": "cover",
+    "credit": "Snipershanu, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_company_of_%27Kanwar_Yatra%27_devotee_raising_the_slogan_to_hail_the_mighty_Shiva.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhadrapad-maas": {
+    "mode": "cover",
+    "credit": "AmanAgrahari01, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh_Chaturthi_Festival_(113).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kartik-maas": {
+    "mode": "cover",
+    "credit": "Buiobuione, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Buiobuione_Kartika_Purnima_in_Varanasi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "margashirsha-maas": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:009232022_Ambalaphuzha_Shri_Krishna_Swamy_Temple_Kerala_02.jpg",
+    "license": "CC0"
+  },
+  "magh-maas": {
+    "mode": "cover",
+    "credit": "Madhav Prabtani, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:108_kumbh_temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "holika-dahan-katha": {
+    "mode": "cover",
+    "credit": "S.o.h.a.m.s.a.n.y.a.l1, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Holika_bonfire.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "raksha-bandhan-katha": {
+    "mode": "cover",
+    "credit": "carrotmadman6, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aarti_plate_Raksha_Bandhan_India.jpg",
+    "license": "CC BY 2.0"
+  },
+  "karwa-chauth-vrat-katha": {
+    "mode": "cover",
+    "credit": "CSG-Info, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Karva_Chauth_puja.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "janmashtami-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Bommi Dharrshini OKC, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Decorated_Krishna.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ganesh-chaturthi-sthapana-vidhi": {
+    "mode": "cover",
+    "credit": "Redtigerxyz, CC BY 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Clay_Ganesh_Murti,_Ganesh_Chaturthi.JPG",
+    "license": "CC BY 2.5"
+  },
+  "mahashivratri-vrat-katha": {
+    "mode": "cover",
+    "credit": "Suvan Singh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Decorated_Shivalinga_during_Maha_Shivaratri_Rituals.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hartalika-teej-vrat-katha": {
+    "mode": "cover",
+    "credit": "加德满都两年, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Celebrating_Teej_festival_in_honour_of_goddess_Parvati_in_Nepal_2010.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "chhath-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Arpan.basuchowdhury, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CELEBRATING_CHHATH_PUJA.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dhanteras-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Haripurkar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhanwantari_Pujan.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "govardhan-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Govardhan_puja_Krishna_and_Gopas-20131006.jpg",
+    "license": "Public domain"
+  },
+  "vat-savitri-vrat-katha": {
+    "mode": "cover",
+    "credit": "Dr. Raju Kasambe, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vat_Purnima_image_by_Raju_Kasambe_DSCN6393_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ahoi-ashtami-vrat-katha": {
+    "mode": "cover",
+    "credit": "AZIMVTH, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahoy!_Glory_to_Ahoi_Mata.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "jitiya-vrat-katha": {
+    "mode": "cover",
+    "credit": "Qrohit, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jivitputrika_celebration_in_varanasi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mangla-gauri-vrat": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hindu_Goddess_Gauri_LACMA_M.82.226.jpg",
+    "license": "Public domain"
+  },
+  "vaibhav-lakshmi-vrat": {
+    "mode": "cover",
+    "credit": "Bazar Art, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_powerful_deity_in_her_own_right,_Shri_Lakshmi_herself.jpg",
+    "license": "Public domain"
+  },
+  "rishi-panchami-vrat-katha": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Saptarishi._The_Seven_Sages.jpg",
+    "license": "Public domain"
+  },
+  "tulsi-vivah-katha": {
+    "mode": "cover",
+    "credit": "Kiranpawar3210, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tulasi_Vrindavana_in_premises_of_Siddheshwar_temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sheetla-ashtami": {
+    "mode": "cover",
+    "credit": "Mukesh.kfc, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shitala_Mata_Pooja_At_Home_-_2022.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ganga-dussehra": {
+    "mode": "cover",
+    "credit": "MaximusPrasad, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganga_aarti_varanasi20.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "akshaya-tritiya-mahatva": {
+    "mode": "cover",
+    "credit": "Gita Press Gorakhpur, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Parashu_Rama.jpg",
+    "license": "CC0"
+  },
+  "sita-mata": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C4%ABta_addressed_by_the_sage_Vasishtha_before_departing_with_Lak%E1%B9%A3ma%E1%B9%87a.jpg",
+    "license": "Public domain"
+  },
+  "lakshman": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%27Sita_and_Lakshmana_Leave_Ayodhya%27,_Kangra,_Himachal,_India,_early_19th_century.jpg",
+    "license": "Public domain"
+  },
+  "bharat": {
+    "mode": "cover",
+    "credit": "bazaar art, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alone,_Bharat_worships_the_sandals.jpg",
+    "license": "Public domain"
+  },
+  "ravan": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:8th_century_Ravana_lifting_Kailasha_parvat_legend_in_Ramayana_at_Virupaksha_temple,_Pattadakal_Hindu_monuments_Karnataka_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vibhishan": {
+    "mode": "cover",
+    "credit": "Ramachandra Madhwa Mahishi, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vibhishana_Meets_Rama.jpg",
+    "license": "Public domain"
+  },
+  "jatayu": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jatayu_Attacks_Ravana_to_Save_Sita_and_Shatters_his_Chariot_-_early_18th-century.jpg",
+    "license": "Public domain"
+  },
+  "shabari": {
+    "mode": "cover",
+    "credit": "Gita Press Gorakhpur, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shabari.jpg",
+    "license": "CC0"
+  },
+  "kumbhkaran": {
+    "mode": "cover",
+    "credit": "Company School, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumbhakarna,_the_giant_brother_of_Ravana.jpg",
+    "license": "Public domain"
+  },
+  "mandodari": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandodari_based_on_Raja_Ravi_Varma%27s_painting.jpg",
+    "license": "Public domain"
+  },
+  "sugriv": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_-_Sugriva%27s_Farewell_-_Walters_W868.jpg",
+    "license": "Public domain"
+  },
+  "karna": {
+    "mode": "cover",
+    "credit": "Indian, Rajasthani, about 1740, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Fight_between_Arjuna_and_Karna.jpg",
+    "license": "Public domain"
+  },
+  "arjun": {
+    "mode": "cover",
+    "credit": "Jnanaranjan sahu, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjuna_idol_in_the_walls_of_sakhibata_temple,_kendrapara.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhishma-pitamah": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhishma_Pitamah,_lying_on_a_bed_of_arrows,_Razmnama_Illustration,_circa_1598_CE,_CSMVS,_Mumbai.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "draupadi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Birth_of_Draupadi_from_Holy_fire.jpg",
+    "license": "Public domain"
+  },
+  "yudhishthir": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yudhishthira_and_dog_ascending_to_heaven.jpg",
+    "license": "Public domain"
+  },
+  "abhimanyu": {
+    "mode": "cover",
+    "credit": "B. P. Banerjee, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Avimanyu%27s_farewell_to_Uttara.jpg",
+    "license": "Public domain"
+  },
+  "ekalavya": {
+    "mode": "cover",
+    "credit": "Sister Nivedita & A. Coomaraswamy, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Myths_of_the_Hindus_%26_Buddhists_-_Ekalavya.jpg",
+    "license": "Public domain"
+  },
+  "vidur": {
+    "mode": "cover",
+    "credit": "Purkhu, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vidura_confers_with_Dhritarashtra.jpg",
+    "license": "Public domain"
+  },
+  "shakuni": {
+    "mode": "cover",
+    "credit": "Vu2sga, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakuni_Yudhishthira.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gandhari": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pandavas_and_Draupadi_visiting_Gandhari,_Illustration_to_Razmnamah,_1598_CE,_Mughal_School_of_Art,_Baroda_Museum_and_Picture_Gallery,_Vadodara,_Gujarat.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "saptarishi": {
+    "mode": "cover",
+    "credit": "Suraj Belbase, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sapta_Rishi_statue.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "narad-muni": {
+    "mode": "cover",
+    "credit": "Suraj Belbase, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Narada,_the_heavenly_Musician.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vishwamitra": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Varma_-_Vishvamitra_Meditation.jpg",
+    "license": "Public domain"
+  },
+  "vashishtha": {
+    "mode": "cover",
+    "credit": "অজয় দাস, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Vasishtha.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "agastya-muni": {
+    "mode": "cover",
+    "credit": "Wikipedia Loves Art participant, CC BY-SA 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:WLA_lacma_12th_century_Maharishi_Agastya.jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  "ved-vyas": {
+    "mode": "cover",
+    "credit": "Paithan Style, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_sage_Vyasa_and_the_king_Janamejaya..jpg",
+    "license": "Public domain"
+  },
+  "valmiki": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermitage_of_Valmiki,_Folio_from_the_%22Nadaun%22_Ramayana_(Adventures_of_Rama)_LACMA_AC1999.127.45.jpg",
+    "license": "Public domain"
+  },
+  "dhruv": {
+    "mode": "cover",
+    "credit": "Gita Press Gorakhpur, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Story_of_dhruva.jpg",
+    "license": "CC0"
+  },
+  "prahlad": {
+    "mode": "cover",
+    "credit": "Evelyn Paul, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Prahlada_overcoming_the_elephant.jpg",
+    "license": "Public domain"
+  },
+  "markandeya": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Markandeya_(cropped).jpg",
+    "license": "Public domain"
+  },
+  "om-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Ajay Tallam from Milpitas, USA, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aum_symbol_surrounded_by_swastikas_in_a_temple,_Amritsar_Punjab_India.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "swastik-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Ajay Tallam from Milpitas, USA, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Deeya_Diya_oil_lamp_with_a_swastika_sign,_Hinduism_Varanasi_India.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "shankh-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Ervins Strauhmanis, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Carved_shankha_(16499978233).jpg",
+    "license": "CC BY 2.0"
+  },
+  "tilak-lagane-ke-niyam": {
+    "mode": "cover",
+    "credit": "Thamizhpparithi Maari, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_depiction_of_Kumkum_in_a_bowl.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "kalava-bandhne-ke-niyam": {
+    "mode": "cover",
+    "credit": "carrotmadman6, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Rakhi_tied_to_a_man%27s_wrist_Hindu_Festival_celebrated_in_Mauritius.jpg",
+    "license": "CC BY 2.0"
+  },
+  "diya-jalane-ke-niyam": {
+    "mode": "cover",
+    "credit": "Prajna Prabhu, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Baliyendra_Pooja.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ghanti-bajane-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Ravi Kumar, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brass_Temple_Bell_(24275541).jpeg",
+    "license": "CC BY 3.0"
+  },
+  "parikrama-ke-niyam": {
+    "mode": "cover",
+    "credit": "Nileshbandhiya, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Girnar_Parikrama_Pilgrims.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "charanamrit-ke-niyam": {
+    "mode": "cover",
+    "credit": "Chinalingalagramam, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinalingala_Sri_Kodanda_Ramalayam_pradhama_varshikothsavam_ramula_abhishekam.jpg",
+    "license": "CC BY 3.0"
+  },
+  "prasad-ke-niyam": {
+    "mode": "cover",
+    "credit": "Mrudit161187, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chappan_Bhog.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "siddhivinayak-mandir": {
+    "mode": "cover",
+    "credit": "Darwininan, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shree_Siddhivinayak_Temple_Mumbai_(cropped).jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "meenakshi-mandir": {
+    "mode": "cover",
+    "credit": "col.hou, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:02MeenakshiTempleGopuram.jpg",
+    "license": "CC BY 2.0"
+  },
+  "padmanabhaswamy-mandir": {
+    "mode": "cover",
+    "credit": "Manukrishnan80, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_(78808).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "banke-bihari-mandir": {
+    "mode": "cover",
+    "credit": "Guptaele, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Banke_bihari_(10).JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahalakshmi-mandir-kolhapur": {
+    "mode": "cover",
+    "credit": "Madhavrao Bagal, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ambabai_Temple,_Kolhapur.jpg",
+    "license": "Public domain"
+  },
+  "salasar-balaji": {
+    "mode": "cover",
+    "credit": "Dausaanoop, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Salasar_balaji_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mehandipur-balaji": {
+    "mode": "cover",
+    "credit": "KUMAR2912, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mehandipur_balaji.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kainchi-dham": {
+    "mode": "cover",
+    "credit": "Nickk Bisht, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kainchi_Dhaam_Neem_Karoli_Temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sabarimala": {
+    "mode": "cover",
+    "credit": "Dhinakar01, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sabarimala_4.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-1": {
+    "mode": "cover",
+    "credit": "Da'ud, brother of Daulat, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhritarastra_sanjaya.jpg",
+    "license": "Public domain"
+  },
+  "gita-adhyay-2": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhagavad_Gita_Gudartha_Deepika,_Madhusudana_Saraswati,_2.56%E2%80%9357,_Sanskrit,_Devanagari.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-3": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:3rd_Chapter_Verses_1-2,_Bhagavad_Gita,_Gurmukhi_script,_Punjab.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-4": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:4th_Chapter,_verses_7-10,_Bhagavad_Gita,_Sanskrit,_Devanagari_script.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-5": {
+    "mode": "cover",
+    "credit": "Kavurisgs, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_Arjun_chariot.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-6": {
+    "mode": "cover",
+    "credit": "Ravinder M A from Bangalore, India, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Banyan_tree_at_Jyotisar.jpg",
+    "license": "CC BY 2.0"
+  },
+  "gita-adhyay-7": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1800_CE_manuscript_copy,_2nd_century_BCE_Bhagavad_Gita,_Schoyen_Collection_Norway.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-8": {
+    "mode": "cover",
+    "credit": "Devajyoti Sarkar, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjuna_and_Krishna_at_the_Kurukshetra_Mahabharata_war,_Gita.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "gita-adhyay-9": {
+    "mode": "cover",
+    "credit": "Dr GSB, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_Chariot.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-10": {
+    "mode": "cover",
+    "credit": "Bhavyaahir, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Carving_at_the_BAPS_Hindu_Mandir,_Abu_Dhabi_of_Krishna_showing_his_Vishvarupa_to_Arjuna.jpg",
+    "license": "CC BY 4.0"
+  },
+  "nataraj": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:12th-century_Nataraja_dancing_on_demon_at_Shaivism_Hindu_temple_Hoysaleswara_arts_Halebidu_Karnataka_India.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ardhanarishwar": {
+    "mode": "cover",
+    "credit": "Gary Kirchenbauer (photographer), CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:11th_century_Trishul_with_Shaivism_Ardhanarishvara,_Cleveland_Museum_of_Art.jpg",
+    "license": "CC0"
+  },
+  "neelkanth-mahadev": {
+    "mode": "cover",
+    "credit": "Rajan.gaul, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhagwan_Shankar_Statue_at_Haridwar.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "veerbhadra": {
+    "mode": "cover",
+    "credit": "Nikhilmhatre294, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Veerabhadra.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dakshinamurti": {
+    "mode": "cover",
+    "credit": "Anonymous Indian artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_-_Shiva_as_the_Supreme_Teacher_-_Walters_25241.jpg",
+    "license": "Public domain"
+  },
+  "nandi": {
+    "mode": "cover",
+    "credit": "Kishore Kumar Kallayil, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_massive_statue_of_Nandi,_the_sacred_bull_of_Lord_Shiva.jpg",
+    "license": "CC0"
+  },
+  "ganga-avtaran-katha": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva_Bearing_the_Descent_of_the_Ganges_River,_folio_from_a_Hindi_manuscript_by_the_saint_Narayan_LACMA_M.86.345.6.jpg",
+    "license": "Public domain"
+  },
+  "shiv-parvati-vivah-katha": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalyanasudara_Sculpture_of_Shiva_and_Parvati,_circa_11th_century_CE,_Padhavali,_Morena,housed_in_Bhopal_State_Museum,_Madhya_Pradesh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shivling-par-kya-chadhaye": {
+    "mode": "cover",
+    "credit": "Shefali11011, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugdh_Abhishek_of_Shivalingam_inside_Tanjore_Temple.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "bel-patra-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Vinayaraj, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aegle_marmelos_01.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "puja-samagri-list": {
+    "mode": "cover",
+    "credit": "carrotmadman6 from Mauritius, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aarti_plate_(4926173697).jpg",
+    "license": "CC BY 2.0"
+  },
+  "gangajal-ka-mahatva": {
+    "mode": "cover",
+    "credit": "schwiki, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_devotee_performing_religious_rituals-Har_ki_Pauri,_Haridwar_WTK20150925-DSC_4595.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "nariyal-ka-mahatva": {
+    "mode": "cover",
+    "credit": "ravidreams, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Cocunut_breaking.jpeg",
+    "license": "CC BY-SA 3.0"
+  },
+  "supari-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Thamizhpparithi Maari, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22close_up_of_areca_nut%22.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "kapur-ka-mahatva": {
+    "mode": "cover",
+    "credit": "carrotmadman6 from Mauritius, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Camphor_(4926772724).jpg",
+    "license": "CC BY 2.0"
+  },
+  "mor-pankh-ka-mahatva": {
+    "mode": "cover",
+    "credit": "MichaelMaggs, CC BY-SA 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Detail_of_Indian_Peacock_tail_feather.jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  "peepal-ki-puja": {
+    "mode": "cover",
+    "credit": "Nativeplants garden, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_(47825).jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "kamal-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Didier Descouens, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Les_Martels,_Giroussens_Tarn_-_%27Nelumbo_nucifera%27.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "durva-ka-mahatva": {
+    "mode": "cover",
+    "credit": "Sangeetha N shet, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durva_grass_(Cynodon_dactylon).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "lucky-number-kaise-nikale": {
+    "mode": "cover",
+    "credit": "Chainwit., CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arulmigu_Rajamariamman_Devasthanam,_JB_(2025)_-_img_28.jpg",
+    "license": "CC BY 4.0"
+  },
+  "gochar-kya-hai": {
+    "mode": "cover",
+    "credit": "Ramireddy.y, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Navagraha_Devalayam.jpg",
+    "license": "CC BY-SA 3.0"
+  }
 }
