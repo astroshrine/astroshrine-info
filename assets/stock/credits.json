@@ -1822,5 +1822,497 @@
     "credit": "Gpkp, CC BY-SA 4.0, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:5th_Silver_Show_of_India_2025,_Bangalore_International_Exhibition_Centre_(113).jpg",
     "license": "CC BY-SA 4.0"
+  },
+  "makhan-chor-leela": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_School,_late_18th_century_-_Krishna_as_makhan_chor_(the_butter_thief)._-_RCIN_1005113.p_-_Royal_Collection.jpg",
+    "license": "Public domain"
+  },
+  "sudama-krishna-mitrata": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_welcoming_Sudama,_from_a_Bhagavata_Purna_-_Google_Art_Project.jpg",
+    "license": "Public domain"
+  },
+  "radha-krishna-prem": {
+    "mode": "cover",
+    "credit": "Rajan Guptta, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Radha-_Krishna,_Kalighat_Painting.jpg",
+    "license": "CC0"
+  },
+  "rukmini-krishna-vivah": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_and_Rukmini_as_Groom_and_Bride_in_a_Celestial_Chariot_Driven_by_Ganesha_LACMA_M.74.13.jpg",
+    "license": "Public domain"
+  },
+  "putana-vadh": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Putana.jpg",
+    "license": "Public domain"
+  },
+  "gita-adhyay-15": {
+    "mode": "cover",
+    "credit": "Unknown artistUnknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter_1.20.21.jpg",
+    "license": "Public domain"
+  },
+  "gita-adhyay-16": {
+    "mode": "cover",
+    "credit": "Brahmavadini, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhagavad_Gita,_19th_Century.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-17": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhagwat_Gita_Mala,_20th_century_CE,_Museum_of_Kangra_Art,_Dharamshala.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-jayanti": {
+    "mode": "cover",
+    "credit": "Vjdchauhan, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jyotisar-Kurukshetra.JPG",
+    "license": "Public domain"
+  },
+  "gita-adhyay-18": {
+    "mode": "cover",
+    "credit": "OjAg, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marble_chariot.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ashtavinayak": {
+    "mode": "cover",
+    "credit": "Borayin Maitreya Larios, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashtavinayak_OM.jpg",
+    "license": "CC BY 2.0"
+  },
+  "surya-dev": {
+    "mode": "cover",
+    "credit": "Deepak-nsk, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Early_sculpture_of_Surya_from_Kota,_Shivpuri_district,_Gwalior_museum.jpg",
+    "license": "CC0"
+  },
+  "chandra-dev": {
+    "mode": "cover",
+    "credit": "E. A. Rodrigues, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandra_graha.JPG",
+    "license": "Public domain"
+  },
+  "indra-dev": {
+    "mode": "cover",
+    "credit": "Osama Shukir Muhammed Amin FRCP(G…, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indra,_an_ancient_Vedic_deity_in_Hinduism._From_Java,_11th_century_CE._National_Museum_of_Scotland,_Edinburgh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "agni-dev": {
+    "mode": "cover",
+    "credit": "LACMA permission reads, \"The Los…, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:9th_century_Agni_god_sculpture_LACMA_collection.jpg",
+    "license": "CC0"
+  },
+  "varun-dev": {
+    "mode": "cover",
+    "credit": "Anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Idol_of_Varun.jpg",
+    "license": "Public domain"
+  },
+  "vayu-dev": {
+    "mode": "cover",
+    "credit": "Deepak-nsk, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Varuna_and_Vayu_panels_from_Suhaniya,_Gujari_Mahal_Archaeological_Museum,_Gwalior.jpg",
+    "license": "CC0"
+  },
+  "ashwini-kumar": {
+    "mode": "cover",
+    "credit": "RIG VEDA. Dhumavati. los diez mah…, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashwini_Kumaras-L.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kamdev": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamadeva_Hindu_God.jpg",
+    "license": "Public domain"
+  },
+  "badrinath-dham": {
+    "mode": "cover",
+    "credit": "Pranavdogra, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Badrinath_1.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "konark-surya-mandir": {
+    "mode": "cover",
+    "credit": "SATHWIKBOBBA, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1)Konark_Sun_Temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "prem-mandir-vrindavan": {
+    "mode": "cover",
+    "credit": "Imakanksha, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Prem_Mandir_(Temple_of_Love).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "naina-devi-mandir": {
+    "mode": "cover",
+    "credit": "Devyansh.sharma09, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Naina_Devi_town,_Bilaspur_district_2015-09-25_Devyansh4.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kalighat-mandir": {
+    "mode": "cover",
+    "credit": "Hiroki Ogawa, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Temple_Kolkata_India_-_panoramio.jpg",
+    "license": "CC BY 3.0"
+  },
+  "dakshineswar-kali-mandir": {
+    "mode": "cover",
+    "credit": "Krishnaprianair, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Dakshineshwar_Kali_temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shrinathji-nathdwara": {
+    "mode": "cover",
+    "credit": "Kota school, Rajasthan, India Det…, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kota_school,_Rajasthan,_India_-_Priests_worshipping_Krishna_as_Shrinathji_for_Mountain_of_Food_festival_(Annakuta_utsava);_shrine_ha..._-_Google_Art_Project.jpg",
+    "license": "Public domain"
+  },
+  "nag-panchami-katha": {
+    "mode": "cover",
+    "credit": "Bijay Chaurasia, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Candle_offering_in_Nag_Panchami_festival_at_Nag_Pokhari_in_Kathmandu,_Nepal-0722.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gangaur-vrat-katha": {
+    "mode": "cover",
+    "credit": "03Ani03, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangaur_or_Gauri_Tritiya_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhai-dooj-katha": {
+    "mode": "cover",
+    "credit": "পাপৰি বৰা, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhai_Dooj_Pooja_Aarti_Thali.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dev-deepawali": {
+    "mode": "cover",
+    "credit": "Sumita Roy Dutta, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dev_Deepavali_at_Varanasi_DSC04305_10.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hanuman-jayanti-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Naveen718, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanumanupasana.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sakat-chauth-vrat-katha": {
+    "mode": "cover",
+    "credit": "Katyare, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganapati20120901_183229.jpg",
+    "license": "CC0"
+  },
+  "kanwar-yatra": {
+    "mode": "cover",
+    "credit": "Nicolas C, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Har-ki-Pauri_during_Kavad_Mela,_Haridwar.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "narmada-parikrama": {
+    "mode": "cover",
+    "credit": "Ashish Gupta from Noida, India, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:24_Nandi_on_Narmada_ghat_(16653941787).jpg",
+    "license": "CC BY 2.0"
+  },
+  "sapt-puri": {
+    "mode": "cover",
+    "credit": "Abhishek Debsharma, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Haridwar.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kumbh-mela-mahatva": {
+    "mode": "cover",
+    "credit": "Jotirmoy Das, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_to_God.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "govardhan-parikrama": {
+    "mode": "cover",
+    "credit": "Ekabhishek, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Govardhan_hill,_Govardhan.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "braj-chaurasi-kos-yatra": {
+    "mode": "cover",
+    "credit": "Lalitgupta isgec, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Barsana_Temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "pandharpur-wari": {
+    "mode": "cover",
+    "credit": "Pethkar.ashish, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ai_dindi_warkari_group_photo.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "char-ashram": {
+    "mode": "cover",
+    "credit": "shankar s. from sharjah, united a…, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Sadhu_Sanyasi_statues_at_the_entrance_of_a_Hindu_temple.jpg",
+    "license": "CC BY 2.0"
+  },
+  "trimurti": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brahma,_Vishnu_and_Shiva_seated_on_lotuses_with_their_consorts,_ca1770.jpg",
+    "license": "Public domain"
+  },
+  "ishavasya-upanishad": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brihadaranyaka_Upanishad_verses_1.3.1_to_1.3.4,_Shatapatha_Brahmana,_Shukla_Yajurveda,_Sanskrit,_Devanagari.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kenopanishad": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kena_Upanishad_1.1_to_1.4_verses,_Samaveda,_Sanskrit,_Devanagari.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ashtavakra-gita": {
+    "mode": "cover",
+    "credit": "Upadhyay Ashutosh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashtavkra_and_Janaka.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "tulsidas": {
+    "mode": "cover",
+    "credit": "Mohan, 1949, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Goswami_Tulsidas_Awadhi_Hindi_Poet.jpg",
+    "license": "Public domain"
+  },
+  "kabir-das": {
+    "mode": "cover",
+    "credit": "ShubhamSay, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kabir_Das.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chaitanya-mahaprabhu": {
+    "mode": "cover",
+    "credit": "Calcutta Art Studio, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chaitanya_sankirtan.jpg",
+    "license": "Public domain"
+  },
+  "adi-shankaracharya": {
+    "mode": "cover",
+    "credit": "Vedic Tribalist Hindu Rajput, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Adi_Sankaracharya_with_disciples.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sant-gyaneshwar": {
+    "mode": "cover",
+    "credit": "unknown Poona artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar_humbles_Changdev.jpg",
+    "license": "Public domain"
+  },
+  "narsinh-mehta": {
+    "mode": "cover",
+    "credit": "Snehrashmi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Narsinh_Mehta_(cropped).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ramakrishna-paramhans": {
+    "mode": "cover",
+    "credit": "డా. గన్నవరపు నరసింహమూర్తి, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Ramakrishna_Paramahamsa,_Srimati_Sarada_Devi,_Sri_Vivekananda_Swamy_(Portraits).jpg",
+    "license": "CC0"
+  },
+  "kaliya-naag-daman": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_dancing_on_the_head_of_Kaliya_A_bazaar_art_view,_c.1950%27s.jpg",
+    "license": "Public domain"
+  },
+  "dwarka-nagri": {
+    "mode": "cover",
+    "credit": "Hemanshu Dua, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Golden%22_Dwarakadhish_Temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-11": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vishnu_Vishvarupa_cropped.jpg",
+    "license": "Public domain"
+  },
+  "gita-adhyay-12": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1st_and_2nd_chapter_face_page,_Bhagavad_Gita,_Bengali_script,_19th_century.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gita-adhyay-13": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_Arjuna_Gita.jpg",
+    "license": "Public domain"
+  },
+  "gita-path-ke-niyam": {
+    "mode": "cover",
+    "credit": "Sailko, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:India,_krishna_e_arjuna,_1800.jpg",
+    "license": "CC BY 3.0"
+  },
+  "gita-adhyay-14": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Krishna_preaching_Gita_Upadesh_to_Arjun_-_Unknown,_Kashmir_School_-_Google_Cultural_Institute.jpg",
+    "license": "Public domain"
+  },
+  "maa-tara": {
+    "mode": "cover",
+    "credit": "Tarunsamanta, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarapith_Temple_02.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-tripura-sundari": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:004232023_Tripura_Sundari_temple,_Naggar_Himachal_Pradesh_018.jpg",
+    "license": "CC0"
+  },
+  "maa-bhuvaneshwari": {
+    "mode": "cover",
+    "credit": "Ckvicky1992, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhuvaneshvari_Devi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-kamala": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:15th-16th_century_Vitthala_temple_Gajalakshmi_relief_at_entrance,_Hampi_Hindu_monuments_Karnataka.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "yamraj": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Court_of_Yama,_God_of_Death._Coloured_transfer_lithograph.jpg",
+    "license": "Public domain"
+  },
+  "sharad-purnima-mahatva": {
+    "mode": "cover",
+    "credit": "Dosseman, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vallabhacharya_temple_cloth_for_Sharad_Purnima_festival_-_W._India_-19th_c._-_1927.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kartik-purnima-mahatva": {
+    "mode": "cover",
+    "credit": "आर्या जोशी, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diya_Offering_on_Kartika_Purnima.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "karma-siddhant": {
+    "mode": "cover",
+    "credit": "IM3847, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arjuna%27s_chariot_in_Geethopadesam_park,_Tirumala_(May_2019)_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "char-yug": {
+    "mode": "cover",
+    "credit": "Nomu420, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashavtar_closeup_national_museum_india.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "moksha-kya-hai": {
+    "mode": "cover",
+    "credit": "Jean Célestin Tancrède Bastet, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Benares,_les_bords_du_Gange_par_Tancrede_Bastet,_1915,_Musee_de_Grenoble.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "maya-kya-hai": {
+    "mode": "cover",
+    "credit": "Unknown, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_-_The_Recumbent_Vishnu_and_the_Creation_of_Brahma_-_Walters_W906.jpg",
+    "license": "Public domain"
+  },
+  "atma-aur-paramatma": {
+    "mode": "cover",
+    "credit": "Indielov, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tat_tvam_asi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kathopanishad-nachiketa": {
+    "mode": "cover",
+    "credit": "S. B. Krishnamurthy, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yama_teaches_Nasiketha.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "panch-mahabhut": {
+    "mode": "cover",
+    "credit": "mckaysavage, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:01EkambareswararTemple%26Kanchipuram%26India.jpg",
+    "license": "CC BY 2.0"
+  },
+  "bhagwat-puran": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Page_from_a_Dispersed_Bhagavata_Purana_(Ancient_Stories_of_Lord_Vishnu)_-_1980.527.2b_-_Metropolitan_Museum_of_Art.jpg",
+    "license": "Public domain"
+  },
+  "vishnu-puran": {
+    "mode": "cover",
+    "credit": "Unknown authorUnknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Garuda_Vahan_Vishnu,%22_from_the_Ravi_Varma_studio,_c.1910%27s.jpg",
+    "license": "Public domain"
+  },
+  "yoga-vasishtha": {
+    "mode": "cover",
+    "credit": "Bishan Das, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vasi%E1%B9%A3%E1%B9%ADha_Greets_Shiva_and_Parvati.jpg",
+    "license": "Public domain"
+  },
+  "vidur-niti": {
+    "mode": "cover",
+    "credit": "Purkhu, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vidura_confers_Dhritarashtra.jpg",
+    "license": "Public domain"
+  },
+  "ramanujacharya": {
+    "mode": "cover",
+    "credit": "Bjoertvedt, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:India_Tamil_Nadu_15th_C_-_Ramanuja_the_philosopher_of_Shri_Vaishnava_cult_-_bronze_IMG_9573_Museum_of_Asian_Civilisation.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "swami-vivekananda": {
+    "mode": "cover",
+    "credit": "N M Kowlagi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC016600_Vivekanand_Rock_Monument_Kanyakumari,_India.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "raas-leela": {
+    "mode": "cover",
+    "credit": "https://www.flickr.com/photos/dei…, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_%27Krishna_Lila%27_float,_showing_Radha,_Krishna_and_gopis.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "guru-purnima-mahatva": {
+    "mode": "cover",
+    "credit": "Neehar Haldar, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Guru_purnima_at_Mahanam_Angan_Kolkata.jpg",
+    "license": "CC0"
+  },
+  "sant-tukaram": {
+    "mode": "cover",
+    "credit": "Swapniliscreative, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhakti_shakti_garden.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "mandukya-upanishad": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaudapada_Mandukya_Karika_manuscript_page_sample_i,_Sanskrit,_Devanagari_script.jpg",
+    "license": "CC BY-SA 4.0"
   }
 }
