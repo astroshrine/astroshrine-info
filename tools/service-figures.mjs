@@ -189,8 +189,8 @@ const D = (name, alt, caption) => ({ kind: "diagram", src: `/assets/services/${n
 
 export const FIGURES = {
     "/best-astrology-app-india": [
-        { after: 0, ...S("app-ai.webp", 490, 1001, "AstroShrine AI Astrologer screen with topics such as career, love and finance", "The AI Astrologer is labelled as AI and kept apart from the human astrologers.") },
-        { after: 2, ...S("tour-home.webp", 720, 1481, "AstroShrine app home screen with daily horoscope, free kundli and live astrologers", "The app's home screen: daily horoscope, free Kundli, gemstones and Kundli matching in one place.") },
+        { after: 2, ...S("app-ai.webp", 490, 1001, "AstroShrine AI Astrologer screen with topics such as career, love and finance", "The AI Astrologer is labelled as AI and kept apart from the human astrologers.") },
+        { after: 4, ...S("tour-home.webp", 720, 1481, "AstroShrine app home screen with daily horoscope, free kundli and live astrologers", "The app's home screen: daily horoscope, free Kundli, gemstones and Kundli matching in one place.") },
     ],
     "/online-astrologer-consultation": [
         { after: 0, ...S("tour-astrologers.webp", 720, 1481, "List of astrologers in the AstroShrine app with online status, languages and per-minute rate", "Each astrologer's expertise, languages, status and per-minute rate are shown before you connect.") },

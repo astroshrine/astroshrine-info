@@ -1,23 +1,56 @@
-// Best Astrology App in India: landing page for "best astrology app in India". Built by tools/make-service-pages.mjs.
+// Best Astrology App in India: landing page for "astrology app in India" and "best astrology app in India". Built by
+// tools/make-service-pages.mjs. The comparison uses only what each app's own Google Play listing says. When you recheck
+// the listings, update PLAY_ROWS, CHECKED and MODIFIED together.
+const CHECKED = "22 December 2026";
+const MODIFIED = "2026-12-22";
+const play = id => `https://play.google.com/store/apps/details?id=${id}`;
+/** [app, Play id, installs, rating, reviews, who answers, new-user offer, languages named in the listing]; most installs first. */
+const PLAY_ROWS = [
+    ["Astrotalk", "com.astrotalk", "10 crore+", "4.6", "17.8 lakh", "Astrologers", "First chat or call session free", "Not listed"],
+    ["AstroSage Kundli", "com.ojassoft.astrosage", "5 crore+", "4.3", "11.4 lakh", "AI and astrologers", "Kundli, matching and Panchang free; shows ads", "9, including Hindi, English, Tamil and Bengali"],
+    ["Astroyogi", "com.netway.phone.advice", "1 crore+", "4.8", "1.77 lakh", "Astrologers, with AI reports", "First chat free", "Not listed"],
+    ["InstaAstro", "com.instaastro.onlineastrology", "1 crore+", "4.7", "1.17 lakh", "Astrologers", "First chat or call for ₹1", "Hindi and English"],
+    ["AstroShrine (ours)", "com.astroshrine", "10,000+", "4.1", "55", "Astrologers and AI, kept separate", "10 AI questions free every day", "12, including Hindi and English"],
+];
+const compareTable = `<div class="gc-table-wrap" tabindex="0" role="region" aria-label="Five astrology apps compared">
+        <table class="gc-table">
+            <thead><tr><th scope="col">App</th><th scope="col">Installs</th><th scope="col">Play rating</th><th scope="col">Who answers</th><th scope="col">Free or trial offer</th><th scope="col">Languages</th></tr></thead>
+            <tbody>
+                ${PLAY_ROWS.map(([app, id, installs, rating, reviews, who, offer, langs]) => `<tr><td><a href="${play(id)}" target="_blank" rel="noopener${id === "com.astroshrine" ? "" : " nofollow"}">${app}</a></td><td>${installs}</td><td>${rating} (${reviews} reviews)</td><td>${who}</td><td>${offer}</td><td>${langs}</td></tr>`).join("\n                ")}
+            </tbody>
+        </table>
+    </div>`;
+
 export default ({ SITE, APP, PLAY, GEMS, btn, btnLight, btnOutline, cards, steps, prose, notice, section }) => ({
     order: 1,
     path: "/best-astrology-app-india",
     nav: "Best Astrology App in India",
     icon: "device-mobile",
-    title: "Best Astrology App in India: How to Choose | AstroShrine",
-    description: "Which is the best astrology app in India? Six checks to judge any app before you pay: real astrologers, price first, correct Vedic maths, language, privacy.",
+    title: "Best Astrology App in India (2026): 5 Apps Compared",
+    description: "Looking for an astrology app in India? Compare Astrotalk, AstroSage, Astroyogi, InstaAstro and AstroShrine on ratings, free offers, languages and how they work.",
     kicker: "Astrology app &bull; India",
-    h1: "The best astrology app in India: six checks to make before you pay anyone",
-    sub: "Every app says it is the best. Here is how to judge one yourself, and where AstroShrine stands against those checks.",
+    h1: "Best astrology app in India: 5 apps compared, and how to choose",
+    sub: "Ratings, free offers and languages side by side, then six checks to make before you pay anyone. We make one of these apps, and we say so.",
     accent: ".86,.55,.12",
     heroButtons: [btn(`${APP}/astrologers`, "chats-circle", "See astrologers and rates"), btnLight(PLAY, "download-simple", "Get the Android app")],
-    extraLd: [{ "@type": "MobileApplication", name: "AstroShrine", operatingSystem: "Android, Web", applicationCategory: "LifestyleApplication", url: `${SITE}/`, offers: { "@type": "Offer", price: "0", priceCurrency: "INR" } }],
+    extraLd: [
+        { "@type": "Article", headline: "Best astrology app in India: 5 apps compared, and how to choose", datePublished: "2026-12-19", dateModified: MODIFIED, mainEntityOfPage: `${SITE}/best-astrology-app-india`, author: { "@type": "Organization", name: "AstroShrine", url: `${SITE}/` }, publisher: { "@type": "Organization", name: "AstroShrine", url: `${SITE}/` } },
+        { "@type": "MobileApplication", name: "AstroShrine", operatingSystem: "Android, Web", applicationCategory: "LifestyleApplication", url: `${SITE}/`, installUrl: PLAY, offers: { "@type": "Offer", price: "0", priceCurrency: "INR" } },
+    ],
     intro: [
-        "Rohit, 31, from Indore, typed \"best astrology app in India\" into Google one night before his sister's rishta talks. He downloaded the first three results, got three different answers about the same kundli, and a bill he had not expected on one of them. He ended up less sure than when he started.",
-        "That is the real problem with this search. Lists of \"top 10 apps\" are usually rankings built on ads, not on how the app behaves when you actually use it. There is no neutral scoreboard, and we will not pretend to be one.",
-        "So this page does something more useful: it gives you a checklist you can apply to any astrology app in a few minutes, and then shows what AstroShrine offers against it, so you can decide for yourself.",
+        "<strong>Short answer:</strong> the best astrology app in India depends on what you need. <strong>Astrotalk</strong> has the most installs of the five apps here. <strong>AstroSage</strong> suits people who want detailed free charts. <strong>Astroyogi</strong> offers a free first chat, and <strong>InstaAstro</strong> a first session for ₹1. <strong>AstroShrine</strong> brings astrologers, a free Kundli, an AI astrologer and temple pujas together in 12 languages.",
+        "AstroShrine is our own app, and it is the newest and smallest of the five. So we do not hand out ranks here: the table shows what each app's Google Play listing says, with the most installed app first.",
+        `<small>Google Play listings checked on ${CHECKED}. Ratings, installs and offers change, so check the listing before you install.</small>`,
     ],
     body: [
+        section("best-app-compare", "Side by side", "Five astrology apps in India compared", "All five offer a free Kundli and Kundli matching. The differences are in who answers you, what you can try first, and the languages.", compareTable + prose(["\"Not listed\" means the Play listing does not name its languages. The app may still support several, so look inside it."])),
+        section("best-app-pick", "Pick by need", "Which astrology app should you choose?", "Start from the thing you want to do today.", prose([], [
+            ["Astrotalk: for a large, well-known app", ["Astrotalk has more installs and reviews than the other four. Its listing offers chat, calls, live sessions and a free first session, across Vedic, KP, Nadi, Lal Kitab, tarot and more. After the free session you recharge a wallet."]],
+            ["AstroSage Kundli: for detailed charts and self-study", ["AstroSage lists all 16 divisional charts, KP, Lal Kitab, Varshfal and a choice of ayanamsa, which suits students of jyotish. It also has AI and human astrologers. The free app carries ads."]],
+            ["Astroyogi: for a free first chat with an astrologer", ["Astroyogi has the highest Play rating of the five and lists more than 5,000 astrologers. The first chat is free for new users, and later consultations are charged per minute."]],
+            ["InstaAstro: for a low-cost first session", ["InstaAstro's first chat or call costs ₹1, and per-minute charges apply after that. It also lists free tarot, numerology, and Hindu and Jain Panchang."]],
+            ["AstroShrine: for one app in your own language", ["AstroShrine works in 12 Indian languages and shows each astrologer's per-minute price before you start. The same account has your free Kundli, the AI Astrologer and pujas with photo and video proof. It is new, with few reviews so far, so try the free parts first."]],
+        ])),
         section("best-app-checks", "Your checklist", "What separates a careful astrology app from a careless one", "Six things you can verify before spending a rupee.", cards([
             ["seal-check", "Real, checked astrologers", "A profile should show the person's method (Vedic, KP, Lal Kitab, Nadi, tarot), experience and languages, and say how astrologers are screened before they can take consultations."],
             ["currency-inr", "The price before the session", "The per-minute rate should be on screen before a chat or call begins, with a wallet you top up yourself. If you cannot find the rate, leave."],
@@ -68,11 +101,11 @@ export default ({ SITE, APP, PLAY, GEMS, btn, btnLight, btnOutline, cards, steps
         buttons: [btn(`${APP}/astrologers`, "chats-circle", "Browse astrologers"), btnOutline(`${APP}/login?next=/kundli`, "circles-three-plus", "Free Kundli")],
     },
     faqs: [
-        ["Which is the best astrology app in India?", "There is no neutral ranking, and any app that claims to be number one is marketing. The best app is the one that passes your checks: verified astrologers, the price shown first, correct Vedic calculations, your language and clear privacy. AstroShrine is built around those points, and you can test it before paying."],
-        ["Is AstroShrine free to use?", "Your Kundli, Kundli matching, daily rashifal and Panchang are free, with a free account for the Kundli. Chat and calls with astrologers are paid per minute from your wallet, starting at ₹10 a minute, and you see each rate before you begin."],
+        ["Which is the best astrology app in India?", "It depends on your need. Among the five apps compared here, Astrotalk has the most installs, Astroyogi has the highest Google Play rating, and AstroSage has the most detailed free charts in its listing. AstroShrine, our own app, combines astrologers, a free Kundli, an AI astrologer and pujas in 12 languages."],
+        ["Which astrology app is free in India?", "All five apps compared here are free to install and offer a free Kundli and matching. Talking to an astrologer is normally paid. Astrotalk and Astroyogi offer a free first session, InstaAstro starts at ₹1, and AstroShrine gives 10 free AI questions a day, with astrologers from ₹10 a minute."],
+        ["Which astrology app is genuine?", "Look for astrologers with a visible method, experience and languages, a per-minute price shown before you start, a readable privacy policy, and no fear-based selling. If someone guarantees a result or frightens you into a costly remedy, stop the session."],
+        ["Which astrology app works in Hindi and other Indian languages?", "AstroShrine works in 12 languages: Hindi, English, Bengali, Marathi, Gujarati, Punjabi, Odia, Assamese, Tamil, Telugu, Kannada and Malayalam. AstroSage lists nine languages, and InstaAstro lists Hindi and English."],
         ["Are the astrologers on AstroShrine real people?", "Yes. Astrologers go through an onboarding check, and each profile shows their expertise, languages and live status. The AI Astrologer is clearly marked as AI and is separate from the human astrologers."],
-        ["Does AstroShrine use Vedic (sidereal) astrology?", "Yes. Kundli, rashifal and Panchang use the sidereal zodiac with the Lahiri ayanamsa, the standard in India, so your rashi is your Moon sign."],
-        ["Is my birth data private?", "Birth details are used to make your charts and are not sold. The privacy policy is on this website, and you can delete your account from inside the app."],
         ["Can an astrology app guarantee results?", "No. Astrology is a traditional system of interpretation, not an established science, and no honest app or astrologer can guarantee a result. Use it for reflection alongside your own judgement."],
     ],
     outro: {
@@ -85,7 +118,7 @@ export default ({ SITE, APP, PLAY, GEMS, btn, btnLight, btnOutline, cards, steps
     },
     seo: {
         primary: "best astrology app in India",
-        secondary: ["astrology app India", "online astrology app", "best Vedic astrology app", "astrology app with astrologers", "kundli app India", "Hindi astrology app"],
+        secondary: ["astrology app in India", "astrology app India", "online astrology app", "best Vedic astrology app", "astrology app with astrologers", "kundli app India", "Hindi astrology app"],
         longtail: ["how to choose an astrology app in India", "which astrology app is genuine", "astrology app with free kundli and matching", "astrology chat app in Hindi", "astrology app per minute rate"],
         hashtags: ["#BestAstrologyAppIndia", "#AstrologyApp", "#AstroShrine", "#VedicAstrology", "#FreeKundli", "#OnlineAstrologer", "#Rashifal", "#KundliMatching"],
         images: [
