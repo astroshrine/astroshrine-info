@@ -14,6 +14,8 @@
 //    max-image-preview:large, so Google may show the post's picture large in Discover and its results.
 // 5. Redirects for removed posts (blog/redirects.json) in serve.json, so old links reach the post that replaced them.
 // 6. Warns about titles and descriptions too long for Google's results, and posts without a topic.
+// 7. A "main guide" link in each Hindi and English post to the main page of its topic (tools/keyword-map.json), and
+//    the click tracking script (track.js) on every post.
 // Running it twice changes nothing.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -180,6 +182,41 @@ for (const p of posts) {
     writeFileSync(file, html);
 }
 
+// ---------- main page of the post's topic (tools/keyword-map.json) ----------
+// Each main keyword has one main page; every Hindi and English post on that topic links to it, so Google sees which
+// page to rank for the keyword instead of a dozen posts competing for it. The line sits above "Related posts".
+// An English post's Hindi translation file gets the Hindi line.
+const HSTART = "<!-- main page (npm run blog:seo) -->";
+const HEND = "<!-- /main page -->";
+const HUBS = readJson(join(ROOT, "tools", "keyword-map.json")).hubs;
+const HUB_HEAD = { hi: "इस विषय की पूरी जानकारी:", en: "Main guide on this topic:" };
+const hubOf = tags => HUBS.find(h => tags.some(t => h.strong.includes(t)))
+    ?? HUBS.find(h => h.tags.includes(tags[0]))
+    ?? HUBS.find(h => tags.some(t => h.tags.includes(t)));
+const hubLine = (h, l) => `<b>${HUB_HEAD[l]}</b> <a href="${typeof h.page === "string" ? h.page : h.page[l]}">${h.label[l]}</a>`;
+let hubbed = 0;
+for (const p of posts) {
+    const file = join(BLOG, `${p.slug}.html`);
+    const eol = eolOf(read(file));
+    let html = read(file).replace(new RegExp(`[ \\t]*${esc(HSTART)}[\\s\\S]*?${esc(HEND)}\\r?\\n`), "");
+    const h = HUB_HEAD[p.lang] && hubOf(TOPICS[p.slug] || []);
+    const href = h && (typeof h.page === "string" ? h.page : h.page[p.lang]);
+    if (h && href !== `/blog/${p.slug}`) {
+        const block = `  ${HSTART}${eol}  <p class="b-hub">${hubLine(h, p.lang)}</p>${eol}  ${HEND}${eol}`;
+        html = html.includes(RSTART) ? html.replace(new RegExp(`([ \\t]*)${esc(RSTART)}`), `${block}$1${RSTART}`)
+            : html.replace(/([ \t]*)<\/article>/, `${block}$1</article>`);
+        hubbed++;
+        if (p.lang === "en" && p.translations.includes("hi")) {
+            const f = join(BLOG, "i18n", `${p.slug}.hi.json`);
+            const d = readJson(f);
+            if (d[hubLine(h, "en")] !== hubLine(h, "hi")) writeJsonLike(f, { ...d, [hubLine(h, "en")]: hubLine(h, "hi") });
+        }
+    }
+    // the click tracking every other page has (track.js), so each post's buttons and links are counted too
+    if (!html.includes("/track.js")) html = html.replace(/([ \t]*)<\/body>/, `$1<script src="/track.js" defer></script>${eol}$1</body>`);
+    writeFileSync(file, html);
+}
+
 // ---------- structured data: breadcrumbs and FAQ ----------
 // A BreadcrumbList for every post, and an FAQPage from the post's FAQ section (questions as <h3> or as a bold
 // question at the start of a paragraph), unless the post's own JSON-LD already has them.
@@ -328,4 +365,5 @@ console.log(`Kept out of the sitemap (noindex): ${posts.filter(p => p.noindex).l
 if (skipped.length) console.log(`Left out of hreflang: ${skipped.length} translation files not in their language's script`);
 console.log(`Blog SEO: ${posts.length} posts in sitemap.xml; hreflang links on the blog page and ${translated} translated posts;`);
 console.log(`related posts on ${linked} posts; FAQ structured data on ${faqs} posts.`);
+console.log(`Main-page links (tools/keyword-map.json) on ${hubbed} posts.`);
 if (warnings.length) console.log(`\nTo fix:\n- ${warnings.join("\n- ")}`);

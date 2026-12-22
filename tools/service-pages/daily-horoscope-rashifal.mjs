@@ -1,16 +1,16 @@
-// Daily Horoscope & Rashifal: landing page for "daily horoscope". Built by tools/make-service-pages.mjs.
+// Moon sign vs Sun sign: the explainer behind the daily pages. "daily horoscope" belongs to /horoscope and "aaj ka rashifal" to /rashifal (docs/seo/keyword-map.md), so this page targets "moon sign". Built by tools/make-service-pages.mjs.
 export default ({ APP, PLAY, GEMS, TEMPLE, btn, btnLight, btnOutline, cards, steps, prose, notice, section, PUJAS, PUJA_CATS }) => ({
     order: 4,
     path: "/daily-horoscope-rashifal",
-    nav: "Daily Horoscope & Rashifal",
+    nav: "Moon Sign vs Sun Sign",
     icon: "sun-horizon",
-    title: "Daily Horoscope & Aaj Ka Rashifal by Moon Sign | AstroShrine",
-    description: "Read your daily horoscope and aaj ka rashifal by Moon sign. Learn why Vedic rashifal uses rashi, how to find yours and how to read a daily forecast sensibly.",
+    title: "Moon Sign vs Sun Sign: Which Rashi Is Yours? | AstroShrine",
+    description: "Why your Vedic rashi differs from your Western sign: how to find your Moon sign, why rashifal uses it, and how to read a daily forecast without over-reading it.",
     kicker: "Rashifal &bull; Moon Sign",
-    h1: "Daily Horoscope vs Aaj Ka Rashifal: Why Your Moon Sign Gives a Different Answer",
+    h1: "Moon Sign or Sun Sign: Why Your Rashifal and Horoscope Give Different Answers",
     sub: "Two apps can give you two different signs. Here is how Vedic rashifal works, how to find your rashi, and how to use a daily forecast without over-reading it.",
     accent: ".25,.55,.86",
-    heroButtons: [btn("/horoscope", "sun-horizon", "Today's rashifal"), btnLight("/horoscope/tomorrow", "calendar-dots", "Tomorrow's rashifal")],
+    heroButtons: [btn("/rashifal", "sun-horizon", "Aaj ka rashifal"), btnLight("/horoscope", "calendar-dots", "Today's horoscope")],
     intro: [
         "You say you are a Leo. Your grandmother, who reads the Hindi paper's rashifal every morning, says you are Karka. Both of you may be right, because the two systems start from different places in the sky.",
         "That one mismatch explains most of the confusion around daily horoscopes in India. Western horoscopes are based on the Sun sign, which depends on your birth date. Vedic rashifal is based on the Moon sign (chandra rashi), which depends on where the Moon was at birth.",
@@ -90,8 +90,8 @@ export default ({ APP, PLAY, GEMS, TEMPLE, btn, btnLight, btnOutline, cards, ste
         ],
     },
     seo: {
-        primary: "daily horoscope",
-        secondary: ["aaj ka rashifal", "rashifal today", "Moon sign horoscope", "tomorrow's rashifal", "chandra rashi"],
+        primary: "moon sign vs sun sign",
+        secondary: ["how to find my rashi", "Moon sign horoscope", "chandra rashi", "Vedic vs Western zodiac", "rashi by date of birth"],
         longtail: ["daily horoscope by Moon sign India", "difference between Sun sign and Moon sign in Vedic astrology", "how to find my rashi by date of birth", "aaj ka rashifal in Hindi for all signs", "tomorrow rashifal for Karka rashi"],
         hashtags: ["#DailyHoroscope", "#AajKaRashifal", "#Rashifal", "#MoonSign", "#VedicAstrology", "#Rashi", "#Horoscope", "#AstroShrine"],
         images: [
