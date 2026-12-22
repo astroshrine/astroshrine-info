@@ -2314,5 +2314,53 @@
     "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Gaudapada_Mandukya_Karika_manuscript_page_sample_i,_Sanskrit,_Devanagari_script.jpg",
     "license": "CC BY-SA 4.0"
+  },
+  "jwala-devi-mandir": {
+    "mode": "cover",
+    "credit": "Pdogra2011, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jawala_Ji_Temple.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "chintpurni-mandir": {
+    "mode": "cover",
+    "credit": "Guptaele, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chintpurni_Devi_(15).JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "maa-shakambhari": {
+    "mode": "cover",
+    "credit": "Mihir Acharya, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakambari_Mata.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ram-navami-puja-vidhi": {
+    "mode": "cover",
+    "credit": "Manojk, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:SreeRama_Navami_2011_(Ramanchira_temple,_Thrissur)_12042011812.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "triveni-sangam-prayagraj": {
+    "mode": "cover",
+    "credit": "Mishra12krati, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Too_much_Crowd_in_maha_kumbh_mela.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "char-purusharth": {
+    "mode": "cover",
+    "credit": "Shagil Muzhappilangad, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ellero_Cave_Temple_complexes_in_Maharashtra_by_Shagil_07_53_41_840000.jpeg",
+    "license": "CC BY-SA 4.0"
+  },
+  "brihadeeswara-mandir": {
+    "mode": "cover",
+    "credit": "Nicholas.iyadurai, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:1-Brihadeeswara_Temple-_court_-Thanjavur-Tamilnadu_08.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "panch-kedar": {
+    "mode": "cover",
+    "credit": "Vvnataraj, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Approaching_Tungnath_on_a_winter_morning.JPG",
+    "license": "CC BY-SA 3.0"
   }
 }
