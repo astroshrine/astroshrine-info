@@ -761,7 +761,9 @@
 @media (prefers-reduced-motion:reduce){.sw-orb ul,.sw-orb__i>span{animation:none}}
 @media (max-width:860px){.sw-one{grid-template-columns:minmax(0,1fr);padding-inline:16px}.sw-orb{--r:min(30vw,130px);width:min(100%,calc(var(--r)*2 + 100px))}}
 .sw-one{overflow:hidden}
-.sw-home{overflow-x:clip}
+/* the full-width sections (100vw) are clipped at the page edge, not at main: main is at most 1320px wide, so
+   clipping main cut the hero and its text off on screens wider than that */
+body:has(.sw-home){overflow-x:clip}
 
 /* ===== hero top: zodiac ribbon ===== */
 .sw-zr{position:absolute;z-index:3;left:0;right:0;top:clamp(84px,9vh,104px);overflow:hidden;padding:10px 0;border-block:1px solid rgba(240,196,58,.25);background:rgba(8,26,49,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
