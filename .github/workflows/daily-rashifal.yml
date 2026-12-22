@@ -1,0 +1,27 @@
+# Writes each day's readings into the Horoscope and Rashifal pages (tools/daily-rashifal.mjs) just after midnight IST,
+# so the pages search engines fetch carry the day's date and predictions. The push to main redeploys the site.
+name: Daily rashifal
+on:
+  schedule:
+    - cron: "35 18 * * *" # 00:05 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-rashifal
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/daily-rashifal.mjs
+      - name: Commit the day's readings
+        run: |
+          git add horoscope rashifal
+          git diff --cached --quiet && exit 0
+          git config user.name "astroshrine-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Daily rashifal: $(TZ=Asia/Kolkata date +%F)"
+          git push

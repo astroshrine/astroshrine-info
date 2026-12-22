@@ -32,6 +32,20 @@ const read = f => readFileSync(f, "utf8");
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const eolOf = s => (s.includes("\r\n") ? "\r\n" : "\n");
 
+// each language's script (Unicode block); a translation counts only when most of its letters are in it
+const SCRIPT = { hi: [0x900, 0x97f], mr: [0x900, 0x97f], bn: [0x980, 0x9ff], as: [0x980, 0x9ff], pa: [0xa00, 0xa7f], gu: [0xa80, 0xaff],
+    or: [0xb00, 0xb7f], ta: [0xb80, 0xbff], te: [0xc00, 0xc7f], kn: [0xc80, 0xcff], ml: [0xd00, 0xd7f] };
+const skipped = [];
+function inScript(l, json) {
+    let text = "";
+    try { text = Object.values(JSON.parse(json)).join(" ").replace(/<[^>]*>/g, " "); } catch { return false; }
+    const letters = [...text].filter(c => /\p{L}/u.test(c));
+    const [lo, hi] = SCRIPT[l];
+    const ok = letters.filter(c => c.codePointAt(0) >= lo && c.codePointAt(0) <= hi).length > letters.length / 2;
+    if (!ok) skipped.push(l);
+    return ok;
+}
+
 // the posts, in the order the blog lists them (oldest first in the file), with dates and translations
 const index = read(join(BLOG, "index.html"));
 const slugs = [...new Set([...index.matchAll(/<article class="b-card">\s*<a href="\/blog\/([a-z0-9-]+)"/g)].map(m => m[1]))]
@@ -43,8 +57,13 @@ const posts = slugs.map((slug, order) => {
     // the language the post is written in (<html lang>): most are English, some are written in Hindi
     const lang = (html.match(/<html lang="([a-z]{2})"/) || [])[1] || "en";
     // a translation into the post's own language would be a copy of this page, so it is left out of the links
-    const translations = LANGS.filter(l => l !== lang && existsSync(join(BLOG, "i18n", `${slug}.${l}.json`)));
-    return { slug, order, date, modified, translations, lang };
+    // and a translation file that is not in its language's script (an untranslated copy, or another language) is left
+    // out too, so search engines are never told a page is in a language it is not
+    const translations = LANGS.filter(l => l !== lang && existsSync(join(BLOG, "i18n", `${slug}.${l}.json`))
+        && inScript(l, read(join(BLOG, "i18n", `${slug}.${l}.json`))));
+    // a thin post kept out of search (robots noindex) until it is rewritten: not in the sitemap, hreflang or related lists
+    const noindex = /<meta name="robots" content="[^"]*noindex/i.test(html);
+    return { slug, order, date, modified, translations, lang, noindex };
 }).sort((a, b) => (b.date || "").localeCompare(a.date || "") || b.order - a.order);
 
 const postLinks = p => [
@@ -66,7 +85,7 @@ function setHreflang(file, links) {
     writeFileSync(file, html);
 }
 setHreflang(join(BLOG, "index.html"), indexLinks);
-for (const p of posts) setHreflang(join(BLOG, `${p.slug}.html`), postLinks(p));
+for (const p of posts) setHreflang(join(BLOG, `${p.slug}.html`), p.noindex ? [] : postLinks(p));
 
 // ---------- helpers for page text ----------
 const norm = s => s.replace(/\s+/g, " ").trim();
@@ -128,7 +147,10 @@ for (const p of posts) {
     let html = read(file).replace(new RegExp(`[ \\t]*${esc(RSTART)}[\\s\\S]*?${esc(REND)}\\r?\\n`), "");
     const mine = TOPICS[p.slug];
     if (!mine) noTopic.push(p.slug);
-    const pool = posts.filter(q => q.slug !== p.slug && cardLink[q.slug] && (!p.translations.length || q.translations.length));
+    const anyLang = posts.filter(q => q.slug !== p.slug && !q.noindex && cardLink[q.slug] && (!p.translations.length || q.translations.length));
+    // a reader of a Tamil post gets Tamil links: posts in the post's own language, others only if there are too few
+    const sameLang = anyLang.filter(q => q.lang === p.lang);
+    const pool = sameLang.length >= 3 ? sameLang : anyLang;
     const skip = html.includes("More from the AstroShrine blog");
     let related = !mine || skip ? [] : pool
         .map(q => ({ q, shared: Math.round((TOPICS[q.slug] || []).filter(t => mine.includes(t)).reduce((s, t) => s + weight(t), 0) * 1e6) }))
@@ -296,12 +318,14 @@ const entry = (loc, lastmod, priority, links) => [
 const newest = posts.map(p => p.modified || p.date).filter(Boolean).sort().at(-1) || "";
 const blogEntries = [
     entry(`${SITE}/blog`, newest, "0.8", indexLinks),
-    ...posts.map(p => entry(`${SITE}/blog/${p.slug}`, p.modified || p.date, "0.7", postLinks(p))),
+    ...posts.filter(p => !p.noindex).map(p => entry(`${SITE}/blog/${p.slug}`, p.modified || p.date, "0.7", postLinks(p))),
 ].join(eol);
 sitemap = sitemap.replace(/<\/urlset>/, `${blogEntries}${eol}</urlset>`);
 writeFileSync(sitemapFile, sitemap);
 
 const translated = posts.filter(p => p.translations.length).length;
+console.log(`Kept out of the sitemap (noindex): ${posts.filter(p => p.noindex).length} posts`);
+if (skipped.length) console.log(`Left out of hreflang: ${skipped.length} translation files not in their language's script`);
 console.log(`Blog SEO: ${posts.length} posts in sitemap.xml; hreflang links on the blog page and ${translated} translated posts;`);
 console.log(`related posts on ${linked} posts; FAQ structured data on ${faqs} posts.`);
 if (warnings.length) console.log(`\nTo fix:\n- ${warnings.join("\n- ")}`);
