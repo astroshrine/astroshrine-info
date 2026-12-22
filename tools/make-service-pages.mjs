@@ -276,7 +276,7 @@ const GROUPS = [
     ["consult", "Talk to an expert", "Consultations", "Astrologers, palmists, numerologists and Vastu experts on chat or call, with the per-minute rate shown before you start.",
         ["/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/online-vastu-consultant", "/best-astrology-app-india"]],
     ["charts", "Kundli &amp; horoscope", "Your chart and your day", "Make your birth chart, understand what it says, and read the day ahead for your rashi.",
-        ["/free-online-kundli", "/kundli-analysis", "/daily-horoscope-rashifal", "/panchang-shubh-muhurat"]],
+        ["/free-online-kundli", "/kundli-milan", "/kundli-analysis", "/daily-horoscope-rashifal", "/panchang-shubh-muhurat"]],
     ["puja", "Puja &amp; spiritual", "Pujas and spiritual practice", "Pujas performed by Vedic pundits in your name and gotra, and practices for a steadier mind.",
         ["/online-puja-booking", "/rudrabhishek-puja-booking", "/vedic-healers", "/spiritual-guidance"]],
 ];

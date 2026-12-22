@@ -115,3 +115,6 @@ html:not([lang="en"]) .b-logo span{display:none}
 @media (prefers-reduced-motion:reduce){.b-body .b-hero-anim .b-hero,.b-hero-anim::after{animation:none}}
 /* author on one line, the date under it (the date stays on its own line even when Google Translate rewrites the line) */
 .b-meta time{display:block;margin-top:2px}
+/* the main page of the post's topic (tools/keyword-map.json), above Related posts */
+.b-hub{margin:36px 0 0;padding:14px 18px;background:var(--paper);border-left:4px solid var(--chandan);border-radius:0 var(--r) var(--r) 0;font-size:17px}
+.b-hub a{font-weight:600}
