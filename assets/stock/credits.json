@@ -3079,7 +3079,7 @@
   },
   "dhritarashtra": {
     "mode": "cover",
-    "credit": "Unknown artistUnknown artist, Public domain, Wikimedia Commons",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:The_blind_king_Dhrtarastra_listens_as_the_visionary_narrator_Sanjaya_relates_the_events_of_the_battle_between_the_Kaurava_and_the_Pandava_clans.jpg",
     "license": "Public domain"
   },
@@ -3175,7 +3175,7 @@
   },
   "bhim": {
     "mode": "cover",
-    "credit": "Unknown artistUnknown artist, Public domain, Wikimedia Commons",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Bhima_and_Hedemba.jpeg",
     "license": "Public domain"
   },
@@ -3465,6 +3465,162 @@
     "mode": "cover",
     "credit": "Varghesepunnamada, CC BY-SA 4.0, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Kerala_Style_house_located_at_Punnamada.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "skanda-shashthi": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shanmukha_Subramanyaswami_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "mahalakshmi-ashtakam": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "varalakshmi-vratam": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_Saraswati_Sanyog,_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "pongal": {
+    "mode": "cover",
+    "credit": "Jason Chung, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_kolam_decoration_for_Pongal_festival,_South_India.jpg",
+    "license": "CC BY 2.0"
+  },
+  "onam": {
+    "mode": "cover",
+    "credit": "Fotokannan, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Atha_pookalam_HM_forum_Onam_2025.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ugadi": {
+    "mode": "cover",
+    "credit": "Kalyan Kanuri, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Happy_Ugadi_puja_tray_Telugu_Hindu_New_Year_Vaisakhi.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "baisakhi": {
+    "mode": "cover",
+    "credit": "Sixtybolts, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Holy_book_of_Sikhism.jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "bihu": {
+    "mode": "cover",
+    "credit": "Diganta Talukdar, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bihu_dance_of_Assam.jpg",
+    "license": "CC0"
+  },
+  "kevat-prasang": {
+    "mode": "cover",
+    "credit": "by Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Guha,_King_of_the_hunter_tribe_(Nishadas)_helped_the_rama_and_his_companions_to_cross_the_river.jpg",
+    "license": "Public domain"
+  },
+  "shikhandi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kripa_and_shikhandi.jpg",
+    "license": "Public domain"
+  },
+  "arunachaleswarar-mandir": {
+    "mode": "cover",
+    "credit": "Phanidharvaranasi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arunachalam_Gopuram_with_hill_6.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hanuman-garhi-ayodhya": {
+    "mode": "cover",
+    "credit": "Vishwaroop2006, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Garih_Temple,_Ayodhya,_Faizabad_(U.P.),_India.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "nirvana-shatkam": {
+    "mode": "cover",
+    "credit": "ravi varma press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_version_from_the_Ravi_Varma_press-_%22Shankar,%22_c.1920's.jpg",
+    "license": "Public domain"
+  },
+  "bhaja-govindam": {
+    "mode": "cover",
+    "credit": "Chitrashala Press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravivarma.jpg",
+    "license": "Public domain"
+  },
+  "ganesh-atharvashirsha": {
+    "mode": "cover",
+    "credit": "ravi varma press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh_himself_has_two_wives,_Riddhi_and_Siddhi,_as_in_this_domestic_pose_from_the_Ravi_Varma_Press,_c.1910.jpg",
+    "license": "Public domain"
+  },
+  "kaal-bhairav-ashtakam": {
+    "mode": "cover",
+    "credit": "K.vishnupranay, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Kal_Bhairav,_Ujjain.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "achyutashtakam": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Lord_Garuda.jpg",
+    "license": "Public domain"
+  },
+  "rinmochan-mangal-stotra": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:One_of_the_Indian_planets,_probably_Mangala_(the_Mars)_-_relief_from_the_British_Museum.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dashrath-krit-shani-stotra": {
+    "mode": "cover",
+    "credit": "த*உழவன், Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold-saturn_god(sanibagavan)Tamil_Nadu81.jpg",
+    "license": "Public domain"
+  },
+  "shri-ramchandra-kripalu-bhajman": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ramapanchayan,_Raja_Ravi_Varma_(Lithograph).jpg",
+    "license": "Public domain"
+  },
+  "hal-shashthi-vrat-katha": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Balarama,_elder_brother_Krishna_with_Hala_1830_CE_version_2.jpg",
+    "license": "Public domain"
+  },
+  "nakul-sahadev": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Draupadi_and_Pandavas.jpg",
+    "license": "Public domain"
+  },
+  "dronacharya": {
+    "mode": "cover",
+    "credit": "Warwick Goble (d. 1943), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Drona_and_the_Fire_of_Friendship.png",
+    "license": "Public domain"
+  },
+  "urmila": {
+    "mode": "cover",
+    "credit": "Kala Pahara , (Indian, Mughal dynasty), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_four_sons_of_Dasaratha_circumbulate_the_altar_during_their_marriage_rites.jpg",
+    "license": "Public domain"
+  },
+  "gupt-navratri": {
+    "mode": "cover",
+    "credit": "Jonoikobangali, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Katyayani_Sanghasri_2010_Arnab_Dutta.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "lalita-sahasranama": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripura_Sundari,_Unknown_Pahari_School,_18th_century_CE,_Government_Museum_and_Art_Gallery_,_Chandigarh.jpg",
     "license": "CC BY-SA 4.0"
   }
 }
