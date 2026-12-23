@@ -3719,5 +3719,77 @@
     "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:004172023_Surya_Narayana_temple,_Nirath_Himachal_Pradesh_060.jpg",
     "license": "CC0"
+  },
+  "bhagwan-ganesh": {
+    "mode": "cover",
+    "credit": "{ pranav }, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_Ganesh_Chathurti_Festival_India.jpg",
+    "license": "CC BY 2.0"
+  },
+  "raja-harishchandra-katha": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Harishchandra_by_RRV.jpg",
+    "license": "Public domain"
+  },
+  "shravan-kumar-katha": {
+    "mode": "cover",
+    "credit": "Raja ravi varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashrath_Raja_and_Shravan.jpg",
+    "license": "Public domain"
+  },
+  "tarakasur-vadh-katha": {
+    "mode": "cover",
+    "credit": "Chainwit., CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arulmigu_Rajamariamman_Devasthanam,_JB_(2025)_-_img_38.jpg",
+    "license": "CC BY 4.0"
+  },
+  "mesh-singh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Fragment_of_Uma_Maheswari_sculpture,_circa_11th_century_CE,_Tewar,_Madhya_Pradesh._Rani_Durgavati_Museum,_Jabalpur,_Madhya_Pradesh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mesh-tula-rashi-jodi": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Pin_back_the_teasing_lock_of_hair_on_my_smooth_lotus_face%E2%80%A6%E2%80%99_she_tells_him._Folio_from_the_Gita_Govinda_series_dated_1730,Verse_XII.15._Manaku_of_Guler_Government_Museum_and_Art_Gallery_Chandigarh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vrishabh-vrishchik-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Popular_print,_album_(BM_2003,1022,0.45_1).jpg",
+    "license": "Public domain"
+  },
+  "kark-vrishchik-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Sailko, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Uma_maheshvara,_da_aihole_(bagalkot),_karnataka,_VII_secolo.jpg",
+    "license": "CC BY 3.0"
+  },
+  "kark-makar-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Nainsukh (attributed), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%27The_Poet_Bihari_Offers_Homage_to_Radha_and_Krishna%27,_attributed_to_Nainsukh,_ca.1760%E2%80%9365.jpg",
+    "license": "Public domain"
+  },
+  "singh-dhanu-rashi-jodi": {
+    "mode": "cover",
+    "credit": "E. A. Rodrigues, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Uma_Maheshvara.JPG",
+    "license": "Public domain"
+  },
+  "kanya-makar-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Nihâl Chand, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:3_Nichal_Chand_(attr)_Krishna_Celebrates_Holi_with_Radha_and_the_Gopis_1750-60_Boston_MFA.jpg",
+    "license": "Public domain"
+  },
+  "tula-kumbh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "G41rn8, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Prince_of_Wales_Museum_Bombay_si0077.jpg",
+    "license": "CC BY-SA 4.0"
   }
 }
