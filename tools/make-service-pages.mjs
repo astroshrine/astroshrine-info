@@ -99,7 +99,7 @@ for (const p of PAGES) {
 
 // ─── Services menu in the two hand-written headers: the link goes to the /services hub ──
 const SUB = `<ul class="nav-sub nav-sub-wide">
-${PAGES.map(p => `                    <li><a href="${p.path}"><i class="ph ph-${p.icon}" aria-hidden="true"></i>${p.nav}</a></li>`).join("\n")}
+${PAGES.filter(p => p.inMenu !== false).map(p => `                    <li><a href="${p.path}"><i class="ph ph-${p.icon}" aria-hidden="true"></i>${p.nav}</a></li>`).join("\n")}
                     <li><a href="/services"><i class="ph ph-squares-four" aria-hidden="true"></i>All Services</a></li>
                 </ul>`;
 for (const file of ["index.html", "panchang.html"]) {
@@ -274,11 +274,13 @@ for (const p of PAGES) writeFileSync(join(ROOT, `${p.path.slice(1)}.html`), page
 // ─── /services: the hub the menu's "Services" link opens ────────────────────────────────
 const GROUPS = [
     ["consult", "Talk to an expert", "Consultations", "Astrologers, palmists, numerologists and Vastu experts on chat or call, with the per-minute rate shown before you start.",
-        ["/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/online-vastu-consultant", "/best-astrology-app-india"]],
+        ["/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/online-vastu-consultant"]],
     ["charts", "Kundli &amp; horoscope", "Your chart and your day", "Make your birth chart, understand what it says, and read the day ahead for your rashi.",
         ["/free-online-kundli", "/kundli-milan", "/kundli-analysis", "/daily-horoscope-rashifal", "/panchang-shubh-muhurat"]],
     ["puja", "Puja &amp; spiritual", "Pujas and spiritual practice", "Pujas performed by Vedic pundits in your name and gotra, and practices for a steadier mind.",
         ["/online-puja-booking", "/rudrabhishek-puja-booking", "/vedic-healers", "/spiritual-guidance"]],
+    ["apps", "Compare apps", "Which app should you use?", "Astrology, Kundli and Panchang apps side by side, from what each app's own Google Play listing says. Ours are marked as ours.",
+        ["/best-astrology-app-india", "/best-kundli-app", "/best-kundli-matching-app", "/best-app-to-talk-to-astrologer", "/best-panchang-app"]],
 ];
 {
     const grouped = GROUPS.flatMap(g => g[4]);
