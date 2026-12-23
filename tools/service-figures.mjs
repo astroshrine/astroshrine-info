@@ -180,7 +180,18 @@ ${t(300, 404, "Real times shift with your city's sunrise and sunset; the Panchan
 `);
 })();
 
-export const SVGS = { "north-chart": northChart, "reading-order": readingOrder, "moon-houses": moonHouses, "numerology-calc": numerologyCalc, "lo-shu": loShu, palm, "hand-types": handTypes, "vastu-chakra": vastuChakra, "five-angas": fiveAngas, "rahu-kaal": rahuKaal };
+// ─── 36 gunas: the points of each koota ───────────────────────────────────────────────
+const gunaPoints = (() => {
+    const K = ["Varna", "Vashya", "Tara", "Yoni", "Graha Maitri", "Gana", "Bhakoot", "Nadi"];
+    const x0 = 150, unit = 50;
+    return svg(600, 440, "The eight kootas of Guna Milan and their points out of 36", `
+${t(300, 40, "Where the 36 gunas come from", { size: 18, weight: 700 })}
+${K.map((k, i) => { const y = 64 + i * 41, n = i + 1, big = n >= 6; return t(x0 - 14, y + 20, k, { size: 14, anchor: "end", weight: big ? 700 : 400 }) + `<rect x="${x0}" y="${y}" width="${n * unit}" height="29" rx="7" fill="${big ? C.sindoor : C.goldD}"/>` + t(x0 + n * unit - 16, y + 20, n, { size: 15, weight: 700, fill: "#fff" }); }).join("\n")}
+${t(300, 414, "Gana, Bhakoot and Nadi together hold 21 of the 36 points.", { size: 13.5, fill: C.muted })}
+`);
+})();
+
+export const SVGS = { "guna-points": gunaPoints, "north-chart": northChart, "reading-order": readingOrder, "moon-houses": moonHouses, "numerology-calc": numerologyCalc, "lo-shu": loShu, palm, "hand-types": handTypes, "vastu-chakra": vastuChakra, "five-angas": fiveAngas, "rahu-kaal": rahuKaal };
 
 // kind: photo (puja photo, cropped 4:3), screen (phone screenshot), diagram (SVG above)
 const P = (src, alt, caption) => ({ kind: "photo", src: `/pujas/img/${src}.jpg`, w: 1000, h: 1000, alt, caption });
@@ -188,6 +199,16 @@ const S = (src, w, h, alt, caption) => ({ kind: "screen", src: `/assets/${src}`,
 const D = (name, alt, caption) => ({ kind: "diagram", src: `/assets/services/${name}.svg`, svg: name, alt, caption });
 
 export const FIGURES = {
+    "/best-kundli-app": [
+        { after: 2, ...D("north-chart", "North Indian Kundli with the twelve houses numbered from the lagna", "When you compare two apps, check the sign in house 1 and the Moon's sign first.") },
+    ],
+    "/best-kundli-matching-app": [
+        { after: 2, ...D("guna-points", "Bar chart of the eight kootas: Varna 1, Vashya 2, Tara 3, Yoni 4, Graha Maitri 5, Gana 6, Bhakoot 7 and Nadi 8", "Each koota's highest score. Losing Nadi costs eight times as much as losing Varna.") },
+    ],
+    "/best-panchang-app": [
+        { after: 2, ...D("rahu-kaal", "Rahu Kaal by weekday shown as one of eight parts of the daytime", "Rahu Kaal is one eighth of the daytime, so its clock time changes with your city's sunrise and sunset.") },
+        { after: 4, ...D("five-angas", "The five angas: tithi, vaar, nakshatra, yoga and karana", "The five things every Panchang app should show, each with its end time.") },
+    ],
     "/best-astrology-app-india": [
         { after: 2, ...S("app-ai.webp", 490, 1001, "AstroShrine AI Astrologer screen with topics such as career, love and finance", "The AI Astrologer is labelled as AI and kept apart from the human astrologers.") },
         { after: 4, ...S("tour-home.webp", 720, 1481, "AstroShrine app home screen with daily horoscope, free kundli and live astrologers", "The app's home screen: daily horoscope, free Kundli, gemstones and Kundli matching in one place.") },

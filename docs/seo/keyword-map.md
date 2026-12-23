@@ -24,6 +24,10 @@ The data is in `tools/keyword-map.json`. `npm run blog:seo` reads it and adds a 
 | palmistry | `/online-palmistry-consultation` | `/palmistry` is the palmistry software |
 | vedic remedies, upay | `/vedic-healers` | |
 | best astrology app | `/best-astrology-app-india` | |
+| best kundli app, kundli app free | `/best-kundli-app` (English), `/blog/sabse-accha-kundli-app-kaun-sa-hai` (Hindi) | `/free-online-kundli` keeps "free kundli" |
+| best kundli matching app, kundli milan app | `/best-kundli-matching-app` | `/kundli-milan` keeps "kundli milan" |
+| best app to talk to astrologer | `/best-app-to-talk-to-astrologer` | `/online-astrologer-consultation` keeps "talk to astrologer" |
+| best panchang app | `/best-panchang-app` | `/panchang` keeps "aaj ka panchang" |
 | astrology software, jyotish software | `/software` | |
 | kundli software | `/astrology` | `/software` now says "Astrology Software" |
 
