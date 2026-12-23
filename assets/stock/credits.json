@@ -3623,5 +3623,101 @@
     "source": "https://commons.wikimedia.org/wiki/File:Tripura_Sundari,_Unknown_Pahari_School,_18th_century_CE,_Government_Museum_and_Art_Gallery_,_Chandigarh.jpg",
     "license": "CC BY-SA 4.0"
   },
-  "sabse-accha-kundli-app-kaun-sa-hai": {"mode": "cover", "credit": "SpeakingArch, CC0, Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Horoscope_of_a_Peshwa,_circa_19th_century_CE,_INHCRF_Collections,_Nashik,_Maharashtra.jpg", "license": "CC0"}
+  "sabse-accha-kundli-app-kaun-sa-hai": {"mode": "cover", "credit": "SpeakingArch, CC0, Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Horoscope_of_a_Peshwa,_circa_19th_century_CE,_INHCRF_Collections,_Nashik,_Maharashtra.jpg", "license": "CC0"},
+  "bhagwan-shiv": {
+    "mode": "cover",
+    "credit": "Harshitsanaala, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Shiva_006.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "bhagwan-vishnu": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_Vishnu.jpg",
+    "license": "Public domain"
+  },
+  "maa-lakshmi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaja_Lakshmi.jpg",
+    "license": "Public domain"
+  },
+  "maa-durga": {
+    "mode": "cover",
+    "credit": "Jean-Pierre Dalbéra from Paris, France, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Extrait_de_Chandi_Mangal_de_Hazra_Chitrakar_(Naya_Bengale)_(1439702942).jpg",
+    "license": "CC BY 2.0"
+  },
+  "hanuman-ji": {
+    "mode": "cover",
+    "credit": "Thamizhpparithi Maari, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Amazing_work_in_Thanjavur_Palace_wall%22.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "maa-parvati": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Parvati_Ganesha.jpg",
+    "license": "Public domain"
+  },
+  "bhasmasur-katha": {
+    "mode": "cover",
+    "credit": "Hegades, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yakshagana_Bhasmasura-Mohini.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "daksha-yagya-katha": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva%27s_hosts_destroying_the_sacrifice_of_Daksha_Prajapati,_Mewar_Kalam_of_Rajasthani_School_of_Art,_circa_1650_CE,_housed_in_the_CSMVS,_Mumbai.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "brahma-ji": {
+    "mode": "cover",
+    "credit": "Jean-Pierre Dalbéra from Paris, France, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_sculpture_of_Brahma_Hindu_deity_at_Museum_CSMVS_Mumbai.jpg",
+    "license": "CC BY 2.0"
+  },
+  "samudra-manthan-katha": {
+    "mode": "cover",
+    "credit": "Ddalbiez, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Barattage_de_l%27ocean_de_lait.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "raktabeej-vadh-katha": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Devi_Mahatmya_-_Goddess_Kali_and_Saptamatrikas_in_Battle_(recto);_Goddess_Fights_a_Titan_and_Text_(verso)_-_c._1825.jpg",
+    "license": "Public domain"
+  },
+  "tripurasur-vadh-katha": {
+    "mode": "cover",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gopuram_Madras.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "mahishasur-vadh-katha": {
+    "mode": "cover",
+    "credit": "Artist/maker unknown, India – Artist/Maker (India), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Maker_unknown,_India_-_The_Great_Goddess_Durga_Slaying_the_Buffalo_Demon_(Mahishasuramardini)_-_Google_Art_Project.jpg",
+    "license": "Public domain"
+  },
+  "radha-rani": {
+    "mode": "cover",
+    "credit": "Nihal Chand, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2_Attributed_to_Nihal_Chand._Savant_Singh_and_Bani_Thani_as_Krishna_and_Radha_(detail),_Kishangarh,_ca._1760._Madison_Avenue_gallery.jpg",
+    "license": "Public domain"
+  },
+  "shri-krishna-ke-108-naam": {
+    "mode": "cover",
+    "credit": "Ramananda Chatterjee, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Krishna_lifting_and_supporting_Mount_Govardhan%22_in_The_Modern_Review_Vol_7_(January_to_June_1910)_(page_276_crop).jpg",
+    "license": "Public domain"
+  },
+  "ganesh-ekdant-katha": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:004172023_Surya_Narayana_temple,_Nirath_Himachal_Pradesh_060.jpg",
+    "license": "CC0"
+  }
 }
