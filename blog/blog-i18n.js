@@ -157,4 +157,11 @@
     let lang = "en";
     try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
     choose(lang);
+
+    // the panels beside a post (blog-post.js)
+    if (page !== "index") {
+        const s = document.createElement("script");
+        s.src = "/blog/blog-post.js";
+        document.body.append(s);
+    }
 })();
