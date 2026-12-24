@@ -35,7 +35,7 @@ async function readings(lang, ymd) {
 // replace what is inside one kind of box; the boxes hold either the loading skeleton or an earlier day's text
 const setInner = (html, open, inner, close) => html.replace(new RegExp(`(${open})[\\s\\S]*?(${close})`, "g"), (_, a, b) => a + inner + b);
 const setDiv = (html, field, inner) => html.replace(
-    new RegExp(`(<div class="rs-fill[^"]*" data-field="${field}"[^>]*>)(?:<div class="rf-skel[^"]*"></div>|<p[^>]*>[\\s\\S]*?</p>)*(</div>)`), `$1${inner}$2`);
+    new RegExp(`(<div class="rs-fill[^"]*" data-field="${field}"[^>]*>)(?:<div class="rf-skel[^"]*"></div>|<div>(?:<p[^>]*>[\\s\\S]*?</p>)*</div>|<p[^>]*>[\\s\\S]*?</p>)*(</div>)`), `$1${inner}$2`);
 const setInline = (html, field, text) => html.replace(
     new RegExp(`(<(b|p) class="rs-fill" data-field="${field}"[^>]*>)[\\s\\S]*?(</\\2>)`), `$1${esc(text)}$3`);
 
@@ -68,6 +68,8 @@ function fillPage(file, lang, data, dayKey) {
         html = setInline(html, "mood", h.mood || "—");
         html = setInline(html, "luckyTime", h.luckyTime || "—");
         html = setInline(html, "remedy", REMEDY[lang][new Date(data.date + "T12:00:00Z").getUTCDay()]);
+        html = setInline(html, "faqNumber", h.luckyNumber == null ? "—" : lang === "hi"
+            ? `${date} को ${hindi} राशि का शुभ अंक ${h.luckyNumber} है।` : `The lucky number for ${hinglish} rashi (${sign}) ${word}, ${date}, is ${h.luckyNumber}.`);
         html = setInline(html, "faqColor", lang === "hi"
             ? `${date} को ${hindi} राशि का शुभ रंग ${h.luckyColor} है।` : `The lucky color for ${sign} ${word}, ${date}, is ${h.luckyColor}.`);
         html = setInline(html, "faqCareer", lang === "hi" ? `${hindi} राशि (${hiKa} दिन): ${h.career}` : `For ${hinglish} Rashi ${word}: ${h.career}`);

@@ -9,3 +9,4 @@
 /* cards without a photo or store link */
 .gm-noimg{display:flex;align-items:center;justify-content:center;width:calc(100% + 32px);height:170px;margin:-16px -16px 6px;border-radius:14px 14px 0 0;background:linear-gradient(135deg,#0C2340,#24508f);color:#F2CA50;font-size:46px}
 .pj-card.gm-info{cursor:default}.pj-card.gm-info:hover{transform:none;border-color:#EDE7D6}
+.gm-answer{margin:0 0 18px;padding:14px 18px;background:#FFF8E6;border-left:4px solid #E9A820;border-radius:8px;line-height:1.8;color:#0C2340}
