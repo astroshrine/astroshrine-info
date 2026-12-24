@@ -49,7 +49,7 @@ export default ({ SITE, APP, PLAY, btn, btnLight, btnOutline, cards, steps, pros
         ])),
         section("kundli-app-ours", "Our apps", "AstroShrine or Kundali And Panchang: which of our apps should you install?", "We make both, for two different needs.", cards([
             ["calendar-dots", "Kundali And Panchang", "Free, without ads, in Hindi and English. Daily Panchang, Kundli with PDF, 36-guna score, Choghadiya, festivals and reminders.", play(APPS.kundaliPanchang[1]), "See it on Google Play"],
-            ["chats-circle", "AstroShrine", "Free Kundli and matching, plus astrologers on chat and call from ₹10 a minute, an AI astrologer, rashifal and pujas, in 12 languages.", PLAY, "See it on Google Play"],
+            ["chats-circle", "AstroShrine", "Free Kundli and matching, plus astrologers on chat (from ₹5 a minute) and call (from ₹6), an AI astrologer, rashifal and pujas, in 12 languages.", PLAY, "See it on Google Play"],
         ]) + notice("lock-key", "Your birth date, time and place are personal details. Before you type them into any app, check that it has a privacy policy and a way to delete your data. In AstroShrine you can delete your account from inside the app.")),
     ],
     examples: {

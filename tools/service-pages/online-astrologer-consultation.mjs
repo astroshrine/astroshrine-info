@@ -22,7 +22,7 @@ export default ({ APP, PLAY, btn, btnLight, btnOutline, cards, steps, prose, not
             ["phone-call", "Call", "Better for a layered question where the astrologer needs to ask you things back, such as a career change with several options."],
             ["sparkle", "AI Astrologer", "Instant answers 24x7 for quick, general questions. It is clearly marked as AI and is separate from human astrologers, so it suits first-pass curiosity better than a major decision.", `${APP}/login?next=/ai-astrologers`, "Try the AI Astrologer"],
         ]) + prose([
-            "On AstroShrine, you can chat with or call astrologers from ₹10 a minute. The per-minute rate is shown before you start, you pay from a wallet you top up, and each astrologer shows a live Online or Busy status.",
+            "On AstroShrine, you can chat with astrologers from ₹5 a minute or call from ₹6. The per-minute rate is shown before you start, you pay from a wallet you top up, and each astrologer shows a live Online or Busy status.",
         ])),
         section("oac-prepare", "Before you connect", "Prepare your questions and birth details first", "Ten minutes of preparation is worth more than ten extra minutes on the call.", steps([
             ["Check your birth details", "Date, exact time and place of birth. If the time is uncertain, say so, because an astrologer can then be careful about conclusions that depend on the lagna. A birth certificate or a parent's memory helps."],
@@ -63,7 +63,7 @@ export default ({ APP, PLAY, btn, btnLight, btnOutline, cards, steps, prose, not
     },
     faqs: [
         ["How does an online astrologer consultation work?", "You choose an astrologer, check their rate, and start a chat or call. You share your birth details and questions, they read your kundli, and the session is billed per minute from your wallet."],
-        ["How much does an online astrologer consultation cost on AstroShrine?", "Chat and calls start from ₹10 a minute. Each astrologer sets their own per-minute rate, and you see it before the session starts."],
+        ["How much does an online astrologer consultation cost on AstroShrine?", "Chat starts from ₹5 a minute and calls from ₹6. Each astrologer sets their own per-minute rate, and you see it before the session starts."],
         ["Chat or call: which is better for an astrologer consultation?", "Chat gives you a written record and suits simple questions. A call suits complex, layered questions where the astrologer needs to ask you things back. Both are billed per minute."],
         ["What details do I need to share with the astrologer?", "Your date, time and place of birth, and your questions. If your birth time is not exact, say so. Any context, such as the decision you are weighing, helps."],
         ["Can an astrologer guarantee a result?", "No. Astrology is a traditional system of interpretation, not an established science. A reliable astrologer explains possibilities and timing without promising outcomes."],

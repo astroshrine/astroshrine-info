@@ -73,7 +73,7 @@ export default ({ APP, PLAY, GEMS, TEMPLE, btn, btnLight, btnOutline, cards, ste
             ["Do Vastu remedies mean breaking walls?", "Usually not. Most remedies are about moving things: where the bed, desk, kitchen items, mirrors or water sit, plus colours, metal strips and zone mantras. Construction changes are suggested only when there is no other way."],
             ["What do I need for an online Vastu consultation?", "A floor plan (a hand-drawn sketch to scale is fine), the north direction from a phone compass, the main door's position, what each room is used for, and what you want help with."],
             ["What is the 16-zone Vastu Chakra?", "It divides a plan into 16 directions around its centre, each with its own element and theme, from North (money and opportunities) to North-north-west (attraction). A consultant checks what sits in each zone and whether it suits it."],
-            ["How much does an online Vastu consultation cost on AstroShrine?", "Chat and call rates start from ₹10 per minute and each Vastu expert sets their own rate, shown before you start. The Vastu Check report in the app is a separate option."],
+            ["How much does an online Vastu consultation cost on AstroShrine?", "Chat starts from ₹5 per minute and calls from ₹6, and each Vastu expert sets their own rate, shown before you start. The Vastu Check report in the app is a separate option."],
             ["Is Vastu a guarantee of success?", "No. Vastu is a traditional way of arranging a space, and many people find it brings order and calm. It does not guarantee money, health or relationships, and it is not a substitute for professional advice."],
         ],
         outro: {
