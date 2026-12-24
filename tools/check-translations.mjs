@@ -19,6 +19,8 @@ const SCRIPT = {
 };
 // Arabic (Urdu, Sindhi) and every Indian script; not the danda, which they share.
 const ANY = /[\u0600-\u06ff\u0750-\u077f\u0900-\u0963\u0966-\u0d7f]/g;
+// The footer lines, the same in every language.
+const FOOTER = /AstroShrine Private Limited|Divine Guidance/;
 const FILE = /^blog\/i18n\/(.+)\.([a-z]{2})\.json$/;
 
 const count = (text, re) => (text.match(re) || []).length;
@@ -30,9 +32,9 @@ function isWrong(key, value, lang, source) {
     if (letters >= 3 && count(text, SCRIPT[lang]) / letters < 0.6) return true;
     if (value !== key) return false;
     // Saved unchanged. A long English text was not translated; nor was one in the post's own language, which is how
-    // Hindi in a Marathi file (same script) is seen. A link to another post may already have a title in this language.
-    if (letters < 3) return text.split(" ").length >= 6 && count(text, /[A-Za-z]/g) >= 30;
-    return Boolean(source) && source !== lang && letters >= 12 && !/^<a href="\/blog\//.test(key);
+    // Hindi in a Marathi file (same script) is seen; short lines can be the same in both. A link to another post may already have a title in this language.
+    if (letters < 3) return !FOOTER.test(text) && text.split(" ").length >= 6 && count(text, /[A-Za-z]/g) >= 30;
+    return Boolean(source) && source !== lang && letters >= 30 && !/^<a href="\/blog\//.test(key);
 }
 
 const git = (args, input) => execFileSync("git", args, { input, maxBuffer: 2 ** 31 - 1 });
