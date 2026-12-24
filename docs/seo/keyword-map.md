@@ -23,6 +23,7 @@ The data is in `tools/keyword-map.json`. `npm run blog:seo` reads it and adds a 
 | numerology | `/online-numerology-consultation` | `/numerology` is the numerology software |
 | palmistry | `/online-palmistry-consultation` | `/palmistry` is the palmistry software |
 | vedic remedies, upay | `/vedic-healers` | |
+| sapno ka matlab, dream meanings | `/blog/sapno-ka-matlab` | each dream post keeps its own dream |
 | best astrology app | `/best-astrology-app-india` | |
 | best kundli app, kundli app free | `/best-kundli-app` (English), `/blog/sabse-accha-kundli-app-kaun-sa-hai` (Hindi) | `/free-online-kundli` keeps "free kundli" |
 | best kundli matching app, kundli milan app | `/best-kundli-matching-app` | `/kundli-milan` keeps "kundli milan" |
