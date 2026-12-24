@@ -1,6 +1,9 @@
 {
   "_about": "One main page for each main keyword, so pages don't compete with each other in Google (keyword cannibalization). npm run blog:seo links each Hindi and English blog post to the main page of its topic (tools/blog-topics.json tags): first a hub whose 'strong' tags the post has anywhere, then the hub of the post's main (first) tag, then of its other tags. 'page' can differ by post language. docs/seo/keyword-map.md is the readable version of this file; keep the two in step.",
   "hubs": [
+    { "keyword": "sapno ka matlab / dream meanings", "page": "/blog/sapno-ka-matlab",
+      "label": { "hi": "सपनों का मतलब: 32 सपनों की पूरी सूची", "en": "Dream meanings in Indian tradition: the full list" },
+      "strong": ["dreams"], "tags": [] },
     { "keyword": "kundli milan / marriage astrology", "page": "/kundli-milan",
       "label": { "hi": "कुंडली मिलान: 36 गुण, नाड़ी और मंगल दोष", "en": "Kundli Milan: 36 guna matching for marriage" },
       "strong": ["kundli-milan", "guna-milan", "ashtakoot", "manglik", "marriage-delay", "vivah-muhurat", "love-marriage", "intercaste-marriage"],
