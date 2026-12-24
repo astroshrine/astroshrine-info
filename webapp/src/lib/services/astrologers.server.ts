@@ -24,7 +24,7 @@ const ID = /^[\w-]{1,64}$/;
 
 class NotFound extends Error {}
 
-async function backendGet<T>(path: string): Promise<T> {
+export async function backendGet<T>(path: string): Promise<T> {
   const base = process.env.BACKEND_URL?.replace(/\/+$/, "");
   if (!base) throw new Error("BACKEND_URL is not set (see .env.example)");
   const res = await fetch(`${base}${path}`, {
