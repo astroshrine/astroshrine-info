@@ -2,6 +2,9 @@
 body.pj-body{background:#F8F4E9}
 .pj-body .nav-wrap{position:sticky;top:0;z-index:40;background:#0C2340;padding:10px 0}
 .pj{color:#0C2340;font-family:Mukta,'Tiro Devanagari Hindi',sans-serif}
+/* style.css keeps every <main> in a padded column: undo that here, so the blue banner reaches both screen edges
+   (the banner text, article and lists have their own width) */
+main.pj{max-width:none;padding:0}
 .pj .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .pj-hero{background:linear-gradient(160deg,#0C2340,#16355f);color:#fff;padding:40px 0 34px}
 .pj-crumb{font-size:13px;color:#F8E08F;display:flex;flex-wrap:wrap;gap:6px}
