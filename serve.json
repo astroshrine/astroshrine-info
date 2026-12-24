@@ -6762,6 +6762,11 @@
       "type": 301
     },
     {
+      "source": "/blog/ffy-935",
+      "destination": "/blog/maa-katyayani",
+      "type": 301
+    },
+    {
       "source": "/blog/ffy-955",
       "destination": "https://futureforyou.co/vrat-and-festivals/955",
       "type": 301
