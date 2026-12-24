@@ -1,14 +1,15 @@
 # Checks that blog translation files are in the right language, on every pull request that changes them.
 #
-# pull_request_target, not pull_request: GitHub does not start pull_request checks while a pull request has merge
-# conflicts, and the dashboard's blog/pending one often has. It runs this file and tools/check-translations.mjs from
-# main; the pull request's files are only read as data, never checked out or run. Keep it that way.
+# GitHub does not start it while a pull request has merge conflicts, but such a pull request cannot be merged either:
+# it runs once they are resolved. To check one before that: Actions > Check blog translations > Run workflow.
+# (pull_request_target would run despite conflicts, but GitHub blocks it on public repositories.)
+# The checker comes from main; the pull request's files are only read as data.
 name: Check blog translations
 
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
-    paths: ["blog/i18n/**"]
+    paths: ["blog/i18n/**", "tools/check-translations.mjs", ".github/workflows/check-translations.yml"]
   workflow_dispatch:
     inputs:
       pr:
