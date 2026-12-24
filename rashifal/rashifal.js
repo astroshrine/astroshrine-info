@@ -144,10 +144,12 @@
         try { renderMoon(data.date); } catch (e) { console.error("[rashifal] moon", e); fill("moon", "—"); }
         if (HI) {
             const hi = reading.dataset.hindi;
+            fill("faqNumber", h.luckyNumber != null ? `${date} को ${hi} राशि का शुभ अंक ${h.luckyNumber} है।` : "शुभ अंक अभी उपलब्ध नहीं है।");
             fill("faqColor", h.luckyColor ? `${date} को ${hi} राशि का शुभ रंग ${h.luckyColor} है।` : "शुभ रंग अभी उपलब्ध नहीं है।");
             fill("faqCareer", h.career ? `${hi} राशि (${W.hiKa} दिन): ${h.career}` : "करियर का राशिफल अभी उपलब्ध नहीं है।");
             return;
         }
+        fill("faqNumber", h.luckyNumber != null ? `The lucky number for ${hinglish} rashi (${sign}) ${W.day}, ${date}, is ${h.luckyNumber}.` : `${W.Days} lucky number is not available yet.`);
         fill("faqColor", h.luckyColor ? `The lucky color for ${sign} ${W.day}, ${date}, is ${h.luckyColor}.` : `${W.Days} lucky color is not available yet.`);
         fill("faqCareer", h.career ? `For ${hinglish} Rashi ${W.day}: ${h.career}` : `${W.Days} career reading is not available yet.`);
     };
@@ -165,7 +167,7 @@
         }
         if (reading) {
             fill("overview", box);
-            ["career", "love", "health", "luckyNumber", "luckyColor", "luckyTime", "mood", "remedy", "faqColor", "faqCareer"].forEach(f => fill(f, "—"));
+            ["career", "love", "health", "luckyNumber", "luckyColor", "luckyTime", "mood", "remedy", "faqNumber", "faqColor", "faqCareer"].forEach(f => fill(f, "—"));
             try { renderMoon(wanted); } catch (e) { fill("moon", "—"); }
         } else {
             const host = document.querySelector(".rs-index");

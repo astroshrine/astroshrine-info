@@ -88,10 +88,32 @@ ${FOOTER}
 </html>
 `;
 
+// Gemstones and crystals: headings and titles use the stone's name, the way people search ("मूंगा रत्न किसे पहनना चाहिए",
+// "sunstone in hindi"). Rudraksha, yantras and other items keep the words from their own article.
+const nounOf = p => {
+    const short = C[p.id].name.replace(/\s*\(.*$/, "");
+    if (p.cat === "crystal") return /स्टोन|मणि|पिरामिड|क्रिस्टल/.test(short) ? short : `${short} स्टोन`;
+    return p.cat === "navratna" || p.cat === "upratna" ? (/रत्न/.test(short) ? short : `${short} रत्न`) : null;
+};
+const titleOf = p => {
+    const c = C[p.id], noun = nounOf(p), en = (c.name.match(/\(([^)]+)\)/) || [])[1];
+    if (!noun || !en) return `${c.title} | AstroShrine`;
+    const [full, brief] = p.cat === "crystal"
+        ? [`${noun} (${en}) in Hindi: मतलब, ग्रह, फायदे, उपयोग`, `${noun} (${en}) in Hindi: मतलब, फायदे`]
+        : [`${noun} (${en}) किसे पहनना चाहिए? उंगली, विधि, फायदे`, `${noun} (${en}): किसे पहनें, विधि, फायदे`];
+    return full.length > 68 ? brief : full;
+};
+// "किस उंगली में" is asked for every ring stone: answered from the facts table, unless the article already answers it
+const faqOf = p => {
+    const c = C[p.id], noun = nounOf(p), f = Object.fromEntries(c.facts);
+    if (!noun || !f["उंगली"] || c.faq.some(([q]) => q.includes("उंगली"))) return c.faq;
+    return [[`${noun} किस उंगली में पहनना चाहिए?`, `परंपरा के अनुसार उंगली: ${f["उंगली"]}।${f["धातु"] ? ` धातु: ${f["धातु"]}।` : ""}${f["दिन"] ? ` दिन: ${f["दिन"]}।` : ""} पहनने से पहले अपनी कुंडली आचार्य को ज़रूर दिखाएँ।`], ...c.faq];
+};
+
 const shopIcon = `<i class="ph ph-shopping-bag" aria-hidden="true"></i> `;
 
 const article = p => {
-    const c = C[p.id];
+    const c = C[p.id], noun = nounOf(p), h = s => noun && !s.includes(noun) ? `${noun} ${s}` : s;
     const same = ITEMS.filter(x => x.cat === p.cat);
     const i = ARTICLES.indexOf(p), prev = ARTICLES[(i - 1 + ARTICLES.length) % ARTICLES.length], next = ARTICLES[(i + 1) % ARTICLES.length];
     return `<main class="pj">
@@ -105,21 +127,21 @@ const article = p => {
     <figure class="pj-fig"><img src="${imgOf(p)}" alt="${esc(c.name)}" width="${p.img[1]}" height="${p.img[2]}"></figure>
 </div></section>
 <div class="pj-main">
-<article>
-    <h2>${esc(U.h_facts)}</h2>
+<article>${c.answer ? `\n    <p class="gm-answer"><strong>सीधा जवाब:</strong> ${txt(c.answer)}</p>` : ""}
+    <h2>${esc(h(U.h_facts))}</h2>
     <table class="gm-facts"><tbody>${c.facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${txt(v)}</td></tr>`).join("")}</tbody></table>
-    <h2>${esc(U.h_what)}</h2>
+    <h2>${esc(noun ? `${noun} क्या है` : U.h_what)}</h2>
     ${c.what.map(s => `<p>${txt(s)}</p>`).join("\n    ")}
-    <h2>${txt(c.whoHeading)}</h2>
+    <h2>${txt(h(c.whoHeading))}</h2>
     <ul>${c.who.map(s => `<li>${txt(s)}</li>`).join("")}</ul>
     <h2>${txt(c.vidhiHeading)}</h2>
     <ol class="pj-steps">${c.vidhi.map(s => `<li>${txt(s)}</li>`).join("")}</ol>
-    <h2>${esc(U.h_benefits)}</h2>
+    <h2>${esc(noun ? `${noun} के फायदे (मान्यता के अनुसार)` : U.h_benefits)}</h2>
     <ul>${c.benefits.map(s => `<li>${txt(s)}</li>`).join("")}</ul>
     <h2>${esc(U.h_when)}</h2>
     <p>${txt(c.when)}</p>
     <h2>${esc(U.h_faq)}</h2>
-    <div class="pj-faq">${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("")}</div>
+    <div class="pj-faq">${faqOf(p).map(([q, a], k) => `<details${k ? "" : " open"}><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("")}</div>
     <div class="pj-band"><div><h3>${esc(fill(U.shopTitle, { name: c.name }))}</h3><p>${esc(U.shopSub)}</p></div>
         <a class="pj-book" href="${shopUrl(p)}" target="_blank" rel="noopener">${shopIcon}${esc(U.shopBtn)}</a></div>
     <nav class="pj-pn" aria-label="More gemstones">
@@ -159,10 +181,10 @@ ${ITEMS.filter(p => p.cat === k).map(p => { const art = C[p.id], href = art ? pa
 for (const p of ARTICLES) {
     const c = C[p.id];
     writeFileSync(join(OUT, `${p.slug}.html`), page({
-        path: pathOf(p), title: `${c.title} | AstroShrine`, description: c.description, body: article(p), image: imgOf(p),
+        path: pathOf(p), title: titleOf(p), description: c.description, body: article(p), image: imgOf(p),
         jsonld: [
             { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + pathOf(p), image: SITE + imgOf(p), author: { "@type": "Organization", name: "AstroShrine" } },
-            { "@type": "FAQPage", mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+            { "@type": "FAQPage", mainEntity: faqOf(p).map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
         ],
     }));
 }

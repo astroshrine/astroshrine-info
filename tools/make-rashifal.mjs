@@ -285,6 +285,7 @@ const EN = {
 
     <section class="rs-faq">
         <h2>Frequently Asked Questions (FAQs)</h2>
+        <details open><summary>What is the ${hing} rashi lucky number ${D.day}?</summary><p class="rs-fill" data-field="faqNumber" data-no-i18n>&hellip;</p></details>
         <details open><summary>What is the lucky color for ${en} ${D.day}?</summary><p class="rs-fill" data-field="faqColor" data-no-i18n>&hellip;</p></details>
         <details open><summary>How will ${D.day} be for ${hing} Rashi in terms of career?</summary><p class="rs-fill" data-field="faqCareer" data-no-i18n>&hellip;</p></details>
         ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n        ")}
@@ -324,7 +325,7 @@ const EN = {
 </section>
 `;
         return {
-            title: `${en} Horoscope ${D.Day}: ${D.Hing} ${hing} Rashifal | AstroShrine`,
+            title: `${en} Horoscope ${D.Day}: ${hing} Rashi Lucky Number, Rashifal`,
             description: `${en} horoscope for ${D.day} (${D.hing} ${hing} rashifal): ${D.daysPlain} career, money, love and health, with lucky number, colour, time and a simple Vedic remedy.`,
             body,
             jsonld: { "@context": "https://schema.org", "@graph": [crumbs([["Home", "/"], ["Horoscope", indexPath(B, D)], [`${en} (${hing})`, `${B}/${slug}${D.sfx}`]]), faqLd(faq)] },
@@ -450,6 +451,7 @@ const HI = {
 
     <section class="rs-faq">
         <h2>अक्सर पूछे जाने वाले प्रश्न</h2>
+        <details open><summary>${D.hiKa} ${hi} राशि का शुभ अंक (${hing} rashi lucky number ${D.day}) क्या है?</summary><p class="rs-fill" data-field="faqNumber">&hellip;</p></details>
         <details open><summary>${D.hiKa} ${hi} राशि का शुभ रंग क्या है?</summary><p class="rs-fill" data-field="faqColor">&hellip;</p></details>
         <details open><summary>करियर के लिहाज़ से ${D.hiDin} ${hi} राशि के लिए कैसा है?</summary><p class="rs-fill" data-field="faqCareer">&hellip;</p></details>
         ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n        ")}
@@ -490,7 +492,7 @@ const HI = {
 </div>
 `;
         return {
-            title: `${D.hiKa} ${hi} राशिफल: प्रेम, करियर, धन और स्वास्थ्य | AstroShrine`,
+            title: `${D.hiKa} ${hi} राशिफल, Lucky Number | ${hing} Rashi ${D.Day}`,
             description: `${D.hiKa} ${hi} राशिफल (${hing} rashifal ${D.hing}): करियर, धन, प्रेम और स्वास्थ्य का हाल, शुभ अंक, शुभ रंग, शुभ समय और एक सरल वैदिक उपाय।`,
             body,
             jsonld: { "@context": "https://schema.org", "@graph": [crumbs([["होम", "/"], ["राशिफल", indexPath(B, D)], [`${hi} राशि`, `${B}/${slug}${D.sfx}`]]), faqLd(faq)] },
