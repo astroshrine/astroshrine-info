@@ -70,6 +70,8 @@ a{color:var(--sindoor-d)}
 .b-body figcaption{color:var(--muted);font-size:15px;margin-top:8px}
 .b-body .tbl{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
 .b-body table{border-collapse:collapse;width:100%;font-size:16px}
+/* a table with no .tbl box around it scrolls by itself on phones, instead of widening the page */
+@media (max-width:700px){.b-body>table{display:block;overflow-x:auto}}
 .b-body th,.b-body td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .b-body thead th{background:var(--shila);color:#fff;font-weight:600}
 .b-body tr:last-child td{border-bottom:0}
