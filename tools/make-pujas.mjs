@@ -8,6 +8,8 @@
 //   pujas.json            the pujas live on shrimahakaldham.com: id + mahakalSlug (booking link), category, price
 //   content/<id>.hi.json  the article, in Hindi (the pages' own language)
 //                         (optional "beforeHeading" + "before": [[q, a]]: the owner's "before you book" questions, answered)
+//                         (optional "answer": the short answer shown first; "more": [[q, a]]: extra questions people search.
+//                         Both are shown only while the page is read in Hindi)
 //   content/<id>.<code>.json  the same article in another of the site's 12 languages
 //   ui.<code>.json        the pages' shared words (headings, buttons, menu) per language
 // It writes the pages, their translations pujas/i18n/<page>.<code>.json (read by pujas/puja-i18n.js), the header
@@ -112,6 +114,16 @@ const renderer = () => {
 };
 const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k]);
 
+// The heading names the puja or dosha itself ("विष योग क्या है"), the way people search, not "यह पूजा क्या है"
+const shortName = p => C[p.id].hi.name.replace(/\s*\([^)]*\)/g, "").trim();
+const topicOf = p => p.cat === "info_nakshatra" || p.cat === "info_dosh" || /दोष शांति पूजा$/.test(shortName(p)) && isInfo(p)
+    ? shortName(p).replace(/ शांति( पूजा)?$/, "") : shortName(p);
+const whatHeading = (p, code) => code === "hi" ? `${topicOf(p)} क्या है` : code === "en" ? `What is ${C[p.id].en.name}?` : UI[code].h_what;
+// "लक्षण एवं संकेत" and "शांति के पारंपरिक उपाय" on a dosha page also name the dosha
+const named = (p, code, h) => code === "hi" && p.cat === "info_dosh" && /^(लक्षण|शांति के)/.test(h) ? `${topicOf(p)} ${h.startsWith("लक्षण") ? "के " : "की "}${h}` : h;
+// the brand is added only when Google can still show the whole title
+const titleOf = c => c.title.length > 46 ? c.title : `${c.title} | AstroShrine`;
+
 // ─── one puja's article ──────────────────────────────────────────────────────────────
 const article = (p, code) => {
     const c = C[p.id][code], u = UI[code], { blocks, t } = renderer();
@@ -134,21 +146,22 @@ const article = (p, code) => {
     <figure class="pj-fig"><img src="${imgOf(p)}" alt="${esc(c.name)}" width="${p.img[0]}" height="${p.img[1]}"></figure>
 </div></section>
 <div class="pj-main">
-<article>
-    ${t("h.what", "h2", esc(u.h_what))}
+<article>${code === "hi" && c.answer ? `
+    <p class="pj-answer" data-hi-only><strong>सीधा जवाब:</strong> ${txt(c.answer)}</p>` : ""}
+    ${t("h.what", "h2", esc(whatHeading(p, code)))}
     ${c.what.map((s, k) => t(`what.${k}`, "p", txt(s))).join("\n    ")}${c.before ? `
     ${t("h.before", "h2", txt(c.beforeHeading))}
     <div class="pj-faq pj-before">${c.before.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`before.${k}.q`, "summary", txt(q))}${t(`before.${k}.a`, "p", txt(a))}</details>`).join("")}</div>` : ""}
-${c.who ? `    ${t("h.who", "h2", txt(c.whoHeading))}
+${c.who ? `    ${t("h.who", "h2", txt(named(p, code, c.whoHeading)))}
     <ul>${c.who.map((s, k) => t(`who.${k}`, "li", txt(s))).join("")}</ul>
-` : ""}    ${t("h.vidhi", "h2", isInfo(p) ? txt(c.vidhiHeading) : esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
+` : ""}    ${t("h.vidhi", "h2", isInfo(p) ? txt(named(p, code, c.vidhiHeading)) : esc(p.plain ? u.h_vidhiPlain : u.h_vidhi))}
     <ol class="pj-steps">${c.vidhi.map((s, k) => t(`vidhi.${k}`, "li", txt(s))).join("")}</ol>
     ${t("h.benefits", "h2", esc(u.h_benefits))}
     <ul>${c.benefits.map((s, k) => t(`ben.${k}`, "li", txt(s))).join("")}</ul>
     ${t("h.when", "h2", esc(u.h_when))}
     ${t("when", "p", txt(c.when))}
     ${t("h.faq", "h2", esc(u.h_faq))}
-    <div class="pj-faq">${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
+    <div class="pj-faq">${code === "hi" ? (c.more || []).map(([q, a]) => `<details open data-hi-only><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("") : ""}${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
     ${isInfo(p) ? `${p.bookable ? "" : t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
     <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(nameOf(rel, code)))}</div>
         ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${pathOf(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
@@ -208,12 +221,12 @@ for (const p of PUJAS) {
     const { body, c, cat } = article(p, "hi");
     const path = pathOf(p);
     writeFileSync(join(OUT, `${p.slug}.html`), page({
-        path, title: `${c.title} | AstroShrine`, description: c.description, body, image: imgOf(p),
+        path, title: titleOf(c), description: c.description, body, image: imgOf(p),
         jsonld: [
             { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + path, image: SITE + imgOf(p),
               author: { "@type": "Organization", name: "AstroShrine" }, publisher: { "@type": "Organization", name: "AstroShrine", logo: { "@type": "ImageObject", url: `${SITE}/assets/logo.png` } } },
             { "@type": "BreadcrumbList", itemListElement: [["होम", "/"], ["पूजा", "/pujas"], [c.name, path]].map(([name, item], k) => ({ "@type": "ListItem", position: k + 1, name, item: SITE + item })) },
-            { "@type": "FAQPage", mainEntity: [...(c.before || []), ...c.faq].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+            { "@type": "FAQPage", mainEntity: [...(c.before || []), ...(c.more || []), ...c.faq].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
         ],
     }));
     for (const code of CODES) if (code !== "hi" && C[p.id][code] && UI[code]) { writeDict(p.slug, code, article(p, code).blocks); dicts++; }

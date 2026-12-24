@@ -73,3 +73,6 @@ body.pj-body{background:#F8F4E9}
 /* information pages (not bookable): the note above the related-puja band */
 .pj article p.pj-info-note{background:#fff6dd;border:1px solid #F0D58A;border-radius:12px;padding:10px 14px;color:#6b5a2a;margin-top:30px}
 .pj-hero .pj-blogs-link{margin-left:18px}
+.pj article > .pj-answer{margin:0 0 18px;padding:14px 18px;background:#FFF8E6;border-left:4px solid #E9A820;border-radius:8px;color:#0C2340}
+/* written in Hindi only: hidden while the page is read in another language */
+html:not([lang="hi"]) [data-hi-only]{display:none}
