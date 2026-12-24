@@ -61,7 +61,7 @@ export default ({ APP, btn, btnLight, btnOutline, cards, steps, prose, notice, s
                 ["Open the matching tool", "Sign in and open Kundli Milan in the AstroShrine app. It is free."],
                 ["Enter both birth details", "Bride's and groom's date, exact time and place of birth. A wrong time can change the nakshatra and the Mangal dosha result."],
                 ["Read the koota table", "See the points for all eight kootas, the total out of 36, and Nadi, Bhakoot and Mangal dosha with their exceptions."],
-                ["Ask an astrologer if you need to", "Chat or call a kundli astrologer from ₹10/min, with the rate shown before you start. Matching by name only is covered in <a href=\"/blog/naam-se-kundli-milan\">naam se kundli milan</a>."],
+                ["Ask an astrologer if you need to", "Chat with a kundli astrologer from ₹5/min or call from ₹6/min, with the rate shown before you start. Matching by name only is covered in <a href=\"/blog/naam-se-kundli-milan\">naam se kundli milan</a>."],
             ]) + notice("calendar-dots", "Once the match is agreed, pick a date from the <a href=\"/blog/vivah-muhurat-2027\">vivah muhurat 2027</a> list. Weddings are traditionally not held in Kharmas or Chaturmas.")),
     ],
     examples: {
