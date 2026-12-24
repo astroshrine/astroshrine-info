@@ -1,0 +1,45 @@
+# Checks that blog translation files are in the right language, on every pull request that changes them.
+#
+# pull_request_target, not pull_request: GitHub does not start pull_request checks while a pull request has merge
+# conflicts, and the dashboard's blog/pending one often has. It runs this file and tools/check-translations.mjs from
+# main; the pull request's files are only read as data, never checked out or run. Keep it that way.
+name: Check blog translations
+
+on:
+  pull_request_target:
+    branches: [main]
+    paths: ["blog/i18n/**"]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Pull request number
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-translations-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Translations are in the right language
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check
+        env:
+          PR: ${{ github.event.pull_request.number || inputs.pr }}
+        run: |
+          case "$PR" in ''|*[!0-9]*) echo "Not a pull request number"; exit 1;; esac
+          git fetch --no-tags origin "refs/pull/$PR/head"
+          node tools/check-translations.mjs origin/main FETCH_HEAD
