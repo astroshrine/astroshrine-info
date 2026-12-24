@@ -4523,5 +4523,305 @@
     "credit": "Unknown artist from Bundi, Rajasthan, India, Public domain, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Garuda_Vishnu_Laxmi.jpg",
     "license": "Public domain"
+  },
+  "gangotri-dham": {
+    "mode": "cover",
+    "credit": "Vijayakumarblathur, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangothri.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "yamunotri-dham": {
+    "mode": "cover",
+    "credit": "JediPro, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yamunotri_Temple_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "chandi-devi-mandir-haridwar": {
+    "mode": "cover",
+    "credit": "Ssriram mt, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandidevi_temple2.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "kalkaji-mandir-delhi": {
+    "mode": "cover",
+    "credit": "Shrikalkajimandir, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Early_Morning_Just_before_Aarti_time_Temple_inside_pic-2_with_Goddess_Maa_Kalka_Ji.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "taratarini-mandir": {
+    "mode": "cover",
+    "credit": "SANTOSH.NAHAK12, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Taratarini_Lower_Gate.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "tryambak-brahmagiri": {
+    "mode": "cover",
+    "credit": "Coolgama, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhamhagiri_hill_Nasik.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahabaleshwar-mandir-gokarna": {
+    "mode": "cover",
+    "credit": "Nvvchar, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dravidian_style_Gopura_of_Mahabaleshwar_temple_at_Gokaran.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "ganpatipule-mandir": {
+    "mode": "cover",
+    "credit": "Hari K Patibanda, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganapathy_Phule,_Maharastra,_India_(4044184753).jpg",
+    "license": "CC BY 2.0"
+  },
+  "galtaji-jaipur": {
+    "mode": "cover",
+    "credit": "Chainwit., CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Galtaji_Jaipur_(2022-07-14)_010.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "tarapith-mandir": {
+    "mode": "cover",
+    "credit": "Pinakpani, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarapith_Kali_temple_at_Tarapith_02.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "khajrana-ganesh-mandir": {
+    "mode": "cover",
+    "credit": "PoojaChoudhary201297, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Khajrana_Ganesh_Mandir.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "murudeshwar-mandir": {
+    "mode": "cover",
+    "credit": "Lodo from Moscow, Russia, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Murdeshwar_Temple,_Karnataka_(49964687331).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  "markandeya-puran": {
+    "mode": "cover",
+    "credit": "anonymous, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:MET_DP152306.jpg",
+    "license": "CC0"
+  },
+  "skanda-puran": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Holy_Family,_Shiva,_Parvati,_with_their_sons_Ganesha_and_Karttikeya,_National_Museum,_New_Delhi_(cropped2).jpg",
+    "license": "Public domain"
+  },
+  "padma-puran": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vishnu_Lakshmi.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "narad-puran": {
+    "mode": "cover",
+    "credit": "Company School, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Possibly_Narada,_the_inventor_of_the_Vina..jpg",
+    "license": "Public domain"
+  },
+  "harivansh-puran": {
+    "mode": "cover",
+    "credit": "Miskin, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_Holds_Up_Mount_Govardhan_to_Shelter_the_Villagers_of_Braj,_ca.1590%E2%80%9395,_The_Met.jpg",
+    "license": "Public domain"
+  },
+  "ling-puran": {
+    "mode": "cover",
+    "credit": "Vinayaraj, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple,_Kanchipuram_inside_2K22TNKAN_(3).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "brahma-puran": {
+    "mode": "cover",
+    "credit": "E. A. Rodrigues, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brahma_deva.JPG",
+    "license": "Public domain"
+  },
+  "brihadaranyaka-upanishad": {
+    "mode": "cover",
+    "credit": "எஸ். பி. கிருஷ்ணமூர்த்தி, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yajnavalkya_and_Janaka.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "mangal-shukra-yuti": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi,_by_Raja_Ravi_Varma_and_Ravi_Varma_Press,_1930s,_edit.jpg",
+    "license": "Public domain"
+  },
+  "mangal-mein-shukra-antardasha": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gajalakshmi.jpeg",
+    "license": "Public domain"
+  },
+  "guru-shukra-yuti": {
+    "mode": "cover",
+    "credit": "Mahesh of Chamba, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_Astral_Figures,_Indra,_Shukra_and_Indrani.jpg",
+    "license": "Public domain"
+  },
+  "budh-mein-budh-antardasha": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurma_Avatar_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "budh-mein-rahu-antardasha": {
+    "mode": "cover",
+    "credit": "Anant Shivaji Desai, Ravi Varma Press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_Mahishasura-mardini,_the_slayer_of_the_buffalo_demon.jpg",
+    "license": "Public domain"
+  },
+  "budh-shukra-yuti": {
+    "mode": "cover",
+    "credit": "Manaku, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narayana_from_Gita_govinda_series_by_manaku.jpg",
+    "license": "Public domain"
+  },
+  "kailash-mansarovar-yatra": {
+    "mode": "cover",
+    "credit": "Ondřej Žváček, CC BY 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kailash_north.JPG",
+    "license": "CC BY 2.5"
+  },
+  "agni-puran": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Agni_god_of_fire.jpg",
+    "license": "Public domain"
+  },
+  "brahmavaivarta-puran": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%27Krishna_and_Radha_Playing_with_Gopis_in_a_Garden%27,_dated_1770,_Honolulu_Museum_of_Art,_10918.1.JPG",
+    "license": "Public domain"
+  },
+  "bhavishya-puran": {
+    "mode": "cover",
+    "credit": "ScribblingGeek, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pala_Dynasty_Surya_Stone_Carving.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "aitareya-upanishad": {
+    "mode": "cover",
+    "credit": "Ms Sarah Welch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Aitareya_Upanishad,_Sanskrit,_Rigveda,_Devanagari_script,_1865_CE_manuscript.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "prashna-upanishad": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shankara-Disciples-River.jpg",
+    "license": "Public domain"
+  },
+  "taittiriya-upanishad": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sage_Narada_at_the_hermitage_of_Sage_Valmiki_requesting_him_to_write_the_Story_of_Rama.jpg",
+    "license": "Public domain"
+  },
+  "chandogya-upanishad": {
+    "mode": "cover",
+    "credit": "Mayank7078, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shankaracharya.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chandra-shukra-yuti": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_pictures_Indian_gods_f.4.jpg",
+    "license": "CC BY 4.0"
+  },
+  "mangal-mein-chandra-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_pictures_Indian_gods_f.6.jpg",
+    "license": "CC BY 4.0"
+  },
+  "chandra-budh-yuti": {
+    "mode": "cover",
+    "credit": "E. A. Rodrigues, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhujanga_lalita.JPG",
+    "license": "Public domain"
+  },
+  "guru-mangal-yuti": {
+    "mode": "cover",
+    "credit": "Ssriram mt, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mayuranathar_temple3.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "surya-mangal-yuti": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Schist_Sculpture_of_Surya,_Kundhol,_Gujarat,_circa_7th_century_CE,_CSMVS_Mumbai,_Maharashtra.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mangal-mein-surya-antardasha": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Surya,_12th_century_CE,_Gahadvala_Period,_Rajasthan,_National_Museum,_New_Delhi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "budh-mein-mangal-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown (production), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_god_Subrahmanya,_the_god_of_war..jpg",
+    "license": "Public domain"
+  },
+  "mangal-shani-yuti": {
+    "mode": "cover",
+    "credit": "anonymous, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_in_His_Tantric_Five-Headed_Pancha_Mukha_Form_MET_Kossak01.jpg",
+    "license": "CC0"
+  },
+  "ken-upanishad": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Parvati_Devi_Painting.jpg",
+    "license": "Public domain"
+  },
+  "chintaman-ganesh-ujjain": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: G.N. Subrahmanyam, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:700_CE_Mukhalingeswara_Temples_Group,_Kalinga_architecture,_Mukhalingam,_Andhra_Pradesh_-_161.jpg",
+    "license": "CC0"
+  },
+  "budh-mein-ketu-antardasha": {
+    "mode": "cover",
+    "credit": "Anandajoti, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:008_Ganesh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "budh-mein-shukra-antardasha": {
+    "mode": "cover",
+    "credit": "Bhaskaranaidu, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhaanyalaxmi.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "budh-mein-surya-antardasha": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:12th-century_Surya_sculpture_from_Sarahan,_Himachal_Pradesh.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "budh-mein-chandra-antardasha": {
+    "mode": "cover",
+    "credit": "Ascribed to a Master of the Second Generation after Nainsukh, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva_and_His_Family_on_Mount_Kailash.jpg",
+    "license": "Public domain"
+  },
+  "surya-shani-yuti": {
+    "mode": "cover",
+    "credit": "Rajesh Dhungana, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Bajrangbali_Temple_Godawari_Godawari_Municipility_Kailali_Nepal_Rajesh_Dhungana_(10).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "shukra-shani-yuti": {
+    "mode": "cover",
+    "credit": "Alfa raghuvansh moni, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_gari.jpg",
+    "license": "CC BY-SA 4.0"
   }
 }
