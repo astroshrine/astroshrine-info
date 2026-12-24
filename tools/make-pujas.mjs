@@ -161,7 +161,8 @@ ${c.who ? `    ${t("h.who", "h2", txt(named(p, code, c.whoHeading)))}
     ${t("h.when", "h2", esc(u.h_when))}
     ${t("when", "p", txt(c.when))}
     ${t("h.faq", "h2", esc(u.h_faq))}
-    <div class="pj-faq">${code === "hi" ? (c.more || []).map(([q, a]) => `<details open data-hi-only><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("") : ""}${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>
+    <div class="pj-faq">${code === "hi" ? (c.more || []).map(([q, a]) => `<details open data-hi-only><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("") : ""}${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>${code === "hi" && c.read ? `
+    <p class="pj-read" data-hi-only><strong>यह भी पढ़ें:</strong> ${c.read.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join(" · ")}</p>` : ""}
     ${isInfo(p) ? `${p.bookable ? "" : t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
     <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(nameOf(rel, code)))}</div>
         ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${pathOf(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>

@@ -79,3 +79,5 @@ main.pj{max-width:none;padding:0}
 .pj article > .pj-answer{margin:0 0 18px;padding:14px 18px;background:#FFF8E6;border-left:4px solid #E9A820;border-radius:8px;color:#0C2340}
 /* written in Hindi only: hidden while the page is read in another language */
 html:not([lang="hi"]) [data-hi-only]{display:none}
+.pj article .pj-read{margin:18px 0 0;line-height:1.9}
+.pj article .pj-read a{color:#8A5A00;text-decoration:underline}
