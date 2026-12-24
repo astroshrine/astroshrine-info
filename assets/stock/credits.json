@@ -3623,7 +3623,12 @@
     "source": "https://commons.wikimedia.org/wiki/File:Tripura_Sundari,_Unknown_Pahari_School,_18th_century_CE,_Government_Museum_and_Art_Gallery_,_Chandigarh.jpg",
     "license": "CC BY-SA 4.0"
   },
-  "sabse-accha-kundli-app-kaun-sa-hai": {"mode": "cover", "credit": "SpeakingArch, CC0, Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Horoscope_of_a_Peshwa,_circa_19th_century_CE,_INHCRF_Collections,_Nashik,_Maharashtra.jpg", "license": "CC0"},
+  "sabse-accha-kundli-app-kaun-sa-hai": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Horoscope_of_a_Peshwa,_circa_19th_century_CE,_INHCRF_Collections,_Nashik,_Maharashtra.jpg",
+    "license": "CC0"
+  },
   "bhagwan-shiv": {
     "mode": "cover",
     "credit": "Harshitsanaala, CC BY-SA 4.0, Wikimedia Commons",
@@ -4523,6 +4528,12 @@
     "credit": "Unknown artist from Bundi, Rajasthan, India, Public domain, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Garuda_Vishnu_Laxmi.jpg",
     "license": "Public domain"
+  },
+  "sapno-ka-matlab": {
+    "mode": "cover",
+    "credit": "Kalyanpuranand, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg",
+    "license": "CC BY-SA 4.0"
   },
   "gangotri-dham": {
     "mode": "cover",
