@@ -4223,5 +4223,305 @@
     "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
     "source": "https://commons.wikimedia.org/wiki/File:Shani_Deva.jpg",
     "license": "Public domain"
+  },
+  "shukra-mein-surya-antardasha": {
+    "mode": "cover",
+    "credit": "unknown Pune artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Surya_Poona_painting_1800-05.jpg",
+    "license": "Public domain"
+  },
+  "shukra-mein-chandra-antardasha": {
+    "mode": "cover",
+    "credit": "Gcguru, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanjore_Lakshmi.jpg",
+    "license": "Public domain"
+  },
+  "shukra-mein-mangal-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_Painting.jpg",
+    "license": "Public domain"
+  },
+  "shukra-mein-guru-antardasha": {
+    "mode": "cover",
+    "credit": "Rajasekhar1961, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Murals_at_Ashtalaxmi_devalayam_Hyderabad_01.jpg",
+    "license": "CC BY 4.0"
+  },
+  "shukra-mein-budh-antardasha": {
+    "mode": "cover",
+    "credit": "Rajasekhar1961, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:NarayanaTirumala20.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "shukra-mein-ketu-antardasha": {
+    "mode": "cover",
+    "credit": "Karrattul, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Laxmi_dyah_and_khyah.jpg",
+    "license": "CC0"
+  },
+  "surya-mein-surya-antardasha": {
+    "mode": "cover",
+    "credit": "Ravi Varma Press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Surya_Narayana.jpg",
+    "license": "Public domain"
+  },
+  "surya-mein-chandra-antardasha": {
+    "mode": "cover",
+    "credit": "unknown (production), Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Surya_in_his_chariot.jpg",
+    "license": "Public domain"
+  },
+  "surya-mein-mangal-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Surya_the_sun_deity_driving_in_his_chariot._Gouache_drawing._Wellcome_V0045217.jpg",
+    "license": "CC BY 4.0"
+  },
+  "surya-mein-rahu-antardasha": {
+    "mode": "cover",
+    "credit": "Chasmanuyr Pres., Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_riding_on_a_tiger_in_triumph_with_Karthikeya_and_Hanuman._Coloured_transfer_lithograph.jpg",
+    "license": "Public domain"
+  },
+  "surya-mein-guru-antardasha": {
+    "mode": "cover",
+    "credit": "Rajasekharan Parameswaran, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GURUVAYURAPPAN_-_OIL_PAINTING_BY_RAJASEKHARAN.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "surya-mein-shani-antardasha": {
+    "mode": "cover",
+    "credit": "HanumanSevak2025, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Panchmukhi-Hanuman-Idol-GoldArtIndia.jpg",
+    "license": "CC BY 4.0"
+  },
+  "surya-mein-budh-antardasha": {
+    "mode": "cover",
+    "credit": "thesandiegomuseumofartcollection, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesha_and_Two_Attendants_(6124604569).jpg",
+    "license": "Public domain"
+  },
+  "surya-mein-ketu-antardasha": {
+    "mode": "cover",
+    "credit": "Wolfgang Sauber, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Amber_-_Ganesh_Pol_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "surya-mein-shukra-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Suryabhagavan.jpg",
+    "license": "Public domain"
+  },
+  "chandra-mein-chandra-antardasha": {
+    "mode": "cover",
+    "credit": "चौठ चंद्र पूजा: RedSaurb, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chauth_Chandra_Puja.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chandra-mein-mangal-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Balaskandha.jpg",
+    "license": "Public domain"
+  },
+  "chandra-mein-rahu-antardasha": {
+    "mode": "cover",
+    "credit": "Sujit kumar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Godess_Durga_painting.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "chandra-mein-guru-antardasha": {
+    "mode": "cover",
+    "credit": "sowrirajan s, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Thirunelveli_Temple.jpg",
+    "license": "CC BY 2.0"
+  },
+  "chandra-mein-shani-antardasha": {
+    "mode": "cover",
+    "credit": "రహ్మానుద్దీన్, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Siva_in_a_painting.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "chandra-mein-budh-antardasha": {
+    "mode": "cover",
+    "credit": "SHIV KUMAR VERMA, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lord_Shiv.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chandra-mein-ketu-antardasha": {
+    "mode": "cover",
+    "credit": "Yann Forget, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh,_folk_art,_Bharatiya_Lok_Kala_Museum,_Udaipur,_India.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chandra-mein-shukra-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_being_annointed_by_elephants._Chromolithograph._Wellcome_V0044934.jpg",
+    "license": "CC BY 4.0"
+  },
+  "chandra-mein-surya-antardasha": {
+    "mode": "cover",
+    "credit": "ravi varma press, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_version_from_the_Ravi_Varma_press-_%22Shankar,%22_c.1910%27s.jpg",
+    "license": "Public domain"
+  },
+  "mangal-mein-mangal-antardasha": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Murugan_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "mangal-mein-rahu-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalighat_pictures_Indian_gods_f.12.jpg",
+    "license": "CC BY 4.0"
+  },
+  "mangal-mein-guru-antardasha": {
+    "mode": "cover",
+    "credit": "Krishna Kumar, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Thiruneelakudi_Temple_-_Dakshinamurthy.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "mangal-mein-shani-antardasha": {
+    "mode": "cover",
+    "credit": "Raja ravi varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Fall_of_Laxmanai.jpg",
+    "license": "Public domain"
+  },
+  "mangal-mein-budh-antardasha": {
+    "mode": "cover",
+    "credit": "Uray1130, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganedyah.jpg",
+    "license": "CC0"
+  },
+  "mangal-mein-ketu-antardasha": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh_playing_the_dhola_drum_Wellcome_V0046345.jpg",
+    "license": "CC BY 4.0"
+  },
+  "mesh-mithun-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Shiva_under_the_influence_of_Bhang,_Kangra,_India,_ca.1810%E2%80%9320.jpg",
+    "license": "Public domain"
+  },
+  "mesh-dhanu-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Sailko, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Scuola_di_pahadi,_shiva_e_parvati_sulla_pelle_di_pantera,_1810_ca.,_02_bue,_testa_di_elefante.jpg",
+    "license": "CC BY 3.0"
+  },
+  "mesh-vrishchik-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Attributed to Khushala, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Attributed_to_Khushala,_Indian,_active_late_18th_century_-_The_Gods_Sing_and_Dance_for_Shiva_and_Parvati_-_Google_Art_Project.jpg",
+    "license": "Public domain"
+  },
+  "vrishabh-makar-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva_and_Parvati_on_a_composite_cow_made_of_assembled_women_-_Unknown,_Rajasthan_School_-_Google_Cultural_Institute.jpg",
+    "license": "Public domain"
+  },
+  "vrishabh-kark-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown author, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_woman_offering_something_to_a_seated_man._Gouache._Wellcome_V0018247.jpg",
+    "license": "CC BY 4.0"
+  },
+  "vrishabh-singh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "రహ్మానుద్దీన్, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_painting_depicting_Siva_Parvati_Kalyanam.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "mithun-kumbh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Manaku, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Jayadeva_worshipping_Radha_and_Krishna-20131006.jpg",
+    "license": "Public domain"
+  },
+  "mithun-dhanu-rashi-jodi": {
+    "mode": "cover",
+    "credit": "thesandiegomuseumofartcollection, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Asking_her_to_leave_her_noisy_anklets_behind,_and_go_(6124521001).jpg",
+    "license": "Public domain"
+  },
+  "kark-meen-rashi-jodi": {
+    "mode": "cover",
+    "credit": "PV Bhaskar, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:KsheeraRamaLingeswaraSwamy-6.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "singh-kumbh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Gita Press Gorakhpur, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Marriage_of_Four_Brothers_in_Janakapura.jpg",
+    "license": "CC0"
+  },
+  "singh-tula-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Rakeshnandi1990, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Khajrana_ram-sita-laxman.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "kanya-meen-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Rajasekhar1961, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:NarayanaTirumala32.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "kanya-vrishchik-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Manaku, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Confidante_with_Radha-20131006.jpg",
+    "license": "Public domain"
+  },
+  "vrishchik-meen-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Lavanya lavie, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narayanar_Temple_Vepanjeri.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dhanu-meen-rashi-jodi": {
+    "mode": "cover",
+    "credit": "K.Venkataramana, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Idols_of_Rama,_Sita_and_Lakshmana_in_the_Ramamandiram,_Balaga_Junction,_Srikakulam,_A.P.jpg",
+    "license": "CC0"
+  },
+  "makar-kumbh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:6_%C5%9Aiva_and_P%C4%81rvat%C4%AB_seated_on_a_terrace._1800_(circa)_BM.jpg",
+    "license": "Public domain"
+  },
+  "mithun-singh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Don%27t_suspect_me_fretful_Radha%22,_says_Krishna;_c.1730_CE;_Guler_school;_Government_Museum_and_Art_Gallery,_Chandigarh,_attributed_to_Manaku_of_Guler.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kark-kanya-rashi-jodi": {
+    "mode": "cover",
+    "credit": "M. V. Dhurandhar, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheshashayi_-_Laxminarayan_by_DHURANDHAR_MV.jpg",
+    "license": "Public domain"
+  },
+  "kark-singh-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Deepaaidasani, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ram,_Sita,_Lakshman_and_Hanuman.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "tula-dhanu-rashi-jodi": {
+    "mode": "cover",
+    "credit": "Unknown artist from Bundi, Rajasthan, India, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Garuda_Vishnu_Laxmi.jpg",
+    "license": "Public domain"
   }
 }
