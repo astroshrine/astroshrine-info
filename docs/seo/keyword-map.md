@@ -10,6 +10,8 @@ The data is in `tools/keyword-map.json`. `npm run blog:seo` reads it and adds a 
 | free kundli, janam kundli | `/free-online-kundli` | |
 | kundli milan, marriage astrology, guna milan | `/kundli-milan` (new) | `/free-online-kundli` only mentions matching; the marriage blog posts link here |
 | kundli analysis, kundli reading | `/kundli-analysis` | |
+| mahadasha, antardasha, vimshottari dasha | `/blog/vimshottari-dasha-explained-mahadasha-antardasha-and-how-to-read-your-planetary-` | |
+| shani sade sati, dhaiya | `/blog/shani-sade-sati-meaning-3-phases-who-is-affected-now-and-remedies` | |
 | today's horoscope, daily horoscope | `/horoscope` | `/daily-horoscope-rashifal` now targets "moon sign vs sun sign" |
 | aaj ka rashifal | `/rashifal` | `/panchang` dropped "Daily Rashifal" from its title |
 | moon sign vs sun sign, how to find my rashi | `/daily-horoscope-rashifal` | |
@@ -33,6 +35,7 @@ The data is in `tools/keyword-map.json`. `npm run blog:seo` reads it and adds a 
 
 **Adding a page or a post:**
 - Give a new blog post its tags in `tools/blog-topics.json`. `npm run blog:seo` then picks its main page.
+- The full keyword list, grouped by page, is in `keyword-list.md`.
 - For a new main keyword, add a hub to `tools/keyword-map.json` and a row to this table.
 - Before adding a page, check this table. If the keyword already has a main page, improve that page instead.
 
