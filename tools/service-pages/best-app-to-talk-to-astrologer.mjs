@@ -15,7 +15,7 @@ export default ({ SITE, APP, PLAY, btn, btnLight, btnOutline, cards, steps, pros
     heroButtons: [btn(`${APP}/astrologers`, "chats-circle", "See astrologers and prices"), btnLight(PLAY, "download-simple", "Get the Android app")],
     extraLd: [article(SITE, "/best-app-to-talk-to-astrologer", H1)],
     intro: [
-        "<strong>Short answer:</strong> for a free first session, look at <strong>Astrotalk</strong> (first chat or call), <strong>Astroyogi</strong> (first chat) or <strong>AstroChat</strong> (first chat). <strong>InstaAstro</strong> starts at ₹1 and <strong>AstroLokal</strong> at ₹20. Our own app, <strong>AstroShrine</strong>, offers chat, call and video call from ₹10 a minute in 12 languages, and 10 free questions a day to an AI astrologer.",
+        "<strong>Short answer:</strong> for a free first session, look at <strong>Astrotalk</strong> (first chat or call), <strong>Astroyogi</strong> (first chat) or <strong>AstroChat</strong> (first chat). <strong>InstaAstro</strong> starts at ₹1 and <strong>AstroLokal</strong> at ₹20. Our own app, <strong>AstroShrine</strong>, offers chat from ₹5 a minute, calls from ₹6 a minute and video calls, in 12 languages, and 10 free questions a day to an AI astrologer.",
         "We make AstroShrine, and its Play listing does not advertise a free first session with a person. If that is what matters most to you, one of the first three is the better place to start. What we would ask you to compare is the price after the free part ends, because that is what you will actually pay.",
         checkedNote,
     ],
@@ -32,7 +32,7 @@ export default ({ SITE, APP, PLAY, btn, btnLight, btnOutline, cards, steps, pros
         <table class="gc-table">
             <thead><tr><th scope="col">Rate</th><th scope="col">5 minutes</th><th scope="col">10 minutes</th><th scope="col">20 minutes</th></tr></thead>
             <tbody>
-                ${[10, 20, 30, 50].map(r => `<tr><td>₹${r} a minute</td>${[5, 10, 20].map(m => `<td>₹${r * m}</td>`).join("")}</tr>`).join("\n                ")}
+                ${[5, 10, 20, 50].map(r => `<tr><td>₹${r} a minute</td>${[5, 10, 20].map(m => `<td>₹${r * m}</td>`).join("")}</tr>`).join("\n                ")}
             </tbody>
         </table>
     </div>` + prose([
@@ -78,7 +78,7 @@ export default ({ SITE, APP, PLAY, btn, btnLight, btnOutline, cards, steps, pros
         ["Which is the best app to talk to an astrologer?", "For a free first session, Astrotalk, Astroyogi and AstroChat list one. Astrotalk has the most installs and Astroyogi the highest Play rating of the six compared here. AstroShrine, our own app, offers chat, call and video call in 12 languages with the price shown before you start."],
         ["Which app gives a free chat with an astrologer?", "On 23 December 2026, the Play listings of Astrotalk, Astroyogi and AstroChat offered a free first chat to new users. InstaAstro listed a first session for ₹1 and AstroLokal for ₹20. Offers change, so check the listing before you install."],
         ["Is there an app with unlimited free chat with a real astrologer?", "We did not find one among these six. A person's time has to be paid for, so unlimited free chat usually means an AI or a limited trial. AstroShrine gives 10 free AI questions a day, clearly marked as AI."],
-        ["How much does it cost to talk to an astrologer online?", "Most apps charge per minute, and each astrologer has a different rate. At ₹20 a minute, ten minutes costs ₹200, plus any GST on the recharge. AstroShrine's astrologers start from ₹10 a minute."],
+        ["How much does it cost to talk to an astrologer online?", "Most apps charge per minute, and each astrologer has a different rate. At ₹20 a minute, ten minutes costs ₹200, plus any GST on the recharge. On AstroShrine, chat starts at ₹5 a minute and calls at ₹6."],
         ["Is chat or call better for an astrology consultation?", "Chat gives you a written record and privacy. A call is faster for a question that needs background, so it may use fewer paid minutes. For a first try, one short chat with one clear question is enough."],
         ["Is it safe to talk to an astrologer through an app?", "It is safer when you stay inside the app, where the price, payment and record are kept. Do not share OTPs or bank details, do not pay to a private UPI ID, and leave if someone tries to frighten you."],
     ],

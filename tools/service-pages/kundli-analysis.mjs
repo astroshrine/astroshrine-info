@@ -70,7 +70,7 @@ export default ({ APP, PLAY, GEMS, TEMPLE, btn, btnLight, btnOutline, cards, ste
     },
     cta: {
         title: "Questions after reading your own chart?",
-        text: "Chat or call an astrologer on AstroShrine from ₹10/min. Filter by Kundli or Vedic and by language, and check live Online status before you start.",
+        text: "Chat with an astrologer on AstroShrine from ₹5/min, or call from ₹6/min. Filter by Kundli or Vedic and by language, and check live Online status before you start.",
         buttons: [btn(`${APP}/astrologers?filter=Kundli`, "chats-circle", "Talk to an astrologer"), btnOutline(`${APP}/login?next=/ai-astrologers`, "sparkle", "Try the AI Astrologer")],
     },
     faqs: [

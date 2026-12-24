@@ -73,7 +73,7 @@ export default ({ APP, PLAY, GEMS, TEMPLE, btn, btnLight, btnOutline, cards, ste
     },
     cta: {
         title: "Want a person to explain your chart?",
-        text: "Generate the kundli free first. If something in it puzzles you, you can chat or call an astrologer from ₹10/min, with the per-minute rate shown before you start.",
+        text: "Generate the kundli free first. If something in it puzzles you, you can chat with an astrologer from ₹5/min or call from ₹6/min, with the per-minute rate shown before you start.",
         buttons: [btn(`${APP}/login?next=/kundli`, "circles-three-plus", "Make free kundli"), btnOutline(`${APP}/astrologers?filter=Kundli`, "chats-circle", "Kundli astrologers")],
     },
     faqs: [

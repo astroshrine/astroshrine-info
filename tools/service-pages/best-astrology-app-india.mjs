@@ -2,7 +2,7 @@
 // tools/make-service-pages.mjs. The comparison uses only what each app's own Google Play listing says. When you recheck
 // the listings, update PLAY_ROWS, CHECKED and MODIFIED together.
 const CHECKED = "22 December 2026";
-const MODIFIED = "2026-12-22";
+const MODIFIED = "2026-12-24";
 const play = id => `https://play.google.com/store/apps/details?id=${id}`;
 /** [app, Play id, installs, rating, reviews, who answers, new-user offer, languages named in the listing]; most installs first. */
 const PLAY_ROWS = [
@@ -71,7 +71,7 @@ export default ({ SITE, APP, PLAY, GEMS, btn, btnLight, btnOutline, cards, steps
             ]],
         ])),
         section("best-app-astroshrine", "AstroShrine", "What AstroShrine offers, set against the checklist", "Judge it the same way you would judge any other app.", cards([
-            ["chats-circle", "Chat and call astrologers", "From ₹10 a minute, with the per-minute rate shown before you start and a wallet you top up. Astrologers join through an onboarding check, and profiles show expertise, languages and live Online / Busy status.", `${APP}/astrologers`, "Browse astrologers"],
+            ["chats-circle", "Chat and call astrologers", "Chat from ₹5 and calls from ₹6 a minute, with the per-minute rate shown before you start and a wallet you top up. Astrologers join through an onboarding check, and profiles show expertise, languages and live Online / Busy status.", `${APP}/astrologers`, "Browse astrologers"],
             ["circles-three-plus", "Free Kundli and matching", "Ascendant and all 16 divisional charts, planet positions, Vimshottari dasha, transits, KP Prashna, Guna Milan matching and a PDF report. Needs a free account.", `${APP}/login?next=/kundli`, "Make my Kundli"],
             ["sun-horizon", "Daily rashifal", "Rashifal for all 12 rashis, with the Moon's transit for the day and a lucky colour and number panel.", "/horoscope", "Aaj ka rashifal"],
             ["calendar-dots", "Panchang", "Tithi, nakshatra, yoga, karana, Rahu Kaal and Abhijit Muhurat for 20 Indian cities, on the sidereal Lahiri system.", "/panchang", "Today's Panchang"],
@@ -102,7 +102,7 @@ export default ({ SITE, APP, PLAY, GEMS, btn, btnLight, btnOutline, cards, steps
     },
     faqs: [
         ["Which is the best astrology app in India?", "It depends on your need. Among the five apps compared here, Astrotalk has the most installs, Astroyogi has the highest Google Play rating, and AstroSage has the most detailed free charts in its listing. AstroShrine, our own app, combines astrologers, a free Kundli, an AI astrologer and pujas in 12 languages."],
-        ["Which astrology app is free in India?", "All five apps compared here are free to install and offer a free Kundli and matching. Talking to an astrologer is normally paid. Astrotalk and Astroyogi offer a free first session, InstaAstro starts at ₹1, and AstroShrine gives 10 free AI questions a day, with astrologers from ₹10 a minute."],
+        ["Which astrology app is free in India?", "All five apps compared here are free to install and offer a free Kundli and matching. Talking to an astrologer is normally paid. Astrotalk and Astroyogi offer a free first session, InstaAstro starts at ₹1, and AstroShrine gives 10 free AI questions a day, with chat from ₹5 and calls from ₹6 a minute."],
         ["Which astrology app is genuine?", "Look for astrologers with a visible method, experience and languages, a per-minute price shown before you start, a readable privacy policy, and no fear-based selling. If someone guarantees a result or frightens you into a costly remedy, stop the session."],
         ["Which astrology app works in Hindi and other Indian languages?", "AstroShrine works in 12 languages: Hindi, English, Bengali, Marathi, Gujarati, Punjabi, Odia, Assamese, Tamil, Telugu, Kannada and Malayalam. AstroSage lists nine languages, and InstaAstro lists Hindi and English."],
         ["Are the astrologers on AstroShrine real people?", "Yes. Astrologers go through an onboarding check, and each profile shows their expertise, languages and live status. The AI Astrologer is clearly marked as AI and is separate from the human astrologers."],

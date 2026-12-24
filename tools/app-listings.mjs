@@ -1,7 +1,7 @@
 // What each app's own Google Play listing (India) says. Used by the "compare apps" pages in tools/service-pages/.
 // To refresh: open every listing, update the rows, then CHECKED and MODIFIED together, and run `npm run services`.
 export const CHECKED = "23 December 2026";
-export const MODIFIED = "2026-12-23";
+export const MODIFIED = "2026-12-24";
 export const PUBLISHED = "2026-12-23";
 /** key: [name, Play id, installs, rating, number of ratings, shows ads] */
 export const APPS = {
