@@ -1,6 +1,7 @@
 {
   "_about": "Topics of each blog post, for the 'Related posts' links that npm run blog:seo puts at the end of every post. They are the tags of the AstroShrine Jyotish keyword sheet: one main tag (love, marriage, kundli-milan, dosha, career, planets, puja, vastu and the others) and up to 3 detailed tags (sade-sati, manglik, guna-milan, ...), plus 'astroshrine' for posts about AstroShrine itself. Posts that share more tags, and rarer ones, are linked first. Give a new post its tags here.",
   "astroshrine-vision-what-we-are-building": ["astroshrine"],
+  "genuine-astrologer-kaise-pehchane": ["astroshrine", "kundli", "free-kundli"],
   "is-astroshrine-genuine": ["astroshrine", "kundli", "free-kundli"],
   "why-astroshrine-for-your-kundli": ["astroshrine", "kundli", "birth-chart", "free-kundli"],
   "astroshrine-family-generations-of-jyotish": ["astroshrine", "kundli", "puja"],
