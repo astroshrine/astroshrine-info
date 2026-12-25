@@ -34,3 +34,15 @@
       href: cut(el.href, 500) });
   }, true);
 })();
+// the review card (review.js), once the page is quiet: on the website and in the web app, not on futureforyou.co
+(function () {
+  if (!/(^|\.)astroshrine\.in$|^localhost$/.test(location.hostname)) return;
+  function load() {
+    setTimeout(function () {
+      var s = document.createElement('script');
+      s.src = '/review.js'; s.async = true;
+      document.body.appendChild(s);
+    }, 2500);
+  }
+  if (document.readyState === 'complete') load(); else addEventListener('load', load);
+})();
