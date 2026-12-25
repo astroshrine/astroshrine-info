@@ -2,18 +2,21 @@
 // The same file runs on www.astroshrine.in (loaded by track.js) and in the web app (public/review.js).
 //
 // It asks at a calm moment, never on arrival, and never over the page:
-//   read  a post was really read: 70% of it and 45 active seconds
-//   app   20 hours or more after the visitor went to Google Play (or installed the web app), so the app has been used
-//   login signed in to the web app and on the third page or later
-//   site  any other page: the second page or later, half of it seen, 60 active seconds
-// One card a visit, and none on a page that opened a popup of its own. "Not now" waits 2 days, then 7, 21 and 60. A star waits 30 days. Google Play: not asked again.
+//   buy   a payment went through in the web app (it sends "as-purchase"): a few seconds later
+//   app   an hour or more after the visitor went to Google Play (or installed the web app)
+//   read  half of a post was read in 25 active seconds
+//   login signed in to the web app and on the second page or later
+//   site  any other page: a third of it seen in 30 active seconds (20 from the second page on)
+// One card a visit, and none on a page that opened a popup of its own (a payment is the exception to both).
+// No rating yet: asked again after 2 days, and once more the same day on the fifth visit. A star waits 3 days.
+// Google Play waits 5 days, and from then on the card asks for stars only: Google takes one review from a person.
 // Every rating is offered the same two links (Google does not allow asking only happy people for a review).
-// The stars are counted as clicks by track.js ("5/5 ★"). To see the card: add ?review=read (or app, login, site).
+// The stars are counted as clicks by track.js ("5/5 ★"). To see the card: add ?review=read (or app, login, site, buy).
 (() => {
     if (window.asReview) return;
     window.asReview = 1;
     const APP = location.hostname === "app.astroshrine.in" || !!document.querySelector("script[src*='/_next/']");
-    const force = (new URLSearchParams(location.search).get("review") || "").match(/^(read|app|login|site)$/)?.[0];
+    const force = (new URLSearchParams(location.search).get("review") || "").match(/^(read|app|login|site|buy)$/)?.[0];
     const ua = navigator.userAgent || "";
     if (!force && (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview/i.test(ua))) return;
 
@@ -44,14 +47,16 @@
     };
 
     // ---------- what is remembered: one small cookie for the website and the web app together ----------
-    // n: cards shown, next: not before this time, dl: when the visitor went to Google Play, done: went to review
-    const DAY = 864e5, WAIT = [2, 7, 21, 60];
+    // n: cards shown, next: not before this time, dl: when the visitor went to Google Play, done: went to review,
+    // buy: when a payment went through, day and v: today and its visits, again: the day of the fifth-visit card,
+    // star: rated today
+    const DAY = 864e5, today = () => new Date().toDateString();
     const read = () => { try { return JSON.parse(decodeURIComponent((document.cookie.match(/(?:^|; )as_review=([^;]*)/) || [])[1] || "{}")); } catch (e) { return {}; } };
     const save = o => {
         const site = /(^|\.)astroshrine\.in$/.test(location.hostname) ? "; domain=.astroshrine.in; secure" : "";
         document.cookie = `as_review=${encodeURIComponent(JSON.stringify({ ...read(), ...o }))}; path=/; max-age=31536000; samesite=lax${site}`;
     };
-    // this visit: pages opened, and whether the card was shown
+    // this visit (it ends when the tab is closed or after 30 quiet minutes): pages opened, and whether the card was shown
     const visit = o => {
         try {
             const v = JSON.parse(sessionStorage.getItem("as-review-visit") || "{}");
@@ -65,6 +70,7 @@
         const a = e.target.closest && e.target.closest("a[href]");
         if (a && !a.closest(".asr") && /play\.google\.com\/store\/apps\/details\?id=com\.astroshrine(&|$)/.test(a.href) && !read().dl) save({ dl: Date.now() });
     }, true);
+    addEventListener("as-purchase", () => save({ buy: Date.now() }));
     addEventListener("appinstalled", () => { if (!read().dl) save({ dl: Date.now() }); });
 
     // ---------- when to ask ----------
@@ -74,8 +80,13 @@
         path = location.pathname;
         active = seen = 0;
         other = false;
-        const v = visit();
-        visit({ pages: (v.pages || 0) + 1, inside: signedIn() ? (v.inside || 0) + 1 : 0 });
+        let v = visit();
+        if (!v.at || Date.now() - v.at > 18e5) {
+            const s = read();
+            save(s.day === today() ? { v: (s.v || 0) + 1 } : { day: today(), v: 1 });
+            v = visit({ pages: 0, inside: 0, shown: 0 });
+        }
+        visit({ at: Date.now(), pages: (v.pages || 0) + 1, inside: signedIn() ? (v.inside || 0) + 1 : 0 });
         if (card && !force) card.close();
     };
     const article = () => {
@@ -89,14 +100,20 @@
     };
     const moment = () => {
         const s = read(), v = visit();
-        if (s.dl && Date.now() - s.dl > 20 * 36e5 && active >= 20) return "app";
-        if (article()) return (seen >= .7 && active >= 45) || (seen >= .95 && active >= 30) ? "read" : "";
-        if (v.inside >= 3 && active >= 15) return "login";
-        return v.pages >= 2 && seen >= .5 && active >= 60 ? "site" : "";
+        // a payment comes first; it waits while the visitor is in a chat or call, for up to 3 days
+        if (s.buy && Date.now() - s.buy > 6e3 && Date.now() - s.buy < 3 * DAY && !/\/(login|call|chat|live)(\/|$)/.test(path)) return "buy";
+        const fifth = s.day === today() && s.v >= 5 && s.again !== today() && !s.star && !s.done;
+        if (other || v.shown || (Date.now() < (s.next || 0) && !fifth) || BUSY.test(path)) return "";
+        if (s.dl && !s.done && Date.now() - s.dl > 36e5 && active >= 10) return "app";
+        if (article()) return (seen >= .5 && active >= 25) || (seen >= .9 && active >= 15) ? "read" : "";
+        if (v.inside >= 2 && active >= 10) return "login";
+        return seen >= .33 && active >= (v.pages >= 2 ? 20 : 30) ? "site" : "";
     };
     // something else needs the visitor: typing, an open menu, selected text, or another card at the bottom
     const visible = sel => [...document.querySelectorAll(sel)].some(el => el.checkVisibility ? el.checkVisibility({ visibilityProperty: true, opacityProperty: true }) : el.offsetHeight);
+    const POPUP = "dialog[open],[role=dialog]:not(.asr),[role=alertdialog],[aria-modal=true],.razorpay-container";
     const occupied = () => {
+        if (visible(POPUP)) return true;
         const f = document.activeElement;
         if (f && f.matches("input,textarea,select,[contenteditable]")) return true;
         if (visible("header button[aria-expanded=true],nav button[aria-expanded=true]")) return true;
@@ -110,14 +127,12 @@
         newPage();
         if (document.hidden) return;
         // a page that opens a popup of its own (the homepage has one) is not asked for a review as well
-        if (!other && visible("dialog[open],[role=dialog]:not(.asr),[role=alertdialog],[aria-modal=true]")) {
+        if (!other && visible(POPUP)) {
             other = true;
             if (card && !force) card.close();
         }
         if (card) return;
         if (Date.now() - touched < 3e4) active++;
-        const s = read();
-        if (other || s.done || visit().shown || Date.now() < (s.next || 0) || BUSY.test(path)) return;
         // the visitor has stopped scrolling for a moment
         if (Date.now() - scrolled < 1500) return;
         measure();
@@ -204,8 +219,11 @@
 
         const box = el.querySelector(".asr-c"), stars = [...el.querySelectorAll(".asr-s button")];
         let rated = 0, gone = false;
-        const n = (read().n || 0) + 1;
-        if (!force) { visit({ shown: 1 }); save({ n, next: Date.now() + WAIT[Math.min(n, WAIT.length) - 1] * DAY }); }
+        const past = read();
+        if (!force) {
+            visit({ shown: 1 });
+            save({ n: (past.n || 0) + 1, buy: 0, star: 0, next: Math.max(past.next || 0, Date.now() + 2 * DAY), again: past.v >= 5 ? today() : past.again });
+        }
         const paint = k => stars.forEach((b, i) => b.classList.toggle("on", i < k));
         const close = () => {
             if (gone) return;
@@ -239,8 +257,8 @@
         };
         const thanks = () => {
             const was = box.offsetHeight;
-            el.querySelector(".asr-step").innerHTML = `<p class="asr-h" id="asr-h">${t[4]}</p><p class="asr-p" style="--d:1">${t[5]}</p>`;
-            el.querySelector(".asr-foot").innerHTML = `<div class="asr-step"><a class="asr-b" style="--d:2" href="${PLAY}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 3.4v17.2c0 .7.8 1.1 1.4.7l13.2-8.5c.6-.4.6-1.2 0-1.6L6.4 2.7C5.8 2.3 5 2.7 5 3.4z" fill="currentColor"/></svg><span>${t[6]}</span></a><div class="asr-row" style="--d:3"><a class="asr-l" href="https://www.astroshrine.in/support" target="_blank" rel="noopener">${t[7]}</a><button type="button" class="asr-l" data-no>${t[8]}</button></div></div>`;
+            el.querySelector(".asr-step").innerHTML = `<p class="asr-h" id="asr-h">${t[4]}</p>${past.done ? "" : `<p class="asr-p" style="--d:1">${t[5]}</p>`}`;
+            el.querySelector(".asr-foot").innerHTML = `<div class="asr-step">${past.done ? "" : `<a class="asr-b" style="--d:2" href="${PLAY}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 3.4v17.2c0 .7.8 1.1 1.4.7l13.2-8.5c.6-.4.6-1.2 0-1.6L6.4 2.7C5.8 2.3 5 2.7 5 3.4z" fill="currentColor"/></svg><span>${t[6]}</span></a>`}<div class="asr-row" style="--d:3"><a class="asr-l" href="https://www.astroshrine.in/support" target="_blank" rel="noopener">${t[7]}</a><button type="button" class="asr-l" data-no>${t[past.done ? 9 : 8]}</button></div></div>`;
             const now = box.offsetHeight;
             if (!still && box.animate) box.animate([{ height: `${was}px` }, { height: `${now}px` }], { duration: 450, easing: "cubic-bezier(.22,1,.36,1)" });
         };
@@ -256,14 +274,14 @@
                 b.classList.add("hit");
                 burst(b);
                 if (!first) return;
-                if (!force) save({ next: Date.now() + 30 * DAY });
+                if (!force) save({ star: 1, next: Date.now() + (past.done ? 5 : 3) * DAY });
                 setTimeout(() => { if (!gone) thanks(); }, still ? 0 : 520);
             });
         });
         el.querySelector(".asr-s").addEventListener("pointerleave", () => { if (!rated) paint(0); });
         el.addEventListener("click", e => {
             if (e.target.closest(".asr-x,[data-no]")) close();
-            else if (e.target.closest(".asr-b")) { if (!force) save({ done: 1 }); setTimeout(close, 400); }
+            else if (e.target.closest(".asr-b")) { if (!force) save({ done: 1, next: Date.now() + 5 * DAY }); setTimeout(close, 400); }
             else if (e.target.closest("a.asr-l")) setTimeout(close, 400);
         });
         // on a phone the card can be swiped down
