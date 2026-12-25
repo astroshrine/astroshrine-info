@@ -188,4 +188,11 @@ body{overflow-x:clip;container-type:inline-size}
   .b-top{grid-column:2;grid-row:1;position:sticky;top:88px}
   .b-top + .b-grid{grid-column:1;grid-row:1;margin-top:-72px}
 }
+/* the AstroShrine family's two posts, in the same box under the most read list */
+.b-fam{margin-top:8px;padding-top:14px;border-top:1px solid rgba(12,35,64,.14)}
+.b-fam ul{list-style:none;margin:0;padding:0}
+.b-top .b-fam h2::before{background:var(--b-gold);animation:none}
+.b-top .b-fam a{grid-template-columns:96px minmax(0,1fr)}
+/* on short screens the box is taller than the window, so it scrolls with the page */
+@media (min-width:1280px) and (max-height:730px){.b-top{position:relative;top:0}}
 @media (prefers-reduced-motion:reduce){.b-top,.b-top h2::before{animation:none}}
