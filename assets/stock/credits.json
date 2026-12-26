@@ -6655,5 +6655,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Raipur_Skyline_2019.png",
     "license": "CC BY-SA 4.0",
     "pos": "center"
+  },
+  "ffy-505": {
+    "mode": "cover",
+    "credit": "humdingor, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Goddess_Lakshmi_inside_a_home_for_Diwali_Puja.jpg",
+    "license": "CC BY-SA 2.0",
+    "pos": "center",
+    "label": "पूजा गाइड"
+  },
+  "ffy-507": {
+    "mode": "cover",
+    "credit": "Tamilmama, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_Lakshmi_Poojan.jpg",
+    "license": "CC BY-SA 4.0",
+    "pos": "center",
+    "label": "पूजा गाइड"
+  },
+  "ffy-939": {
+    "mode": "cover",
+    "credit": "AjayDas, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Idol_of_Goddess_Kali_during_Kali_Puja_2024_at_Jyotinagar-Naliapool_area_14.jpg",
+    "license": "CC BY-SA 4.0",
+    "pos": "center",
+    "label": "नवदुर्गा"
+  },
+  "ffy-943": {
+    "mode": "cover",
+    "credit": "Jonoikobangali, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahagauri_Sanghasri_2010_Arnab_Dutta.JPG",
+    "license": "CC BY-SA 3.0",
+    "pos": "center 12%",
+    "label": "नवदुर्गा"
+  },
+  "ffy-1136": {
+    "mode": "cover",
+    "credit": "Rahulsinghxl, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_ganga_aarti_at_varanasi_ghat_photo_by_rahulsinghxl.jpg",
+    "license": "CC BY-SA 4.0",
+    "pos": "center"
+  },
+  "colour-therapy-as-remedial-measure-2": {
+    "mode": "cover",
+    "credit": "Kamalakanta777, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Holi_shop.jpg",
+    "license": "CC BY-SA 3.0",
+    "pos": "center",
+    "label": "Remedies"
+  },
+  "ffy-506": {
+    "mode": "cover",
+    "credit": "Prajna Prabhu, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Baliyendra_Pooja.jpg",
+    "license": "CC BY-SA 4.0",
+    "label": "पर्व गाइड"
   }
 }

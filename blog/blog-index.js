@@ -30,10 +30,13 @@
     };
     let lang = "en";
     try { const s = localStorage.getItem("as-lang"); if (s) lang = s; } catch (e) {}
-    const fits = c => { const l = langOf(c); return l === "en" || l === "hi" || l === lang; };
+    // a post in the slider is not shown a second time in the list
+    const pinned = new Set([...document.querySelectorAll(".b-pin h2 a")].map(a => a.getAttribute("href")));
+    const isPinned = c => pinned.has((c.querySelector("a") || c).getAttribute("href"));
+    const fits = c => { const l = langOf(c); return !isPinned(c) && (l === "en" || l === "hi" || l === lang); };
 
     // Newest 48 cards first; "Show more posts" reveals the next 48. Every card stays in the HTML for search engines.
-    // The cards of the chosen language are moved to the front, so the newest of them is the featured card.
+    // The cards of the chosen language are moved to the front, so the newest of them comes first.
     const all = [...grid.querySelectorAll(".b-card")];
     const count = document.querySelector(".b-count");
     if (count) { count.textContent = `${all.length.toLocaleString("en-IN")} articles`; count.hidden = false; }
@@ -62,7 +65,55 @@
     });
     showPage();
 
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // The pinned posts slider: swipe it, or use the arrows and dots. It moves on by itself every 6 seconds, but not
+    // while the pointer or keyboard is on it, not off screen, and not again once the visitor has moved it.
+    const pins = document.querySelector(".b-pins");
+    const track = pins && pins.querySelector(".b-pins-track");
+    const slides = track ? [...track.children] : [];
+    if (slides.length > 1) {
+        const nav = document.createElement("div");
+        nav.className = "b-pins-nav notranslate";
+        const button = (cls, label, text, fn) => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.className = cls;
+            b.setAttribute("aria-label", label);
+            b.textContent = text;
+            b.addEventListener("click", () => { stop(); fn(); });
+            nav.append(b);
+            return b;
+        };
+        let timer = 0, seen = false, held = false;
+        const at = () => Math.round(track.scrollLeft / track.clientWidth);
+        const go = i => track.scrollTo({ left: ((i + slides.length) % slides.length) * track.clientWidth, behavior: still ? "auto" : "smooth" });
+        const stop = () => { clearInterval(timer); timer = -1; };
+        button("b-pins-arrow", "Previous post", "\u2039", () => go(at() - 1));
+        const dots = slides.map((s, i) => button("b-pins-dot", `Post ${i + 1} of ${slides.length}`, "", () => go(i)));
+        button("b-pins-arrow", "Next post", "\u203A", () => go(at() + 1));
+        const mark = () => {
+            const now = at();
+            dots.forEach((d, i) => d.setAttribute("aria-current", i === now ? "true" : "false"));
+            slides.forEach((s, i) => { s.inert = i !== now; });
+        };
+        track.addEventListener("scroll", mark, { passive: true });
+        track.addEventListener("touchstart", () => stop(), { passive: true });
+        track.addEventListener("wheel", e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) stop(); }, { passive: true });
+        addEventListener("resize", mark);
+        pins.addEventListener("pointerenter", () => { held = true; });
+        pins.addEventListener("pointerleave", () => { held = false; });
+        pins.addEventListener("focusin", () => { held = true; });
+        pins.addEventListener("focusout", () => { held = false; });
+        pins.append(nav);
+        mark();
+        if (!still && "IntersectionObserver" in window) {
+            new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; }, { threshold: 0.5 }).observe(pins);
+            timer = setInterval(() => { if (seen && !held && !document.hidden) go(at() + 1); }, 6000);
+        }
+    }
+
+    if (still) return;
     const cards = all;
 
     if ("IntersectionObserver" in window) {
@@ -77,7 +128,7 @@
         cards.forEach((c, i) => {
             // the first cards have a CSS entrance; cards already on screen are left alone
             if (i < 4 || c.getBoundingClientRect().top < innerHeight) return;
-            c.style.setProperty("--d", `${((i - 1) % n) * 90}ms`);
+            c.style.setProperty("--d", `${(i % n) * 90}ms`);
             c.classList.add("rv");
             io.observe(c);
         });

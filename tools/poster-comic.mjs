@@ -653,7 +653,7 @@ body{position:relative;font-family:Mukta,'Nirmala UI',sans-serif;color:#fff;back
 <div class="glow"></div><div class="rays"></div><div class="stars"></div>
 ${stock && stock.mode === "cover" ? `<div class="photo" style="background-image:url(${stock.src});background-position:${stock.pos || "center"}"></div><div class="shade"></div>`
   : stock ? `<div class="tcard"><img src="${stock.src}" alt=""></div>` : `<svg class="art" viewBox="-240 -240 480 480">${GRADIENTS}${svg}</svg>`}
-<div class="card"><div class="in"><span class="label">${esc(label)}</span>
+<div class="card"><div class="in"><span class="label">${esc((stock && stock.label) || label)}</span>
   <div class="t1">${esc(t1)}</div>${t2 ? `<div class="rule"></div><div class="t2">${esc(t2)}</div>` : ""}
 </div></div>
 <div class="foot"><img src="${logo}" alt=""><div class="brand"><b>ASTROSHRINE</b><span>Divine Guidance • Cosmic Wisdom</span></div>
