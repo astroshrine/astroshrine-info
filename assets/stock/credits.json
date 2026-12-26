@@ -6637,20 +6637,23 @@
   },
   "raipur-mein-jyotishi-kaise-chune": {
     "mode": "cover",
-    "credit": "Durgaraju Patta, CC BY-SA 4.0, Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Raipur_Chattisgarh.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "VishuN, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaistambh_Chowk,_Raipur_2018.png",
+    "license": "CC BY-SA 4.0",
+    "pos": "center"
   },
   "raipur-mein-kundli-milan": {
     "mode": "cover",
-    "credit": "SantoshNagwekar, CC BY-SA 4.0, Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Kanyadaan_-_Giving_Away_The_Heart.jpg",
-    "license": "CC BY-SA 4.0"
+    "credit": "DesiBoy101, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Raipur_Junction_railway_station.jpg",
+    "license": "CC BY 4.0",
+    "pos": "right center"
   },
   "raipur-mein-vastu-salah": {
     "mode": "cover",
-    "credit": "Dvellakat, CC BY-SA 4.0, Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Mahamaya_Mandir,Raipur.JPG",
-    "license": "CC BY-SA 4.0"
+    "credit": "VishuN, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Raipur_Skyline_2019.png",
+    "license": "CC BY-SA 4.0",
+    "pos": "center"
   }
 }
