@@ -1,6 +1,10 @@
 {
   "_about": "Topics of each blog post, for the 'Related posts' links that npm run blog:seo puts at the end of every post. They are the tags of the AstroShrine Jyotish keyword sheet: one main tag (love, marriage, kundli-milan, dosha, career, planets, puja, vastu and the others) and up to 3 detailed tags (sade-sati, manglik, guna-milan, ...), plus 'astroshrine' for posts about AstroShrine itself. Posts that share more tags, and rarer ones, are linked first. Give a new post its tags here.",
   "astroshrine-vision-what-we-are-building": ["astroshrine"],
+  "raipur-mein-jyotishi-kaise-chune": ["astroshrine", "kundli"],
+  "raipur-mein-kundli-milan": ["kundli-milan", "marriage", "guna-milan"],
+  "raipur-mein-vastu-salah": ["vastu", "home-vastu"],
+  "pandit-priyasharan-tripathi-parichay": ["astroshrine"],
   "genuine-astrologer-kaise-pehchane": ["astroshrine", "kundli", "free-kundli"],
   "astrology-app-safe-hai-ya-nahi": ["astroshrine", "kundli", "free-kundli"],
   "jyotishi-astrology-software-kaise-chune": ["astroshrine", "kundli", "vastu"],
