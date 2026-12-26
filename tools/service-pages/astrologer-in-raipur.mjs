@@ -2,7 +2,7 @@
 // In-person visits are at Jyotish Samadhan, the same company's office (owner confirmed 24 and 26 Dec 2026).
 // Media facts are the sourced list from /blog/why-astroshrine-for-your-kundli. Never call ourselves "the best".
 const MAP = "https://www.google.com/maps/search/?api=1&query=Jyotish+Samadhan+Avanti+Vihar+Raipur";
-const OFFICE = "tel:+917714050500", MOBILE = "tel:+919893363928";
+const OFFICE = "tel:+919893363928"; // the owner chose this number for office visits, 26 Dec 2026
 const a = (href, text) => `<a href="${href}"${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${text}</a>`;
 
 export default ({ SITE, APP, btn, btnLight, btnOutline, cards, steps, prose, notice, section }) => ({
@@ -25,8 +25,7 @@ export default ({ SITE, APP, btn, btnLight, btnOutline, cards, steps, prose, not
     body: [
         section("air-visit", "Visit us", "Jyotish Samadhan, Avanti Vihar: address and phone", "", cards([
             ["map-pin", "Address", "In front of Akanksha School, St. Xavier's School Road, Avanti Vihar, Raipur, Chhattisgarh 492001", MAP, "Open in Google Maps"],
-            ["phone-call", "Office phone", "0771 405 0500. Call first to fix a time, and ask about the fee before you book.", OFFICE, "Call the office"],
-            ["device-mobile", "AstroShrine mobile", "98933 63928, for help with the app, online consultations and pujas.", MOBILE, "Call AstroShrine"],
+            ["phone-call", "Office phone", "98933 63928. Call first to fix a time, and ask about the fee before you book.", OFFICE, "Call the office"],
         ])),
         section("air-who", "Your astrologer", "Who is Pt. Priya Sharan Tripathi?", "", prose([
             "Pt. Priya Sharan Tripathi, also known as Pt. P. S. Tripathi, is a fourth-generation Vedic astrologer from Chhattisgarh with more than 40 years of experience. He is the founder of AstroShrine, heads Shri Mahakal Dham in Amleshwar, and is founder and chief editor of <em>Future For You</em>, a Hindi astrology monthly published from Raipur since 2014.",
@@ -60,7 +59,7 @@ export default ({ SITE, APP, btn, btnLight, btnOutline, cards, steps, prose, not
         section("air-hindi", "हिंदी में", "रायपुर में ज्योतिषी से मिलें", "", `<div class="sv-prose" lang="hi" data-no-i18n>
         <p>पं. प्रियाशरण त्रिपाठी रायपुर के अवंति विहार में हमारे कार्यालय <strong>ज्योतिष समाधान</strong> में लोगों से मिलते हैं। वे छत्तीसगढ़ के वैदिक ज्योतिषी हैं, 40 वर्ष से अधिक का अनुभव रखते हैं और IBC24 के कार्यक्रम <em>सितारे हमारे</em> से जाने जाते हैं।</p>
         <h3>पता और फ़ोन</h3>
-        <p>आकांक्षा स्कूल के सामने, सेंट ज़ेवियर्स स्कूल रोड, अवंति विहार, रायपुर, छत्तीसगढ़ 492001। फ़ोन: ${a(OFFICE, "0771 405 0500")}</p>
+        <p>आकांक्षा स्कूल के सामने, सेंट ज़ेवियर्स स्कूल रोड, अवंति विहार, रायपुर, छत्तीसगढ़ 492001। फ़ोन: ${a(OFFICE, "98933 63928")}</p>
         <h3>आने से पहले</h3>
         <p>पहले फ़ोन करके समय तय करें और फ़ीस पूछ लें। जन्म की तारीख, सही समय और स्थान साथ रखें। कुंडली मिलान के लिए दोनों की जन्म जानकारी लाएँ।</p>
     </div>`),
@@ -78,19 +77,19 @@ export default ({ SITE, APP, btn, btnLight, btnOutline, cards, steps, prose, not
     cta: {
         title: "Plan your visit to Jyotish Samadhan",
         text: "Call the office to fix a time. If you can't come to Raipur, talk to a verified astrologer online, with chat from ₹5 and calls from ₹6 a minute.",
-        buttons: [btn(OFFICE, "phone-call", "0771 405 0500"), btnOutline(`${APP}/astrologers`, "chats-circle", "Talk online")],
+        buttons: [btn(OFFICE, "phone-call", "98933 63928"), btnOutline(`${APP}/astrologers`, "chats-circle", "Talk online")],
     },
     faqs: [
         ["Who is the best astrologer in Raipur?", "There is no official ranking, so compare for yourself. Check the astrologer's name and address, ask the fee first, read recent reviews and see whether they explain their reasoning. Pt. Priya Sharan Tripathi, known from Sitare Hamare on IBC24, meets people at Jyotish Samadhan in Avanti Vihar."],
         ["Where is Jyotish Samadhan in Raipur?", "It is in front of Akanksha School, St. Xavier's School Road, Avanti Vihar, Raipur, Chhattisgarh 492001."],
-        ["Do I need an appointment?", "Please call 0771 405 0500 before you come, so that you can fix a time and avoid waiting."],
+        ["Do I need an appointment?", "Please call 98933 63928 before you come, so that you can fix a time and avoid waiting."],
         ["What is the fee for an office visit?", "Ask the office for the current fee when you call, before you book. Online consultations on AstroShrine start from ₹5 a minute for chat and ₹6 a minute for calls."],
         ["Is Jyotish Samadhan the same as AstroShrine?", "They belong to the same company. Jyotish Samadhan is the office in Raipur where you can meet in person, and AstroShrine is the website and app for online consultations, kundli and puja booking."],
         ["Can I consult from outside Raipur?", "Yes. You can chat or call with astrologers on AstroShrine from anywhere in India and book pujas at Shri Mahakal Dham, Amleshwar, online."],
     ],
     extraLd: [{
         "@type": "LocalBusiness", "@id": `${SITE}/astrologer-in-raipur#office`, name: "Jyotish Samadhan", description: "Vedic astrology office in Avanti Vihar, Raipur, where Pt. Priya Sharan Tripathi meets people in person.",
-        url: `${SITE}/astrologer-in-raipur`, telephone: "+91-771-4050500", image: `${SITE}/assets/logo.png`, hasMap: MAP,
+        url: `${SITE}/astrologer-in-raipur`, telephone: "+91-98933-63928", image: `${SITE}/assets/logo.png`, hasMap: MAP,
         address: { "@type": "PostalAddress", streetAddress: "In front of Akanksha School, St. Xavier's School Road, Avanti Vihar", addressLocality: "Raipur", addressRegion: "Chhattisgarh", postalCode: "492001", addressCountry: "IN" },
         geo: { "@type": "GeoCoordinates", latitude: 21.242438, longitude: 81.6751164 }, areaServed: { "@type": "City", name: "Raipur" },
         parentOrganization: { "@type": "Organization", name: "AstroShrine Private Limited", url: SITE }, employee: { "@type": "Person", name: "Pt. Priya Sharan Tripathi", alternateName: ["Pt. P. S. Tripathi", "पं. प्रियाशरण त्रिपाठी"], jobTitle: "Vedic astrologer" },
