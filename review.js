@@ -158,6 +158,7 @@
 .asr-orb img{position:relative;width:76px;height:76px;border-radius:50%;display:block;border:3px solid #0C2340;box-shadow:0 0 0 2px var(--g),0 0 34px rgba(245,197,66,.5)}
 .asr-h{font-size:20px;line-height:1.35;font-weight:700;color:#fff;text-wrap:balance}
 .asr-p{margin-top:6px;font-size:15px;color:rgba(255,255,255,.8);text-wrap:pretty}
+.asr-n{font-size:14px;color:#F5C542}
 .asr-s{display:flex;justify-content:center;gap:2px;margin:12px 0 6px}
 .asr-s button{width:54px;height:54px;padding:0;border:0;background:none;cursor:pointer;border-radius:14px;-webkit-tap-highlight-color:transparent;animation:asrStar .7s cubic-bezier(.34,1.56,.5,1) both;animation-delay:calc(.45s + var(--i)*80ms)}
 .asr-s svg{width:40px;height:40px;display:block;margin:auto;overflow:visible;transition:transform .35s cubic-bezier(.34,1.56,.5,1)}
@@ -212,7 +213,7 @@
         const title = t[why === "read" ? 0 : why === "app" ? 2 : 1];
         el.innerHTML = `<div class="asr-orb" aria-hidden="true">${rays}<img src="https://www.astroshrine.in/assets/logo-sun.jpg" alt="" width="76" height="76"></div>
 <div class="asr-c">${sky}<button type="button" class="asr-x" aria-label="${t[9]}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<div class="asr-in" aria-live="polite"><div class="asr-step"><p class="asr-h" id="asr-h">${title}</p><p class="asr-p" style="--d:1">${t[3]}</p></div>
+<div class="asr-in" aria-live="polite"><div class="asr-step"><p class="asr-h" id="asr-h">${title}</p><p class="asr-p" style="--d:1">${t[3]}</p>${likes ? `<p class="asr-p asr-n" style="--d:2">♥ ${likedText(l)}</p>` : ""}</div>
 <div class="asr-s" role="group" aria-label="${title}">${[1, 2, 3, 4, 5].map(n => `<button type="button" style="--i:${n - 1}" data-n="${n}" aria-label="${n}/5 ★"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR}"/></svg></button>`).join("")}</div>
 <div class="asr-foot"><button type="button" class="asr-l" data-no>${t[8]}</button></div></div></div>`;
         document.body.append(el);
@@ -296,6 +297,52 @@
             else { el.style.transition = "transform .3s"; el.style.transform = "none"; }
         });
     }
+
+    // ---------- how many people liked it ----------
+    // The number of people whose latest rating is 4 or 5 stars (rating_likes in Supabase). It is shown as that number,
+    // never as an average, because lower ratings are not in it. Under LIKES_MIN people nothing is shown.
+    const LIKES_MIN = 10, LIKES_API = "https://enyjwovvnsctgsxfigyo.supabase.co/rest/v1/rpc/rating_likes", LIKES_KEY = "sb_publishable_MlzpVxucvIBMmjY3eW9ssw_1KO9F_CZ";
+    const LIKED = {
+        en: "{n} people gave AstroShrine 4 or 5 stars", hi: "{n} लोगों ने AstroShrine को 4 या 5 स्टार दिए", mr: "{n} लोकांनी AstroShrine ला 4 किंवा 5 स्टार दिले",
+        gu: "{n} લોકોએ AstroShrine ને 4 કે 5 સ્ટાર આપ્યા", bn: "{n} জন AstroShrine-কে 4 বা 5 স্টার দিয়েছেন", pa: "{n} ਲੋਕਾਂ ਨੇ AstroShrine ਨੂੰ 4 ਜਾਂ 5 ਸਟਾਰ ਦਿੱਤੇ",
+        or: "{n} ଜଣ AstroShrine କୁ 4 କିମ୍ବା 5 ଷ୍ଟାର ଦେଇଛନ୍ତି", as: "{n} জনে AstroShrine-ক 4 বা 5 ষ্টাৰ দিছে", ta: "{n} பேர் AstroShrine-க்கு 4 அல்லது 5 நட்சத்திரம் கொடுத்துள்ளனர்",
+        te: "{n} మంది AstroShrine కు 4 లేదా 5 స్టార్లు ఇచ్చారు", kn: "{n} ಜನರು AstroShrine ಗೆ 4 ಅಥವಾ 5 ಸ್ಟಾರ್ ನೀಡಿದ್ದಾರೆ", ml: "{n} പേർ AstroShrine-ന് 4 അല്ലെങ്കിൽ 5 സ്റ്റാർ നൽകി",
+    };
+    let likes = 0;
+    const likedText = l => LIKED[l].replace("{n}", likes.toLocaleString("en-IN"));
+    const loadLikes = async () => {
+        // a sample number, only on a developer's own computer
+        if (location.hostname === "localhost") return +(new URLSearchParams(location.search).get("likes") || 0);
+        try {
+            const kept = JSON.parse(localStorage.getItem("as-likes") || "null");
+            if (kept && Date.now() - kept.at < 6 * 36e5) return kept.n;
+        } catch (e) {}
+        const r = await fetch(LIKES_API, { method: "POST", headers: { apikey: LIKES_KEY, Authorization: `Bearer ${LIKES_KEY}`, "Content-Type": "application/json" }, body: "{}" });
+        if (!r.ok) return 0;
+        const n = +(await r.json()) || 0;
+        try { localStorage.setItem("as-likes", JSON.stringify({ n, at: Date.now() })); } catch (e) {}
+        return n;
+    };
+    const showLikes = () => {
+        const home = document.querySelector(".testimonials .center-head"), related = document.querySelector("main.b-post .b-related, article .b-related");
+        if (APP || !(home || related)) return;
+        const st = document.createElement("style");
+        st.textContent = `.asl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;width:fit-content;max-width:100%;box-sizing:border-box;margin:24px auto;padding:12px 24px;border-radius:24px;background:#0C2340;color:#fff;font-size:16px;line-height:1.5;font-weight:600;text-align:center;text-wrap:balance}.asl span{display:inline-flex;gap:2px}.asl svg{width:20px;height:20px;fill:#F5C542}.center-head .asl{margin-bottom:0}@media (prefers-reduced-motion:no-preference){.asl.go svg{animation:aslPop .6s cubic-bezier(.34,1.56,.5,1) both;animation-delay:calc(var(--i)*90ms)}}@keyframes aslPop{from{opacity:0;transform:scale(.2) rotate(-60deg)}to{opacity:1;transform:none}}`;
+        document.head.append(st);
+        const el = document.createElement("p"), text = document.createElement("b");
+        el.className = "asl notranslate";
+        el.setAttribute("translate", "no");
+        el.innerHTML = `<span aria-hidden="true">${[0, 1, 2, 3, 4].map(i => `<svg viewBox="0 0 24 24" style="--i:${i}"><path d="${STAR}"/></svg>`).join("")}</span>`;
+        text.style.fontWeight = "inherit";
+        el.append(text);
+        const write = () => { const l = lang(); el.lang = l; text.textContent = likedText(l); };
+        write();
+        // the language can be changed on the page
+        new MutationObserver(write).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+        if (home) home.append(el); else related.before(el);
+        new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { el.classList.add("go"); o.disconnect(); } }, { threshold: .6 }).observe(el);
+    };
+    loadLikes().then(n => { if (n >= LIKES_MIN) { likes = n; showLikes(); } }).catch(() => {});
 
     newPage();
     if (force) setTimeout(() => open(force), 900);
