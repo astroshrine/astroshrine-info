@@ -2814,6 +2814,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.astroshrine.in/astrologer-in-raipur</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.astroshrine.in/panchang</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
@@ -2870,7 +2876,7 @@
   </url>
   <url>
     <loc>https://www.astroshrine.in/blog</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.astroshrine.in/blog"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://app.astroshrine.in/hi/blog"/>
@@ -3104,6 +3110,11 @@
   <url>
     <loc>https://www.astroshrine.in/blog/mesh-rashi-mein-surya</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.astroshrine.in/blog/sabse-achha-ratna-kaun-sa-hai</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
