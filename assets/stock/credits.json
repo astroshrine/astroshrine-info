@@ -6709,5 +6709,275 @@
     "source": "https://commons.wikimedia.org/wiki/File:Baliyendra_Pooja.jpg",
     "license": "CC BY-SA 4.0",
     "label": "पर्व गाइड"
+  },
+  "kollur-mookambika-mandir": {
+    "mode": "cover",
+    "credit": "Yogesa, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Mookambika_Temple,_Kollur.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "kukke-subramanya-mandir": {
+    "mode": "cover",
+    "credit": "karthick siva, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kukke_Subramanya.jpg",
+    "license": "CC BY 2.0"
+  },
+  "dharmasthala-manjunatha-mandir": {
+    "mode": "cover",
+    "credit": "Gopal Venkatesan from Cupertino, United States, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dharmasthala_Temple_Tower.jpg",
+    "license": "CC BY 2.0"
+  },
+  "sringeri-sharada-peeth": {
+    "mode": "cover",
+    "credit": "Calvinkrishy, CC BY-SA 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri.jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  "horanadu-annapoorneshwari-mandir": {
+    "mode": "cover",
+    "credit": "Hari K Patibanda, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Horanadu_Temple_Entrance_(32965363862).jpg",
+    "license": "CC BY 2.0"
+  },
+  "chottanikkara-bhagavathi-mandir": {
+    "mode": "cover",
+    "credit": "Vinayaraj, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chottanikkara_Bhagavathy_Temple_and_surroundings_(6).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "attukal-bhagavathi-mandir": {
+    "mode": "cover",
+    "credit": "Vijayakumarblathur, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Attukal_temple.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "vadakkunnathan-mandir-thrissur": {
+    "mode": "cover",
+    "credit": "Sidheeq, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vadakkunnathan_Temple_Thrissur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "kanaka-durga-mandir-vijayawada": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC BY 2.5, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanka_Durga_Temple.JPG",
+    "license": "CC BY 2.5"
+  },
+  "basar-saraswati-mandir": {
+    "mode": "cover",
+    "credit": "RameshSharma, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Basar_Temple_view_02.jpg",
+    "license": "CC BY 2.0"
+  },
+  "yadadri-mandir": {
+    "mode": "cover",
+    "credit": "Saket789, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Yadadri_Temple_on_the_hilltop.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "raja-shantanu": {
+    "mode": "cover",
+    "credit": "Bamapada Banerjee, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_scene_from_the_Mahabharata_of_the_presentation_by_Ganga_of_her_son_Devavrata_(the_future_Bhisma)_to_his_father,_Santanu..jpg",
+    "license": "Public domain"
+  },
+  "kripacharya": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kripa_(crop).jpg",
+    "license": "Public domain"
+  },
+  "jayadratha": {
+    "mode": "cover",
+    "credit": "SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Fight_between_Yudhishthira_and_Jayadrath,_6th_century_CE,_Ahichhatra,_Gupta_Period,_National_Museum,_New_Del.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "raja-parikshit": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_Parikshit_seated_in_front_of_Vishnu_-_Unknown,_Kashmir_School_-_Google_Cultural_Institute.jpg",
+    "license": "Public domain"
+  },
+  "bhishma-stuti": {
+    "mode": "cover",
+    "credit": "mughal painter, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhisma,_razmnama;_1598_mughal.jpg",
+    "license": "Public domain"
+  },
+  "raja-bhagirath": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gang%C4%81_and_the_river_Ganges_falling_from_heaven,_while_S_Wellcome_V0045134.jpg",
+    "license": "CC BY 4.0"
+  },
+  "satyaki": {
+    "mode": "cover",
+    "credit": "Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishna_as_Envoy,_by_Raja_Ravi_Varma.jpg",
+    "license": "Public domain"
+  },
+  "raja-janak": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Janaka,_king_of_Mithila_and_father_of_Sita.jpg",
+    "license": "Public domain"
+  },
+  "bali-vanar": {
+    "mode": "cover",
+    "credit": "Company School, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Vali,_the_Monkey_King_killed_by_R%C4%81ma..jpg",
+    "license": "Public domain"
+  },
+  "sampati": {
+    "mode": "cover",
+    "credit": "anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanuman_with_Jambavan_and_Angada_Meet_Sampati,_the_Elder_Brother_of_Jatayu_-_1700-1800.jpg",
+    "license": "Public domain"
+  },
+  "gopi-geet": {
+    "mode": "cover",
+    "credit": "Unknown artist, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Gopis_Search_For_Krishna.jpg",
+    "license": "Public domain"
+  },
+  "totakashtakam": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: नृसिंह मंदिर, जोशीमठ (ज्योतिर्मठ) · Rohanshah657, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_Narsingh_Temple_complex_in_Joshimath.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sanjay-mahabharat": {
+    "mode": "cover",
+    "credit": "Unknown artist, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhritarashtra_hearing_narratives_on_Kurukshetra_war_from_Sanjaya_Wellcome_L0030649_(cropped).jpg",
+    "license": "CC BY 4.0"
+  },
+  "mesh-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: राम-लक्ष्मण और हनुमान जी · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/688474",
+    "license": "Public domain"
+  },
+  "vrishabh-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: वृषभ राशि, मंडी चित्रकला · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2020.432",
+    "license": "CC0"
+  },
+  "mithun-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: बुध देव, मंडी चित्रकला · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2020.433",
+    "license": "CC0"
+  },
+  "kark-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: चंद्र देव का मंडल, नेपाल · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/38344",
+    "license": "Public domain"
+  },
+  "singh-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सूर्य देव की प्रतिमा · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1965.557",
+    "license": "CC0"
+  },
+  "kanya-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: महाभारत लिखते गणेश जी · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/849505",
+    "license": "Public domain"
+  },
+  "tula-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: माता लक्ष्मी · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/849502",
+    "license": "Public domain"
+  },
+  "vrishchik-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: माता जगद्धात्री, दुर्गा का रूप · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/849501",
+    "license": "Public domain"
+  },
+  "dhanu-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: गरुड़ पर विष्णु-लक्ष्मी · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1990.38",
+    "license": "CC0"
+  },
+  "makar-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सिंहासन पर भगवान शिव · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.113",
+    "license": "CC0"
+  },
+  "kumbh-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: नटराज शिव · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1930.331",
+    "license": "CC0"
+  },
+  "meen-rashi-mein-rahu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: मीन राशि, मंडी चित्रकला · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/75235",
+    "license": "Public domain"
+  },
+  "aparajita-stotram": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: माता दुर्गा, बंगाल का पुराना छापा चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/786763",
+    "license": "Public domain"
+  },
+  "saundarya-lahari": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: देवी कमला, बंगाल का पुराना छापा चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/688470",
+    "license": "Public domain"
+  },
+  "devi-aparadh-kshamapan-stotram": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: गणेश जी को गोद में लिए माता पार्वती · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.169",
+    "license": "CC0"
+  },
+  "shiv-sahasranama": {
+    "mode": "cover",
+    "credit": "वृक्ष के नीचे भगवान शिव · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1960.48",
+    "license": "CC0"
+  },
+  "santan-gopal-stotra": {
+    "mode": "cover",
+    "credit": "यशोदा मैया और बाल गोपाल · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/849507",
+    "license": "Public domain"
+  },
+  "hanumat-pancharatnam": {
+    "mode": "cover",
+    "credit": "संजीवनी पर्वत उठाए हनुमान जी · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/37960",
+    "license": "Public domain"
+  },
+  "kashi-panchakam": {
+    "mode": "cover",
+    "credit": "काशी विश्वनाथ रूप में भगवान शिव · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/722761",
+    "license": "Public domain"
+  },
+  "nal-neel": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: राम दरबार में वानर और भालू साथी · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.117",
+    "license": "CC0"
+  },
+  "barbarik": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: महाभारत युद्ध का पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2005.68",
+    "license": "CC0"
   }
 }
