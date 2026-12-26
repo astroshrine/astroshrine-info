@@ -97,9 +97,29 @@
             return b;
         })));
     };
-    const loadGT = () => {
+    // In English Google turns the kundli term "yoni" (one of the 8 koots, or a form of birth) into an anatomical word.
+    // Google needs the whole sentence to translate it well, so the word is put right after Google has written it.
+    const keepYoni = () => {
+        const WRONG = /\bvagina(s|l)?\b/gi;
+        const right = s => s.replace(WRONG, (_, end) => end && end.toLowerCase() === "s" ? "Yonis" : "Yoni");
+        const fix = node => {
+            if (node.nodeType === Node.TEXT_NODE) {
+                const s = right(node.data);
+                if (s !== node.data) node.data = s;
+            } else node.childNodes.forEach(fix);
+        };
+        const watch = el => new MutationObserver(list => list.forEach(m => {
+            if (m.type === "characterData") fix(m.target);
+            else m.addedNodes.forEach(fix);
+        })).observe(el, { childList: true, characterData: true, subtree: true });
+        watch(document.body);
+        const name = document.querySelector("title");
+        if (name) watch(name);
+    };
+    const loadGT = code => {
         gtLoaded = true;
         keepBrand();
+        if (code === "en") keepYoni();
         const style = document.createElement("style");
         style.textContent = ".goog-te-banner-frame,iframe.skiptranslate,#goog-gt-tt,.goog-te-balloon-frame,#gt-box{display:none!important}"
             + "body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}";
@@ -115,10 +135,10 @@
     };
     const googleTranslate = code => {
         const want = needsGT(code) ? `/${GT_SRC}/${code}` : "";
-        if (gtCookie() === want) { if (want && !gtLoaded) loadGT(); return; }
+        if (gtCookie() === want) { if (want && !gtLoaded) loadGT(code); return; }
         setGtCookie(want);
         if (gtLoaded || document.documentElement.classList.contains("translated-ltr")) location.reload();
-        else if (want) loadGT();
+        else if (want) loadGT(code);
     };
 
     menus.forEach(m => {
