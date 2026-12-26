@@ -28,7 +28,7 @@ export default ({ SITE, APP, btn, btnLight, btnOutline, cards, steps, prose, not
             ["phone-call", "Office phone", "98933 63928. Call first to fix a time, and ask about the fee before you book.", OFFICE, "Call the office"],
         ])),
         section("air-who", "Your astrologer", "Who is Pt. Priya Sharan Tripathi?", "", prose([
-            "Pt. Priya Sharan Tripathi, also known as Pt. P. S. Tripathi, is a fourth-generation Vedic astrologer from Chhattisgarh with more than 40 years of experience. He is the founder of AstroShrine, heads Shri Mahakal Dham in Amleshwar, and is founder and chief editor of <em>Future For You</em>, a Hindi astrology monthly published from Raipur since 2014.",
+            "Pt. Priya Sharan Tripathi, also known as Pt. P. S. Tripathi, is a third-generation Vedic astrologer from Chhattisgarh with more than 40 years of experience. He is the founder of AstroShrine, heads Shri Mahakal Dham in Amleshwar, and is founder and chief editor of <em>Future For You</em>, a Hindi astrology monthly published from Raipur since 2014.",
         ], [
             ["Where you may have seen or heard him", [
                 `<strong>Television:</strong> <em>Sitare Hamare</em> on IBC24, with episodes on ${a("https://www.youtube.com/watch?v=vdwzz9Uh_Ag", "facing misfortune")} and ${a("https://www.youtube.com/watch?v=eF8PXaz_f7g", "peace of mind")} on the channel's own YouTube page, along with Sahara Samay, Zee 24 Ghante Chhattisgarh and INH News.`,
