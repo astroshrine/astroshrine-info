@@ -70,7 +70,7 @@ const posts = slugs.map((slug, order) => {
 
 const postLinks = p => [
     [p.lang, `${SITE}/blog/${p.slug}`],
-    ...p.translations.map(l => [l, `${APP}/${l}/blog/${p.slug}`]),
+    ...p.translations.filter(l => !p.stale.includes(l)).map(l => [l, `${APP}/${l}/blog/${p.slug}`]),
     ["x-default", `${SITE}/blog/${p.slug}`],
 ];
 const indexLinks = [["en", `${SITE}/blog`], ...LANGS.map(l => [l, `${APP}/${l}/blog`]), ["x-default", `${SITE}/blog`]];
@@ -86,8 +86,6 @@ function setHreflang(file, links) {
     }
     writeFileSync(file, html);
 }
-setHreflang(join(BLOG, "index.html"), indexLinks);
-for (const p of posts) setHreflang(join(BLOG, `${p.slug}.html`), p.noindex ? [] : postLinks(p));
 
 // ---------- helpers for page text ----------
 const norm = s => s.replace(/\s+/g, " ").trim();
@@ -107,6 +105,23 @@ function writeJsonLike(file, data) {
     const out = JSON.stringify(data, null, indent) + "\n";
     writeFileSync(file, eolOf(raw) === "\r\n" ? out.replace(/\n/g, "\r\n") : out);
 }
+
+// ---------- translations of an older version of the post ----------
+// When a post is rewritten, its translation files still hold the old text, so its pages in other languages show the
+// article as written. The web app sends those pages here (its src/content/blog/translations.json), so they get no
+// hreflang links: a translation counts only when it has at least half of the article's paragraphs, headings and lists.
+const stale = [];
+for (const p of posts) {
+    const article = (read(join(BLOG, `${p.slug}.html`)).match(/<article[^>]*>([\s\S]*?)<\/article>/) || [, ""])[1];
+    const blocks = article.split(/(?=<(?:p|li|h\d|td|th)\b)/).map(text).filter(b => b.length > 25);
+    p.stale = p.translations.filter(l => {
+        const has = new Set(Object.keys(readJson(join(BLOG, "i18n", `${p.slug}.${l}.json`))).map(text));
+        return blocks.filter(b => has.has(b)).length < blocks.length / 2;
+    });
+    if (p.stale.length) stale.push(`${p.slug} (${p.stale.join(", ")})`);
+}
+setHreflang(join(BLOG, "index.html"), indexLinks);
+for (const p of posts) setHreflang(join(BLOG, `${p.slug}.html`), p.noindex ? [] : postLinks(p));
 
 // ---------- related posts at the end of each post ----------
 // Links each post to up to 4 others that share a tag with it (tools/blog-topics.json). Posts sharing more tags come
@@ -332,6 +347,7 @@ for (const p of posts) {
     if (desc.length > 160) warnings.push(`${p.slug}: description is ${desc.length} characters (160 at most)`);
     if (!desc) warnings.push(`${p.slug}: no meta description`);
 }
+for (const s of stale) warnings.push(`${s}: the translations are of an older version of the post; translate it again to get its hreflang links back`);
 for (const slug of noTopic) warnings.push(`${slug}: no topic in tools/blog-topics.json, so its related posts come from title words`);
 warnings.push(...redirectWarnings);
 
