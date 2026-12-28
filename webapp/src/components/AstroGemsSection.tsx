@@ -40,7 +40,7 @@ const text = defineMessages({
       gem: { title: "रत्न", detail: "लैब सर्टिफाइड रत्न", alt: "प्राकृतिक पुखराज रत्न" },
       rudraksha: { title: "रुद्राक्ष", detail: "1 से 14 मुखी, नेपाल", alt: "पंचमुखी रुद्राक्ष माला" },
       bracelet: { title: "ब्रेसलेट", detail: "राशि और क्रिस्टल ब्रेसलेट", alt: "टाइगर आई ब्रेसलेट" },
-      mala: { title: "करुंगली और माला", detail: "करुंगली, स्फटिक और तुलसी माला", alt: "रुद्राक्ष और करुंगली माला" },
+      mala: { title: "करुंगाली और माला", detail: "करुंगाली, स्फटिक और तुलसी माला", alt: "रुद्राक्ष और करुंगाली माला" },
     } satisfies Record<CategoryKey, Item & { alt: string }>,
     view: "देखें",
     newTab: "(AstroGems पर, नए टैब में खुलेगा)",
