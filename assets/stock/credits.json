@@ -7705,5 +7705,365 @@
     "credit": "प्रतीक चित्र: शिव जी, माँ पार्वती और श्री गणेश · The Metropolitan Museum of Art, Public domain",
     "source": "https://www.metmuseum.org/art/collection/search/849522",
     "license": "Public domain"
+  },
+  "vyapar-safalta-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: श्री गणेश की पत्थर की मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/38404",
+    "license": "Public domain"
+  },
+  "ketu-yantra-kya-hai": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: केतु ग्रह की मूर्ति, नवग्रह मंडप, शनि शिंगणापुर · K.Venkataramana, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ketu_graha_at_navagraha_mandapam,_Shani_Shingnapur.jpg",
+    "license": "CC0"
+  },
+  "panchmukhi-hanuman-yantra": {
+    "mode": "cover",
+    "credit": "पंचमुखी हनुमान मंदिर, काठमांडू, नेपाल · Megh shakya, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Panchamukhi_Hanuman.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "sharab-ki-lat-chhudane-ka-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: श्री हनुमान जी, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1980.217",
+    "license": "CC0"
+  },
+  "saraswati-bisa-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: वीणा लिए माँ सरस्वती, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.150.b",
+    "license": "CC0"
+  },
+  "kala-jadu-nivaran-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: अंधेरे में जलता दीया · Lalturadipur, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Burning_Diya.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "navdurga-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: माँ दुर्गा का यंत्र · Hasanthi, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Durga_Yantra.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "rin-nivaran-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: ऋषि भरद्वाज के आश्रम में श्रीराम, माँ सीता और लक्ष्मण, पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.129",
+    "license": "CC0"
+  },
+  "dakshinamurti-yantra": {
+    "mode": "cover",
+    "credit": "भगवान दक्षिणामूर्ति की मूर्ति, तमिलनाडु · Daderot, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiva_Dakshinamurti,_India,_Tamil_Nadu,_1100s_AD,_granite_-_Arthur_M._Sackler_Gallery_-_DSC05253.jpg",
+    "license": "Public domain"
+  },
+  "vivah-prapti-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: राजमहल में श्रीराम और माँ सीता, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.156.a",
+    "license": "CC0"
+  },
+  "mahishasurmardini-yantra": {
+    "mode": "cover",
+    "credit": "महिषासुर मर्दिनी माँ दुर्गा, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.103",
+    "license": "CC0"
+  },
+  "swarnakarshan-bhairav-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: भैरव देव का सुनहरा मुखौटा, नेपाल · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/78187",
+    "license": "Public domain"
+  },
+  "dhan-hani-nivaran-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: भगवान विष्णु और माँ लक्ष्मी, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.132",
+    "license": "CC0"
+  },
+  "ram-raksha-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: राम पंचायतन, पुराना छापा चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/688472",
+    "license": "Public domain"
+  },
+  "ardhanarishwar-yantra": {
+    "mode": "cover",
+    "credit": "भगवान अर्धनारीश्वर की मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/39153",
+    "license": "Public domain"
+  },
+  "bhagyoday-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सूर्य देव वाला पुराना स्वर्ण आभूषण · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1915.337",
+    "license": "CC0"
+  },
+  "dhumrapan-mukti-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: शिव जी और नंदी, मिथिला चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2005.87",
+    "license": "CC0"
+  },
+  "matsya-yantra": {
+    "mode": "cover",
+    "credit": "भगवान विष्णु का मत्स्य अवतार, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.102",
+    "license": "CC0"
+  },
+  "kurma-yantra": {
+    "mode": "cover",
+    "credit": "भगवान विष्णु का कूर्म अवतार, कांस्य मूर्ति (1801) · SpeakingArch, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurma,_the_Tortoise_avatar,_bronze,_Gujarat_or_Bombay,_dated_1801_CE,_Ashmolean_Museum,_Oxford.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "varaha-yantra": {
+    "mode": "cover",
+    "credit": "भगवान विष्णु का वराह अवतार, वेंकटेश्वर मंदिर, गुंटूर · iMahesh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Varaha_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vishnu-yantra": {
+    "mode": "cover",
+    "credit": "सिंहासन पर भगवान विष्णु · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/924662",
+    "license": "Public domain"
+  },
+  "narayan-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: कमल पर भगवान विष्णु और माँ लक्ष्मी, कांगड़ा चित्र · anonymous, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:India,_Pahari_Hills,_Kangra_school,_19th_century_-_Vishnu_and_Lakshmi_Seated_on_a_Lotus_Blossum_-_1997.118_-_Cleveland_Museum_of_Art.tif",
+    "license": "CC0"
+  },
+  "lakshmi-narayan-yantra": {
+    "mode": "cover",
+    "credit": "कमल पर लक्ष्मी नारायण, पुराना चित्र · thesandiegomuseumofartcollection, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshminarayan-_Vishnu_and_Lakshmi_seated_on_a_lotus_(6124583297).jpg",
+    "license": "Public domain"
+  },
+  "krishna-yantra": {
+    "mode": "cover",
+    "credit": "राजगोपाल रूप में श्रीकृष्ण, पुराना चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/858237",
+    "license": "Public domain"
+  },
+  "gopal-yantra": {
+    "mode": "cover",
+    "credit": "गायों को बुलाते श्रीकृष्ण, पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1989.339",
+    "license": "CC0"
+  },
+  "balaji-yantra": {
+    "mode": "cover",
+    "credit": "भगवान वेंकटेश्वर, तिरुपति बालाजी, पुराना चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/858236",
+    "license": "Public domain"
+  },
+  "ram-yantra": {
+    "mode": "cover",
+    "credit": "वन में श्रीराम, माँ सीता और लक्ष्मण, पहाड़ी चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1989.332",
+    "license": "CC0"
+  },
+  "sudarshan-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सुदर्शन चक्र का चिह्न, अष्टलक्ष्मी मंदिर · Rajasekhar1961, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chakra_at_Ashta_Laxmi_Devalayam_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "hayagriva-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: लक्ष्मी हयग्रीव, श्री कृष्णन मंदिर, सिंगापुर · Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Rochor,_Świątynia_Sri_Krishnan_(30).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dakshinamurti-shiv-yantra": {
+    "mode": "cover",
+    "credit": "भगवान दक्षिणामूर्ति की पूजित मूर्ति · Sricharan, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhakshinamoorthy.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "rudra-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: भगवान शिव महादेव की मूर्ति · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1989.369",
+    "license": "CC0"
+  },
+  "shiv-yantra": {
+    "mode": "cover",
+    "credit": "शिवलिंग में प्रकट शिव जी, लिंगोद्भव मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/38137",
+    "license": "Public domain"
+  },
+  "kaal-bhairav-yantra-puja-vidhi": {
+    "mode": "cover",
+    "credit": "काल भैरव मंदिर, उज्जैन · LRBurdak, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalabhairava_Temple_Ujjain.JPG",
+    "license": "CC BY-SA 4.0"
+  },
+  "pratyangira-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: देवी हवन की अग्नि · Devi bhakta, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Devi_homam.jpg",
+    "license": "Public domain"
+  },
+  "kamakhya-yantra": {
+    "mode": "cover",
+    "credit": "माँ कामाख्या मंदिर, गुवाहाटी · নয়ন জ্যোতি নাথ, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamakhya_ghy.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chamunda-yantra": {
+    "mode": "cover",
+    "credit": "चामुंडा देवी मंदिर, चंबा, हिमाचल प्रदेश · Ms Sarah Welch, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:0051723_Chamunda_Devi_temple,_Chamba,_Himachal_Pradesh_007.jpg",
+    "license": "CC0"
+  },
+  "shulini-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: असुर से युद्ध करतीं माँ दुर्गा, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.157.b",
+    "license": "CC0"
+  },
+  "bhuvaneshwari-yantra": {
+    "mode": "cover",
+    "credit": "माँ भुवनेश्वरी, पुराना छापा चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/849497",
+    "license": "Public domain"
+  },
+  "tara-yantra": {
+    "mode": "cover",
+    "credit": "तारा यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tara_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "chhinnamasta-yantra": {
+    "mode": "cover",
+    "credit": "छिन्नमस्ता यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinnamasta_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "matangi-yantra": {
+    "mode": "cover",
+    "credit": "मातंगी यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Matangi_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "kamlatmika-yantra": {
+    "mode": "cover",
+    "credit": "कमला यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamala_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "tripura-bhairavi-yantra": {
+    "mode": "cover",
+    "credit": "त्रिपुर भैरवी यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripura-bhairavi_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "rajarajeshwari-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: त्रिपुरसुंदरी यंत्र · HST108, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripura-sundari_yantra_color.jpg",
+    "license": "Public domain"
+  },
+  "tripura-sundari-yantra": {
+    "mode": "cover",
+    "credit": "त्रिपुर सुंदरी मंदिर, उदयपुर, त्रिपुरा · ARKA SENGUPTA, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tripureswari_temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "navchandi-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: हवन कुंड की अग्नि · Sush Motwani, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Havan_kund_(_Fire_pit_).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "lakshmi-ganesh-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: दिवाली पूजा में लक्ष्मी गणेश की मूर्तियाँ · Suyash Dwivedi, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Diwali_Ganesh_Laxmi_Puja_001.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahalakshmi-bisa-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: माँ महालक्ष्मी और हाथी, पुराना छापा चित्र · Raja Ravi Varma, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Maha_Laxmi_oleograph.jpg",
+    "license": "Public domain"
+  },
+  "dhan-varsha-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: कलश लिए माँ लक्ष्मी की रंगोली · V.narsikar, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GoddessMahalaxmiRangoli.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "vyapar-vriddhi-yantra-dukaan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: श्री गणेश, पुराना लोक चित्र · Benjamín Preciado, El Colegio de México, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganesh01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "dhan-akarshan-yantra-kaun-sa-chunen": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: मेरु आकार का श्री यंत्र · Unknown author, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:ACM-Shri_yantra-03726.jpg",
+    "license": "CC0"
+  },
+  "daridrata-nashak-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: यात्रा करता शिव परिवार, पुराना चित्र · anonymous, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Shiva,_Parvati,_Kartiklyya_and_Ganesha_Traveling_-_1935-15.6_-_Albright–Knox_Art_Gallery.tiff",
+    "license": "Public domain"
+  },
+  "saraswati-bisa-yantra-pariksha": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सरस्वती पूजा में माँ सरस्वती के सामने जलता दीपक · Amandeepkumarr, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Saraswati_ji.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "buddhi-vriddhi-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: श्री गणेश, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.166",
+    "license": "CC0"
+  },
+  "vishnu-sahasranama-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: भगवान विष्णु का त्रिविक्रम रूप, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.165",
+    "license": "CC0"
+  },
+  "garuda-yantra": {
+    "mode": "cover",
+    "credit": "गरुड़ देव, पुराना चित्र · Rijksmuseum, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Garuda_(dromenboek),_RP-T-1993-489.jpg",
+    "license": "CC0"
+  },
+  "brahma-yantra": {
+    "mode": "cover",
+    "credit": "ब्रह्मा जी का मंदिर, पुष्कर, राजस्थान · Rashmi.parab, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Brahma_Temple_at_Pushkar,_Rajasthan.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "vidya-prapti-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: सरस्वती पूजा में वीणा लिए माँ सरस्वती · Rishav2014, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:BRKM_02022025_12.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "mahatripura-sundari-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: तांबे का पुराना श्री यंत्र · Wellcome Collection, CC BY 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Copper_yantra_meditation_plaque,_India,_1801-1900_Wellcome_L0058515.jpg",
+    "license": "CC BY 4.0"
+  },
+  "sukh-samriddhi-yantra": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: लक्ष्मी पूजा में माँ लक्ष्मी की मूर्ति · Nilotpal Hazarika123, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_Lakshmi_Puja.jpg",
+    "license": "CC BY-SA 4.0"
   }
 }
