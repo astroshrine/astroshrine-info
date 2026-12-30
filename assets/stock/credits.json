@@ -10741,5 +10741,329 @@
     "credit": "प्रतीक चित्र: हरिहर, आधे विष्णु और आधे शिव, कालीघाट चित्र · Cleveland Museum of Art, CC0",
     "source": "https://clevelandart.org/art/2003.100.a",
     "license": "CC0"
+  },
+  "bav-karan": {
+    "mode": "cover",
+    "credit": "ऐरावत हाथी पर इंद्र देव, भागवत पुराण का चित्र, 1680-1700 · San Diego Museum of Art, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Indra_on_his_elephant,_attacked_by_demons_(6124554217).jpg",
+    "license": "Public domain"
+  },
+  "balav-karan": {
+    "mode": "cover",
+    "credit": "ब्रह्मा जी, केशव मंदिर, सोमनाथपुर, कर्नाटक · Hemanth M Y, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brahma_(creator)_in_relief_at_Keshava_temple_in_Somanathapura.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "kaulav-karan": {
+    "mode": "cover",
+    "credit": "हाथी पर सवार भगवान वराह, पुराना लघु चित्र · Rijksmuseum, CC0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Varaha_(Vishnu_als_everzwijn)_rijdend_op_een_olifant,_AK-MAK-1535.jpg",
+    "license": "CC0"
+  },
+  "taitil-karan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: गर्दभ पर विराजमान माता शीतला, लोक कला, कोलकाता · Jonoikobangali, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shitala_25_Palli_Arnab_Dutta_2010.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "gar-karan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: गजलक्ष्मी, हाथियों से अभिषेक, लगभग 1920 का चित्र · San Diego Museum of Art, Public domain, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaja-Lakshmi_(Lakshmi_lustrated_by_elephants)_(6125109088).jpg",
+    "license": "Public domain"
+  },
+  "vanij-karan": {
+    "mode": "cover",
+    "credit": "माता लक्ष्मी की पूजा प्रतिमा, बागबाज़ार, कोलकाता · Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakshmi_-_Baghbazar_Sarbojanin_Durgotsav_-_Nivedita_Park_-_Kolkata_2014-10-03_9268.JPG",
+    "license": "CC BY 3.0"
+  },
+  "shakuni-karan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: हाथ जोड़े पक्षीराज गरुड़, मंदिर का द्वार, नवद्वीप · বাক্যবাগীশ, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Garuda_(Garur_Pakhi)_in_the_entrance_side_of_Kanai_Bolai_temple,_Nabadwip_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "chatushpad-karan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: शिव मंदिर में नंदी की पत्थर की मूर्ति · Saranginotes, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Meditative_nandi.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "naag-karan": {
+    "mode": "cover",
+    "credit": "पूजा के लिए स्थापित नागदेवता की पत्थर की मूर्तियाँ · Natesh Ramasamy from Bangalore, India, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nagaraja_-_Hindu_Deity_-_India.jpg",
+    "license": "CC BY 2.0"
+  },
+  "kinstughna-karan": {
+    "mode": "cover",
+    "credit": "वायु देव की पत्थर की मूर्ति, जगत, राजस्थान · Michael Gunther, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jagat_21-57.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "ya-kundendu-tushara-hara-dhavala": {
+    "mode": "cover",
+    "credit": "वीणा और हंस के साथ माँ सरस्वती की पूजा प्रतिमा, हावड़ा · Biswarup Ganguly, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Saraswati_-_Dinanta_Ashar_-_Howrah_2014-10-03_9398.JPG",
+    "license": "CC BY 3.0"
+  },
+  "manojavam-marutatulyavegam": {
+    "mode": "cover",
+    "credit": "छलाँग लगाते वीर हनुमान जी, काँसे की प्राचीन मूर्ति · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1991.169",
+    "license": "CC0"
+  },
+  "atulit-bal-dhamam": {
+    "mode": "cover",
+    "credit": "पर्वत उठाने की मुद्रा में हनुमान जी, काँसे की प्राचीन मूर्ति · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1987.43",
+    "license": "CC0"
+  },
+  "gajananam-bhutaganadi-sevitam": {
+    "mode": "cover",
+    "credit": "चतुर्भुज गणेश जी की बैठी हुई धातु मूर्ति, दक्षिण भारत · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/39333",
+    "license": "Public domain"
+  },
+  "vasudeva-sutam-devam": {
+    "mode": "cover",
+    "credit": "नन्हे कृष्ण को गोद में लेकर गोकुल जाते वसुदेव जी, कालीघाट चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.100.b",
+    "license": "CC0"
+  },
+  "krishnaya-vasudevaya": {
+    "mode": "cover",
+    "credit": "कालिय नाग पर नृत्य करते श्रीकृष्ण, पुराना भारतीय चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/909649",
+    "license": "Public domain"
+  },
+  "neelambuja-shyamal": {
+    "mode": "cover",
+    "credit": "चाँदनी रात में पर्वत पर बैठे श्यामवर्ण श्रीराम और लक्ष्मण, पहाड़ी चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/53684",
+    "license": "Public domain"
+  },
+  "mookam-karoti-vachalam": {
+    "mode": "cover",
+    "credit": "महल की छत पर विराजमान माधव श्रीकृष्ण, हाथ में फूल, पुराना भारतीय चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.184",
+    "license": "CC0"
+  },
+  "apavitrah-pavitro-va": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: आसन पर विराजमान भगवान विष्णु, धातु की प्राचीन मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/39324",
+    "license": "Public domain"
+  },
+  "avahanam-na-janami": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: पूजा में बैठे रीवा के महाराजा, 1886 की तस्वीर · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2016.266.21",
+    "license": "CC0"
+  },
+  "yani-kani-cha-papani": {
+    "mode": "cover",
+    "credit": "पुरी के जगन्नाथ मंदिर में पूजा और मंदिर परिसर, पुराना पट्टचित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/823585",
+    "license": "Public domain"
+  },
+  "om-sarvesham-svastir-bhavatu": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: तपोवन में ध्यान करते तपस्वी, पास शांत बैठे पशु-पक्षी, पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1989.341",
+    "license": "CC0"
+  },
+  "sapne-mein-aam-phal-dekhna": {
+    "mode": "cover",
+    "credit": "आम के आकार की रत्न जड़ी पुरानी शीशी, मुग़ल काल · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/453341",
+    "license": "Public domain"
+  },
+  "sapne-mein-anda-dekhna": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: फलदार डाल पर बैठा हुदहुद पक्षी, पुराना भारतीय चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1990.67",
+    "license": "CC0"
+  },
+  "sapne-mein-ghadi-dekhna": {
+    "mode": "cover",
+    "credit": "धूपघड़ी वाली पुरानी सुनहरी जेब घड़ी, लगभग 1605 · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/194191",
+    "license": "Public domain"
+  },
+  "sapne-mein-kitab-dekhna": {
+    "mode": "cover",
+    "credit": "रामायण की पुरानी हस्तलिखित पोथी का पन्ना · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1933.492",
+    "license": "CC0"
+  },
+  "sapne-mein-aaina-dekhna": {
+    "mode": "cover",
+    "credit": "फूलों की जड़ाई वाला पुराना भारतीय आईना (पीछे का भाग) · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1989.350",
+    "license": "CC0"
+  },
+  "sapne-mein-hawai-jahaz-dekhna": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: आकाश में उड़ने वाले गरुड़ पर भगवान विष्णु, प्राचीन मूर्ति · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1972.163",
+    "license": "CC0"
+  },
+  "sapne-mein-samudra-dekhna": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: लहराता समुद्र, रामायण का पुराना पहाड़ी चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/37954",
+    "license": "Public domain"
+  },
+  "sapne-mein-pul-dekhna": {
+    "mode": "cover",
+    "credit": "श्रीनगर (कश्मीर) का पुराना पुल, 1864 की तस्वीर · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1994.185",
+    "license": "CC0"
+  },
+  "sapne-mein-barf-dekhna": {
+    "mode": "cover",
+    "credit": "दार्जिलिंग से दिखता बर्फ़ से ढका कंचनजंगा, 1890 का चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.216",
+    "license": "CC0"
+  },
+  "sapne-mein-ganga-dekhna": {
+    "mode": "cover",
+    "credit": "काशी में गंगा किनारे घाट और मंदिर, 1860 के दशक की तस्वीर · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2022.58.36",
+    "license": "CC0"
+  },
+  "sapne-mein-trishul-dekhna": {
+    "mode": "cover",
+    "credit": "त्रिशूल और शस्त्र लिए माँ दुर्गा, लगभग 1875 का बंगाल का छापा चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/786759",
+    "license": "Public domain"
+  },
+  "sapne-mein-shankh-dekhna": {
+    "mode": "cover",
+    "credit": "विष्णु पूजा से जुड़ा नक्काशीदार सफेद शंख, लगभग 11वीं सदी · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/38132",
+    "license": "Public domain"
+  },
+  "anna-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: जगन्नाथ, सुभद्रा और बलराम, जिनका महाप्रसाद प्रसिद्ध है · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1973.102.b",
+    "license": "CC0"
+  },
+  "jal-daan": {
+    "mode": "cover",
+    "credit": "पूजा में जल अर्पित करने का पुराना पात्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/39452",
+    "license": "Public domain"
+  },
+  "vastra-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: कपड़ा रंगता कारीगर, पुराना भारतीय चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1992.142",
+    "license": "CC0"
+  },
+  "til-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: यज्ञ में वामन को दान देते राजा बलि, पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2009.315",
+    "license": "CC0"
+  },
+  "deep-daan": {
+    "mode": "cover",
+    "credit": "हाथ में दीप लिए भक्त, नेपाल की 1698 की मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/749161",
+    "license": "Public domain"
+  },
+  "vidya-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: भक्तों को ज्ञान देते जैन गुरु, पुराना चित्र · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2018.171",
+    "license": "CC0"
+  },
+  "kambal-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: कश्मीर की पुरानी ऊनी शाल · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/1961.452",
+    "license": "CC0"
+  },
+  "chhata-chappal-daan": {
+    "mode": "cover",
+    "credit": "छाता लिए वामन और राजा बलि, दोनों के पैरों में चप्पल, पुराना चित्र · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/712987",
+    "license": "Public domain"
+  },
+  "gupt-daan": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: धन के देवता कुबेर, पत्थर की प्राचीन मूर्ति · The Metropolitan Museum of Art, Public domain",
+    "source": "https://www.metmuseum.org/art/collection/search/38387",
+    "license": "Public domain"
+  },
+  "tula-daan": {
+    "mode": "cover",
+    "credit": "तराजू पर तौले जाते श्रीकृष्ण, कालीघाट के पुराने छापे का दृश्य · Cleveland Museum of Art, CC0",
+    "source": "https://clevelandart.org/art/2003.107.b",
+    "license": "CC0"
+  },
+  "baba-ramdevji": {
+    "mode": "cover",
+    "credit": "बाबा रामदेवजी (रामसा पीर) की सजी हुई मूर्ति, साथ में उनका घोड़ा · Impact Designing Studio, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ramdev_Pir_3.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "gogaji": {
+    "mode": "cover",
+    "credit": "गोगाजी की समाधि, गोगामेड़ी मंदिर, राजस्थान · Ishant9, CC BY 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Gogaji_Samadhi_at_Gogamedi_temple.jpg",
+    "license": "CC BY 3.0"
+  },
+  "tejaji": {
+    "mode": "cover",
+    "credit": "सर्प और घोड़े के साथ वीर तेजाजी की मूर्ति, डिग्गी, राजस्थान · Ashok Todawata, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Tejaji.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "pabuji": {
+    "mode": "cover",
+    "credit": "पाबूजी की फड़ का एक भाग, राष्ट्रीय संग्रहालय, नई दिल्ली · Nomu420, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pabuji_ka_phad_03.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "devnarayan-ji": {
+    "mode": "cover",
+    "credit": "भगवान देवनारायण को समर्पित सवाईभोज मंदिर, आसींद, राजस्थान · राजकुमार, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Swaibhoj_temple.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "jhulelal": {
+    "mode": "cover",
+    "credit": "मछली और कमल पर विराजमान भगवान झूलेलाल की मूर्ति · Coolross (talk), CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jhulelal_hindu_deity.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "khodiyar-mata": {
+    "mode": "cover",
+    "credit": "खोडियार माता की सजी हुई मूर्ति · Thevijaysinh, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Khodiyarma.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "golu-devta": {
+    "mode": "cover",
+    "credit": "सफेद घोड़े पर गोलू देवता की मूर्ति, कुमौड़, पिथौरागढ़ · Manoj.singh.mahar, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Golu_Devta_,Kumour,_Pithoragarh._Photo_by_Pankaj_Chauhan.JPG",
+    "license": "CC BY-SA 3.0"
+  },
+  "nanda-devi": {
+    "mode": "cover",
+    "credit": "नंदा देवी मंदिर, अल्मोड़ा, उत्तराखंड · Harshit SR, CC BY-SA 4.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanda_Devi_Temple,_Almora.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "harbuji-mehaji": {
+    "mode": "cover",
+    "credit": "प्रतीक चित्र: मंडोर, जोधपुर की मूर्तियों वाली पुरानी दीर्घा · Vu2sga, CC BY-SA 3.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandore,_Cenotaphs.JPG",
+    "license": "CC BY-SA 3.0"
   }
 }
