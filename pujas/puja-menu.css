@@ -59,7 +59,7 @@
     html[data-lang-fixed]:is([lang=ml],[lang=ta]) .navbar{position:relative}
     html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-toggle{display:block;order:3;margin-left:6px}
 }
-@media (min-width:961px) and (max-width:1720px){
+@media (min-width:961px) and (max-width:2400px){
     html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:2px;padding:10px;
         background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);border-radius:20px;max-height:calc(100vh - 96px);overflow-y:auto}
     html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links.open{display:flex}
@@ -68,7 +68,7 @@
     html[data-lang-fixed]:is([lang=kn],[lang=te]) .navbar{position:relative}
     html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-toggle{display:block;order:3;margin-left:6px}
 }
-@media (min-width:961px) and (max-width:1180px){
+@media (min-width:961px) and (max-width:1640px){
     html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:2px;padding:10px;
         background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);border-radius:20px;max-height:calc(100vh - 96px);overflow-y:auto}
     html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links.open{display:flex}
@@ -80,3 +80,12 @@
 
 /* long words of some languages: a button breaks its line instead of running off a phone screen */
 @media (max-width:480px){html.is-hi .section-head h2{overflow-wrap:anywhere}html.is-hi .btn{max-width:100%;white-space:normal;text-align:center}}
+
+/* room for "Kundli" in the header, so it stays on one line and the login button on the screen */
+@media (min-width:961px){ .navbar .nav-cta a.btn-gold{white-space:nowrap} }
+@media (min-width:1761px){ .navbar .nav-links>li>a{padding:7px 11px} }
+@media (min-width:961px) and (max-width:1760px){ .navbar .logo small{display:none} }
+@media (min-width:1281px) and (max-width:1600px){ .navbar .nav-links>li>a{padding:6px 5.5px} }
+@media (min-width:961px) and (max-width:1280px){ .navbar .logo>span:not(.logo-img){display:none} }
+@media (min-width:961px) and (max-width:1060px){ .navbar .nav-links>li>a{padding:6px 3px;font-size:12.5px} .navbar .nav-cta a.btn-gold{padding-inline:10px} }
+@media (min-width:961px) and (max-width:1000px){ .navbar .nav-links>li>a{padding:6px 2px} }

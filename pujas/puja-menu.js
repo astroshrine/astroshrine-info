@@ -6,6 +6,23 @@
 (() => {
     const items = [...document.querySelectorAll("li[data-puja-menu]")];
     if (!items.length) return;
+
+    // "Kundli" after Rashifal, on every page with this header: /kundli is the kundli website (tools/server.mjs).
+    const KUNDALI = { en: "Kundli", hi: "कुंडली", mr: "कुंडली", ne: "कुण्डली", sa: "कुण्डली", bn: "কুণ্ডলী", as: "কুণ্ডলী", gu: "કુંડળી",
+        pa: "ਕੁੰਡਲੀ", or: "କୁଣ୍ଡଳୀ", ta: "ஜாதகம்", te: "కుండలి", kn: "ಕುಂಡಲಿ", ml: "ജാതകം", ur: "کنڈلی" };
+    const kundali = items.map(item => {
+        const after = [...item.parentElement.children].find(li => /\/rashifal$/.test(li.querySelector("a")?.getAttribute("href") || "")) || item;
+        const li = document.createElement("li"), a = document.createElement("a");
+        li.setAttribute("data-no-i18n", "");
+        a.href = "/kundli"; a.target = "_blank"; a.rel = "noopener";
+        li.append(a);
+        after.after(li);
+        return a;
+    });
+    const nameKundali = () => kundali.forEach(a => { a.textContent = KUNDALI[document.documentElement.lang] || KUNDALI.en; });
+    nameKundali();
+    new MutationObserver(nameKundali).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
     const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").replace(/^\/[a-z]{2}(?=\/pujas(\/|$))/, "");   // without the language
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");

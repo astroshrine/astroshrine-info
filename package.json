@@ -4,7 +4,7 @@
   "description": "AstroShrine marketing and legal website",
   "private": true,
   "scripts": {
-    "start": "serve . -l ${PORT:-3000} --no-clipboard",
+    "start": "node tools/server.mjs",
     "dev": "node tools/dev-api-proxy.mjs & serve . -l 3000 --no-clipboard",
     "posters": "node tools/make-posters.mjs",
     "seo:check": "node tools/seo-check.mjs",
