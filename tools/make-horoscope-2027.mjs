@@ -7,6 +7,7 @@
 // Header and footer are copied from panchang.html. Adds the 12 pages to sitemap.xml. Running it twice changes nothing.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { LANG_CODES, kindPath } from "./rashifal-shell.mjs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
@@ -76,9 +77,11 @@ let sitemap = readFileSync(sitemapFile, "utf8");
 mkdirSync(join(ROOT, DIR.slice(1)), { recursive: true });
 
 // The page shell (head, header, hero, footer), written to <PATH>.html and listed in the sitemap.
+// the same sign's 2027 page in the other languages (make-rashifal-periods.mjs); topic pages are in Hindi only
+const alternates = path => { const slug = path.split("/").pop(); return !EN.includes(slug) ? "" : [...LANG_CODES.map(c => [c, c]), ["x-default", "en"]].map(([tag, c]) => `<link rel="alternate" hreflang="${tag}" href="${SITE}${kindPath(c, "2027", slug)}">`).join("\n    "); };
 function writePage({ PATH, title, description, H1, kicker, buttons, jsonld, body, source }) {
     const html = `<!DOCTYPE html>
-<html lang="hi" data-default-lang="hi">
+<html lang="hi"${alternates(PATH) && " data-lang-pages"} data-default-lang="hi">
 <head>
     ${HEAD_TOP}
     <title>${esc(title)}</title>
@@ -87,6 +90,7 @@ function writePage({ PATH, title, description, H1, kicker, buttons, jsonld, body
     <meta name="description" content="${esc(description)}">
     <meta name="author" content="${AUTHOR.name}">
     <link rel="canonical" href="${SITE}${PATH}">
+    ${alternates(PATH)}
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:locale" content="hi_IN">

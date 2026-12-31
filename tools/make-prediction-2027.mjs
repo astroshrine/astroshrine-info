@@ -9,6 +9,7 @@
 // changes nothing. Nothing here is a certain prediction: astrology is traditional interpretation.
 
 import { readFileSync, writeFileSync } from "node:fs";
+import { LANG_CODES, kindPath } from "./rashifal-shell.mjs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
@@ -246,7 +247,7 @@ const jsonld = { "@context": "https://schema.org", "@graph": [
 ] };
 
 const html = `<!DOCTYPE html>
-<html lang="hi" data-default-lang="hi">
+<html lang="hi" data-lang-pages data-default-lang="hi">
 <head>
     ${HEAD_TOP}
     <title>${esc(TITLE)}</title>
@@ -256,6 +257,8 @@ const html = `<!DOCTYPE html>
     <meta name="keywords" content="${esc(KEYWORDS.join(", "))}">
     <meta name="author" content="${AUTHOR.name}">
     <link rel="canonical" href="${SITE}${PATH}">
+    ${LANG_CODES.map(c => `<link rel="alternate" hreflang="${c}" href="${SITE}${kindPath(c, "2027")}">`).join("\n    ")}
+    <link rel="alternate" hreflang="x-default" href="${SITE}${kindPath("en", "2027")}">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:locale" content="hi_IN">

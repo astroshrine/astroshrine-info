@@ -1,4 +1,4 @@
-// Writes the day's readings into the Horoscope (English) and Rashifal (Hindi) pages themselves, so the HTML that search
+// Writes the day's readings into the Horoscope (English), Rashifal (Hindi) and /<code>/rashifal pages themselves, so the HTML that search
 // engines fetch carries the date and every sign's prediction, not empty boxes. rashifal/rashifal.js still refreshes the
 // same boxes in the browser, so a visitor after midnight IST sees the new day even before this runs again.
 //
@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { SIGNS_EN, TRANSLATED, fields, firstSentence as first, pretty as prettyIn, readingOf, translate } from "../rashifal/fields.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const API = "https://app-backend-production-a782.up.railway.app/v1/horoscope/daily";
@@ -28,7 +29,7 @@ async function readings(lang, ymd) {
     const r = await fetch(`${API}?lang=${lang}&date=${ymd}`);
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const d = await r.json();
-    if (d.date !== ymd || !d.horoscopes?.length) throw new Error(`no readings for ${ymd}`);
+    if (d.date !== ymd || d.language !== lang || !d.horoscopes?.length) throw new Error(`no readings for ${ymd}`);
     return d;
 }
 
@@ -78,17 +79,42 @@ function fillPage(file, lang, data, dayKey) {
     return html !== before;
 }
 
+// a page in one of the other languages: every box from rashifal/fields.mjs
+function fillLangPage(file, pack, data, dayKey) {
+    let html = readFileSync(file, "utf8");
+    const before = html;
+    html = setInner(html, '<span class="rs-date"[^>]*>', esc(prettyIn(pack, data.date)), "</span>");
+    html = html.replace(/(<(?:article|section) class="rs-(?:reading|index)"[^>]*?)(?: data-date="[^"]*")?( data-day=)/, `$1 data-date="${data.date}"$2`);
+    html = html.replace(/(<a class="rs-card" [^>]*data-sign="([^"]+)"[\s\S]*?<p class="rs-teaser">)[\s\S]*?(<\/p>)/g,
+        (all, a, sign, b) => { const h = readingOf(data, sign); return h ? a + esc(first(h.prediction)) + b : all; });
+    const sign = html.match(/<article class="rs-reading"[^>]*data-sign="([^"]+)"/)?.[1];
+    const f = sign && fields(pack, data, SIGNS_EN.indexOf(sign), dayKey);
+    if (f) {
+        html = setDiv(html, "overview", `<p class="rs-lead"><b>${esc(f.lead)}</b>${esc(f.prediction)}</p>`);
+        for (const k of ["career", "love", "health"]) html = setDiv(html, k, `<p>${esc(f[k])}</p>`);
+        for (const k of ["luckyNumber", "luckyColor", "luckyTime", "mood", "remedy", "faqNumber", "faqColor"]) html = setInline(html, k, f[k]);
+    }
+    if (html !== before) writeFileSync(file, html);
+    return html !== before;
+}
+
+const json = path => JSON.parse(readFileSync(join(ROOT, path), "utf8"));
+const others = readdirSync(join(ROOT, "rashifal/lang")).filter(f => /^[a-z]{2}\.json$/.test(f)).map(f => f.slice(0, 2));
 let changed = 0;
-for (const [dir, lang] of [["horoscope", "en"], ["rashifal", "hi"]]) {
+for (const [dir, lang] of [["horoscope", "en"], ["rashifal", "hi"], ...others.map(c => [`${c}/rashifal`, c])]) {
+    const pack = others.includes(lang) && json(`rashifal/lang/${lang}.json`);
     for (const [dayKey, plus] of Object.entries(DAYS)) {
         let data;
-        try { data = await readings(lang, istDate(plus)); }
-        catch (e) { console.warn(`${dir} ${dayKey}: ${e.message}, left as it was`); continue; }
+        try {
+            data = TRANSLATED.includes(lang)
+                ? translate(await readings("en", istDate(plus)), json(`rashifal/lang/${lang}-readings.json`))
+                : await readings(lang, istDate(plus));
+        } catch (e) { console.warn(`${dir} ${dayKey}: ${e.message}, left as it was`); continue; }
         const files = readdirSync(join(ROOT, dir)).filter(f => f.endsWith(".html")).filter(f => {
             const html = readFileSync(join(ROOT, dir, f), "utf8");
             return (html.match(/class="rs-(?:index|reading)"[^>]*data-day="([a-z]+)"/) || [])[1] === dayKey;
         });
-        for (const f of files) changed += fillPage(join(ROOT, dir, f), lang, data, dayKey);
+        for (const f of files) changed += pack ? fillLangPage(join(ROOT, dir, f), pack, data, dayKey) : fillPage(join(ROOT, dir, f), lang, data, dayKey);
     }
 }
 console.log(`Daily rashifal: ${changed} pages updated`);

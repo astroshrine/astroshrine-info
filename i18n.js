@@ -9,6 +9,15 @@
         ["gu", "ગુજરાતી", "ગુજ"], ["pa", "ਪੰਜਾਬੀ", "ਪੰਜ"], ["or", "ଓଡ଼ିଆ", "ଓଡ଼"], ["as", "অসমীয়া", "অস"],
         ["ta", "தமிழ்", "தமி"], ["te", "తెలుగు", "తెలు"], ["kn", "ಕನ್ನಡ", "ಕನ್ನ"], ["ml", "മലയാളം", "മല"]
     ];
+    // Rashifal pages (tools/make-rashifal.mjs) exist once per language, each at its own address (hreflang links): there
+    // the menu opens that page, and offers three more languages that only those pages have.
+    const PAGES = {};
+    if ("langPages" in document.documentElement.dataset) {
+        LANGS.push(["ne", "नेपाली", "ने"], ["ur", "اردو", "اُر"], ["sa", "संस्कृतम्", "सं"]);
+        document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(l => { PAGES[l.hreflang] = new URL(l.href).pathname; });
+    }
+    const FIXED = "langFixed" in document.documentElement.dataset ? document.documentElement.lang : null;
+    const WEBAPP = { ne: "hi", sa: "hi", ur: "en" }; // the web app does not have these three
     const CODES = LANGS.map(l => l[0]);
     const KEY = "as-lang";
     const SKIP = "script,style,svg,.af,.lang-menu,[data-no-i18n]";
@@ -62,6 +71,7 @@
     // Hindi-first text (the hero headline, a few labels) is marked lang="hi"; once translated it is re-marked.
     const hiEls = [...document.querySelectorAll('[lang="hi"]')].filter(el => !el.closest(SKIP)).map(el => [el, el.textContent]);
     const links = [...document.querySelectorAll('a[href^="https://app.astroshrine.in/"]')];
+    const rashifalLinks = [...document.querySelectorAll('.nav-wrap a[href="/rashifal"]')];
     const title = document.title;
 
     const load = code => dicts[code] ? Promise.resolve(dicts[code])
@@ -78,7 +88,8 @@
         });
         attrs.forEach(([el, a, en]) => el.setAttribute(a, tr(en) || en));
         hiEls.forEach(([el, hi]) => el.setAttribute("lang", el.textContent === hi ? "hi" : code));
-        links.forEach(a => a.setAttribute("href", a.getAttribute("href").replace(APP, `https://app.astroshrine.in/${code}`)));
+        links.forEach(a => a.setAttribute("href", a.getAttribute("href").replace(APP, `https://app.astroshrine.in/${WEBAPP[code] || code}`)));
+        rashifalLinks.forEach(a => a.setAttribute("href", code === "en" || code === "hi" ? "/rashifal" : `/${code}/rashifal`));
         document.title = tr(title) || title;
         const root = document.documentElement;
         root.lang = code;
@@ -111,7 +122,9 @@
         list.addEventListener("click", e => {
             const o = e.target.closest("[data-lang]");
             if (!o) return;
-            try { localStorage.setItem(KEY, o.dataset.lang); } catch (err) {}
+            const own = PAGES[o.dataset.lang];
+            if (!(o.dataset.lang in WEBAPP)) try { localStorage.setItem(KEY, o.dataset.lang); } catch (err) {}
+            if (own && own !== location.pathname.replace(/(\.html|\/)$/, "")) { location.href = own; return; }
             choose(o.dataset.lang);
             close();
             btn.focus();
@@ -129,5 +142,6 @@
     // a page written in Hindi (the Rashifal pages) opens with the menu in Hindi until a language is chosen
     let lang = CODES.includes(document.documentElement.dataset.defaultLang) ? document.documentElement.dataset.defaultLang : "en";
     try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
+    if (FIXED) lang = FIXED;
     choose(lang);
 })();

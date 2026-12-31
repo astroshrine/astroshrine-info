@@ -156,3 +156,92 @@
 /* link to the same reading in the other language (Horoscope English <-> Rashifal Hindi) */
 .rs-twin{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:14px;font-weight:600;color:var(--chandan);text-decoration:underline;text-underline-offset:3px}
 .rs-twin:hover{color:#fff}
+
+/* free services block and the list of languages, on every Rashifal page */
+.rs-svc{border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin:1.6rem 0;background:var(--paper);box-shadow:var(--shadow)}
+.rs-svc p{font-size:15px;line-height:1.7}
+.rs-svc-links{display:flex;flex-wrap:wrap;gap:8px;margin:.9rem 0 1.1rem}
+.rs-svc-links a,.rs-langs a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--sindoor-d);background:#fff}
+.rs-langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 2.6rem}
+.rs-langs a[aria-current]{background:var(--shila);border-color:var(--shila);color:#fff}
+/* Urdu */
+main[dir="rtl"]{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Segoe UI',Tahoma,var(--font-b)}
+main[dir="rtl"] h1,main[dir="rtl"] h2,main[dir="rtl"] h3{font-family:inherit;line-height:1.5}
+main[dir="rtl"] .pc-orrery{right:auto;left:26px}
+main[dir="rtl"] .rs-lucky b[dir="ltr"]{display:block;text-align:right}
+@media (max-width:960px){main[dir="rtl"] .pc-orrery{left:-180px}}
+/* long words (Tamil, Malayalam ...) stay clear of the medallion */
+[data-lang-fixed] .rs-hero h1{font-size:clamp(28px,3.7vw,46px);line-height:1.3}
+@media (min-width:961px){[data-lang-fixed] .rs-hero .pc-hero-in{max-width:56%}}
+/* the menu words are too long for one line in these languages: keep the folded (phone) menu on small laptops too,
+   or the language button is pushed off the screen */
+@media (min-width:961px) and (max-width:2400px){
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:2px;padding:10px;
+        background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);border-radius:20px;max-height:calc(100vh - 96px);overflow-y:auto}
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-links.open{display:flex}
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-links a{font-size:15px;padding:8px}
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-links .mega{position:static;width:auto;transform:none;margin:4px 0}
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .navbar{position:relative}
+    html[data-lang-fixed]:is([lang=ml],[lang=ta]) .nav-toggle{display:block;order:3;margin-left:6px}
+}
+@media (min-width:961px) and (max-width:1720px){
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:2px;padding:10px;
+        background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);border-radius:20px;max-height:calc(100vh - 96px);overflow-y:auto}
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links.open{display:flex}
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links a{font-size:15px;padding:8px}
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-links .mega{position:static;width:auto;transform:none;margin:4px 0}
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .navbar{position:relative}
+    html[data-lang-fixed]:is([lang=kn],[lang=te]) .nav-toggle{display:block;order:3;margin-left:6px}
+}
+@media (min-width:961px) and (max-width:1180px){
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:2px;padding:10px;
+        background:rgba(16,14,12,.97);border:1px solid rgba(242,202,80,.25);border-radius:20px;max-height:calc(100vh - 96px);overflow-y:auto}
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links.open{display:flex}
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links a{font-size:15px;padding:8px}
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-links .mega{position:static;width:auto;transform:none;margin:4px 0}
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .navbar{position:relative}
+    html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-toggle{display:block;order:3;margin-left:6px}
+}
+/* long sign names (Tamil) wrap inside their card on phones */
+[data-lang-fixed] .rs-others a,[data-lang-fixed] .rs-match-grid a{min-width:0}
+@media (max-width:480px){[data-lang-fixed] .rs-others b,[data-lang-fixed] .rs-match-grid b{font-size:13px;overflow-wrap:anywhere}}
+@media (max-width:480px){[lang="ta"][data-lang-fixed] .rs-others{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* weekly, monthly, 2027 and topic pages (tools/make-rashifal-periods.mjs) and the links to them */
+.rs-kinds{display:flex;flex-wrap:wrap;gap:8px;margin:1.1rem 0 1rem}
+.rs-kinds a{border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600;color:var(--sindoor-d);background:#fbf0dc;border:1px solid var(--line)}
+.rs-kinds a[aria-current]{background:var(--sindoor-d);color:#fff}
+.rs-hero .kicker .ph{margin-inline-end:6px}
+[dir="rtl"] .rs-hero .kicker span{unicode-bidi:isolate;direction:rtl}
+.rs-sec{margin:0 0 1.9rem}
+.rs-sec>h2{font-size:clamp(20px,2.4vw,28px);margin-bottom:.8rem}
+.rs-period .rs-rate{display:inline-block;text-transform:none;letter-spacing:0;white-space:nowrap;font-family:var(--font-b);vertical-align:middle}
+.rs-grid--two{grid-template-columns:repeat(2,1fr)}
+.rs-week,.rs-spans,.rs-months{list-style:none;display:grid;gap:10px}
+.rs-week li,.rs-spans li{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:13px 16px}
+.rs-week li{display:grid;grid-template-columns:180px 1fr;gap:14px}
+.rs-week li b{display:block}
+.rs-week li small{color:var(--muted);font-size:13px;margin-inline-start:8px}
+.rs-week li div:first-child small{display:block;margin:2px 0 0}
+.rs-week p,.rs-spans p{margin-top:6px;line-height:1.65}
+.rs-tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.rs-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.rs-table th,.rs-table td{padding:10px 13px;text-align:start;border-bottom:1px solid var(--line);vertical-align:middle}
+.rs-table tr:last-child>*{border-bottom:0}
+.rs-table thead th{background:#fbf0dc;font-size:13px}
+.rs-table tbody th{font-weight:600;white-space:nowrap}
+.rs-dots td,.rs-dots thead th:not(:first-child){text-align:center}
+.rs-dot{display:inline-block;width:15px;height:15px;border-radius:50%;vertical-align:-2px}
+.rs-dot--good{background:#2e9e4f}.rs-dot--mid{background:#e5b13a}.rs-dot--low{background:#d2553a}
+.rs-months{grid-template-columns:repeat(4,1fr);gap:8px}
+.rs-months li{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:9px 12px;font-size:14.5px}
+.rs-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.rs-facts div{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:13px 16px}
+.rs-facts dt{font-size:13px;color:var(--muted)}.rs-facts dd{font-weight:600;margin:3px 0 0}
+@media (max-width:640px){
+    .rs-week li{grid-template-columns:1fr;gap:6px}
+    .rs-grid--two,.rs-facts{grid-template-columns:1fr}
+    .rs-months{grid-template-columns:repeat(2,1fr)}
+    .rs-table{font-size:13.5px}.rs-table th,.rs-table td{padding:9px 8px}
+    .rs-dots thead th{font-size:11px;padding:8px 3px}
+}
