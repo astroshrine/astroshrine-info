@@ -57,7 +57,7 @@ const mixedKey = n => {
 };
 const fillTags = (s, tags) => encode(s).replace(/&lt;(\/?)(\d+)(\/?)&gt;/g, (_, end, i, self) => { const k = tags[i - 1]; return k.raw ?? (self ? k.open + k.close : end ? k.close : k.open); });
 // names, prices and signs that stay as they are
-const SAME = s => !hasWords(s) || /^(AstroShrine|Google Play|Instagram|Facebook|LinkedIn|YouTube|X|2027|AstroGems|PDF|AI|[\w.]+\.astroshrine\.in\S*|astroshrine\.in\S*|[A-Z]{2}|D\d+|[₹\d,.:%/+ –-]*(AM|PM)?( – [\d:]+ [AP]M)?)$/.test(s);
+const SAME = s => !hasWords(s) || /^(AstroShrine|Google Play|Instagram|Facebook|LinkedIn|YouTube|X|2027|AstroGems|PDF|AI|[\w.]+\.astroshrine\.in\S*|astroshrine\.in\S*|(?!(?:NE|SE|SW|NW)$)[A-Z]{2}|D\d+|[₹\d,.:%/+ –-]*(AM|PM)?( – [\d:]+ [AP]M)?)$/.test(s);
 const ATTRS = /(\s(?:placeholder|aria-label|alt)=")([^"]+)(")/g;
 
 /** Walks a page; tr(key) gives the text in the language or undefined. */
@@ -108,8 +108,10 @@ const json = f => existsSync(join(ROOT, f)) ? JSON.parse(read(f)) : {};
 const DICT = Object.fromEntries(CODES.map(c => [c, { ...json(`i18n/${c}.json`), ...json(`tools/lang-pages/${c}.json`) }]));
 // the English page as written by its own generator or by hand: without the links this script adds
 const ALT = /\n[ \t]*<link rel="alternate" hreflang="[^>]*>/g;
+// the Raipur page has a block in Hindi beside its English text: only those two pages need it
+const forLang = (html, code) => code === "hi" ? html : html.replace(/<section class="sv-sec" aria-labelledby="air-hindi">[\s\S]*?<\/section>\s*/, "");
 const source = page => read(`${page}.html`).replace(ALT, "").replace(/(<html lang="en") data-lang-pages/, "$1");
-const missing = (html, code) => { const out = new Set(); translate(html, k => { const t = DICT[code][k]; if (t === undefined) out.add(k); return t; }); return [...out]; };
+const missing = (html, code) => { const out = new Set(); translate(forLang(html, code), k => { const t = DICT[code][k]; if (t === undefined) out.add(k); return t; }); return [...out]; };
 
 const args = process.argv.slice(2);
 if (args[0] === "--missing") {
@@ -134,14 +136,16 @@ const local = (path, code) => {
 let written = 0, pages = 0;
 const save = (f, html) => { const file = join(ROOT, f), old = existsSync(file) ? readFileSync(file, "utf8") : ""; if (old.replace(/\r\n/g, "\n") === html) return; mkdirSync(dirname(file), { recursive: true }); writeFileSync(file, old.includes("\r\n") ? html.replace(/\n/g, "\r\n") : html); written++; };
 const paths = [];
+// names for the label on the banner's zodiac wheel (panchang-hero.js); the Hindi ones are in the script itself
+const sky = code => { if (code === "hi") return ""; const d = JSON.parse(readFileSync(join(ROOT, `rashifal/lang/${code}.json`), "utf8")); return ` data-sky="${[d.planets[1], d.signs, d.naks].join("|")}"`; };
 for (const page of PAGES) {
     const canonical = `<link rel="canonical" href="${SITE}${pathOf(page, "en")}">`;
     if (!SRC[page].includes(canonical)) throw new Error(`${page}.html: canonical link not found`);
     if (DONE[page].length) save(`${page}.html`, SRC[page].replace('<html lang="en"', '<html lang="en" data-lang-pages').replace(canonical, () => canonical + links(page)));
     for (const code of DONE[page]) {
         const path = pathOf(page, code), url = SITE + pathOf(page, "en");
-        let html = translate(SRC[page], k => DICT[code][k]);
-        html = html.replace('<html lang="en"', `<html lang="${code}" data-lang-pages data-lang-fixed class="is-hi"`)
+        let html = translate(forLang(SRC[page], code), k => DICT[code][k]);
+        html = html.replace('<html lang="en"', `<html lang="${code}" data-lang-pages data-lang-fixed${html.includes("orb-tithi") ? sky(code) : ""} class="is-hi"`)
             .replace(canonical, () => `<link rel="canonical" href="${SITE}${path}">${links(page)}`)
             .replace(`property="og:url" content="${url}"`, `property="og:url" content="${SITE}${path}"`)
             .replace(LD, (_, a, j, b) => a + j.replaceAll(`"${url}"`, `"${SITE}${path}"`).replace(/"inLanguage": "en(-IN)?"/g, `"inLanguage": "${code}"`) + b)

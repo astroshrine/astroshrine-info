@@ -73,10 +73,16 @@
         svgEl(moonDot, "circle", { cx: mx, cy: my, r: 8, fill: "#EDE7D6" });
 
         // names are "English|हिंदी"; a Hindi page (the Rashifal pages) shows the Hindi ones
-        const hiPage = document.documentElement.dataset.defaultLang === "hi";
+        const hiPage = document.documentElement.dataset.defaultLang === "hi" || document.documentElement.lang === "hi";
         const en = s => s.split("|")[hiPage && s.includes("|") ? 1 : 0];
         hero.querySelector(".orb-tithi").textContent = en(sky.tithi);
         hero.querySelector(".orb-moonsign").textContent = hiPage ? `चंद्रमा ${en(sky.moonSign)} में · ${en(sky.nakshatra)}` : `Moon in ${en(sky.moonSign)} · ${en(sky.nakshatra)}`;
+        // the pages in the other languages carry their own names: Moon|12 signs|27 nakshatras (tools/make-lang-pages.mjs)
+        const own = document.documentElement.dataset.sky?.split("|");
+        if (own) {
+            hero.querySelector(".orb-tithi").textContent = `${own[0]} · ${own[1].split(",")[Math.floor(sky.moon / 30)]}`;
+            hero.querySelector(".orb-moonsign").textContent = own[2].split(",")[Math.floor(sky.moon / (360 / 27))];
+        }
     }
 
     // centre: the Moon in its real phase, inside a glowing sun-gold corona
