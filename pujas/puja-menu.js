@@ -23,6 +23,18 @@
     nameKundali();
     new MutationObserver(nameKundali).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
 
+    // On an English page the links to our pages written in Hindi (/pujas, /gemstones, the 2027 pages) open their English version.
+    const toEnglish = () => {
+        if (document.documentElement.lang !== "en") return;
+        document.querySelectorAll('a[href^="/"]').forEach(a => {
+            const to = a.getAttribute("href"), en = to.replace(/^\/(pujas(?!\/blogs)|gemstones|horoscope-2027\/(?:career|business|money|love|marriage|education|foreign-travel|property-vehicle|lucky-rashis|challenging-rashis))(?=[/#?]|$)/, "/en/$1")
+                .replace(/^\/horoscope-2027\/(\w+)$/, "/horoscope/$1-2027").replace(/^\/2027-predictions$/, "/horoscope/2027");
+            if (en !== to) a.setAttribute("href", en);
+        });
+    };
+    toEnglish();
+    new MutationObserver(toEnglish).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
     const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").replace(/^\/[a-z]{2}(?=\/pujas(\/|$))/, "");   // without the language
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");

@@ -23,7 +23,7 @@ const txt = s => esc(s).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
 const ld = o => JSON.stringify({ "@context": "https://schema.org", "@graph": o }, null, 2).replace(/</g, "\\u003c");
 
 const { store: STORE, categories: CATS, items: ITEMS } = json(join(SRC, "gems.json"));
-const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml"];
+const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml", "ne", "ur", "sa"];
 const UI = Object.fromEntries(CODES.map(c => [c, json(join(SRC, `ui.${c}.json`))]));
 const ALL = Object.fromEntries(CODES.map(c => [c, Object.fromEntries(ITEMS.map(p => { const f = join(SRC, "content", `${p.id}.${c}.json`); return [p.id, existsSync(f) ? json(f) : null]; }))]));
 // the language being written: its words, its articles
@@ -59,7 +59,7 @@ const page = ({ path, title, description, body, jsonld, image = "/assets/logo.pn
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <meta name="description" content="${esc(description)}">
     <link rel="canonical" href="${SITE}${path}">
-    ${[...alternates, ["x-default", alternates[0][1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
+    ${[...alternates, ["x-default", (alternates.find(([c]) => c === "en") || alternates[0])[1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:url" content="${SITE}${path}">
@@ -126,7 +126,7 @@ const article = p => {
     const c = C[p.id], noun = nounOf(p), h = s => noun && !s.includes(noun) ? `${noun} ${s}` : s;
     const same = ITEMS.filter(x => x.cat === p.cat);
     const i = ARTICLES.indexOf(p), prev = ARTICLES[(i - 1 + ARTICLES.length) % ARTICLES.length], next = ARTICLES[(i + 1) % ARTICLES.length];
-    return `<main class="pj">
+    return `<main class="pj"${code === "ur" ? ' dir="rtl"' : ""}>
 <section class="pj-hero"><div class="wrap pj-hero-grid"><div>
     <nav class="pj-crumb" aria-label="Breadcrumb"><a href="/">${esc(U.home)}</a> <span>›</span> <a href="${listPath()}">${esc(U.gems)}</a> <span>›</span> <a href="${listPath()}#${p.cat}">${esc(U["cat_" + p.cat])}</a></nav>
     <h1>${txt(c.name)}</h1>
@@ -171,7 +171,7 @@ const article = p => {
 
 // in another language the list holds the items written in it
 const listed = () => code === "hi" ? ITEMS : ARTICLES;
-const index = () => `<main class="pj">
+const index = () => `<main class="pj"${code === "ur" ? ' dir="rtl"' : ""}>
 <section class="pj-hero"><div class="wrap">
     <nav class="pj-crumb" aria-label="Breadcrumb"><a href="/">${esc(U.home)}</a> <span>›</span> <span>${esc(U.gems)}</span></nav>
     <h1>${esc(U.indexH1)}</h1>

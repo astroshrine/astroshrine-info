@@ -19,7 +19,7 @@
                 return `<div class="mg-cat${open ? " open" : ""}"><button type="button" class="mg-cat-btn" data-cat="${c.key}" aria-expanded="${open}"><span>${esc(c.names[code])}</span><small>${list.length}</small><i class="ph ph-caret-down" aria-hidden="true"></i></button>`
                     + `<div class="mg-list">${list.map(p => {
                         const path = p.slug ? "/gemstones/" + p.slug : null, to = path && (p.names[code] ? pre : "/en") + path;   // the page in this language
-                        return `<a class="mg-p" href="${to || p.shop || "/gemstones#" + p.cat}"${path || !p.shop ? "" : ' target="_blank" rel="noopener"'}${path === here ? ' aria-current="page"' : ""}><span>${esc(p.names[code] || p.names.en)}</span></a>`;
+                        return `<a class="mg-p" href="${to || p.shop || pre + "/gemstones#" + p.cat}"${path || !p.shop ? "" : ' target="_blank" rel="noopener"'}${path === here ? ' aria-current="page"' : ""}><span>${esc(p.names[code] || p.names.en)}</span></a>`;
                     }).join("")}</div></div>`;
             }).join("")
             + `<a class="mg-all" href="${pre}/gemstones">${esc(data.ui.all[code])}</a>`;

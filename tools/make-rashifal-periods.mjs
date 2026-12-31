@@ -19,6 +19,16 @@ import { ACCENT, KINDS, LANG_CODES, NAK_HI, ORRERY, PLANET, ROOT, SIGNS, SITE, c
 
 const A = createRequire(import.meta.url)("../assets/astronomy.min.js");
 const YEAR = 2027, paths = [];
+
+// The 2027 page of a language links to its by-topic pages (/<code>/horoscope-2027/<topic>, made by make-lang-pages.mjs from these texts)
+const TOPICS_2027 = { career: "करियर और प्रमोशन 2027", business: "व्यापार 2027", money: "धन लाभ 2027", love: "लव लाइफ़ 2027", marriage: "विवाह के योग 2027", education: "शिक्षा और परीक्षा 2027",
+    "foreign-travel": "विदेश यात्रा 2027", "property-vehicle": "घर और वाहन 2027", "lucky-rashis": "2027 में लाभ वाली राशियाँ", "challenging-rashis": "2027 में सावधानी वाली राशियाँ" };
+const topicLinks = code => {
+    const file = join(ROOT, "tools", "lang-pages", "2027", `${code}.json`);
+    if (!existsSync(file)) return "";
+    const D = JSON.parse(readFileSync(file, "utf8"));
+    return `\n    <nav class="rs-topics">${Object.entries(TOPICS_2027).map(([t, hi]) => `<a href="/${code}/horoscope-2027/${t}">${D[hi]}</a>`).join("")}</nav>`;
+};
 let written = 0;
 
 // ─── the sky ───────────────────────────────────────────────────────────────────────
@@ -240,7 +250,7 @@ ${B.body(r).filter(Boolean).join("\n")}
     </a>`).join("\n    ")}
 </section>
 
-<section class="rs-more" data-no-i18n>${tail}
+<section class="rs-more" data-no-i18n>${kind === String(YEAR) ? topicLinks(code) : ""}${tail}
 </section>
 `,
         });

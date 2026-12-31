@@ -107,6 +107,23 @@
 
     // ─── Page ───────────────────────────────────────────────────────────────────────────
     const $ = s => document.querySelector(s);
+
+    // the home page's box: today's panchang for Delhi. In another language the names are in data-names (tools/make-lang-pages.mjs):
+    // Shukla, Krishna, 14 tithis, Purnima, Amavasya, Delhi, 12 signs, 27 nakshatras
+    const box = $("[data-panchang-now]");
+    if (box) {
+        const sky = window.pcSkyNow(), i = Math.floor(sky.elong / 12), first = s => s.split("|")[0];
+        const n = box.dataset.names?.split("|") || ["Shukla", "Krishna", ...TITHI.map(first), "Purnima", "Amavasya", "Delhi", ...RASHI.map(first), ...NAK.map(first)];
+        const day = panchangFor(new Date(Date.now() + IST).toISOString().slice(0, 10), 28.6139, 77.209);
+        const at = d => d.toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" }).toUpperCase();
+        const range = ([a, b]) => `<bdi dir="ltr">${at(a)} – ${at(b)}</bdi> (${n[18]})`;
+        const cells = box.querySelectorAll("b");
+        cells[0].textContent = i % 15 === 14 ? n[i < 15 ? 16 : 17] : `${n[+(i >= 15)]} ${n[2 + i % 15]}`;
+        cells[1].textContent = `${n[31 + Math.floor(sky.moon / (360 / 27))]} (${n[19 + Math.floor(sky.moon / 30)]})`;
+        cells[2].innerHTML = range(day.abhijit);
+        cells[3].innerHTML = range(day.rahu);
+    }
+
     if (!$("#pc-date")) return; // service pages load this file only for pcSkyNow (their hero orrery)
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     const en = s => s.split("|")[0], hi = s => s.split("|")[1];

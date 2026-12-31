@@ -11,13 +11,16 @@
         ["gu", "ગુજરાતી", "ગુજ"], ["pa", "ਪੰਜਾਬੀ", "ਪੰਜ"], ["or", "ଓଡ଼ିଆ", "ଓଡ଼"], ["as", "অসমীয়া", "অস"],
         ["ta", "தமிழ்", "தமி"], ["te", "తెలుగు", "తెలు"], ["kn", "ಕನ್ನಡ", "ಕನ್ನ"], ["ml", "മലയാളം", "മല"]
     ];
+    const PAGES = {};
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(l => { PAGES[l.hreflang] = new URL(l.href).pathname; });
+    // three more languages that only the site's own pages have, not the web app
+    [["ne", "नेपाली", "ने"], ["ur", "اردو", "اُر"], ["sa", "संस्कृतम्", "सं"]].forEach(l => { if (PAGES[l[0]]) LANGS.push(l); });
+    const WEBAPP = { ne: "hi", sa: "hi", ur: "en" };
     const CODES = LANGS.map(l => l[0]);
     const KEY = "as-lang";
     const FIXED = "langFixed" in document.documentElement.dataset ? document.documentElement.lang : null;   // a page of its own
     const SRC = FIXED || "hi";
     const GEMS = /^(\/[a-z]{2})?\/gemstones(\/|$|\.)/.test(location.pathname);
-    const PAGES = {};
-    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(l => { PAGES[l.hreflang] = new URL(l.href).pathname; });
     const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "");
     const norm = s => s.replace(/\s+/g, " ").trim();
     const page = (location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").split("/pujas")[1] || "").replace(/^\//, "") || "index";
@@ -72,11 +75,12 @@
         const pd = pageDicts[code] || {}, sd = siteDicts[code] || {};
         blocks.forEach(([el, k, src]) => { const t = pd[k]; el.innerHTML = t || src; if (t) el.lang = code; else el.removeAttribute("lang"); });
         chrome.forEach(([n, en]) => { const t = sd[norm(en)]; n.nodeValue = t ? en.match(/^\s*/)[0] + t + en.match(/\s*$/)[0] : en; });
-        links.forEach(a => a.setAttribute("href", a.getAttribute("href").replace(APP, `https://app.astroshrine.in/${code}`)));
+        links.forEach(a => a.setAttribute("href", a.getAttribute("href").replace(APP, `https://app.astroshrine.in/${WEBAPP[code] || code}`)));
         rashifalLinks.forEach(a => a.setAttribute("href", code === "en" || code === "hi" ? "/rashifal" : `/${code}/rashifal`));
         document.title = pd._title || title;
         if (desc) desc.content = pd._desc || descSrc;
         document.documentElement.lang = code;   // the Pujas menu follows this
+        const main = document.querySelector("main"); if (main) main.dir = code === "ur" ? "rtl" : "";
         const [, name, short] = LANGS.find(l => l[0] === code);
         menus.forEach(m => {
             m.querySelector(".lm-cur").textContent = short;
