@@ -1,229 +1,29 @@
-// Builds the daily horoscope pages in two languages, each with an index (all 12 signs) and one page per sign, for
+// Builds the daily horoscope pages in fifteen languages, each with an index (all 12 signs) and one page per sign, for
 // yesterday, today and tomorrow:
 //   English "Horoscope":  /horoscope, /horoscope/tomorrow, /horoscope/yesterday, /horoscope/<sign>[-tomorrow|-yesterday]
 //   Hindi "Rashifal":     /rashifal,  /rashifal/tomorrow,  /rashifal/yesterday,  /rashifal/<sign>[-tomorrow|-yesterday]
+//   thirteen others:      /<code>/rashifal, ... the same way; their words are in rashifal/lang/<code>.json
 // Run after changing this file or the site header/footer:
 //
 //   npm run rashifal
 //
 // The pages are static (title, description, the sign's facts and FAQs are in the HTML for search engines); the day's
 // reading is filled in by rashifal/rashifal.js from the backend's /v1/horoscope/daily, so nothing is written by hand
-// each day. Hindi pages always load the Hindi readings; English pages follow the language menu. Each page names its
-// other-language twin (hreflang). Header and footer are copied from panchang.html with paths made absolute. Also adds
+// each day. Hindi pages always load the Hindi readings; English pages follow the language menu; the thirteen others are
+// refreshed by rashifal/rashifal-lang.mjs. Each page names and links the same page in every other language (hreflang). Header and footer are copied from panchang.html with paths made absolute. Also adds
 // the pages to sitemap.xml. Running it twice changes nothing.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
-
-const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://www.astroshrine.in";
-const APP = "https://app.astroshrine.in";
-
-// [slug, English, Hinglish, Hindi, glyph, lord, element, Sun in the sign (sidereal, about)]
-const SIGNS = [
-    ["aries", "Aries", "Mesh", "मेष", "♈", "Mars (Mangal)", "Fire", "14 April – 14 May"],
-    ["taurus", "Taurus", "Vrishabh", "वृषभ", "♉", "Venus (Shukra)", "Earth", "15 May – 14 June"],
-    ["gemini", "Gemini", "Mithun", "मिथुन", "♊", "Mercury (Budh)", "Air", "15 June – 16 July"],
-    ["cancer", "Cancer", "Kark", "कर्क", "♋", "Moon (Chandra)", "Water", "17 July – 16 August"],
-    ["leo", "Leo", "Simha", "सिंह", "♌", "Sun (Surya)", "Fire", "17 August – 16 September"],
-    ["virgo", "Virgo", "Kanya", "कन्या", "♍", "Mercury (Budh)", "Earth", "17 September – 16 October"],
-    ["libra", "Libra", "Tula", "तुला", "♎", "Venus (Shukra)", "Air", "17 October – 15 November"],
-    ["scorpio", "Scorpio", "Vrishchik", "वृश्चिक", "♏", "Mars (Mangal)", "Water", "16 November – 15 December"],
-    ["sagittarius", "Sagittarius", "Dhanu", "धनु", "♐", "Jupiter (Guru)", "Fire", "16 December – 13 January"],
-    ["capricorn", "Capricorn", "Makar", "मकर", "♑", "Saturn (Shani)", "Earth", "14 January – 12 February"],
-    ["aquarius", "Aquarius", "Kumbh", "कुंभ", "♒", "Saturn (Shani)", "Air", "13 February – 13 March"],
-    ["pisces", "Pisces", "Meen", "मीन", "♓", "Jupiter (Guru)", "Water", "14 March – 13 April"],
-];
-// per element: the liquid sky's second colour (r,g,b 0..1)
-const ACCENT = { Fire: ".80,.36,.14", Earth: ".42,.58,.22", Air: ".30,.52,.90", Water: ".10,.55,.62" };
-const PLANET = { Mars: "♂", Venus: "♀", Mercury: "☿", Moon: "☽", Sun: "☉", Jupiter: "♃", Saturn: "♄" };
-const NAK = ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshtha", "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"];
-const NAK_HI = ["अश्विनी", "भरणी", "कृत्तिका", "रोहिणी", "मृगशिरा", "आर्द्रा", "पुनर्वसु", "पुष्य", "आश्लेषा", "मघा", "पूर्वा फाल्गुनी", "उत्तरा फाल्गुनी", "हस्त", "चित्रा", "स्वाती", "विशाखा", "अनुराधा", "ज्येष्ठा", "मूल", "पूर्वाषाढ़ा", "उत्तराषाढ़ा", "श्रवण", "धनिष्ठा", "शतभिषा", "पूर्वा भाद्रपद", "उत्तरा भाद्रपद", "रेवती"];
-
-// each rashi holds 9 of the 108 nakshatra padas (2¼ nakshatras): [{ k: nakshatra index, padas }]
-const nakshatrasOf = i => {
-    const out = [];
-    for (let p = i * 9; p < i * 9 + 9; p++) {
-        const k = Math.floor(p / 4), pada = (p % 4) + 1;
-        const last = out[out.length - 1];
-        if (last && last.k === k) last.padas.push(pada); else out.push({ k, padas: [pada] });
-    }
-    return out;
-};
-const naksEn = i => nakshatrasOf(i).map(({ k, padas }) => padas.length === 4 ? `${NAK[k]} (all 4 padas)` : `${NAK[k]} (pada ${padas.join(", ")})`);
-const naksHi = i => nakshatrasOf(i).map(({ k, padas }) => padas.length === 4 ? `${NAK_HI[k]} (चारों चरण)` : `${NAK_HI[k]} (चरण ${padas.join(", ")})`);
-
-// per sign: [symbol, nature in two sentences] (our own words; the Vedic sign, by the Moon)
-const NATURE = {
-    aries: ["The Ram", "Mesh people tend to be direct, brave and quick to start things. They do best with a clear goal and some patience for the finishing work."],
-    taurus: ["The Bull", "Vrishabh people are steady, loyal and fond of comfort and good food. They build slowly and hold on to what they build, sometimes too firmly."],
-    gemini: ["The Twins", "Mithun people are curious, talkative and quick to learn. They enjoy variety and need a little focus to turn ideas into results."],
-    cancer: ["The Crab", "Kark people are caring, protective and deeply tied to home and family. Their moods follow the Moon, their ruling planet, more than most."],
-    leo: ["The Lion", "Simha people are generous, proud and natural leaders. They shine when appreciated and need to watch for ego in close relationships."],
-    virgo: ["The Maiden", "Kanya people are practical, careful and good with detail. They are helpful by nature and can be hard on themselves."],
-    libra: ["The Scales", "Tula people value balance, fairness and beauty. They are good partners and diplomats and can take time to decide."],
-    scorpio: ["The Scorpion", "Vrishchik people are intense, private and determined. They feel deeply, stay loyal and rarely forget a hurt."],
-    sagittarius: ["The Archer", "Dhanu people are optimistic, honest and drawn to learning, travel and faith. They need freedom and speak their mind."],
-    capricorn: ["The Crocodile (Makara)", "Makar people are disciplined, patient and ambitious. They work hard for long-term results and can seem reserved."],
-    aquarius: ["The Water-bearer", "Kumbh people are independent, thoughtful and often ahead of their time. They care about causes and friends, and keep some distance."],
-    pisces: ["The Fish", "Meen people are gentle, imaginative and spiritual. They are kind and intuitive and do best with some practical structure."],
-};
-const NATURE_HI = {
-    aries: ["मेढ़ा", "मेष राशि के लोग सीधे, साहसी और नया काम जल्दी शुरू करने वाले होते हैं। साफ़ लक्ष्य और काम पूरा करने का थोड़ा धैर्य इन्हें सबसे अच्छे नतीजे देता है।"],
-    taurus: ["बैल", "वृषभ राशि के लोग स्थिर, वफ़ादार और आराम व अच्छे भोजन के शौक़ीन होते हैं। ये धीरे-धीरे बनाते हैं और जो बनाते हैं उसे मज़बूती से, कभी-कभी ज़रूरत से ज़्यादा, थामे रहते हैं।"],
-    gemini: ["जुड़वाँ (युगल)", "मिथुन राशि के लोग जिज्ञासु, बातूनी और जल्दी सीखने वाले होते हैं। इन्हें विविधता पसंद है, और विचारों को नतीजों में बदलने के लिए थोड़ा ध्यान चाहिए।"],
-    cancer: ["केकड़ा", "कर्क राशि के लोग देखभाल करने वाले, रक्षा करने वाले और घर-परिवार से गहराई से जुड़े होते हैं। इनका मन अपने स्वामी चंद्रमा के साथ औरों से ज़्यादा बदलता है।"],
-    leo: ["सिंह", "सिंह राशि के लोग उदार, स्वाभिमानी और स्वभाव से नेतृत्व करने वाले होते हैं। सराहना मिलने पर ये खिल उठते हैं, और क़रीबी रिश्तों में अहंकार से बचना इनके लिए ज़रूरी है।"],
-    virgo: ["कन्या", "कन्या राशि के लोग व्यावहारिक, सावधान और बारीकियों में अच्छे होते हैं। ये स्वभाव से मददगार होते हैं और ख़ुद पर सख़्त भी हो सकते हैं।"],
-    libra: ["तराज़ू", "तुला राशि के लोग संतुलन, न्याय और सुंदरता को महत्व देते हैं। ये अच्छे साथी और मध्यस्थ होते हैं, पर फ़ैसला लेने में समय ले सकते हैं।"],
-    scorpio: ["बिच्छू", "वृश्चिक राशि के लोग गहरे, निजी स्वभाव के और दृढ़ निश्चयी होते हैं। ये गहराई से महसूस करते हैं, वफ़ादार रहते हैं और चोट को आसानी से नहीं भूलते।"],
-    sagittarius: ["धनुर्धर", "धनु राशि के लोग आशावादी, ईमानदार और ज्ञान, यात्रा व आस्था की ओर खिंचने वाले होते हैं। इन्हें स्वतंत्रता चाहिए और ये मन की बात कह देते हैं।"],
-    capricorn: ["मगर (मकर)", "मकर राशि के लोग अनुशासित, धैर्यवान और महत्वाकांक्षी होते हैं। ये लंबे समय के नतीजों के लिए मेहनत करते हैं और कुछ संकोची लग सकते हैं।"],
-    aquarius: ["कुंभ (घड़ा)", "कुंभ राशि के लोग स्वतंत्र, विचारशील और अक्सर अपने समय से आगे होते हैं। ये अपने उद्देश्यों और मित्रों की परवाह करते हैं, पर थोड़ी दूरी बनाए रखते हैं।"],
-    pisces: ["मछलियाँ", "मीन राशि के लोग कोमल, कल्पनाशील और आध्यात्मिक होते हैं। ये दयालु और अंतर्ज्ञानी होते हैं, और थोड़े व्यावहारिक ढाँचे के साथ सबसे अच्छा करते हैं।"],
-};
-// by the sign's ruling planet: its day and its traditional gemstone
-const LORD = {
-    Sun: ["Sunday", "Ruby (Manik)"], Moon: ["Monday", "Pearl (Moti)"], Mars: ["Tuesday", "Red Coral (Moonga)"], Mercury: ["Wednesday", "Emerald (Panna)"],
-    Jupiter: ["Thursday", "Yellow Sapphire (Pukhraj)"], Venus: ["Friday", "Diamond (Heera)"], Saturn: ["Saturday", "Blue Sapphire (Neelam)"],
-};
-const LORD_HI = {
-    Sun: ["सूर्य", "रविवार", "माणिक्य"], Moon: ["चंद्रमा", "सोमवार", "मोती"], Mars: ["मंगल", "मंगलवार", "मूंगा"], Mercury: ["बुध", "बुधवार", "पन्ना"],
-    Jupiter: ["गुरु (बृहस्पति)", "गुरुवार", "पुखराज"], Venus: ["शुक्र", "शुक्रवार", "हीरा"], Saturn: ["शनि", "शनिवार", "नीलम"],
-};
-const ELEMENT_HI = { Fire: "अग्नि", Earth: "पृथ्वी", Air: "वायु", Water: "जल" };
-const MONTH_HI = { January: "जनवरी", February: "फ़रवरी", March: "मार्च", April: "अप्रैल", May: "मई", June: "जून", July: "जुलाई", August: "अगस्त", September: "सितंबर", October: "अक्टूबर", November: "नवंबर", December: "दिसंबर" };
-const datesHi = s => s.replace(/[A-Z][a-z]+/g, m => MONTH_HI[m] ?? m);
-const ORD = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th", "12th"];
-const ORD_HI = ["पहली", "दूसरी", "तीसरी", "चौथी", "पाँचवीं", "छठी", "सातवीं", "आठवीं", "नौवीं", "दसवीं", "ग्यारहवीं", "बारहवीं"];
-// Rashi match (Bhakoot, one of the eight Guna Milan checks): count from one rashi to the other. 2/12, 6/8 and 5/9 are
-// Bhakoot dosha (0 of 7 points); 1/1, 1/7, 3/11 and 4/10 are free of it (7 of 7).
-const bhakoot = (i, j) => {
-    const a = ((j - i + 12) % 12) + 1, b = ((i - j + 12) % 12) + 1;
-    const pair = [a, b].sort((x, y) => x - y).join("/");
-    return ["2/12", "6/8", "5/9"].includes(pair) ? { ok: false, pair } : { ok: true, pair: a === 1 ? "1/1" : a === 7 ? "1/7" : pair };
-};
-
-// the words that change between yesterday's, today's and tomorrow's pages
-const DAYS = [
-    { key: "yesterday", sfx: "-yesterday", Day: "Yesterday", day: "yesterday", Hing: "Beete kal ka", hing: "beete kal ka", hiKa: "बीते कल का", hiKe: "बीते कल के", hiKaUpay: "बीते कल का उपाय", hiDay: "बीता कल", hiDin: "बीता दिन", Days: "Yesterday&rsquo;s", days: "yesterday&rsquo;s", daysPlain: "yesterday's" },
-    { key: "today", sfx: "", Day: "Today", day: "today", Hing: "Aaj ka", hing: "aaj ka", hiKa: "आज का", hiKe: "आज के", hiKaUpay: "आज का उपाय", hiDay: "आज", hiDin: "आज का दिन", Days: "Today&rsquo;s", days: "today&rsquo;s", daysPlain: "today's" },
-    { key: "tomorrow", sfx: "-tomorrow", Day: "Tomorrow", day: "tomorrow", Hing: "Kal ka", hing: "kal ka", hiKa: "कल का", hiKe: "कल के", hiKaUpay: "कल का उपाय", hiDay: "कल", hiDin: "कल का दिन", Days: "Tomorrow&rsquo;s", days: "tomorrow&rsquo;s", daysPlain: "tomorrow's" },
-];
-const indexPath = (base, D) => D.key === "today" ? base : `${base}/${D.key}`;
-
-const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const ld = o => JSON.stringify(o, null, 2).replace(/</g, "\\u003c");
-
-// ─── shared header and footer, from panchang.html ────────────────────────────────────
-const panchang = readFileSync(join(ROOT, "panchang.html"), "utf8");
-const cut = (a, b) => panchang.slice(panchang.indexOf(a), panchang.indexOf(b) + b.length);
-const absolute = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)/g, '$1="/');
-const HEADER = absolute(cut('<header class="nav-wrap">', "</header>"));
-const FOOTER = absolute(cut('<footer class="footer">', "</footer>"));
-const HEAD_TOP = panchang.slice(panchang.indexOf("<!-- Google tag"), panchang.indexOf("<title>")).trimEnd();
-const FONTS = panchang.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>/)[0];
-if (!HEADER.includes('href="/horoscope"') || !HEADER.includes('href="/rashifal"')) throw new Error("panchang.html: the header needs both the Horoscope (/horoscope) and Rashifal (/rashifal) menu items");
-
-// Hindi pages open with the header in Hindi (data-default-lang, read by i18n.js) unless a language was chosen before
-const page = ({ L, path, twin, title, description, body, jsonld, sky }) => `<!DOCTYPE html>
-<html lang="${L.code}"${L.code === "hi" ? ' data-default-lang="hi"' : ""}>
-<head>
-    ${HEAD_TOP}
-    <title>${esc(title)}</title>
-    <link rel="icon" type="image/png" href="/assets/logo.png" />
-    <link rel="apple-touch-icon" href="/assets/logo.png" />
-    <meta name="description" content="${esc(description)}">
-    <link rel="canonical" href="${SITE}${path}">
-    <link rel="alternate" hreflang="${L.code}" href="${SITE}${path}">
-    <link rel="alternate" hreflang="${L.code === "en" ? "hi" : "en"}" href="${SITE}${twin}">
-    <link rel="alternate" hreflang="x-default" href="${SITE}${L.code === "en" ? path : twin}">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="AstroShrine">
-    <meta property="og:locale" content="${L.code === "en" ? "en_IN" : "hi_IN"}">
-    <meta property="og:url" content="${SITE}${path}">
-    <meta property="og:title" content="${esc(title)}">
-    <meta property="og:description" content="${esc(description)}">
-    <meta property="og:image" content="${SITE}/assets/logo.png">
-    <meta name="twitter:card" content="summary">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    ${FONTS}
-    <script defer src="https://unpkg.com/@phosphor-icons/web"></script>
-    <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="/panchang.css">
-    <link rel="stylesheet" href="/pujas/puja-menu.css">
-    <link rel="stylesheet" href="/rashifal/rashifal.css">
-    <!-- hide the hero until GSAP plays its entrance; shown anyway after 2.5 s if the script never runs -->
-    <script>document.documentElement.classList.add("pc-anim");setTimeout(function(){document.documentElement.classList.remove("pc-anim")},2500)</script>
-    <script type="application/ld+json">
-${ld(jsonld)}
-    </script>
-    <script src="/track.js" defer></script>
-</head>
-
-<body>
-
-<!-- Generated by tools/make-rashifal.mjs: edit that file, then run npm run rashifal. -->
-${HEADER}
-
-<main id="top" class="pc-page">
-${body}
-</main>
-
-${FOOTER}
-
-<script src="/script.js"></script>
-<script src="/assets/gsap.min.js"></script>
-<script src="/assets/astronomy.min.js"></script>
-${sky ? '<script src="/panchang.js"></script>\n' : ""}<script src="/panchang-hero.js"></script>
-<script src="/rashifal/rashifal.js"></script>
-<script src="/pujas/puja-menu.js"></script>
-<script src="/gemstones/gem-menu.js"></script>
-<script src="/i18n.js"></script>
-</body>
-</html>
-`;
-
-const crumbs = items => ({
-    "@type": "BreadcrumbList",
-    itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + path })),
-});
-const faqLd = list => ({ "@type": "FAQPage", mainEntity: list.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
-const dayTabs = (L, D, today, tomorrow, yesterday) => `<nav class="rs-days" aria-label="${L.code === "hi" ? "दिन" : "Day"}">
-            <a href="${yesterday}"${D.key === "yesterday" ? ' aria-current="page"' : ""}><i class="ph ph-clock-counter-clockwise" aria-hidden="true"></i>${L.code === "hi" ? "बीता कल" : "Yesterday"}</a>
-            <a href="${today}"${D.key === "today" ? ' aria-current="page"' : ""}><i class="ph ph-sun" aria-hidden="true"></i>${L.code === "hi" ? "आज" : "Today"}</a>
-            <a href="${tomorrow}"${D.key === "tomorrow" ? ' aria-current="page"' : ""}><i class="ph ph-moon-stars" aria-hidden="true"></i>${L.code === "hi" ? "कल" : "Tomorrow"}</a>
-        </nav>`;
-// live orrery on the right of an index page's hero: the Sun and Moon where they are now (panchang.js + panchang-hero.js)
-const ORRERY = `<div class="pc-orrery" aria-hidden="true">
-        <div class="orb-tilt">
-            <div class="orb-halo"></div>
-            <div class="orb-wheel">
-                <svg class="orb-layer orb-zodiac" viewBox="0 0 600 600"></svg>
-                <div class="orb-layer orb-glyphs"></div>
-            </div>
-            <svg class="orb-layer orb-nak" viewBox="0 0 600 600"></svg>
-            <div class="orb-core"><svg viewBox="0 0 200 200"></svg></div>
-            <div class="orb-label"><b class="orb-tithi"></b><small class="orb-moonsign"></small></div>
-        </div>
-    </div>`;
-// sign medallion on the right of a sign page's hero: drawn and animated by /panchang-hero.js
-const medal = (i, naks, label, small) => `<div class="pc-orrery rs-medal" aria-hidden="true" data-index="${i}" data-naks="${naks}">
-        <div class="orb-tilt">
-            <div class="orb-halo"></div>
-            <svg class="orb-layer md-scale" viewBox="0 0 600 600"></svg>
-            <svg class="orb-layer md-naks" viewBox="0 0 600 600"></svg>
-            <div class="orb-layer md-orbit"><span class="md-lord">${PLANET[SIGNS[i][5].split(" ")[0]]}&#xFE0E;</span></div>
-            <div class="md-glyph">${SIGNS[i][4]}&#xFE0E;</div>
-            <div class="orb-label"><b>${label}</b><small>${small}</small></div>
-        </div>
-    </div>`;
+import { join } from "node:path";
+import { put } from "../rashifal/fields.mjs";
+import {
+    ROOT, SITE, APP, SIGNS, ACCENT, PLANET, NAK_HI, nakshatrasOf, naksEn, naksHi, NATURE, NATURE_HI, LORD, LORD_HI, ELEMENT_HI, MONTH_HI, datesHi, ORD, ORD_HI, bhakoot, DAYS, indexPath, esc, panchang, page, crumbs, faqLd, dayTabs, ORRERY, medal, services, LANG_CODES,
+} from "./rashifal-shell.mjs";
 
 // ─── English: Horoscope ───────────────────────────────────────────────────────────────
 const EN = {
-    code: "en", base: "/horoscope", dir: "horoscope",
+    code: "en", name: "English", base: "/horoscope", dir: "horoscope",
+    svc: services("Free Astrology App: Kundli, Horoscope, Panchang and Vastu", "Get your free Janam Kundli, daily horoscope, Kundli matching and Panchang in one Vedic astrology app.", "Free app download", ["Free Online Kundli", "Kundli Matching", "Today&rsquo;s Panchang", "Shubh Muhurat", "Vastu Shastra", "Numerology", "Palmistry", "Gemstones", "Talk to an Astrologer"]),
     signPage(D, [slug, en, hing, hi, glyph, lord, element, sunDates], i) {
         const B = this.base, naks = naksEn(i), planet = lord.split(" ")[0];
         const [symbol, nature] = NATURE[slug];
@@ -321,6 +121,7 @@ const EN = {
         <a href="/panchang">Panchang</a><a href="/panchang">Rahu Kaal</a><a href="/panchang">Tithi &amp; Nakshatra</a><a href="/panchang">Abhijit Muhurat</a>
     </div>
     ${this.cta(D)}
+    ${this.svc}
     ${this.note}
 </section>
 `;
@@ -361,6 +162,7 @@ const EN = {
 
 <section class="rs-more">
     ${this.cta(D)}
+    ${this.svc}
     ${this.note}
 </section>
 `,
@@ -387,7 +189,8 @@ const EN = {
 
 // ─── Hindi: Rashifal (the whole page is Hindi, so the language menu leaves it alone: data-no-i18n on main's parts) ─
 const HI = {
-    code: "hi", base: "/rashifal", dir: "rashifal",
+    code: "hi", name: "हिन्दी", base: "/rashifal", dir: "rashifal",
+    svc: services("फ्री ज्योतिष ऐप: कुंडली, राशिफल, पंचांग और वास्तु", "मुफ़्त जन्म कुंडली, दैनिक राशिफल, कुंडली मिलान और आज का पंचांग एक ही वैदिक ज्योतिष ऐप में।", "फ्री ऐप डाउनलोड करें", ["मुफ़्त जन्म कुंडली", "कुंडली मिलान", "आज का पंचांग", "शुभ मुहूर्त", "वास्तु शास्त्र", "अंक ज्योतिष", "हस्तरेखा", "रत्न", "ज्योतिषी से बात करें"]),
     signPage(D, [slug, en, hing, hi, glyph, lord, element, sunDates], i) {
         const B = this.base, naks = naksHi(i), planet = lord.split(" ")[0];
         const [symbol, nature] = NATURE_HI[slug];
@@ -487,6 +290,7 @@ const HI = {
         <a href="/panchang">पंचांग</a><a href="/panchang">राहु काल</a><a href="/panchang">तिथि और नक्षत्र</a><a href="/panchang">अभिजित मुहूर्त</a>
     </div>
     ${this.cta(D)}
+    ${this.svc}
     ${this.note}
 </section>
 </div>
@@ -528,6 +332,7 @@ const HI = {
 
 <section class="rs-more" data-no-i18n>
     ${this.cta(D)}
+    ${this.svc}
     ${this.note}
 </section>
 `,
@@ -552,34 +357,174 @@ const HI = {
     note: `<p class="pc-note">राशिफल चिंतन के लिए पारंपरिक मार्गदर्शन है; यह चिकित्सा, क़ानूनी या आर्थिक सलाह नहीं है। फल आपकी चंद्र राशि के अनुसार है।</p>`,
 };
 
-const LANGS = [EN, HI];
-const other = L => LANGS.find(x => x !== L);
+// ─── the thirteen other languages: one template, words from rashifal/lang/<code>.json ───────────
+const PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"];
+const ELEMENTS = ["Fire", "Earth", "Air", "Water"];
+const inLanguage = code => {
+    const P = JSON.parse(readFileSync(join(ROOT, `rashifal/lang/${code}.json`), "utf8"));
+    const base = `/${code}/rashifal`;
+    const words = (D, extra) => ({ g: P.g[DAYS.indexOf(D)], ...extra });
+    const tabs = (D, today, tomorrow, yesterday) => `<nav class="rs-days" aria-label="${P.kick}">
+            ${[[yesterday, "clock-counter-clockwise"], [today, "sun"], [tomorrow, "moon-stars"]].map(([href, icon], n) => `<a href="${href}"${DAYS[n] === D ? ' aria-current="page"' : ""}><i class="ph ph-${icon}" aria-hidden="true"></i>${P.tab[n]}</a>`).join("\n            ")}
+        </nav>`;
+    const svc = services(P.svcH, P.svcP, P.app, P.svc);
+    const links = (current, D) => `<nav class="rs-others" aria-label="${P.L}">
+        ${SIGNS.map(([slug, en, , , glyph], n) => `<a href="${base}/${slug}${D.sfx}"${slug === current ? ' aria-current="page"' : ""}><span class="rf-glyph">${glyph}&#xFE0E;</span><b>${P.signs[n]}</b><small lang="en">${en}</small></a>`).join("\n        ")}
+    </nav>`;
+    return {
+        code, name: P.name, L: P.L, base, dir: `${code}/rashifal`, pack: true,
+        signPage(D, [slug, en, hing, , glyph, lordEn, element, sunDates], i) {
+            const planet = lordEn.split(" ")[0], pl = PLANETS.indexOf(planet), lord = P.planets[pl], e = P.els[ELEMENTS.indexOf(element)];
+            const s = P.signs[i], naks = nakshatrasOf(i).map(({ k, padas }) => padas.length === 4 ? P.naks[k] : `${P.naks[k]} (${P.pada} ${padas.join(", ")})`);
+            const w = words(D, { s, p: lord, e, l: naks.join(", ") });
+            w.r = put(P.rom[DAYS.indexOf(D)], { h: hing.toLowerCase() });
+            const x = k => esc(put(P[k], w));
+            const faq = [1, 2, 3, 4, 5].map(n => [put(P[`q${n}`], w), put(P[`a${n}`], w)]);
+            const dates = sunDates.replace(/[A-Z][a-z]+/g, m => P.months[Object.keys(MONTH_HI).indexOf(m)]);
+            return {
+                title: put(P.title, w), description: put(P.desc, w),
+                jsonld: { "@context": "https://schema.org", "@graph": [crumbs([[P.home, "/"], [P.L, indexPath(base, D)], [s, `${base}/${slug}${D.sfx}`]]), faqLd(faq)] },
+                body: `
+<section class="pc-hero rs-hero" aria-labelledby="rs-h1" data-accent="${ACCENT[element]}">
+    <canvas class="pc-liquid" aria-hidden="true"></canvas>
+    <div class="pc-hero-in" data-no-i18n>
+        <span class="kicker">&bull; ${P.kick} &bull; <span id="clock"></span></span>
+        <h1 id="rs-h1">${x("h1")}</h1>
+        <p><span class="rs-date">${P.tab[DAYS.indexOf(D)]}</span>: ${x("lead")}</p>
+        ${tabs(D, `${base}/${slug}`, `${base}/${slug}-tomorrow`, `${base}/${slug}-yesterday`)}
+    </div>
+    ${medal(i, nakshatrasOf(i).map(n => P.naks[n.k]).join("|"), `${s} &middot; ${hing}`, `${lord} &middot; ${e}`)}
+</section>
+
+<div data-no-i18n>
+<nav class="rs-crumbs" aria-label="${P.L}"><a href="/">${P.home}</a> <span>/</span> <a href="${base}">${P.L}</a> <span>/</span> <span>${s}</span></nav>
+
+<article class="rs-reading" data-day="${D.key}" data-lang="${code}" data-index="${i}" data-sign="${en}" aria-live="polite">
+    <h2>${x("ov")} (<span class="rs-date">${P.tab[DAYS.indexOf(D)]}</span>)</h2>
+    <div class="rs-fill" data-field="overview"><div class="rf-skel"></div></div>
+
+    <div class="rs-grid">
+        ${[["career", "briefcase"], ["love", "heart"], ["health", "heartbeat"]].map(([k, icon]) => `<section class="rs-box"><h3><i class="ph ph-${icon}" aria-hidden="true"></i> ${P[k]}</h3><div class="rs-fill" data-field="${k}"><div class="rf-skel"></div></div></section>`).join("\n        ")}
+    </div>
+
+    <section class="rs-lucky">
+        <h3>${x("lucky")}</h3>
+        <ul>
+            ${[["color", "luckyColor"], ["num", "luckyNumber"], ["time", "luckyTime"], ["mood", "mood"]].map(([k, f]) => `<li><small>${P[k]}</small><b class="rs-fill" data-field="${f}"${f === "luckyTime" ? ' dir="ltr"' : ""}>&hellip;</b></li>`).join("\n            ")}
+            <li><small>${P.lord}</small><b>${PLANET[planet]}&#xFE0E; ${lord}</b></li>
+            <li><small>${P.day}</small><b>${P.weekdays[pl]}</b></li>
+            <li><small>${P.el}</small><b>${e}</b></li>
+            <li><small>${P.gem}</small><b><a href="https://astrogems.astroshrine.in" target="_blank" rel="noopener">${P.gems[pl]}</a></b></li>
+            <li class="rs-remedy"><small>${P.remedy}</small><b class="rs-fill" data-field="remedy">&hellip;</b></li>
+        </ul>
+        <p class="rs-small">${P.gemNote}</p>
+    </section>
+
+    <section class="rs-moon">
+        <h2>${x("moonH")}</h2>
+        <p class="rs-moon-lead">${P.moonP}</p>
+        <div class="rs-fill rs-moon-box" data-field="moon"><div class="rf-skel"></div></div>
+    </section>
+
+    <section class="rs-faq">
+        <h2>${P.faq}</h2>
+        <details open><summary>${x("qn")}</summary><p class="rs-fill" data-field="faqNumber">&hellip;</p></details>
+        <details open><summary>${x("qc")}</summary><p class="rs-fill" data-field="faqColor">&hellip;</p></details>
+        ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n        ")}
+    </section>
+</article>
+
+<section class="rs-about">
+    <h2>${x("about")}</h2>
+    <p class="rs-nature">${esc(P.nature[i])}</p>
+    <dl>
+        <div><dt>${P.lord}</dt><dd>${lord}</dd></div>
+        <div><dt>${P.el}</dt><dd>${e}</dd></div>
+        <div><dt>${P.sun}</dt><dd>${dates}</dd></div>
+        <div class="rs-wide"><dt>${P.nak}</dt><dd>${naks.join(" · ")}</dd></div>
+    </dl>
+</section>
+
+<section class="rs-match">
+    <h2>${x("matchH")}</h2>
+    <p>${P.matchP}</p>
+    <ul class="rs-match-grid">
+        ${SIGNS.map(([s2, , , , g2], j) => { const m = bhakoot(i, j); return `<li class="${m.ok ? "ok" : "no"}"><a href="${base}/${s2}${D.sfx}"><span class="rf-glyph">${g2}&#xFE0E;</span><b>${P.signs[j]}</b><small>${m.ok ? "7/7" : P.dosha} &middot; ${m.pair}</small></a></li>`; }).join("\n        ")}
+    </ul>
+</section>
+
+<section class="rs-more">
+    <h2>${x("all")}</h2>
+    ${links(slug, D)}
+    ${svc}
+    <p class="pc-note">${P.note}</p>
+</section>
+</div>
+`,
+            };
+        },
+        indexPage(D) {
+            const w = words(D), title = put(P.ititle, w);
+            return {
+                title, description: put(P.idesc, w),
+                jsonld: { "@context": "https://schema.org", "@graph": [crumbs([[P.home, "/"], [P.L, indexPath(base, D)]]), { "@type": "ItemList", itemListElement: SIGNS.map(([slug], n) => ({ "@type": "ListItem", position: n + 1, name: put(P.h1, { ...w, s: P.signs[n] }), url: `${SITE}${base}/${slug}${D.sfx}` })) }] },
+                body: `
+<section class="pc-hero rs-hero" aria-labelledby="rs-h1">
+    <canvas class="pc-liquid" aria-hidden="true"></canvas>
+    <div class="pc-hero-in" data-no-i18n>
+        <span class="kicker">&bull; ${P.kick} &bull; <span id="clock"></span></span>
+        <h1 id="rs-h1">${esc(title.split(":")[0])}</h1>
+        <p><span class="rs-date">${P.tab[DAYS.indexOf(D)]}</span>: ${esc(P.ilead)}</p>
+        ${tabs(D, base, `${base}/tomorrow`, `${base}/yesterday`)}
+    </div>
+    ${ORRERY}
+</section>
+
+<section class="rs-index" data-day="${D.key}" data-lang="${code}" aria-label="${P.L}" data-no-i18n>
+    ${SIGNS.map(([slug, en, , , glyph], n) => `<a class="rs-card" href="${base}/${slug}${D.sfx}" data-sign="${en}">
+        <span class="rs-card-glyph" aria-hidden="true">${glyph}&#xFE0E;</span>
+        <b>${P.signs[n]} <span lang="en">${en}</span></b>
+        <p class="rs-teaser"></p>
+        <span class="rs-go">${P.read} <i class="ph ph-arrow-${code === "ur" ? "left" : "right"}" aria-hidden="true"></i></span>
+    </a>`).join("\n    ")}
+</section>
+
+<section class="rs-more" data-no-i18n>
+    ${svc}
+    <p class="pc-note">${P.note}</p>
+</section>
+`,
+            };
+        },
+    };
+};
+
+const LANGS = [EN, HI, ...LANG_CODES.slice(2).map(inLanguage)];
 const paths = [];
 for (const L of LANGS) {
-    const T = other(L);
     mkdirSync(join(ROOT, L.dir), { recursive: true });
     for (const D of DAYS) {
         SIGNS.forEach((s, i) => {
-            const path = `${L.base}/${s[0]}${D.sfx}`;
-            writeFileSync(join(ROOT, L.dir, `${s[0]}${D.sfx}.html`), page({ L, path, twin: `${T.base}/${s[0]}${D.sfx}`, ...L.signPage(D, s, i) }));
-            paths.push(path);
+            const at = X => `${X.base}/${s[0]}${D.sfx}`;
+            writeFileSync(join(ROOT, L.dir, `${s[0]}${D.sfx}.html`), page({ L, path: at(L), alternates: LANGS.map(X => ({ code: X.code, name: X.name, path: at(X) })), slug: s[0], ...L.signPage(D, s, i) }));
+            paths.push(at(L));
         });
-        const path = indexPath(L.base, D);
-        writeFileSync(join(ROOT, L.dir, D.key === "today" ? "index.html" : `${D.key}.html`), page({ L, path, twin: indexPath(T.base, D), sky: true, ...L.indexPage(D) }));
-        paths.push(path);
+        const at = X => indexPath(X.base, D);
+        writeFileSync(join(ROOT, L.dir, D.key === "today" ? "index.html" : `${D.key}.html`), page({ L, path: at(L), alternates: LANGS.map(X => ({ code: X.code, name: X.name, path: at(X) })), sky: true, ...L.indexPage(D) }));
+        paths.push(at(L));
     }
 }
 
 // ─── sitemap ──────────────────────────────────────────────────────────────────────────
 const sitemapFile = join(ROOT, "sitemap.xml");
-let sitemap = readFileSync(sitemapFile, "utf8");
+let sitemap = readFileSync(sitemapFile, "utf8").replace(/\r\n/g, "\n");
 const today = new Date().toISOString().slice(0, 10);
 const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
 if (missing.length) {
     const anchor = `  <url>\n    <loc>${SITE}/panchang</loc>`;
     if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the rashifal pages by hand");
-    const entries = missing.map(p => `  <url>\n    <loc>${SITE}${p}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${p === "/rashifal" || p === "/horoscope" ? "0.8" : /tomorrow|yesterday/.test(p) ? "0.6" : "0.7"}</priority>\n  </url>\n`).join("");
+    const entries = missing.map(p => `  <url>\n    <loc>${SITE}${p}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>${/\/(rashifal|horoscope)$/.test(p) ? "0.8" : /tomorrow|yesterday/.test(p) ? "0.6" : "0.7"}</priority>\n  </url>\n`).join("");
     sitemap = sitemap.replace(anchor, entries + anchor);
     writeFileSync(sitemapFile, sitemap);
 }
-console.log(`rashifal: wrote ${paths.length} pages (English /horoscope, Hindi /rashifal), ${missing.length} new sitemap entries`);
+console.log(`rashifal: wrote ${paths.length} pages in ${LANGS.length} languages, ${missing.length} new sitemap entries`);
