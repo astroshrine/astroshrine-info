@@ -3,7 +3,14 @@
 .rs-hero h1{display:flex;flex-direction:column;gap:.2rem}
 .rs-hi{font-family:'Tiro Devanagari Hindi',var(--font-h);font-weight:400;font-size:.55em;color:var(--chandan-soft)}
 /* sign medallion (animated by /panchang-hero.js) */
-.rs-medal .orb-label{top:auto;bottom:-3%}
+/* the name goes under the wheel or the sign, on one line, so it covers neither */
+@media (min-width:961px){
+    .pc-orrery{top:16px;bottom:58px;height:min(calc(100% - 74px),44vw)}
+    .orb-label{top:calc(100% + 8px);bottom:auto;transform:translate(-50%,0);flex-direction:row;align-items:baseline;gap:8px}
+    /* the sign as big as its wheel allows, never cut at the bottom */
+    .rs-medal{container-type:size}
+    .rs-medal .md-glyph{font-size:60cqh}
+}
 .md-scale,.md-naks,.md-orbit{will-change:transform}
 .md-naks{transform:translateZ(30px)}
 .md-text{font:600 15px var(--font-b);letter-spacing:.18em;fill:#F8E08F;fill-opacity:.8;text-transform:uppercase}

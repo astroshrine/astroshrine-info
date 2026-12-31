@@ -26,6 +26,65 @@
     const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").replace(/^\/[a-z]{2}(?=\/pujas(\/|$))/, "");   // without the language
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");
+
+    // Horoscope and Rashifal: the weekly, monthly, yearly and topic pages under Yesterday / Today / Tomorrow. Rashifal
+    // follows the page's language, each language having its own pages; without one of ours it stays in Hindi.
+    const KINDS = ["weekly", "monthly", "2027", "love", "career", "money", "health"];
+    const KIND_ICONS = ["calendar-dots", "moon", "star", "heart", "briefcase", "coins", "heartbeat"];
+    const HOROSCOPE = ["Weekly Horoscope", "Monthly Horoscope", "Yearly Horoscope 2027", "Love Horoscope", "Career Horoscope", "Money Horoscope", "Health Horoscope"];
+    // today's page first, then in the order of KINDS
+    const RASHIFAL = {
+        hi: ["आज का राशिफल", "साप्ताहिक राशिफल", "मासिक राशिफल", "वार्षिक राशिफल 2027", "प्रेम राशिफल", "करियर राशिफल", "धन राशिफल", "स्वास्थ्य राशिफल"],
+        bn: ["আজকের রাশিফল", "সাপ্তাহিক রাশিফল", "মাসিক রাশিফল", "বার্ষিক রাশিফল 2027", "প্রেমের রাশিফল", "কর্মজীবনের রাশিফল", "অর্থের রাশিফল", "স্বাস্থ্য রাশিফল"],
+        mr: ["आजचे राशीभविष्य", "साप्ताहिक राशीभविष्य", "मासिक राशीभविष्य", "वार्षिक राशीभविष्य 2027", "प्रेम राशीभविष्य", "करिअर राशीभविष्य", "आर्थिक राशीभविष्य", "आरोग्य राशीभविष्य"],
+        gu: ["આજનું રાશિફળ", "સાપ્તાહિક રાશિફળ", "માસિક રાશિફળ", "વાર્ષિક રાશિફળ 2027", "પ્રેમ રાશિફળ", "કારકિર્દી રાશિફળ", "ધન રાશિફળ", "આરોગ્ય રાશિફળ"],
+        pa: ["ਅੱਜ ਦਾ ਰਾਸ਼ੀਫਲ", "ਹਫ਼ਤਾਵਾਰੀ ਰਾਸ਼ੀਫਲ", "ਮਹੀਨਾਵਾਰ ਰਾਸ਼ੀਫਲ", "ਸਾਲਾਨਾ ਰਾਸ਼ੀਫਲ 2027", "ਪਿਆਰ ਰਾਸ਼ੀਫਲ", "ਕਰੀਅਰ ਰਾਸ਼ੀਫਲ", "ਧਨ ਰਾਸ਼ੀਫਲ", "ਸਿਹਤ ਰਾਸ਼ੀਫਲ"],
+        or: ["ଆଜିର ରାଶିଫଳ", "ସାପ୍ତାହିକ ରାଶିଫଳ", "ମାସିକ ରାଶିଫଳ", "ବାର୍ଷିକ ରାଶିଫଳ 2027", "ପ୍ରେମ ରାଶିଫଳ", "କ୍ୟାରିଅର ରାଶିଫଳ", "ଧନ ରାଶିଫଳ", "ସ୍ୱାସ୍ଥ୍ୟ ରାଶିଫଳ"],
+        as: ["আজিৰ ৰাশিফল", "সাপ্তাহিক ৰাশিফল", "মাহেকীয়া ৰাশিফল", "বাৰ্ষিক ৰাশিফল 2027", "প্ৰেম ৰাশিফল", "কেৰিয়াৰ ৰাশিফল", "ধন ৰাশিফল", "স্বাস্থ্য ৰাশিফল"],
+        ta: ["இன்றைய ராசி பலன்", "வார ராசி பலன்", "மாத ராசி பலன்", "ஆண்டு ராசி பலன் 2027", "காதல் ராசி பலன்", "தொழில் ராசி பலன்", "பண ராசி பலன்", "ஆரோக்கிய ராசி பலன்"],
+        te: ["ఈ రోజు రాశి ఫలాలు", "వార రాశి ఫలాలు", "మాస రాశి ఫలాలు", "వార్షిక రాశి ఫలాలు 2027", "ప్రేమ రాశి ఫలాలు", "ఉద్యోగ రాశి ఫలాలు", "ధన రాశి ఫలాలు", "ఆరోగ్య రాశి ఫలాలు"],
+        kn: ["ಇಂದಿನ ರಾಶಿ ಭವಿಷ್ಯ", "ವಾರ ಭವಿಷ್ಯ", "ಮಾಸ ಭವಿಷ್ಯ", "ವರ್ಷ ಭವಿಷ್ಯ 2027", "ಪ್ರೇಮ ಭವಿಷ್ಯ", "ಉದ್ಯೋಗ ಭವಿಷ್ಯ", "ಧನ ಭವಿಷ್ಯ", "ಆರೋಗ್ಯ ಭವಿಷ್ಯ"],
+        ml: ["ഇന്നത്തെ രാശിഫലം", "വാരഫലം", "മാസഫലം", "വർഷഫലം 2027", "പ്രണയ രാശിഫലം", "തൊഴിൽ രാശിഫലം", "ധന രാശിഫലം", "ആരോഗ്യ രാശിഫലം"],
+        ne: ["आजको राशिफल", "साप्ताहिक राशिफल", "मासिक राशिफल", "वार्षिक राशिफल 2027", "प्रेम राशिफल", "करियर राशिफल", "धन राशिफल", "स्वास्थ्य राशिफल"],
+        ur: ["آج کا راشی پھل", "ہفتہ وار راشی پھل", "ماہانہ راشی پھل", "سالانہ راشی پھل 2027", "محبت کا راشی پھل", "کیریئر کا راشی پھل", "دولت کا راشی پھل", "صحت کا راشی پھل"],
+        sa: ["अद्यतनं राशिफलम्", "साप्ताहिकं राशिफलम्", "मासिकं राशिफलम्", "वार्षिकं राशिफलम् 2027", "प्रेमराशिफलम्", "वृत्तिराशिफलम्", "धनराशिफलम्", "स्वास्थ्यराशिफलम्"]
+    };
+    const menuItem = (href, icon, name) => `<li${href === location.pathname.replace(/\.html$/, "") ? ' class="is-here"' : ""}><a href="${href}"><i class="ph ph-${icon}" aria-hidden="true"></i>${esc(name)}</a></li>`;
+    const drops = [...document.querySelectorAll(".nav-links .nav-drop")].map(li => ({ a: li.querySelector("a"), ul: li.querySelector(".nav-sub") })).filter(d => d.ul);
+    // on phones the lists are closed, or the menu is several screens long: the arrow beside the name opens one
+    drops.forEach(({ a, ul }) => {
+        const li = a.parentElement, btn = document.createElement("button");
+        btn.type = "button"; btn.className = "nav-more"; btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", a.textContent.trim()); btn.setAttribute("data-no-i18n", "");
+        btn.innerHTML = '<i class="ph ph-caret-down" aria-hidden="true"></i>';
+        btn.addEventListener("click", e => {
+            e.stopPropagation();   // a click that reaches the menu closes it (script.js)
+            btn.setAttribute("aria-expanded", String(li.classList.toggle("sub-open")));
+        });
+        li.classList.add("has-more");
+        ul.before(btn);
+    });
+    const caret = a => a.insertAdjacentHTML("beforeend", ' <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i>');
+    drops.filter(d => d.a.getAttribute("href") === "/horoscope").forEach(d => {
+        d.ul.classList.add("nav-sub-two");
+        d.ul.insertAdjacentHTML("beforeend", KINDS.map((k, i) => menuItem("/horoscope/" + k, KIND_ICONS[i], HOROSCOPE[i])).join(""));
+        caret(d.a);
+    });
+    drops.filter(d => /\/rashifal$/.test(d.a.getAttribute("href"))).forEach(d => {
+        const days = d.ul.innerHTML;   // Hindi: yesterday, today, tomorrow
+        d.ul.classList.add("nav-sub-two");
+        caret(d.a);
+        const fill = () => {
+            const code = RASHIFAL[document.documentElement.lang] ? document.documentElement.lang : "hi";
+            const [today, ...names] = RASHIFAL[code], base = code === "hi" ? "/rashifal" : `/${code}/rashifal`;
+            d.ul.lang = code;
+            d.ul.innerHTML = (code === "hi" ? days : menuItem(base, "sun", today))
+                + KINDS.map((k, i) => menuItem(code === "hi" && k === "2027" ? "/2027-predictions" : `${base}/${k}`, KIND_ICONS[i], names[i])).join("");
+        };
+        fill();
+        new MutationObserver(fill).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    });
+
     let data = null;
     const ORDER = ["graha", "purpose", "kundali", "info_puja", "info_dosh", "info_nakshatra"];
     let openCat = null;   // the category whose list is shown
