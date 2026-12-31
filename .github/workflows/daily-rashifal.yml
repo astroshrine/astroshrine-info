@@ -17,9 +17,10 @@ jobs:
         with:
           node-version: 20
       - run: node tools/daily-rashifal.mjs
+      - run: node tools/make-rashifal-periods.mjs # weekly, monthly and topic pages: change on Mondays and on the 1st
       - name: Commit the day's readings
         run: |
-          git add horoscope rashifal
+          git add horoscope rashifal ??/rashifal sitemap.xml
           git diff --cached --quiet && exit 0
           git config user.name "astroshrine-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
