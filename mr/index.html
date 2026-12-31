@@ -411,15 +411,38 @@
         </div>
     </div>
 
-    <div class="panchang-grid">
-        <div><em>तिथी</em><b>शुक्ल दशमी</b></div>
-        <div><em>नक्षत्र</em><b>रोहिणी (वृषभ)</b></div>
-        <div><em>अभिजित मुहूर्त</em><b>11:48 AM &ndash; 12:38 PM</b></div>
-        <div><em>राहु काळ</em><b class="warn">04:30 PM &ndash; 06:00 PM</b></div>
+    <div class="panchang-grid" data-panchang-now data-names="शुक्ल|कृष्ण|प्रतिपदा|द्वितीया|तृतीया|चतुर्थी|पंचमी|षष्ठी|सप्तमी|अष्टमी|नवमी|दशमी|एकादशी|द्वादशी|त्रयोदशी|चतुर्दशी|पौर्णिमा|अमावास्या|दिल्ली|मेष|वृषभ|मिथुन|कर्क|सिंह|कन्या|तूळ|वृश्चिक|धनू|मकर|कुंभ|मीन|अश्विनी|भरणी|कृत्तिका|रोहिणी|मृगशीर्ष|आर्द्रा|पुनर्वसू|पुष्य|आश्लेषा|मघा|पूर्वा फाल्गुनी|उत्तरा फाल्गुनी|हस्त|चित्रा|स्वाती|विशाखा|अनुराधा|ज्येष्ठा|मूळ|पूर्वाषाढा|उत्तराषाढा|श्रवण|धनिष्ठा|शततारका|पूर्वा भाद्रपदा|उत्तरा भाद्रपदा|रेवती">
+        <div><em>तिथी</em><b>&hellip;</b></div>
+        <div><em>नक्षत्र</em><b>&hellip;</b></div>
+        <div><em>अभिजित मुहूर्त</em><b>&hellip;</b></div>
+        <div><em>राहु काळ</em><b class="warn">&hellip;</b></div>
     </div>
 
     <a class="btn btn-gold btn-sm" href="/panchang">संपूर्ण पंचांग आणि राशीभविष्य <i class="ph ph-arrow-right"></i></a>
     <a class="btn btn-outline btn-sm" href="https://app.astroshrine.in/mr/login?next=/kundli" target="_blank" rel="noopener">कुंडली चार्ट पाहा <i class="ph ph-arrow-right"></i></a>
+</section>
+
+<!-- ============ 12 SIGNS ============ -->
+<section class="section reveal home-signs" id="signs">
+    <div class="center-head">
+        <span class="kicker">• दैनिक राशीभविष्य</span>
+        <h2>आजचे राशीभविष्य</h2>
+        <p>आपली राशी (चंद्र राशी) निवडा आणि प्रेम, करिअर, पैसा आणि आरोग्याचे दैनिक राशीभविष्य वाचा.</p>
+    </div>
+    <nav class="sign-links" aria-label="दैनिक राशीभविष्य">
+        <a href="/mr/rashifal/aries"><i aria-hidden="true">♈︎</i>मेष</a>
+        <a href="/mr/rashifal/taurus"><i aria-hidden="true">♉︎</i>वृषभ</a>
+        <a href="/mr/rashifal/gemini"><i aria-hidden="true">♊︎</i>मिथुन</a>
+        <a href="/mr/rashifal/cancer"><i aria-hidden="true">♋︎</i>कर्क</a>
+        <a href="/mr/rashifal/leo"><i aria-hidden="true">♌︎</i>सिंह</a>
+        <a href="/mr/rashifal/virgo"><i aria-hidden="true">♍︎</i>कन्या</a>
+        <a href="/mr/rashifal/libra"><i aria-hidden="true">♎︎</i>तूळ</a>
+        <a href="/mr/rashifal/scorpio"><i aria-hidden="true">♏︎</i>वृश्चिक</a>
+        <a href="/mr/rashifal/sagittarius"><i aria-hidden="true">♐︎</i>धनू</a>
+        <a href="/mr/rashifal/capricorn"><i aria-hidden="true">♑︎</i>मकर</a>
+        <a href="/mr/rashifal/aquarius"><i aria-hidden="true">♒︎</i>कुंभ</a>
+        <a href="/mr/rashifal/pisces"><i aria-hidden="true">♓︎</i>मीन</a>
+    </nav>
 </section>
 
 <!-- ============ APP TOUR ============ -->
@@ -1053,6 +1076,8 @@
 </footer>
 
 <script src="/script.js"></script>
+<script src="/assets/astronomy.min.js" defer></script>
+<script src="/panchang.js" defer></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/gemstones/gem-menu.js"></script>
 <script src="/i18n.js"></script>

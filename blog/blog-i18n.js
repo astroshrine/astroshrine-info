@@ -20,6 +20,15 @@
     // the page's name: "index" for /blog, else the post's slug
     const page = (location.pathname.replace(/\/+$/, "").split("/blog")[1] || "").replace(/^\/|\.html$/g, "") || "index";
 
+    // The Kundli link of the blog's header, on every post, and Rashifal on the older posts that lack it
+    const main = document.querySelector(".b-links");
+    if (main) {
+        const add = (href, text, before) => main.querySelector(`a[href="${href}"]`) || before?.insertAdjacentHTML("beforebegin", `<a href="${href}" translate="no" class="notranslate">${text}</a> `);
+        const next = main.querySelector('a[href="/2027-predictions"]');
+        add("/rashifal", "Rashifal", next);
+        add("/kundli", "Kundli", next);
+    }
+
     // innermost blocks only (a list item holding a paragraph is swapped through the paragraph)
     const blocks = [...document.querySelectorAll(BLOCKS)]
         .filter(el => !el.closest(SKIP) && !el.querySelector(BLOCKS) && norm(el.textContent))
@@ -38,7 +47,8 @@
     const dicts = { en: {} };
     // The header's Rashifal link was added after the posts' translation files were made, so its words are here. Only
     // added to a page that has a translation file: a page without one is translated by Google (needsGT).
-    const NAV = { Rashifal: { hi: "राशिफल", mr: "राशीभविष्य", gu: "રાશિફળ", bn: "রাশিফল", as: "ৰাশিফল", pa: "ਰਾਸ਼ੀਫਲ", or: "ରାଶିଫଳ", ta: "ராசிபலன்", te: "రాశిఫలాలు", kn: "ರಾಶಿ ಭವಿಷ್ಯ", ml: "രാശിഫലം" } };
+    const NAV = { Rashifal: { hi: "राशिफल", mr: "राशीभविष्य", gu: "રાશિફળ", bn: "রাশিফল", as: "ৰাশিফল", pa: "ਰਾਸ਼ੀਫਲ", or: "ରାଶିଫଳ", ta: "ராசிபலன்", te: "రాశిఫలాలు", kn: "ರಾಶಿ ಭವಿಷ್ಯ", ml: "രാശിഫലം" },
+        Kundli: { hi: "कुंडली", mr: "कुंडली", gu: "કુંડળી", bn: "কুণ্ডলী", as: "কুণ্ডলী", pa: "ਕੁੰਡਲੀ", or: "କୁଣ୍ଡଳୀ", ta: "ஜாதகம்", te: "జాతకం", kn: "ಜಾತಕ", ml: "ജാതകം" } };
     const withNav = (code, d) => Object.keys(d).length ? { ...Object.fromEntries(Object.entries(NAV).map(([k, v]) => [k, v[code]]).filter(([, v]) => v)), ...d } : d;
     const load = code => dicts[code] ? Promise.resolve(dicts[code])
         : fetch(`/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = withNav(code, d)));

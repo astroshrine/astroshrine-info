@@ -41,6 +41,7 @@
 .rs-reading h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:.4rem}
 .rs-reading h3 i{color:var(--sindoor)}
 .rs-reading h3 span,.rs-lucky small span{font-weight:400;color:var(--muted);font-size:.9em}
+.rs-day{color:var(--muted);font-size:14.5px;line-height:1.7;margin-bottom:.8rem}
 .rs-lead{font-size:17px;line-height:1.75}
 .rs-lead b{color:var(--sindoor-d)}
 .rs-reading .rf-mood{display:inline-block;margin:.6rem 0 0}
@@ -223,3 +224,6 @@ main[dir="rtl"] .rs-lucky b[dir="ltr"]{display:block;text-align:right}
     .rs-table{font-size:13.5px}.rs-table th,.rs-table td{padding:9px 8px}
     .rs-dots thead th{font-size:11px;padding:8px 3px}
 }
+.rs-topics{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.rs-topics a{padding:9px 16px;border-radius:999px;background:#FFF6E5;border:1px solid #EAD9B0;color:inherit;font-weight:600;text-decoration:none}
+.rs-topics a:hover{border-color:#C45C26;color:#C45C26}

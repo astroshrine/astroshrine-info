@@ -81,3 +81,12 @@ main.pj{max-width:none;padding:0}
 html:not([lang="hi"]) [data-hi-only]{display:none}
 .pj article .pj-read{margin:18px 0 0;line-height:1.9}
 .pj article .pj-read a{color:#8A5A00;text-decoration:underline}
+/* Urdu: read from the right */
+main.pj[dir="rtl"]{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif;line-height:2}
+main.pj[dir="rtl"] :is(h1,h2,h3){font-family:inherit;line-height:1.6}
+main.pj[dir="rtl"] article ul{padding-left:0;padding-right:22px}
+main.pj[dir="rtl"] .pj-steps li{padding-left:16px;padding-right:52px}
+main.pj[dir="rtl"] .pj-steps li::before{left:auto;right:14px}
+main.pj[dir="rtl"] .pj-pn a.pj-next{text-align:left}
+main.pj[dir="rtl"] .pj-before details{border-left:0;border-right:3px solid #D4A82A}
+main.pj[dir="rtl"] .pj-hero .pj-blogs-link{margin-left:0;margin-right:18px}

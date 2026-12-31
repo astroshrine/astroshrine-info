@@ -305,10 +305,10 @@
             <p class="hx-services-title"><i class="dot" aria-hidden="true"></i>Available in our app</p>
             <div class="hx-tiles">
                 <div class="hx-tile"><a class="tile-link" data-go="/ai-astrologers" href="https://app.astroshrine.in/en/login?next=/ai-astrologers" target="_blank" rel="noopener" aria-label="AI Astrologer"></a><span><i class="ph ph-sparkle"></i></span><b>AI Astrologer</b><small>Turant jawab, 24&times;7</small></div>
-                <div class="hx-tile"><a class="tile-link" data-go="/astrologers" href="https://app.astroshrine.in/en/login?next=/astrologers" target="_blank" rel="noopener" aria-label="Chat & Call"></a><span><i class="ph ph-chat-circle"></i></span><b>Chat &amp; Call</b><small>&#8377;5/min se shuru</small></div>
+                <div class="hx-tile"><a class="tile-link" data-go="/astrologers" href="https://app.astroshrine.in/en/login?next=/astrologers" target="_blank" rel="noopener" aria-label="Chat & Call"></a><span><i class="ph ph-chat-circle"></i></span><b>Chat &amp; Call</b><small>From &#8377;5/min</small></div>
                 <div class="hx-tile"><a class="tile-link" data-go="/live" href="https://app.astroshrine.in/en/login?next=/live" target="_blank" rel="noopener" aria-label="Live Astrologers"></a><span><i class="ph ph-users"></i></span><b>Live Astrologers</b><small>Online, Busy, Scheduled &mdash; live status</small></div>
-                <div class="hx-tile"><a class="tile-link" href="/kundli" target="_blank" rel="noopener" aria-label="Free Kundli"></a><span><i class="ph ph-grid-nine"></i></span><b>Free Kundli</b><small>Chart, milan aur PDF report</small></div>
-                <div class="hx-tile"><a class="tile-link" data-go="/#rashifal" href="https://app.astroshrine.in/en/login?next=/#rashifal" target="_blank" rel="noopener" aria-label="Daily Horoscope"></a><span><i class="ph ph-sun-horizon"></i></span><b>Daily Horoscope</b><small>Aaj ka rashifal, har rashi ka</small></div>
+                <div class="hx-tile"><a class="tile-link" href="/kundli" target="_blank" rel="noopener" aria-label="Free Kundli"></a><span><i class="ph ph-grid-nine"></i></span><b>Free Kundli</b><small>Chart, matching and PDF report</small></div>
+                <div class="hx-tile"><a class="tile-link" data-go="/#rashifal" href="https://app.astroshrine.in/en/login?next=/#rashifal" target="_blank" rel="noopener" aria-label="Daily Horoscope"></a><span><i class="ph ph-sun-horizon"></i></span><b>Daily Horoscope</b><small>Today's rashifal for every sign</small></div>
                 <div class="hx-tile"><a class="tile-link" href="https://shrimahakaldham.com/front_controller" target="_blank" rel="noopener" aria-label="Puja Booking"></a><span><i class="ph ph-bank"></i></span><b>Puja Booking</b><small>Mahakal Dham, live video</small></div>
                 <div class="hx-tile"><a class="tile-link" href="https://astrogems.astroshrine.in" target="_blank" rel="noopener" aria-label="Gemstone Store"></a><span><i class="ph ph-diamond"></i></span><b>Gemstone Store</b><small>Certified ratna, Rudraksha, mala</small></div>
             </div>
@@ -326,15 +326,38 @@
         </div>
     </div>
 
-    <div class="panchang-grid">
-        <div><em>Tithi</em><b>Shukla Dashami</b></div>
-        <div><em>Nakshatra</em><b>Rohini (Vrishabha)</b></div>
-        <div><em>Abhijit Muhurat</em><b>11:48 AM &ndash; 12:38 PM</b></div>
-        <div><em>Rahu Kaal</em><b class="warn">04:30 PM &ndash; 06:00 PM</b></div>
+    <div class="panchang-grid" data-panchang-now>
+        <div><em>Tithi</em><b>&hellip;</b></div>
+        <div><em>Nakshatra</em><b>&hellip;</b></div>
+        <div><em>Abhijit Muhurat</em><b>&hellip;</b></div>
+        <div><em>Rahu Kaal</em><b class="warn">&hellip;</b></div>
     </div>
 
     <a class="btn btn-gold btn-sm" href="/panchang">Full Panchang &amp; Rashifal <i class="ph ph-arrow-right"></i></a>
     <a class="btn btn-outline btn-sm" href="https://app.astroshrine.in/en/login?next=/kundli" target="_blank" rel="noopener">View Kundli Chart <i class="ph ph-arrow-right"></i></a>
+</section>
+
+<!-- ============ 12 SIGNS ============ -->
+<section class="section reveal home-signs" id="signs">
+    <div class="center-head">
+        <span class="kicker">&bull; Daily rashifal</span>
+        <h2>Today's rashifal for your sign</h2>
+        <p>Choose your rashi (Moon sign) to read about love, work, money and health today.</p>
+    </div>
+    <nav class="sign-links" aria-label="Daily rashifal">
+        <a href="/horoscope/aries"><i aria-hidden="true">♈︎</i>Aries</a>
+        <a href="/horoscope/taurus"><i aria-hidden="true">♉︎</i>Taurus</a>
+        <a href="/horoscope/gemini"><i aria-hidden="true">♊︎</i>Gemini</a>
+        <a href="/horoscope/cancer"><i aria-hidden="true">♋︎</i>Cancer</a>
+        <a href="/horoscope/leo"><i aria-hidden="true">♌︎</i>Leo</a>
+        <a href="/horoscope/virgo"><i aria-hidden="true">♍︎</i>Virgo</a>
+        <a href="/horoscope/libra"><i aria-hidden="true">♎︎</i>Libra</a>
+        <a href="/horoscope/scorpio"><i aria-hidden="true">♏︎</i>Scorpio</a>
+        <a href="/horoscope/sagittarius"><i aria-hidden="true">♐︎</i>Sagittarius</a>
+        <a href="/horoscope/capricorn"><i aria-hidden="true">♑︎</i>Capricorn</a>
+        <a href="/horoscope/aquarius"><i aria-hidden="true">♒︎</i>Aquarius</a>
+        <a href="/horoscope/pisces"><i aria-hidden="true">♓︎</i>Pisces</a>
+    </nav>
 </section>
 
 <!-- ============ APP TOUR ============ -->
@@ -638,7 +661,7 @@
     <div class="section-head">
         <div>
             <span class="kicker">&bull; For Astrologers &middot; Jyotish Software</span>
-            <h2>Astrologers के लिए Jyotish Software</h2>
+            <h2>Jyotish Software for Astrologers</h2>
         </div>
         <a class="link-gold" href="/software">See all software <i class="ph ph-arrow-right"></i></a>
     </div>
@@ -649,8 +672,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Astrology Software</h3>
-                <p>Kundli, नवांश, विंशोत्तरी दशा, गोचर और 36 गुण मिलान एक window में।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹55,000</b></div>
+                <p>Kundli, Navamsha, Vimshottari Dasha, transits and 36-point matching in one window.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹55,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/astrology">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -659,8 +682,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Vastu Software</h3>
-                <p>घर या दुकान के नक्शे पर Mahavastu के 16 zones और कमरों की दिशा।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹35,000</b></div>
+                <p>The 16 Mahavastu zones and the direction of each room on the plan of a home or shop.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹35,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/vastu">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -669,8 +692,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Numerology Software</h3>
-                <p>मूलांक, भाग्यांक, नामांक और Lo Shu grid, जन्म तारीख़ और नाम से।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹21,000</b></div>
+                <p>Moolank, Bhagyank, name number and Lo Shu grid from the birth date and name.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹21,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/numerology">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -679,8 +702,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Palmistry Software</h3>
-                <p>हाथ की photo पर जीवन, मस्तिष्क और हृदय रेखा, पर्वत और निशान।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹21,000</b></div>
+                <p>Life, head and heart lines, mounts and signs marked on a photo of the hand.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹21,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/palmistry">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -689,8 +712,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Face Reading Software</h3>
-                <p>चेहरे के तीन भाग और आँख, नाक, होंठ से सामुद्रिक विश्लेषण।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹11,000</b></div>
+                <p>Samudrik analysis from the three parts of the face, the eyes, nose and lips.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹11,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/face-reading">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -699,8 +722,8 @@
             <div class="puja-body">
                 <span class="place"><i class="ph ph-desktop"></i> Desktop software &middot; Lifetime licence</span>
                 <h3>Signature Reading Software</h3>
-                <p>हस्ताक्षर का झुकाव, baseline, आकार और underline।</p>
-                <div class="puja-meta"><span>एक बार का payment</span><b>₹11,000</b></div>
+                <p>Slant, baseline, size and underline of a signature.</p>
+                <div class="puja-meta"><span>One-time payment</span><b>₹11,000</b></div>
                 <a class="btn btn-ghost btn-block" href="/signature-reading">View Software<i class="ph ph-arrow-right"></i></a>
             </div>
         </article>
@@ -861,8 +884,8 @@
         <div class="sp-copy">
             <div class="sp-brand"><span class="ej-logo"><img src="assets/logo.png" alt="AstroShrine logo"></span><b>AstroShrine</b></div>
             <p class="sp-kick" id="sp-title">Talk to a Vedic astrologer</p>
-            <p class="sp-big" lang="hi">अभी पूछें</p>
-            <p class="sp-sub">Verified jyotishiyon se chat (&#8377;5/min se) ya call (&#8377;6/min se) karein. App aur website, dono par.</p>
+            <p class="sp-big" lang="hi">Ask now</p>
+            <p class="sp-sub">Chat (from &#8377;5/min) or call (from &#8377;6/min) with verified astrologers, in the app or on the website.</p>
             <div class="sp-ctas">
                 <a class="sp-btn" href="https://app.astroshrine.in/hi/login" target="_blank" rel="noopener" data-close>Chat Now <i class="ph ph-arrow-right"></i></a>
                 <a class="sp-btn sp-btn--ghost" href="https://play.google.com/store/apps/details?id=com.astroshrine" target="_blank" rel="noopener noreferrer" data-close><i class="ph ph-google-play-logo"></i> Get the App</a>
@@ -870,8 +893,8 @@
         </div>
         <div class="sp-chat" aria-hidden="true">
             <div class="sp-msg sp-msg--me"><p>Meri shaadi kab hogi?</p><time>11:24 AM</time><span class="sp-av sp-av--me"><i class="ph-fill ph-user"></i></span></div>
-            <div class="sp-msg"><span class="sp-av"><img src="assets/logo.png" alt=""></span><p>Aapki kundli ke saptam bhav par Guru ki drishti hai &mdash; agle saal vivah ke achhe yog hain.</p><time>11:25 AM</time></div>
-            <div class="sp-msg"><span class="sp-av"><img src="assets/logo.png" alt=""></span><p>Apni janm tithi bhejiye, kundli dekhkar poori jaankari milegi 🙏</p><time>11:25 AM</time></div>
+            <div class="sp-msg"><span class="sp-av"><img src="assets/logo.png" alt=""></span><p>Jupiter aspects the seventh house of your kundli &mdash; next year looks good for marriage.</p><time>11:25 AM</time></div>
+            <div class="sp-msg"><span class="sp-av"><img src="assets/logo.png" alt=""></span><p>Send your date of birth and I will look at your kundli and explain it in full 🙏</p><time>11:25 AM</time></div>
         </div>
     </div>
 </div>
@@ -968,6 +991,8 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="assets/astronomy.min.js" defer></script>
+<script src="panchang.js" defer></script>
 <script src="pujas/puja-menu.js"></script>
 <script src="/gemstones/gem-menu.js"></script>
 <script src="i18n.js"></script>

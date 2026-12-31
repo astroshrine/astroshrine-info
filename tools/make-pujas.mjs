@@ -26,7 +26,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = join(ROOT, "tools", "pujas");
 const OUT = join(ROOT, "pujas");
 const SITE = "https://www.astroshrine.in";
-const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml"];
+const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml", "ne", "ur", "sa"];
 
 const json = f => JSON.parse(readFileSync(f, "utf8"));
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -76,7 +76,7 @@ const page = ({ path, title, description, body, jsonld, image = "/assets/logo.pn
     <link rel="apple-touch-icon" href="/assets/logo.png" />
     <meta name="description" content="${esc(description)}">
     <link rel="canonical" href="${SITE}${path}">
-    ${[...alternates, ["x-default", alternates[0][1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
+    ${[...alternates, ["x-default", (alternates.find(([c]) => c === "en") || alternates[0])[1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:url" content="${SITE}${path}">
@@ -146,7 +146,7 @@ const article = (p, code, own = false) => {
     const i = LIST.indexOf(p), prev = LIST[(i - 1 + LIST.length) % LIST.length], next = LIST[(i + 1) % LIST.length];
     const name = txt(c.name), price = rs(p.price);
     const bookIcon = `<i class="ph ph-calendar-check" aria-hidden="true"></i> `;
-    const body = `<main class="pj">
+    const body = `<main class="pj"${code === "ur" ? ' dir="rtl"' : ""}>
 <section class="pj-hero"><div class="wrap pj-hero-grid"><div>
     <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "a", esc(u.pujas), ` href="${list}"`)} <span>›</span> ${t("cr.cat", "a", esc(u["cat_" + p.cat]), ` href="${list}#${p.cat}"`)}</nav>
     ${t("h1", "h1", name)}
@@ -200,13 +200,13 @@ ${c.who ? `    ${t("h.who", "h2", txt(named(p, code, c.whoHeading)))}
 const index = (code, own = false) => {
     const LIST = own ? PUJAS.filter(p => C[p.id][code]) : PUJAS;
     const u = UI[code], { blocks, t } = renderer();
-    const body = `<main class="pj">
+    const body = `<main class="pj"${code === "ur" ? ' dir="rtl"' : ""}>
 <section class="pj-hero"><div class="wrap">
     <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "span", esc(u.pujas))}</nav>
     ${t("h1", "h1", esc(u.indexH1))}
     ${t("lead", "p", esc(u.indexLead), ' class="pj-lead"')}
     ${t("temple", "a", esc(u.templeSite), ' class="pj-temple" href="https://shrimahakaldham.com/temple" target="_blank" rel="noopener"')}
-    <a class="pj-temple pj-blogs-link" href="/pujas/blogs" data-no-i18n>पूजा ब्लॉग / Puja Blogs →</a>
+    <a class="pj-temple pj-blogs-link" href="/pujas/blogs" data-no-i18n>${code === "ur" ? "پوجا بلاگ / Puja Blogs ←" : "पूजा ब्लॉग / Puja Blogs →"}</a>
 </div></section>
 <div class="pj-list">
 ${CATS.filter(([key]) => LIST.some(p => p.cat === key)).map(([key]) => `    <section id="${key}">
