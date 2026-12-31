@@ -27,9 +27,9 @@
 .sv-link:hover{text-decoration:underline}
 
 .sv-steps{list-style:none;counter-reset:sv;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:1.2rem 0 0;padding:0}
-.sv-steps li{counter-increment:sv;position:relative;padding:20px 20px 20px 64px;border-radius:16px;background:var(--bhasma);border:1px solid var(--line)}
+.sv-steps li{counter-increment:sv;position:relative;padding:20px;padding-inline-start:64px;border-radius:16px;background:var(--bhasma);border:1px solid var(--line)}
 .sv-steps li::before{
-    content:counter(sv);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;
+    content:counter(sv);position:absolute;inset-inline-start:18px;top:18px;width:32px;height:32px;border-radius:50%;
     display:grid;place-items:center;font-weight:700;background:var(--shila);color:var(--chandan);
 }
 .sv-steps b{display:block;margin-bottom:4px}
@@ -68,7 +68,7 @@
 .sv-prose p{margin-bottom:1rem}
 .sv-prose h3{font-size:20px;margin:1.6rem 0 .5rem}
 .sv-examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:1.2rem}
-.sv-example{padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--chandan)}
+.sv-example{padding:20px 22px;border-radius:16px;background:var(--paper);border:1px solid var(--line);border-inline-start:4px solid var(--chandan)}
 .sv-example b{display:block;margin-bottom:6px}
 .sv-example p{color:var(--muted);font-size:15px}
 .sv-hub-card{color:inherit;text-decoration:none}
@@ -89,7 +89,7 @@
 .sv-intro p.gc-byline{font-size:15px;font-family:inherit;color:var(--muted)}
 .gc-table-wrap{overflow-x:auto;margin:1.2rem 0 1.6rem;border:1px solid var(--line);border-radius:16px;background:var(--paper);box-shadow:var(--shadow)}
 .gc-table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
-.gc-table th,.gc-table td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.gc-table th,.gc-table td{padding:10px 14px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
 .gc-table th{background:#FFF6E5;font-weight:700;font-size:14px}
 .gc-table th small{font-weight:500;color:var(--muted)}
 .gc-table tbody tr:last-child td{border-bottom:0}
@@ -120,3 +120,13 @@
 #gc-hub ~ h3{margin:1.4rem 0 .7rem;font-size:19px}
 /* links inside running text */
 .sv-prose a,.sv-steps span a{color:var(--sindoor);text-decoration:underline;text-underline-offset:3px}
+/* long words of the southern languages on a phone */
+html[data-lang-fixed] main{overflow-wrap:break-word}
+html[data-lang-fixed] main :is(.sv-zones,.sv-cards,.sv-steps)>*{min-width:0}
+@media (max-width:480px){html:is([lang="ta"],[lang="ml"],[lang="kn"],[lang="te"],[lang="sa"]) main h1{font-size:23px}html:is([lang="ta"],[lang="ml"],[lang="kn"],[lang="te"],[lang="sa"]) main h2{font-size:21px}html:is([lang="ta"],[lang="ml"],[lang="kn"],[lang="te"],[lang="sa"]) main h3{font-size:16.5px;overflow-wrap:anywhere}}
+@media (min-width:961px){html:is([lang="ta"],[lang="ml"]) .pc-hero h1{font-size:clamp(30px,3.4vw,42px)}}
+/* Urdu: read from the right, so the wheel goes to the left */
+main[dir="rtl"]{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Segoe UI',Tahoma,var(--font-b)}
+main[dir="rtl"] :is(h1,h2,h3){font-family:inherit;line-height:1.5}
+main[dir="rtl"] .pc-orrery{right:auto;left:26px}
+@media (max-width:960px){main[dir="rtl"] .pc-orrery{left:-180px}}
