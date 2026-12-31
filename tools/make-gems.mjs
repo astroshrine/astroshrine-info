@@ -5,9 +5,10 @@
 //   node tools/make-gems.mjs
 //
 // Sources, in tools/gems/: gems.json (items, store link, photo), content/<id>.hi.json (the article, in Hindi),
-// stubs.hi.json (name + one line for items whose article is not written yet), ui.hi.json (shared words).
+// content/<id>.<code>.json (the same in another language: it gets a page of its own, /<code>/gemstones/<slug>),
+// ui.<code>.json (shared words per language), stubs.hi.json (name + one line for items whose article is not written yet), ui.hi.json (shared words).
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -22,14 +23,20 @@ const txt = s => esc(s).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
 const ld = o => JSON.stringify({ "@context": "https://schema.org", "@graph": o }, null, 2).replace(/</g, "\\u003c");
 
 const { store: STORE, categories: CATS, items: ITEMS } = json(join(SRC, "gems.json"));
-const U = json(join(SRC, "ui.hi.json"));
+const CODES = ["hi", "en", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml"];
+const UI = Object.fromEntries(CODES.map(c => [c, json(join(SRC, `ui.${c}.json`))]));
+const ALL = Object.fromEntries(CODES.map(c => [c, Object.fromEntries(ITEMS.map(p => { const f = join(SRC, "content", `${p.id}.${c}.json`); return [p.id, existsSync(f) ? json(f) : null]; }))]));
+// the language being written: its words, its articles
+let code, U, C, ARTICLES;
+const speak = c => { code = c; U = UI[c]; C = ALL[c]; ARTICLES = ITEMS.filter(p => C[p.id]); };
+speak("hi");
 const STUBS = existsSync(join(SRC, "stubs.hi.json")) ? json(join(SRC, "stubs.hi.json")) : {};
-const C = Object.fromEntries(ITEMS.map(p => { const f = join(SRC, "content", `${p.id}.hi.json`); return [p.id, existsSync(f) ? json(f) : null]; }));
-const ARTICLES = ITEMS.filter(p => C[p.id]);
 const nameOf = p => C[p.id] ? C[p.id].name : p.hi;
 const leadOf = p => C[p.id] ? C[p.id].lead : ((STUBS[p.id] || [])[1] || "");
 const shopUrl = p => p.shop ? `${STORE}/${p.shop}` : null;
-const pathOf = p => `/gemstones/${p.slug}`;
+const listPath = (c = code) => `${c === "hi" ? "" : `/${c}`}/gemstones`;
+const pathOf = (p, c = code) => `${listPath(c)}/${p.slug}`;
+const codesOf = p => CODES.filter(c => ALL[c][p.id]);
 const imgOf = p => p.img ? `/gemstones/img/${p.img[0]}` : null;
 const gemIcon = `<span class="gm-noimg" aria-hidden="true"><i class="ph-fill ph-diamond"></i></span>`;
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
@@ -44,14 +51,15 @@ const FOOTER = absolute(cut('<footer class="footer">', "</footer>"));
 const HEAD_TOP = panchang.slice(panchang.indexOf("<!-- Google tag"), panchang.indexOf("<title>")).trimEnd();
 const FONTS = panchang.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>/)[0];
 
-const page = ({ path, title, description, body, jsonld, image = "/assets/logo.png" }) => `<!DOCTYPE html>
-<html lang="hi">
+const page = ({ path, title, description, body, jsonld, image = "/assets/logo.png", alternates }) => `<!DOCTYPE html>
+<html lang="${code}" data-lang-pages${code === "hi" ? "" : " data-lang-fixed"}>
 <head>
     ${HEAD_TOP}
     <title>${esc(title)}</title>
     <link rel="icon" type="image/png" href="/assets/logo.png" />
     <meta name="description" content="${esc(description)}">
     <link rel="canonical" href="${SITE}${path}">
+    ${[...alternates, ["x-default", alternates[0][1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:url" content="${SITE}${path}">
@@ -84,6 +92,7 @@ ${FOOTER}
 <script src="/script.js"></script>
 <script src="/pujas/puja-menu.js"></script>
 <script src="/gemstones/gem-menu.js"></script>
+<script src="/pujas/puja-i18n.js"></script>
 </body>
 </html>
 `;
@@ -91,13 +100,14 @@ ${FOOTER}
 // Gemstones and crystals: headings and titles use the stone's name, the way people search ("मूंगा रत्न किसे पहनना चाहिए",
 // "sunstone in hindi"). Rudraksha, yantras and other items keep the words from their own article.
 const nounOf = p => {
+    if (code !== "hi") return null;
     const short = C[p.id].name.replace(/\s*\(.*$/, "");
     if (p.cat === "crystal") return /स्टोन|मणि|पिरामिड|क्रिस्टल/.test(short) ? short : `${short} स्टोन`;
     return p.cat === "navratna" || p.cat === "upratna" ? (/रत्न/.test(short) ? short : `${short} रत्न`) : null;
 };
 const titleOf = p => {
     const c = C[p.id], noun = nounOf(p), en = (c.name.match(/\(([^)]+)\)/) || [])[1];
-    if (!noun || !en) return `${c.title} | AstroShrine`;
+    if (!noun || !en) return code !== "hi" && c.title.length > 46 ? c.title : `${c.title} | AstroShrine`;
     const [full, brief] = p.cat === "crystal"
         ? [`${noun} (${en}) in Hindi: मतलब, ग्रह, फायदे, उपयोग`, `${noun} (${en}) in Hindi: मतलब, फायदे`]
         : [`${noun} (${en}) किसे पहनना चाहिए? उंगली, विधि, फायदे`, `${noun} (${en}): किसे पहनें, विधि, फायदे`];
@@ -118,7 +128,7 @@ const article = p => {
     const i = ARTICLES.indexOf(p), prev = ARTICLES[(i - 1 + ARTICLES.length) % ARTICLES.length], next = ARTICLES[(i + 1) % ARTICLES.length];
     return `<main class="pj">
 <section class="pj-hero"><div class="wrap pj-hero-grid"><div>
-    <nav class="pj-crumb" aria-label="Breadcrumb"><a href="/">${esc(U.home)}</a> <span>›</span> <a href="/gemstones">${esc(U.gems)}</a> <span>›</span> <a href="/gemstones#${p.cat}">${esc(U["cat_" + p.cat])}</a></nav>
+    <nav class="pj-crumb" aria-label="Breadcrumb"><a href="/">${esc(U.home)}</a> <span>›</span> <a href="${listPath()}">${esc(U.gems)}</a> <span>›</span> <a href="${listPath()}#${p.cat}">${esc(U["cat_" + p.cat])}</a></nav>
     <h1>${txt(c.name)}</h1>
     <p class="pj-lead">${txt(c.lead)}</p>
     <div class="pj-meta">${c.facts.slice(0, 1).map(([k, v]) => `<span>${esc(k)}: ${esc(v)}</span>`).join("")}<span>${esc(c.badge || U.natural)}</span><span>${esc(U.store)}</span></div>
@@ -127,7 +137,7 @@ const article = p => {
     <figure class="pj-fig"><img src="${imgOf(p)}" alt="${esc(c.name)}" width="${p.img[1]}" height="${p.img[2]}"></figure>
 </div></section>
 <div class="pj-main">
-<article>${c.answer ? `\n    <p class="gm-answer"><strong>सीधा जवाब:</strong> ${txt(c.answer)}</p>` : ""}
+<article>${code === "hi" && c.answer ? `\n    <p class="gm-answer"><strong>सीधा जवाब:</strong> ${txt(c.answer)}</p>` : ""}
     <h2>${esc(h(U.h_facts))}</h2>
     <table class="gm-facts"><tbody>${c.facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${txt(v)}</td></tr>`).join("")}</tbody></table>
     <h2>${esc(noun ? `${noun} क्या है` : U.h_what)}</h2>
@@ -153,12 +163,14 @@ const article = p => {
 <aside class="pj-side"><div class="pj-box">
     <h4>${esc(U["cat_" + p.cat])}</h4>
     ${same.filter(x => C[x.id]).map(x => `<a href="${pathOf(x)}"${x === p ? ' aria-current="page"' : ""}>${txt(nameOf(x))}</a>`).join("\n    ")}
-    <a class="pj-all" href="/gemstones">${esc(U.allGems)}</a>
+    <a class="pj-all" href="${listPath()}">${esc(U.allGems)}</a>
 </div></aside>
 </div>
 </main>`;
 };
 
+// in another language the list holds the items written in it
+const listed = () => code === "hi" ? ITEMS : ARTICLES;
 const index = () => `<main class="pj">
 <section class="pj-hero"><div class="wrap">
     <nav class="pj-crumb" aria-label="Breadcrumb"><a href="/">${esc(U.home)}</a> <span>›</span> <span>${esc(U.gems)}</span></nav>
@@ -167,10 +179,10 @@ const index = () => `<main class="pj">
     <a class="pj-temple" href="${STORE}" target="_blank" rel="noopener">${esc(U.storeSite)}</a>
 </div></section>
 <div class="pj-list">
-${CATS.filter(([k]) => ITEMS.some(p => p.cat === k)).map(([k]) => `    <section id="${k}">
+${CATS.filter(([k]) => listed().some(p => p.cat === k)).map(([k]) => `    <section id="${k}">
     <h2>${esc(U["cat_" + k])}</h2>
     <div class="pj-cards">
-${ITEMS.filter(p => p.cat === k).map(p => { const art = C[p.id], href = art ? pathOf(p) : shopUrl(p), ext = !art && href;
+${listed().filter(p => p.cat === k).map(p => { const art = C[p.id], href = art ? pathOf(p) : shopUrl(p), ext = !art && href;
         const tag = art ? "a" : (href ? "a" : "div");
         return `        <${tag} class="pj-card${art || href ? "" : " gm-info"}"${href ? ` href="${href}"` : ""}${ext ? ' target="_blank" rel="noopener"' : ""}>${p.img ? `<img src="${imgOf(p)}" alt="" width="${p.img[1]}" height="${p.img[2]}" loading="lazy">` : gemIcon}<h3>${txt(nameOf(p))}</h3>${leadOf(p) ? `<p>${txt(leadOf(p))}</p>` : ""}<small><span>${esc(art ? U.readMore : (href ? U.onStore : U.soon))}</span><b>${p.shop ? "AstroGems" : esc(U.infoOnly)}</b></small></${tag}>`; }).join("\n")}
     </div>
@@ -178,42 +190,56 @@ ${ITEMS.filter(p => p.cat === k).map(p => { const art = C[p.id], href = art ? pa
 </div>
 </main>`;
 
+let pages = 0;
+// writes the page served at a path
+const put = (path, html) => {
+    const file = join(ROOT, path.endsWith("/gemstones") ? `${path}/index.html` : `${path}.html`);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html);
+    pages++;
+};
+for (const lang of CODES) {
+speak(lang);
 for (const p of ARTICLES) {
     const c = C[p.id];
-    writeFileSync(join(OUT, `${p.slug}.html`), page({
+    put(pathOf(p), page({
+        alternates: codesOf(p).map(x => [x, pathOf(p, x)]),
         path: pathOf(p), title: titleOf(p), description: c.description, body: article(p), image: imgOf(p),
         jsonld: [
-            { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + pathOf(p), image: SITE + imgOf(p), author: { "@type": "Organization", name: "AstroShrine" } },
+            { "@type": "Article", headline: c.title, description: c.description, inLanguage: code, url: SITE + pathOf(p), image: SITE + imgOf(p), author: { "@type": "Organization", name: "AstroShrine" } },
             { "@type": "FAQPage", mainEntity: faqOf(p).map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
         ],
     }));
 }
-writeFileSync(join(OUT, "index.html"), page({
-    path: "/gemstones", title: `${U.indexTitle} | AstroShrine`, description: U.indexDesc, body: index(),
+put(listPath(), page({
+    alternates: CODES.map(x => [x, listPath(x)]),
+    path: listPath(), title: `${U.indexTitle} | AstroShrine`, description: U.indexDesc, body: index(),
     jsonld: [{ "@type": "ItemList", name: U.indexH1, itemListElement: ARTICLES.map((p, k) => ({ "@type": "ListItem", position: k + 1, name: nameOf(p), url: SITE + pathOf(p) })) }],
 }));
+}
+speak("hi");
 const en = { navratna: "Navratna", upratna: "Upratna", crystal: "Crystals", jewellery: "Rings, lockets, bracelets", rudraksha: "Rudraksha and malas", yantra: "Yantras", vastu: "Vastu", puja: "Shivlings and idols" };
 writeFileSync(join(OUT, "menu.json"), JSON.stringify({
     store: STORE,
-    ui: { store: { hi: U.store, en: "AstroGems Store" }, storeOpen: { hi: "स्टोर खोलें →", en: "Open the store →" }, all: { hi: U.allGems, en: "All gemstones and items →" } },
-    categories: CATS.filter(([k]) => ITEMS.some(p => p.cat === k)).map(([key, hi, ce]) => ({ key, names: { hi, en: en[key] || ce } })),
-    items: ITEMS.map(p => ({ cat: p.cat, slug: C[p.id] ? p.slug : null, shop: shopUrl(p), names: { hi: nameOf(p), en: p.en } })),
+    ui: Object.fromEntries([["store", "store"], ["storeOpen", "storeSite"], ["all", "allGems"]].map(([k, w]) => [k, { ...Object.fromEntries(CODES.map(c => [c, UI[c][w]])), ...(k === "storeOpen" ? { hi: "स्टोर खोलें →", en: "Open the store →" } : {}) }])),
+    categories: CATS.filter(([k]) => ITEMS.some(p => p.cat === k)).map(([key, hi, ce]) => ({ key, names: { ...Object.fromEntries(CODES.map(c => [c, UI[c][`cat_${key}`]])), hi, en: en[key] || ce } })),
+    items: ITEMS.map(p => ({ cat: p.cat, slug: C[p.id] ? p.slug : null, shop: shopUrl(p), names: { ...Object.fromEntries(codesOf(p).map(c => [c, ALL[c][p.id].name])), hi: nameOf(p), en: p.en } })),
 }) + "\n");
 
 // sitemap: /gemstones and every article, added once (same way as the puja pages)
 {
     const sitemapFile = join(ROOT, "sitemap.xml");
     let sitemap = readFileSync(sitemapFile, "utf8");
-    const paths = ["/gemstones", ...ARTICLES.map(pathOf)];
+    const paths = [...CODES.map(c => listPath(c)), ...ITEMS.flatMap(p => codesOf(p).map(c => pathOf(p, c)))];
     const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
     if (missing.length) {
         const nl = sitemap.includes("\r\n") ? "\r\n" : "\n";
         const anchor = `  <url>${nl}    <loc>${SITE}/panchang</loc>`;
         if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the gemstone pages by hand");
-        const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-19</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/gemstones" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
+        const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-19</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/gemstones" ? "0.8" : p.startsWith("/gemstones/") ? "0.7" : "0.6"}</priority>${nl}  </url>${nl}`).join("");
         sitemap = sitemap.replace(anchor, entries + anchor);
         writeFileSync(sitemapFile, sitemap);
     }
     console.log(`gems: ${missing.length} new sitemap entries`);
 }
-console.log(`gems: wrote ${ARTICLES.length + 1} pages (${ITEMS.length} items listed)`);
+console.log(`gems: wrote ${pages} pages (${ITEMS.length} items listed)`);
