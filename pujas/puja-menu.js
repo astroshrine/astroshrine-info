@@ -6,7 +6,7 @@
 (() => {
     const items = [...document.querySelectorAll("li[data-puja-menu]")];
     if (!items.length) return;
-    const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "");
+    const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").replace(/^\/[a-z]{2}(?=\/pujas(\/|$))/, "");   // without the language
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     const rs = n => "₹" + Number(n).toLocaleString("en-IN");
     let data = null;
@@ -19,6 +19,7 @@
     const render = () => {
         if (!data) return;
         const code = document.documentElement.lang || "en";
+        const pre = code === "hi" ? "" : "/" + (data.categories[0].names[code] ? code : "en");
         const pick = o => o[code] || o.en;
         const ui = k => pick(data.ui[k]);
         if (openCat === null) openCat = (data.pujas.find(p => "/pujas/" + p.slug === here) || {}).cat || "";
@@ -29,12 +30,12 @@
                 const list = data.pujas.filter(p => p.cat === c.key), open = c.key === openCat;
                 return `<div class="mg-cat${open ? " open" : ""}"><button type="button" class="mg-cat-btn" data-cat="${c.key}" aria-expanded="${open}"><span>${esc(pick(c.names))}</span><small>${list.length}</small><i class="ph ph-caret-down" aria-hidden="true"></i></button>`
                     + `<div class="mg-list">${list.map(p => {
-                        const name = pick(p.names), path = "/pujas/" + p.slug;
-                        return `<a class="mg-p" href="${path}" title="${esc(name)}"${path === here ? ' aria-current="page"' : ""}><span>${esc(name)}</span>${p.price ? `<small>${rs(p.price)}</small>` : ""}</a>`;
+                        const name = pick(p.names), path = "/pujas/" + p.slug, to = (p.names[code] ? pre : code === "hi" ? "" : "/en") + path;   // the page in this language
+                        return `<a class="mg-p" href="${to}" title="${esc(name)}"${path === here ? ' aria-current="page"' : ""}><span>${esc(name)}</span>${p.price ? `<small>${rs(p.price)}</small>` : ""}</a>`;
                     }).join("")}</div></div>`;
             }).join("")
-            + `<a class="mg-all" href="/pujas">${esc(ui("allPujas"))}</a>`;
-        items.forEach(li => { li.querySelector(".mega").innerHTML = html; });
+            + `<a class="mg-all" href="${pre}/pujas">${esc(ui("allPujas"))}</a>`;
+        items.forEach(li => { li.querySelector(".mega").innerHTML = html; li.querySelector("a").setAttribute("href", pre + "/pujas"); });
     };
 
     items.forEach(li => {

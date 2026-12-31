@@ -1,8 +1,10 @@
-// Language menu for the puja pages (/pujas and /pujas/<slug>): the same 12 languages as the homepage and the web app.
+// Language menu for the puja and gemstone pages (/pujas, /gemstones and the pages under them): the same 12 languages as the homepage and the web app.
 // The article is written in Hindi; each translatable block carries data-t="<key>" and is swapped as a whole from
 // /pujas/i18n/<page>.<code>.json ({key: html}, made by tools/make-pujas.mjs). The header and footer are the site's
 // (English source) and use the homepage's /i18n/<code>.json, as i18n.js does. The choice is shared with the rest of
 // the site (localStorage "as-lang"); a visitor who never chose one reads the page in Hindi.
+// A language the article is written in also has a page of its own (/<code>/pujas/<slug>, hreflang links): choosing it in
+// the menu opens that page. The gemstone pages have no /i18n files, so there it is always the page of its own.
 (() => {
     const LANGS = [
         ["hi", "हिन्दी", "हिं"], ["en", "English", "EN"], ["bn", "বাংলা", "বাং"], ["mr", "मराठी", "मरा"],
@@ -11,7 +13,12 @@
     ];
     const CODES = LANGS.map(l => l[0]);
     const KEY = "as-lang";
-    const SRC = "hi";
+    const FIXED = "langFixed" in document.documentElement.dataset ? document.documentElement.lang : null;   // a page of its own
+    const SRC = FIXED || "hi";
+    const GEMS = /^(\/[a-z]{2})?\/gemstones(\/|$|\.)/.test(location.pathname);
+    const PAGES = {};
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(l => { PAGES[l.hreflang] = new URL(l.href).pathname; });
+    const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "");
     const norm = s => s.replace(/\s+/g, " ").trim();
     const page = (location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").split("/pujas")[1] || "").replace(/^\//, "") || "index";
     const APP = /^https:\/\/app\.astroshrine\.in\/[a-z]{2}(?=\/|$)/;
@@ -51,11 +58,12 @@
         for (let n; (n = walker.nextNode());) chrome.push([n, n.nodeValue]);
     });
     const links = [...document.querySelectorAll('a[href^="https://app.astroshrine.in/"]')];
+    const rashifalLinks = [...document.querySelectorAll('.nav-wrap a[href="/rashifal"]')];
 
-    const pageDicts = { hi: {} }, siteDicts = { en: {} };
+    const pageDicts = { [SRC]: {} }, siteDicts = { en: {} };
     const get = (url) => fetch(url).then(r => r.ok ? r.json() : {}).catch(() => ({}));
     const load = code => Promise.all([
-        pageDicts[code] ? pageDicts[code] : get(`/pujas/i18n/${page}.${code}.json`).then(d => (pageDicts[code] = d)),
+        GEMS || pageDicts[code] ? pageDicts[code] : get(`/pujas/i18n/${page}.${code}.json`).then(d => (pageDicts[code] = d)),
         siteDicts[code] ? siteDicts[code] : get(`/i18n/${code}.json`).then(d => (siteDicts[code] = d)),
     ]);
 
@@ -65,6 +73,7 @@
         blocks.forEach(([el, k, src]) => { const t = pd[k]; el.innerHTML = t || src; if (t) el.lang = code; else el.removeAttribute("lang"); });
         chrome.forEach(([n, en]) => { const t = sd[norm(en)]; n.nodeValue = t ? en.match(/^\s*/)[0] + t + en.match(/\s*$/)[0] : en; });
         links.forEach(a => a.setAttribute("href", a.getAttribute("href").replace(APP, `https://app.astroshrine.in/${code}`)));
+        rashifalLinks.forEach(a => a.setAttribute("href", code === "en" || code === "hi" ? "/rashifal" : `/${code}/rashifal`));
         document.title = pd._title || title;
         if (desc) desc.content = pd._desc || descSrc;
         document.documentElement.lang = code;   // the Pujas menu follows this
@@ -94,6 +103,8 @@
             const o = e.target.closest("[data-lang]");
             if (!o) return;
             try { localStorage.setItem(KEY, o.dataset.lang); } catch (err) {}
+            const own = PAGES[o.dataset.lang] || (FIXED && o.dataset.lang !== FIXED && PAGES.hi);
+            if (own && own !== here) { location.href = own; return; }
             choose(o.dataset.lang);
             close();
             btn.focus();
@@ -109,6 +120,7 @@
     });
 
     let lang = SRC;
-    try { const s = localStorage.getItem(KEY); if (CODES.includes(s)) lang = s; } catch (e) {}
-    choose(lang);
+    try { const s = localStorage.getItem(KEY); if (CODES.includes(s) && !FIXED) lang = s; } catch (e) {}
+    if (GEMS && !FIXED && lang !== "hi" && PAGES[lang]) location.replace(PAGES[lang]);
+    else choose(lang);
 })();

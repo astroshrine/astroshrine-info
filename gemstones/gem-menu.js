@@ -5,25 +5,25 @@
 (() => {
     const items = [...document.querySelectorAll("li[data-gem-menu]")];
     if (!items.length) return;
-    const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "");
+    const here = location.pathname.replace(/\.html$/, "").replace(/\/+$/, "").replace(/^\/[a-z]{2}(?=\/gemstones(\/|$))/, "");   // without the language
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     let data = null, openCat = null;
 
     const render = () => {
         if (!data) return;
-        const lang = document.documentElement.lang, code = lang === "hi" ? "hi" : "en";   // names exist in Hindi and English for now
+        const lang = document.documentElement.lang, code = data.categories[0].names[lang] ? lang : "en", pre = code === "hi" ? "" : "/" + code;
         if (openCat === null) openCat = (data.items.find(p => p.slug && "/gemstones/" + p.slug === here) || {}).cat || "";
         const html = `<a class="mg-temple" href="${data.store}" target="_blank" rel="noopener"><b>${esc(data.ui.store[code])}</b><em>${esc(data.ui.storeOpen[code])}</em></a>`
             + data.categories.map(c => {
                 const list = data.items.filter(p => p.cat === c.key), open = c.key === openCat;
                 return `<div class="mg-cat${open ? " open" : ""}"><button type="button" class="mg-cat-btn" data-cat="${c.key}" aria-expanded="${open}"><span>${esc(c.names[code])}</span><small>${list.length}</small><i class="ph ph-caret-down" aria-hidden="true"></i></button>`
                     + `<div class="mg-list">${list.map(p => {
-                        const path = p.slug ? "/gemstones/" + p.slug : null;
-                        return `<a class="mg-p" href="${path || p.shop || "/gemstones#" + p.cat}"${path || !p.shop ? "" : ' target="_blank" rel="noopener"'}${path === here ? ' aria-current="page"' : ""}><span>${esc(p.names[code])}</span></a>`;
+                        const path = p.slug ? "/gemstones/" + p.slug : null, to = path && (p.names[code] ? pre : "/en") + path;   // the page in this language
+                        return `<a class="mg-p" href="${to || p.shop || "/gemstones#" + p.cat}"${path || !p.shop ? "" : ' target="_blank" rel="noopener"'}${path === here ? ' aria-current="page"' : ""}><span>${esc(p.names[code] || p.names.en)}</span></a>`;
                     }).join("")}</div></div>`;
             }).join("")
-            + `<a class="mg-all" href="/gemstones">${esc(data.ui.all[code])}</a>`;
-        items.forEach(li => { li.querySelector(".mega").innerHTML = html; });
+            + `<a class="mg-all" href="${pre}/gemstones">${esc(data.ui.all[code])}</a>`;
+        items.forEach(li => { li.querySelector(".mega").innerHTML = html; li.querySelector("a").setAttribute("href", pre + "/gemstones"); });
     };
 
     items.forEach(li => {

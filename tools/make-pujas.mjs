@@ -12,6 +12,8 @@
 //                         Both are shown only while the page is read in Hindi)
 //   content/<id>.<code>.json  the same article in another of the site's 12 languages
 //   ui.<code>.json        the pages' shared words (headings, buttons, menu) per language
+// Every language an article is written in also gets a page of its own, /<code>/pujas/<slug> (and /<code>/pujas, the list),
+// so search engines can find it; the pages of one puja point to each other (hreflang).
 // It writes the pages, their translations pujas/i18n/<page>.<code>.json (read by pujas/puja-i18n.js), the header
 // menu's data pujas/menu.json (read by pujas/puja-menu.js on every page with the Pujas menu), and adds the pages to
 // sitemap.xml. Header and footer are copied from panchang.html with paths made absolute. Running it twice changes nothing.
@@ -45,7 +47,13 @@ for (const p of PUJAS) if (!C[p.id].hi) throw new Error(`tools/pujas/content/${p
 // a puja's name in a language: its article's, else the Hindi one
 const nameOf = (p, code) => (C[p.id][code] || C[p.id].hi).name;
 const bookUrl = p => `https://shrimahakaldham.com/product_details/${p.id}/${p.mahakalSlug}`;
-const pathOf = p => `/pujas/${p.slug}`;
+const pathOf = (p, code = "hi") => `${code === "hi" ? "" : `/${code}`}/pujas/${p.slug}`;
+const listPath = code => `${code === "hi" ? "" : `/${code}`}/pujas`;
+// languages that have a page of this puja, and of the list
+const codesOf = p => CODES.filter(c => C[p.id][c] && UI[c]);
+const LIST_CODES = CODES.filter(c => UI[c]);
+// on a page of its own, a puja not written in that language yet is linked in English (in Hindi on the Marathi pages)
+const other = (p, code) => C[p.id][code] ? code : code !== "mr" && C[p.id].en ? "en" : "hi";
 // the puja's photo, from Shri Mahakal Dham's own product images (tools/pujas/pujas.json has its size)
 const imgOf = p => `/pujas/img/${p.photo || p.slug}.jpg`;
 
@@ -59,8 +67,8 @@ const HEAD_TOP = panchang.slice(panchang.indexOf("<!-- Google tag"), panchang.in
 const FONTS = panchang.match(/<link href="https:\/\/fonts\.googleapis\.com[^>]*>/)[0];
 if (!HEADER.includes("data-puja-menu")) throw new Error("panchang.html: the header has no Pujas menu (li data-puja-menu)");
 
-const page = ({ path, title, description, body, jsonld, image = "/assets/logo.png" }) => `<!DOCTYPE html>
-<html lang="hi">
+const page = ({ path, title, description, body, jsonld, image = "/assets/logo.png", code = "hi", alternates }) => `<!DOCTYPE html>
+<html lang="${code}" data-lang-pages${code === "hi" ? "" : " data-lang-fixed"}>
 <head>
     ${HEAD_TOP}
     <title>${esc(title)}</title>
@@ -68,6 +76,7 @@ const page = ({ path, title, description, body, jsonld, image = "/assets/logo.pn
     <link rel="apple-touch-icon" href="/assets/logo.png" />
     <meta name="description" content="${esc(description)}">
     <link rel="canonical" href="${SITE}${path}">
+    ${[...alternates, ["x-default", alternates[0][1]]].map(([c, href]) => `<link rel="alternate" hreflang="${c}" href="${SITE}${href}">`).join("\n    ")}
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="AstroShrine">
     <meta property="og:url" content="${SITE}${path}">
@@ -125,19 +134,21 @@ const named = (p, code, h) => code === "hi" && p.cat === "info_dosh" && /^(ल�
 const titleOf = c => c.title.length > 46 ? c.title : `${c.title} | AstroShrine`;
 
 // ─── one puja's article ──────────────────────────────────────────────────────────────
-const article = (p, code) => {
+// own: for the language's own page, whose links stay in that language; otherwise the blocks swapped in on the Hindi page
+const article = (p, code, own = false) => {
     const c = C[p.id][code], u = UI[code], { blocks, t } = renderer();
     const cat = CATS.find(x => x[0] === p.cat);
     // the side list: the whole category, or the 20 around this puja when it is a long one
-    const all = PUJAS.filter(x => x.cat === p.cat), from = Math.max(0, Math.min(all.indexOf(p) - 9, all.length - 20));
+    const LIST = own ? PUJAS.filter(x => C[x.id][code]) : PUJAS, link = x => pathOf(x, own ? other(x, code) : "hi"), label = x => nameOf(x, own ? other(x, code) : code), list = listPath(own ? code : "hi");
+    const all = LIST.filter(x => x.cat === p.cat), from = Math.max(0, Math.min(all.indexOf(p) - 9, all.length - 20));
     const same = all.length > 45 ? all.slice(from, from + 20) : all;
     const rel = isInfo(p) ? BOOKABLE.find(x => x.id === p.related) : null;
-    const i = PUJAS.indexOf(p), prev = PUJAS[(i - 1 + PUJAS.length) % PUJAS.length], next = PUJAS[(i + 1) % PUJAS.length];
+    const i = LIST.indexOf(p), prev = LIST[(i - 1 + LIST.length) % LIST.length], next = LIST[(i + 1) % LIST.length];
     const name = txt(c.name), price = rs(p.price);
     const bookIcon = `<i class="ph ph-calendar-check" aria-hidden="true"></i> `;
     const body = `<main class="pj">
 <section class="pj-hero"><div class="wrap pj-hero-grid"><div>
-    <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "a", esc(u.pujas), ' href="/pujas"')} <span>›</span> ${t("cr.cat", "a", esc(u["cat_" + p.cat]), ` href="/pujas#${p.cat}"`)}</nav>
+    <nav class="pj-crumb" aria-label="Breadcrumb">${t("cr.home", "a", esc(u.home), ' href="/"')} <span>›</span> ${t("cr.pujas", "a", esc(u.pujas), ` href="${list}"`)} <span>›</span> ${t("cr.cat", "a", esc(u["cat_" + p.cat]), ` href="${list}#${p.cat}"`)}</nav>
     ${t("h1", "h1", name)}
     ${t("lead", "p", txt(c.lead), ' class="pj-lead"')}
     ${isInfo(p) ? `<div class="pj-meta">${t("m.info", "span", esc(u.infoPill))}</div>` : `<div class="pj-meta">${t("m.price", "span", `${esc(u.dakshina)} ${price}`)}${p.plain ? "" : t("m.temple", "span", esc(u.temple))}${t("m.pv", "span", esc(u.photoVideo))}</div>
@@ -164,19 +175,19 @@ ${c.who ? `    ${t("h.who", "h2", txt(named(p, code, c.whoHeading)))}
     <div class="pj-faq">${code === "hi" ? (c.more || []).map(([q, a]) => `<details open data-hi-only><summary>${txt(q)}</summary><p>${txt(a)}</p></details>`).join("") : ""}${c.faq.map(([q, a], k) => `<details${k ? "" : " open"}>${t(`faq.${k}.q`, "summary", txt(q))}${t(`faq.${k}.a`, "p", txt(a))}</details>`).join("")}</div>${code === "hi" && c.read ? `
     <p class="pj-read" data-hi-only><strong>यह भी पढ़ें:</strong> ${c.read.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join(" · ")}</p>` : ""}
     ${isInfo(p) ? `${p.bookable ? "" : t("infoNote", "p", esc(u.infoNote), ' class="pj-note pj-info-note"')}
-    <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(nameOf(rel, code)))}</div>
-        ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${pathOf(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
+    <div class="pj-band"><div>${t("band.h", "h3", esc(u.relatedTitle))}${t("band.p", "p", txt(label(rel)))}</div>
+        ${t("rel", "a", esc(u.relatedBtn), ` class="pj-book" href="${link(rel)}"`)}</div>` : `<div class="pj-band"><div>${t("band.h", "h3", esc(fill(u.bookTitle, { name: c.name })))}${t("band.p", "p", esc(fill(u.bookSub, { price })))}</div>
         ${t("book2", "a", bookIcon + esc(u.bookBtn), ` class="pj-book" href="${bookUrl(p)}" target="_blank" rel="noopener"`)}</div>`}
     <nav class="pj-pn" aria-label="More pujas">
-        <a href="${pathOf(prev)}">${t("pn.prev", "span", esc(u.prev))}${t("pn.prevName", "small", txt(nameOf(prev, code)))}</a>
-        <a class="pj-next" href="${pathOf(next)}">${t("pn.next", "span", esc(u.next))}${t("pn.nextName", "small", txt(nameOf(next, code)))}</a>
+        <a href="${link(prev)}">${t("pn.prev", "span", esc(u.prev))}${t("pn.prevName", "small", txt(label(prev)))}</a>
+        <a class="pj-next" href="${link(next)}">${t("pn.next", "span", esc(u.next))}${t("pn.nextName", "small", txt(label(next)))}</a>
     </nav>
     ${t("note", "p", esc(u.note), ' class="pj-note"')}
 </article>
 <aside class="pj-side"><div class="pj-box">
     ${t("side.h", "h4", esc(u["cat_" + p.cat]))}
-    ${same.map(x => t(`side.${x.id}`, "a", txt(nameOf(x, code)), ` href="${pathOf(x)}"${x === p ? ' aria-current="page"' : ""}`)).join("\n    ")}
-    ${t("side.all", "a", esc(u.allPujas), ' class="pj-all" href="/pujas"')}
+    ${same.map(x => t(`side.${x.id}`, "a", txt(label(x)), ` href="${link(x)}"${x === p ? ' aria-current="page"' : ""}`)).join("\n    ")}
+    ${t("side.all", "a", esc(u.allPujas), ` class="pj-all" href="${list}"`)}
 </div></aside>
 </div>
 </main>`;
@@ -186,7 +197,8 @@ ${c.who ? `    ${t("h.who", "h2", txt(named(p, code, c.whoHeading)))}
 };
 
 // ─── the list of pujas ───────────────────────────────────────────────────────────────
-const index = (code) => {
+const index = (code, own = false) => {
+    const LIST = own ? PUJAS.filter(p => C[p.id][code]) : PUJAS;
     const u = UI[code], { blocks, t } = renderer();
     const body = `<main class="pj">
 <section class="pj-hero"><div class="wrap">
@@ -197,12 +209,12 @@ const index = (code) => {
     <a class="pj-temple pj-blogs-link" href="/pujas/blogs" data-no-i18n>पूजा ब्लॉग / Puja Blogs →</a>
 </div></section>
 <div class="pj-list">
-${CATS.filter(([key]) => PUJAS.some(p => p.cat === key)).map(([key]) => `    <section id="${key}">
+${CATS.filter(([key]) => LIST.some(p => p.cat === key)).map(([key]) => `    <section id="${key}">
     ${t(`h.${key}`, "h2", esc(u["cat_" + key]))}
     <div class="pj-cards">
-${PUJAS.filter(p => p.cat === key).map(p => {
+${LIST.filter(p => p.cat === key).map(p => {
         const c = C[p.id][code] || C[p.id].hi;
-        return `        <a class="pj-card" href="${pathOf(p)}"><img src="${imgOf(p)}" alt="" width="${p.img[0]}" height="${p.img[1]}" loading="lazy">${t(`n.${p.id}`, "h3", txt(c.name))}${t(`l.${p.id}`, "p", txt(c.lead))}<small>${t(`more.${p.id}`, "span", esc(u.readMore))}${isInfo(p) ? t(`info.${p.id}`, "b", esc(u.infoPill)) : `<b>${rs(p.price)}</b>`}</small></a>`;
+        return `        <a class="pj-card" href="${pathOf(p, own ? code : "hi")}"><img src="${imgOf(p)}" alt="" width="${p.img[0]}" height="${p.img[1]}" loading="lazy">${t(`n.${p.id}`, "h3", txt(c.name))}${t(`l.${p.id}`, "p", txt(c.lead))}<small>${t(`more.${p.id}`, "span", esc(u.readMore))}${isInfo(p) ? t(`info.${p.id}`, "b", esc(u.infoPill)) : `<b>${rs(p.price)}</b>`}</small></a>`;
     }).join("\n")}
     </div>
     </section>`).join("\n")}
@@ -216,29 +228,40 @@ ${PUJAS.filter(p => p.cat === key).map(p => {
 // ─── write ───────────────────────────────────────────────────────────────────────────
 mkdirSync(join(OUT, "i18n"), { recursive: true });
 const writeDict = (name, code, blocks) => writeFileSync(join(OUT, "i18n", `${name}.${code}.json`), JSON.stringify(blocks, null, 1) + "\n");
-let dicts = 0;
+let dicts = 0, pages = 0;
+// writes the page served at a path
+const put = (path, html) => {
+    const file = join(ROOT, path.endsWith("/pujas") ? `${path}/index.html` : `${path}.html`);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html);
+    pages++;
+};
 
 for (const p of PUJAS) {
-    const { body, c, cat } = article(p, "hi");
-    const path = pathOf(p);
-    writeFileSync(join(OUT, `${p.slug}.html`), page({
-        path, title: titleOf(c), description: c.description, body, image: imgOf(p),
+    for (const code of codesOf(p)) {
+    const { body, c } = article(p, code, code !== "hi");
+    const path = pathOf(p, code), u = UI[code], hi = code === "hi";
+    put(path, page({
+        code, alternates: codesOf(p).map(x => [x, pathOf(p, x)]), path, title: titleOf(c), description: c.description, body, image: imgOf(p),
         jsonld: [
-            { "@type": "Article", headline: c.title, description: c.description, inLanguage: "hi", url: SITE + path, image: SITE + imgOf(p),
+            { "@type": "Article", headline: c.title, description: c.description, inLanguage: code, url: SITE + path, image: SITE + imgOf(p),
               author: { "@type": "Organization", name: "AstroShrine" }, publisher: { "@type": "Organization", name: "AstroShrine", logo: { "@type": "ImageObject", url: `${SITE}/assets/logo.png` } } },
-            { "@type": "BreadcrumbList", itemListElement: [["होम", "/"], ["पूजा", "/pujas"], [c.name, path]].map(([name, item], k) => ({ "@type": "ListItem", position: k + 1, name, item: SITE + item })) },
-            { "@type": "FAQPage", mainEntity: [...(c.before || []), ...(c.more || []), ...c.faq].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+            { "@type": "BreadcrumbList", itemListElement: [[hi ? "होम" : u.home, "/"], [hi ? "पूजा" : u.pujas, listPath(code)], [c.name, path]].map(([name, item], k) => ({ "@type": "ListItem", position: k + 1, name, item: SITE + item })) },
+            { "@type": "FAQPage", mainEntity: [...(c.before || []), ...(hi && c.more || []), ...c.faq].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
         ],
     }));
+    }
     for (const code of CODES) if (code !== "hi" && C[p.id][code] && UI[code]) { writeDict(p.slug, code, article(p, code).blocks); dicts++; }
-    void cat;
 }
 {
-    const { body } = index("hi");
-    writeFileSync(join(OUT, "index.html"), page({
-        path: "/pujas", title: `${UI.hi.indexTitle} | AstroShrine`, description: UI.hi.indexDesc, body,
-        jsonld: [{ "@type": "ItemList", name: UI.hi.indexH1, itemListElement: PUJAS.map((p, k) => ({ "@type": "ListItem", position: k + 1, name: C[p.id].hi.name, url: SITE + pathOf(p) })) }],
-    }));
+    for (const code of LIST_CODES) {
+        const { body } = index(code, code !== "hi"), u = UI[code];
+        put(listPath(code), page({
+            code, alternates: LIST_CODES.map(x => [x, listPath(x)]),
+            path: listPath(code), title: `${u.indexTitle} | AstroShrine`, description: u.indexDesc, body,
+            jsonld: [{ "@type": "ItemList", name: u.indexH1, itemListElement: PUJAS.filter(p => C[p.id][code]).map((p, k) => ({ "@type": "ListItem", position: k + 1, name: C[p.id][code].name, url: SITE + pathOf(p, code) })) }],
+        }));
+    }
     for (const code of CODES) if (code !== "hi" && UI[code]) { writeDict("index", code, index(code).blocks); dicts++; }
 }
 
@@ -253,15 +276,15 @@ writeFileSync(join(OUT, "menu.json"), JSON.stringify({
 // ─── sitemap ─────────────────────────────────────────────────────────────────────────
 const sitemapFile = join(ROOT, "sitemap.xml");
 let sitemap = readFileSync(sitemapFile, "utf8");
-const paths = ["/pujas", ...PUJAS.map(pathOf)];
+const paths = [...LIST_CODES.map(listPath), ...PUJAS.flatMap(p => codesOf(p).map(c => pathOf(p, c)))];
 const missing = paths.filter(p => !sitemap.includes(`<loc>${SITE}${p}</loc>`));
 if (missing.length) {
     const nl = sitemap.includes("\r\n") ? "\r\n" : "\n";
     const anchor = `  <url>${nl}    <loc>${SITE}/panchang</loc>`;
     if (!sitemap.includes(anchor)) throw new Error("sitemap.xml: /panchang entry not found, add the puja pages by hand");
-    const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-22</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/pujas" ? "0.8" : "0.7"}</priority>${nl}  </url>${nl}`).join("");
+    const entries = missing.map(p => `  <url>${nl}    <loc>${SITE}${p}</loc>${nl}    <lastmod>2026-12-22</lastmod>${nl}    <changefreq>monthly</changefreq>${nl}    <priority>${p === "/pujas" ? "0.8" : p.startsWith("/pujas/") ? "0.7" : "0.6"}</priority>${nl}  </url>${nl}`).join("");
     sitemap = sitemap.replace(anchor, entries + anchor);
     writeFileSync(sitemapFile, sitemap);
 }
 const langs = Object.fromEntries(CODES.map(code => [code, PUJAS.filter(p => C[p.id][code]).length]));
-console.log(`pujas: wrote ${PUJAS.length + 1} pages, ${dicts} translation files, ${missing.length} new sitemap entries; articles per language:`, langs);
+console.log(`pujas: wrote ${pages} pages, ${dicts} translation files, ${missing.length} new sitemap entries; articles per language:`, langs);
