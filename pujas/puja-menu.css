@@ -77,3 +77,6 @@
     html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .navbar{position:relative}
     html[data-lang-fixed]:is([lang=bn],[lang=mr],[lang=gu],[lang=pa],[lang=or],[lang=as],[lang=ne],[lang=ur],[lang=sa]) .nav-toggle{display:block;order:3;margin-left:6px}
 }
+
+/* long words of some languages: a button breaks its line instead of running off a phone screen */
+@media (max-width:480px){html.is-hi .section-head h2{overflow-wrap:anywhere}html.is-hi .btn{max-width:100%;white-space:normal;text-align:center}}

@@ -319,3 +319,7 @@
   .hx *,.hx *::before,.hx *::after{animation:none!important}
   .hx-stage,.hx-step,.hx-cta,.hx-tile,.hx-tile>span{transition:none}
 }
+
+/* the other languages have longer words: let them take a second line, never cut them */
+html.is-hi .hx-cta span{white-space:normal;overflow-wrap:anywhere}
+@media (max-width:480px){html.is-hi .hx-cta{padding:8px 10px}html.is-hi .hx-cta span{font-size:16px;line-height:21px}}
