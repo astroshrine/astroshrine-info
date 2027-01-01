@@ -339,3 +339,39 @@ html.is-hi .hx-cta span{white-space:normal;overflow-wrap:anywhere}
 .hx-bar span i{color:#15803d}
 .hx-ph{border-color:#000}
 .hx-tile b,.hx-tile small{color:#fff;opacity:1}
+
+/* ===== White hero (Lipika, 1 Jan 2027): white page, black text, orange only on the main button and the icons ===== */
+.hx{background:#fff;color:#000;--panel:#fff;--line:#e4e4e4;border-bottom:1px solid #ececec}
+.hx-nebula,.hx-glow,.hx-shoot,.hx-stars,.hx-arcs,.hx .hs-embers{display:none}
+.hx .hx-wheel{color:#ff6200;opacity:.22}
+.hx-steps-title{background:none;color:#000;animation:none}
+.hx-steps ol::before{background:#e4e4e4}
+.hx-step{animation-name:hxStepOnW}
+.hx-step b{color:#000}
+.hx-step small{color:#555}
+.hx-step .step-ico{border-color:#ff6200}
+.hx-step::before{background:#000;box-shadow:0 0 0 2px #fff}
+.hx-step:hover{border-color:#ff6200;background-color:#fff}
+.hx-step .tile-link:focus-visible,.hx-tile .tile-link:focus-visible,.hx-cta:focus-visible{outline-color:#000}
+.hx-cta,.hx-cta--gold,.hx-cta--play{background:#fff;border-color:#000;color:#000;box-shadow:none}
+.hx-ctas .hx-cta:first-child{background:#ff6200;border-color:#ff6200;color:#fff}
+.hx-ctas .hx-cta:first-child>i{color:#fff}
+.hx-ctas .hx-cta:first-child small{opacity:1}
+.hx-ctas .hx-cta:first-child::after{background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.35),rgba(255,255,255,0))}
+.hx-win{background:#fff;outline-color:#dedede;box-shadow:0 18px 40px -16px rgba(0,0,0,.28)}
+.hx-ph{outline:0;box-shadow:0 18px 40px -14px rgba(0,0,0,.35)}
+.hx-ribbon{box-shadow:none}
+.hx-badge{box-shadow:0 10px 24px -10px rgba(0,0,0,.25)}
+.hx-badge .hx-coin{border-color:#dedede}
+.hx-services{background:#fff;border-color:#e4e4e4;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.hx-services::before{background:conic-gradient(from var(--hx-a),rgba(255,98,0,0) 0 62%,#ff6200 80%,rgba(255,98,0,0) 96%)}
+.hx-services-title{background:#fff;border-color:#e4e4e4;color:#000;box-shadow:none;animation:none}
+.hx-tile{background:#fff;border-color:#e4e4e4}
+.hx-tile::before{background:radial-gradient(140px circle at var(--mx,50%) var(--my,0%),rgba(255,98,0,.08),rgba(255,98,0,0) 70%)}
+.hx-tile>span{background:#fff;border-color:#dedede;color:#000;animation-name:hxWaveW}
+.hx-tile b,.hx-tile:hover b{color:#000}
+.hx-tile small{color:#555}
+.hx-tile:hover{border-color:#ff6200;background-color:#fff}
+@keyframes hxStepOnW{0%,40%,100%{border-color:#e4e4e4}12%,28%{border-color:#ff6200}}
+@keyframes hxWaveW{0%,12%,100%{background-color:#fff;color:#000}4%,8%{background-color:#ff6200;color:#fff}}
+@media (prefers-reduced-motion:reduce){.hx-step,.hx-tile>span{animation:none}}
