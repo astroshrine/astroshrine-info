@@ -16,7 +16,10 @@ const agents = { "http:": new http.Agent({ keepAlive: true }), "https:": new htt
 const HOP = ["connection", "keep-alive", "proxy-authenticate", "proxy-authorization", "te", "trailer", "transfer-encoding", "upgrade"];
 const clean = headers => Object.fromEntries(Object.entries(headers).filter(([k]) => !HOP.includes(k)));
 
-const pass = (req, res, base, headers, failText) => {
+// A page request whose connection was cut or refused is asked again a few times before the visitor sees a message.
+// (A kept-alive connection can close just as it is used again.) Only GET and HEAD: they carry no data and change nothing.
+const AGAIN = ["ECONNRESET", "ECONNREFUSED", "EPIPE"];
+const pass = (req, res, base, headers, failText, tries = 4) => {
     const up = (base.protocol === "https:" ? https : http).request({
         protocol: base.protocol, hostname: base.hostname, port: base.port, agent: agents[base.protocol],
         method: req.method, path: req.url, headers, timeout: 30000,
@@ -29,6 +32,9 @@ const pass = (req, res, base, headers, failText) => {
     up.on("error", e => {
         console.error(`${req.method} ${req.url}: ${e.message}`);
         if (res.headersSent) return res.destroy();
+        if (res.destroyed) return;
+        if (tries > 0 && AGAIN.includes(e.code) && (req.method === "GET" || req.method === "HEAD"))
+            return void setTimeout(() => res.destroyed || pass(req, res, base, headers, failText, tries - 1), 250);
         res.writeHead(502, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" }).end(failText);
     });
     res.on("close", () => up.destroy());
