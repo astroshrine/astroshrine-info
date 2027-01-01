@@ -10,7 +10,13 @@
       ]
     }
   ],
+  "directoryListing": false,
   "redirects": [
+    {
+      "source": "/en",
+      "destination": "/",
+      "type": 301
+    },
     {
       "source": "/home",
       "destination": "/",
