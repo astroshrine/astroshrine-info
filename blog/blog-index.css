@@ -200,3 +200,6 @@ body{overflow-x:clip;container-type:inline-size}
 /* on short screens the box is taller than the window, so it scrolls with the page */
 @media (min-width:1280px) and (max-height:730px){.b-top{position:relative;top:0}}
 @media (prefers-reduced-motion:reduce){.b-top,.b-top h2::before,.b-pins,.b-pin .b-cat::before{animation:none}}
+
+/* Heading in plain white on the orange top, so no letter disappears while it shines */
+.b-index-head h1{background:none;-webkit-text-fill-color:#fff;color:#fff}
