@@ -2,7 +2,7 @@
 // diagrams drawn here as SVG (written to assets/services/). Each page gets its figures after the body section whose
 // index is `after` (0 = after the first section).
 
-const C = { ink: "#0C2340", gold: "#F0C43A", goldD: "#D4A82A", sindoor: "#C45C26", bhasma: "#F8F4E9", line: "#EDE7D6", bilva: "#2E6B3C", muted: "#4F5D73", paper: "#FFFFFF" };
+const C = { ink: "#5E120C", gold: "#E8610F", goldD: "#E58A3C", sindoor: "#CF4B00", bhasma: "#FBF6F0", line: "#EBD9C9", bilva: "#2E6B3C", muted: "#5F4B43", paper: "#FFFFFF" };
 const FONT = "Mukta, 'Segoe UI', Arial, sans-serif";
 const svg = (w, h, title, inner) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" font-family="${FONT}">
 <title>${title}</title>

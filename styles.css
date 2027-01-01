@@ -1,34 +1,36 @@
+@font-face{font-family:'Lato';font-weight:400;font-display:swap;src:url(/assets/fonts/lato-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:'Lato';font-weight:700;font-display:swap;src:url(/assets/fonts/lato-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
 /* ===== AstroShrine Shared Stylesheet ===== */
 
 :root {
   /* palette from shrimahakaldham.com */
-  --orange: #C45C26;          /* sindoor  */
-  --orange-deep: #A44A1C;     /* sindoor-d */
-  --navy: #0C2340;            /* shila    */
-  --navy-deep: #081A30;       /* shila deep */
-  --gold: #F0C43A;            /* chandan  */
-  --gold-hover: #D4A82A;      /* chandan-d */
-  --gold-disabled: #F8F4E9;   /* bhasma   */
-  --gold-light: #F8E08F;      /* chandan-soft */
-  --gold-grad-start: #F0C43A;
-  --gold-grad-end: #D4A82A;
+  --orange: #E05500;          /* sindoor  */
+  --orange-deep: #CF4B00;     /* sindoor-d */
+  --navy: #5E120C;            /* shila    */
+  --navy-deep: #4A0E09;       /* shila deep */
+  --gold: #FFC58A;            /* chandan  */
+  --gold-hover: #E05500;      /* chandan-d */
+  --gold-disabled: #FBF6F0;   /* bhasma   */
+  --gold-light: #FFD9B5;      /* chandan-soft */
+  --gold-grad-start: #E05500;
+  --gold-grad-end: #E05500;
   --green: #2E6B3C;           /* bilva    */
-  --bg: #FFFDF8;              /* bhasma-2 */
-  --bg-alt: #F8F4E9;          /* bhasma   */
+  --bg: #FBF6F0;              /* bhasma-2 */
+  --bg-alt: #FBF6F0;          /* bhasma   */
   --surface: #FFFFFF;         /* paper    */
-  --text: #0C2340;            /* ink      */
-  --text-muted: #4F5D73;      /* muted    */
-  --border: #EDE7D6;          /* line     */
-  --red: #C45C26;             /* rudraksha */
-  --ai-1: #0C2340;
-  --ai-2: #163258;
-  --ai-3: #1E3E68;
+  --text: #2B1712;            /* ink      */
+  --text-muted: #5F4B43;      /* muted    */
+  --border: #EBD9C9;          /* line     */
+  --red: #E05500;             /* rudraksha */
+  --ai-1: #5E120C;
+  --ai-2: #8E2A16;
+  --ai-3: #8E2A16;
 
   --radius-card: 14px;
   --radius-btn: 10px;
-  --shadow-card: 0 6px 22px rgba(12,35,64, 0.10);
-  --shadow-elev: 0 14px 32px rgba(12,35,64, 0.16);
-  --shadow-gold: 0 12px 40px -8px rgba(240,196,58, 0.45);
+  --shadow-card: 0 6px 22px rgba(94,40,18,0.10);
+  --shadow-elev: 0 14px 32px rgba(94,40,18,0.16);
+  --shadow-gold: 0 12px 40px -8px rgba(232,97,15,0.45);
 
   --max: 1320px;
   --gap: 24px;
@@ -40,7 +42,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  font-family: "Mukta", "Anek Devanagari", "Segoe UI", Arial, sans-serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: var(--text);
@@ -60,16 +62,16 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ===== Typography ===== */
-.display { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
-.heading { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif; font-weight: 600; letter-spacing: -0.015em; }
+.display { font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-weight: 400; letter-spacing: -0.01em; }
+.heading { font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-weight: 600; letter-spacing: -0.015em; }
 
-h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif; font-weight: 600; line-height: 1.25; margin: 0; }
+h1, h2, h3, h4 { font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-weight: 600; line-height: 1.25; margin: 0; }
 
 .eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Mukta", "Anek Devanagari", "Segoe UI", Arial, sans-serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -103,8 +105,8 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 .btn:active { transform: translateY(0); }
 
 .btn-primary {
-  background: var(--gold);
-  color: #000;
+  background: linear-gradient(180deg,#E8610F,#CF4B00);
+  color: #fff;
   box-shadow: var(--shadow-gold);
 }
 .btn-primary:hover { background: var(--gold-hover); }
@@ -143,7 +145,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 .play-badge:hover { transform: translateY(-2px); background: #111; }
 .play-badge svg { width: 28px; height: 28px; flex-shrink: 0; }
 .play-badge .pb-small { display: block; font-size: 11px; font-weight: 400; opacity: .8; letter-spacing: .05em; }
-.play-badge .pb-big { display: block; font-family: "Martel", sans-serif; font-size: 18px; font-weight: 600; line-height: 1.1; margin-top: 2px; }
+.play-badge .pb-big { display: block; font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-size: 18px; font-weight: 600; line-height: 1.1; margin-top: 2px; }
 
 
 /* ===== Navbar ===== */
@@ -151,7 +153,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255,253,248, 0.85);
+  background: rgba(255,255,255,0.96);
   backdrop-filter: saturate(180%) blur(14px);
   border-bottom: 1px solid var(--border);
 }
@@ -170,7 +172,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 }
 .nav-logo .logo-mark { width: 36px; height: 36px; }
 .nav-logo .logo-text {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 22px;
   color: var(--navy);
   letter-spacing: -0.01em;
@@ -218,16 +220,16 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   width: 80px;
   height: 80px;
   background: url('assets/logo.png') center / contain no-repeat;
-  filter: drop-shadow(0 6px 16px rgba(196,92,38, .25));
+  filter: drop-shadow(0 6px 16px rgba(224,85,0,.25));
 }
 
 /* ===== Hero ===== */
 .hero {
   position: relative;
   background:
-    radial-gradient(ellipse 80% 60% at 20% 20%, rgba(196,92,38, .18), transparent 60%),
-    radial-gradient(ellipse 60% 50% at 85% 80%, rgba(240,196,58, .12), transparent 60%),
-    linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 60%, #061424 100%);
+    radial-gradient(ellipse 80% 60% at 20% 20%, rgba(224,85,0,.18), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 85% 80%, rgba(255,160,90,.12), transparent 60%),
+    linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 60%, #4A0E09 100%);
   color: #fff;
   overflow: hidden;
   padding: 100px 0 80px;
@@ -238,11 +240,11 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   background-image:
     radial-gradient(1px 1px at 10% 20%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 25% 70%, #fff 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 45% 30%, #F0C43A 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 45% 30%, #E05500 50%, transparent 51%),
     radial-gradient(1px 1px at 60% 85%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 78% 18%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 88% 55%, #fff 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 35% 90%, #F0C43A 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 35% 90%, #E05500 50%, transparent 51%),
     radial-gradient(1px 1px at 92% 88%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 6% 60%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 50% 50%, rgba(255,255,255,.7) 50%, transparent 51%),
@@ -271,8 +273,8 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   gap: 10px;
   padding: 7px 14px;
   border-radius: 999px;
-  background: rgba(240,196,58, .12);
-  border: 1px solid rgba(240,196,58, .25);
+  background: rgba(255,160,90,.12);
+  border: 1px solid rgba(255,174,112,.25);
   color: var(--gold);
   font-size: 12px;
   font-weight: 600;
@@ -280,7 +282,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   text-transform: uppercase;
 }
 .hero h1 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(40px, 5.4vw, 72px);
   line-height: 1.05;
@@ -288,7 +290,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   letter-spacing: -0.01em;
 }
 .hero h1 .gold {
-  background: linear-gradient(135deg, #F8E08F, #F0C43A 50%, #C45C26);
+  background: linear-gradient(135deg, #FFD9B5, #FFC58A 50%, #E05500);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -315,7 +317,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 }
 .hero-stats .stat .num {
   display: block;
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 28px;
   color: var(--gold);
   line-height: 1;
@@ -361,7 +363,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   width: 100%;
   height: 100%;
   border-radius: 34px;
-  background: #FFFDF8;
+  background: #FBF6F0;
   position: relative;
   overflow: hidden;
 }
@@ -369,7 +371,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   display: flex;
   justify-content: space-between;
   padding: 12px 22px 0;
-  color: #0C2340;
+  color: #2B1712;
   font-size: 11px;
   font-weight: 600;
 }
@@ -388,25 +390,25 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 .ps-header .ps-mini-logo {
   width: 32px; height: 32px;
   border-radius: 50%;
-  background: url('assets/logo.png') center / contain no-repeat #F8E08F;
+  background: url('assets/logo.png') center / contain no-repeat #FFD9B5;
   padding: 2px;
   box-sizing: border-box;
-  border: 1.5px solid #F0C43A;
+  border: 1.5px solid #F0A868;
 }
-.ps-header .ps-uname { color: #0C2340; font-weight: 700; font-size: 13px; }
+.ps-header .ps-uname { color: #2B1712; font-weight: 700; font-size: 13px; }
 .ps-header .ps-icons { display: flex; gap: 6px; }
 .ps-header .ps-icons span {
   width: 24px; height: 24px;
   border-radius: 50%;
-  background: #F0C43A;
+  background: #E05500;
   display: inline-flex; align-items: center; justify-content: center;
   font-size: 11px;
-  color: #0C2340;
+  color: #fff;
 }
 .ps-search {
   display: flex; align-items: center; gap: 8px;
   background: #fff;
-  border: 1px solid #EDE7D6;
+  border: 1px solid #EBD9C9;
   border-radius: 999px;
   padding: 9px 14px;
   color: #999;
@@ -416,7 +418,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 
 /* AI Astrologer dark card */
 .ps-ai {
-  background: linear-gradient(135deg, #0C2340 0%, #1E3E68 100%);
+  background: linear-gradient(135deg, #5E120C 0%, #8E2A16 100%);
   border-radius: 14px;
   padding: 12px 14px;
   color: #fff;
@@ -427,23 +429,23 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   content: "";
   position: absolute; right: -10px; top: -10px;
   width: 60px; height: 60px;
-  background: radial-gradient(circle, rgba(240,196,58,.2), transparent 70%);
+  background: radial-gradient(circle, rgba(255,160,90,.2), transparent 70%);
 }
 .ps-ai-avatar {
   width: 38px; height: 38px;
   border-radius: 50%;
-  background: url('assets/logo.png') center / 130% no-repeat #F8E08F;
+  background: url('assets/logo.png') center / 130% no-repeat #FFD9B5;
   flex-shrink: 0;
-  border: 1.5px solid #F0C43A;
+  border: 1.5px solid #F0A868;
 }
 .ps-ai .ps-ai-body { flex: 1; min-width: 0; }
-.ps-ai .ps-ai-ttl { color: #F0C43A; font-weight: 700; font-size: 12px; }
+.ps-ai .ps-ai-ttl { color: #FFC58A; font-weight: 700; font-size: 12px; }
 .ps-ai .ps-ai-sub { font-size: 10px; color: rgba(255,255,255,.8); margin-top: 2px; line-height: 1.3; }
 .ps-ai .ps-ai-arrow {
   width: 26px; height: 26px;
-  background: #F0C43A;
+  background: #E05500;
   border-radius: 50%;
-  color: #0C2340;
+  color: #fff;
   display: inline-flex; align-items: center; justify-content: center;
   font-weight: 700; font-size: 14px;
   flex-shrink: 0;
@@ -452,7 +454,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 
 .ps-sec-ttl {
   display: flex; justify-content: space-between; align-items: center;
-  font-size: 11px; font-weight: 700; color: #0C2340;
+  font-size: 11px; font-weight: 700; color: #2B1712;
   margin-top: 4px;
 }
 .ps-sec-ttl .ps-view { color: var(--text-muted); font-weight: 500; font-size: 10px; }
@@ -460,7 +462,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 /* Astrologer list card */
 .ps-card {
   background: #fff;
-  border: 1px solid #EDE7D6;
+  border: 1px solid #EBD9C9;
   border-radius: 12px;
   padding: 10px;
   display: flex;
@@ -470,20 +472,20 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 .ps-avatar {
   width: 42px; height: 42px;
   border-radius: 50%;
-  background: #F8E08F;
-  border: 2px solid #F0C43A;
+  background: #FFD9B5;
+  border: 2px solid #F0A868;
   flex-shrink: 0;
   display: inline-flex; align-items: center; justify-content: center;
   font-size: 18px;
-  color: #0C2340;
+  color: #2B1712;
 }
-.ps-card .ps-meta { color: #0C2340; font-size: 10px; flex: 1; min-width: 0; }
+.ps-card .ps-meta { color: #2B1712; font-size: 10px; flex: 1; min-width: 0; }
 .ps-card .ps-meta .nm { font-weight: 700; font-size: 11px; }
 .ps-card .ps-meta .sp { color: var(--text-muted); font-size: 9.5px; margin-top: 2px; }
-.ps-card .ps-meta .stars { color: #F0C43A; font-size: 9px; letter-spacing: 1px; margin-top: 2px; }
+.ps-card .ps-meta .stars { color: #FFC58A; font-size: 9px; letter-spacing: 1px; margin-top: 2px; }
 .ps-card .ps-rate {
-  background: #F8F4E9;
-  color: #0C2340;
+  background: #FBF6F0;
+  color: #2B1712;
   padding: 6px 8px;
   border-radius: 6px;
   font-size: 9.5px;
@@ -498,7 +500,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 .ps-card .ps-rate.green { background: #DDE7D2; }
 .ps-card .ps-action {
   width: 28px; height: 28px;
-  background: #F0C43A;
+  background: #E05500;
   border-radius: 50%;
   display: inline-flex; align-items: center; justify-content: center;
   font-size: 12px;
@@ -509,7 +511,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
 /* bottom nav */
 .ps-nav {
   margin-top: auto;
-  background: #0C2340;
+  background: #5E120C;
   border-radius: 999px;
   padding: 8px 14px;
   display: flex; justify-content: space-around;
@@ -518,7 +520,7 @@ h1, h2, h3, h4 { font-family: "Martel", "Tiro Devanagari Hindi", Georgia, serif;
   font-weight: 500;
 }
 .ps-nav span { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; opacity: .65; }
-.ps-nav span.act { opacity: 1; color: #F0C43A; }
+.ps-nav span.act { opacity: 1; color: #FFC58A; }
 .ps-nav span::before { content: "●"; font-size: 11px; }
 
 /* Floating accents around phone */
@@ -558,7 +560,7 @@ section { padding: 96px 0; position: relative; }
   margin: 0 auto 56px;
 }
 .section-head h2 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(30px, 4vw, 48px);
   line-height: 1.1;
@@ -588,14 +590,14 @@ section { padding: 96px 0; position: relative; }
 .feature:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-elev);
-  border-color: rgba(196,92,38, .25);
+  border-color: rgba(224,85,0,.25);
 }
 .feature::after {
   content: "";
   position: absolute; top: -40px; right: -40px;
   width: 120px; height: 120px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(240,196,58,.12), transparent 70%);
+  background: radial-gradient(circle, rgba(255,160,90,.12), transparent 70%);
   opacity: 0; transition: opacity .25s ease;
 }
 .feature:hover::after { opacity: 1; }
@@ -610,12 +612,12 @@ section { padding: 96px 0; position: relative; }
   margin-bottom: 20px;
 }
 .feature .ico svg { width: 28px; height: 28px; stroke-width: 2; }
-.feature .ico.yellow { background: #F8E08F; color: #D4A82A; }
-.feature .ico.peach  { background: #F8DCCB; color: #A44A1C; }
-.feature .ico.pink   { background: #FBEDB5; color: #C45C26; }
+.feature .ico.yellow { background: #FFD9B5; color: #FFC58A; }
+.feature .ico.peach  { background: #F8DCCB; color: #B84300; }
+.feature .ico.pink   { background: #FFD9B5; color: #B84300; }
 .feature .ico.green  { background: #DDE7D2; color: #2E6B3C; }
-.feature .ico.blue   { background: #DDE3EC; color: #0C2340; }
-.feature .ico.purple { background: #DDE3EC; color: #A47F10; }
+.feature .ico.blue   { background: #F0DCCB; color: #2B1712; }
+.feature .ico.purple { background: #F0DCCB; color: #B84300; }
 .feature h3 { font-size: 20px; margin-bottom: 10px; color: var(--navy); }
 .feature p { color: var(--text-muted); font-size: 15px; margin: 0; }
 
@@ -629,11 +631,11 @@ section { padding: 96px 0; position: relative; }
   -webkit-overflow-scrolling: touch;
   padding: 0 0 24px;
   scrollbar-width: thin;
-  scrollbar-color: var(--gold) transparent;
+  scrollbar-color: #E05500 transparent;
 }
 .screens-track::-webkit-scrollbar { height: 6px; }
 .screens-track::-webkit-scrollbar-track { background: transparent; }
-.screens-track::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 6px; }
+.screens-track::-webkit-scrollbar-thumb { background: #E05500; border-radius: 6px; }
 
 .screen-card {
   flex: 0 0 auto;
@@ -720,12 +722,12 @@ section { padding: 96px 0; position: relative; }
   background: var(--surface);
   border: 2px solid var(--orange);
   display: flex; align-items: center; justify-content: center;
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 26px;
   color: var(--orange);
   position: relative;
   z-index: 1;
-  box-shadow: 0 4px 14px rgba(196,92,38, .2);
+  box-shadow: 0 4px 14px rgba(224,85,0,.2);
 }
 .step-body { padding-top: 8px; }
 .step-body h3 { font-size: 22px; color: var(--navy); margin-bottom: 6px; }
@@ -734,8 +736,8 @@ section { padding: 96px 0; position: relative; }
 /* ===== AI Spotlight ===== */
 .ai {
   background:
-    radial-gradient(ellipse at 20% 20%, rgba(196,92,38, .14), transparent 60%),
-    radial-gradient(ellipse at 80% 80%, rgba(240,196,58, .1), transparent 60%),
+    radial-gradient(ellipse at 20% 20%, rgba(224,85,0,.14), transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(255,160,90,.1), transparent 60%),
     linear-gradient(135deg, var(--ai-1) 0%, var(--ai-2) 45%, var(--ai-3) 100%);
   color: #fff;
   overflow: hidden;
@@ -746,10 +748,10 @@ section { padding: 96px 0; position: relative; }
   background-image:
     radial-gradient(1px 1px at 12% 20%, rgba(255,255,255,.8) 50%, transparent 51%),
     radial-gradient(1px 1px at 30% 70%, rgba(255,255,255,.6) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 60% 30%, var(--gold) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 60% 30%, #E05500 50%, transparent 51%),
     radial-gradient(1px 1px at 85% 60%, rgba(255,255,255,.7) 50%, transparent 51%),
     radial-gradient(1px 1px at 45% 90%, rgba(255,255,255,.5) 50%, transparent 51%),
-    radial-gradient(1.2px 1.2px at 90% 22%, var(--gold) 50%, transparent 51%);
+    radial-gradient(1.2px 1.2px at 90% 22%, #E05500 50%, transparent 51%);
   opacity: .9;
 }
 .ai-grid {
@@ -762,7 +764,7 @@ section { padding: 96px 0; position: relative; }
 @media (max-width: 900px) { .ai-grid { grid-template-columns: 1fr; } }
 .ai .badge {
   display: inline-flex; align-items: center; gap: 8px;
-  background: rgba(240,196,58, .15);
+  background: rgba(255,160,90,.15);
   color: var(--gold);
   padding: 7px 14px;
   border-radius: 999px;
@@ -770,10 +772,10 @@ section { padding: 96px 0; position: relative; }
   font-weight: 600;
   letter-spacing: .12em;
   text-transform: uppercase;
-  border: 1px solid rgba(240,196,58,.3);
+  border: 1px solid rgba(255,174,112,.3);
 }
 .ai h2 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(32px, 4.4vw, 56px);
   line-height: 1.1;
@@ -805,7 +807,7 @@ section { padding: 96px 0; position: relative; }
   max-width: 90%;
 }
 .ai-chat .msg.user {
-  background: var(--gold);
+  background: #E05500;
   color: #000;
   margin-left: auto;
   border-bottom-right-radius: 4px;
@@ -818,7 +820,7 @@ section { padding: 96px 0; position: relative; }
 }
 .ai-chat .msg.bot .nm { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--gold); margin-bottom: 6px; font-weight: 600; letter-spacing: .05em; }
 .ai-chat .typing { display: inline-flex; gap: 3px; }
-.ai-chat .typing span { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: bounce 1.2s infinite; }
+.ai-chat .typing span { width: 6px; height: 6px; background: #E05500; border-radius: 50%; animation: bounce 1.2s infinite; }
 .ai-chat .typing span:nth-child(2) { animation-delay: .15s; }
 .ai-chat .typing span:nth-child(3) { animation-delay: .3s; }
 @keyframes bounce { 0%, 80%, 100% { transform: translateY(0); opacity: .4; } 40% { transform: translateY(-4px); opacity: 1; } }
@@ -858,8 +860,8 @@ section { padding: 96px 0; position: relative; }
 /* the panel breathes a faint glow as each reply lands */
 .ai-chat { animation: chat-glow 15s ease-in-out infinite; }
 @keyframes chat-glow {
-  0%, 12%, 32%, 45%, 70%, 100% { box-shadow: 0 0 0 0 rgba(240,196,58, 0); }
-  20%, 55%                     { box-shadow: 0 0 32px -6px rgba(240,196,58, .30); }
+  0%, 12%, 32%, 45%, 70%, 100% { box-shadow: 0 0 0 0 rgba(232,97,15,0); }
+  20%, 55%                     { box-shadow: 0 0 32px -6px rgba(232,97,15,.30); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -875,7 +877,7 @@ section { padding: 96px 0; position: relative; }
 }
 @media (max-width: 900px) { .astro-grid { grid-template-columns: 1fr; } }
 .astro-text h2 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(28px, 3.6vw, 44px);
   line-height: 1.1;
@@ -916,7 +918,7 @@ section { padding: 96px 0; position: relative; }
   display: grid;
   place-items: center;
   border-radius: 24px;
-  background: linear-gradient(155deg, var(--gold) 0%, var(--gold-light) 55%, #FBEDB5 100%);
+  background: linear-gradient(155deg, #E05500 0%, var(--gold-light) 55%, #E8610F 100%);
   box-shadow: var(--shadow-gold);
   animation: bob 6s ease-in-out infinite;
 }
@@ -928,7 +930,7 @@ section { padding: 96px 0; position: relative; }
 /* dashed orbit rings */
 .z-ring {
   position: absolute;
-  border: 1px dashed rgba(12,35,64, .22);
+  border: 1px dashed rgba(94,18,12,.22);
   border-radius: 50%;
 }
 .z-ring-1 { inset: 12%; }
@@ -939,7 +941,7 @@ section { padding: 96px 0; position: relative; }
   position: absolute;
   width: 42%;
   height: 42%;
-  filter: drop-shadow(0 6px 18px rgba(164,74,28, .45));
+  filter: drop-shadow(0 6px 18px rgba(207,75,0,.45));
 }
 .z-rays  { transform-origin: 50% 50%; animation: spin 34s linear infinite; }
 .z-core  { transform-origin: 50% 50%; animation: pulse 3.6s ease-in-out infinite; }
@@ -966,14 +968,14 @@ section { padding: 96px 0; position: relative; }
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: #FFFDF8;
+  background: #FBF6F0;
   border: 1px solid var(--border);
-  box-shadow: 0 4px 12px rgba(12,35,64, .18);
+  box-shadow: 0 4px 12px rgba(94,40,18,.18);
   /* park each sign on the circle, 30deg apart */
   transform: rotate(calc(var(--i) * 30deg)) translateY(calc(var(--r) * -1));
 }
 .z-sign b {
-  font-family: system-ui, "Segoe UI Symbol", sans-serif;
+  font-family: 'Lato',system-ui, "Segoe UI Symbol", sans-serif;
   font-size: 19px;
   font-weight: 400;
   color: var(--navy);
@@ -1005,7 +1007,7 @@ section { padding: 96px 0; position: relative; }
 /* ===== Final CTA ===== */
 .final {
   background:
-    radial-gradient(ellipse at center, rgba(240,196,58, .12), transparent 60%),
+    radial-gradient(ellipse at center, rgba(255,160,90,.12), transparent 60%),
     linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 100%);
   color: #fff;
   text-align: center;
@@ -1016,7 +1018,7 @@ section { padding: 96px 0; position: relative; }
   position: absolute; inset: 0;
   background-image:
     radial-gradient(1px 1px at 10% 30%, #fff 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 50% 20%, var(--gold) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 50% 20%, #E05500 50%, transparent 51%),
     radial-gradient(1px 1px at 80% 70%, #fff 50%, transparent 51%),
     radial-gradient(1px 1px at 25% 80%, rgba(255,255,255,.7) 50%, transparent 51%),
     radial-gradient(1px 1px at 90% 35%, #fff 50%, transparent 51%);
@@ -1024,7 +1026,7 @@ section { padding: 96px 0; position: relative; }
 }
 .final-inner { position: relative; }
 .final h2 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(36px, 5vw, 64px);
   line-height: 1.05;
@@ -1044,7 +1046,7 @@ footer {
 footer::before {
   content: "";
   position: absolute; top: 0; left: 0; right: 0; height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  background: linear-gradient(90deg, transparent, #E05500, transparent);
   opacity: .4;
 }
 .footer-grid {
@@ -1058,7 +1060,7 @@ footer::before {
 
 .footer-brand .logo-mark { width: 48px; height: 48px; margin-bottom: 18px; }
 .footer-brand .brand-name {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 24px;
   margin-bottom: 12px;
 }
@@ -1090,7 +1092,7 @@ footer h4 {
   color: rgba(255,255,255,.7);
   transition: background .2s, color .2s;
 }
-.socials a:hover { background: var(--gold); color: var(--navy); }
+.socials a:hover { background: #E05500; color: var(--navy); }
 .socials svg { width: 16px; height: 16px; }
 
 .footer-bottom {
@@ -1118,14 +1120,14 @@ footer h4 {
   position: absolute; inset: 0;
   background-image:
     radial-gradient(1px 1px at 18% 30%, rgba(255,255,255,.7) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 55% 60%, var(--gold) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 55% 60%, #E05500 50%, transparent 51%),
     radial-gradient(1px 1px at 80% 25%, rgba(255,255,255,.6) 50%, transparent 51%),
     radial-gradient(1px 1px at 90% 75%, rgba(255,255,255,.5) 50%, transparent 51%);
   opacity: .8;
 }
 .doc-hero-inner { position: relative; max-width: 880px; }
 .doc-hero h1 {
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-weight: 400;
   font-size: clamp(36px, 5vw, 56px);
   line-height: 1.1;
@@ -1172,7 +1174,7 @@ footer h4 {
 .toc a:hover, .toc a.active { color: var(--orange); }
 
 .doc-content h2 {
-  font-family: "Martel", sans-serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 28px;
   color: var(--navy);
   margin: 48px 0 14px;
@@ -1183,7 +1185,7 @@ footer h4 {
 .doc-content p { margin: 0 0 16px; color: var(--text); }
 .doc-content ul, .doc-content ol { margin: 0 0 20px; padding-left: 22px; }
 .doc-content li { margin-bottom: 8px; color: var(--text); }
-.doc-content a { color: var(--orange); border-bottom: 1px solid rgba(196,92,38,.3); }
+.doc-content a { color: var(--orange); border-bottom: 1px solid rgba(224,85,0,.3); }
 .doc-content a:hover { border-color: var(--orange); }
 .doc-content strong { color: var(--navy); }
 
@@ -1215,7 +1217,7 @@ footer h4 {
 .doc-content tr:last-child td { border-bottom: none; }
 
 .callout {
-  background: linear-gradient(135deg, var(--gold-light), #F8F4E9);
+  background: linear-gradient(135deg, var(--gold-light), #FBF6F0);
   border-left: 3px solid var(--gold);
   padding: 18px 22px;
   border-radius: 10px;
@@ -1226,7 +1228,7 @@ footer h4 {
 .callout strong { color: var(--navy); }
 
 .callout.warn {
-  background: linear-gradient(135deg, #F8DCCB, #FFFDF8);
+  background: linear-gradient(135deg, #F8DCCB, #FBF6F0);
   border-left-color: var(--red);
 }
 
@@ -1241,7 +1243,7 @@ footer h4 {
 }
 @media (max-width: 860px) { .support-grid { grid-template-columns: 1fr; gap: 40px; } }
 
-.faq h2 { font-family: "Martel", serif; font-weight: 400; font-size: 36px; color: var(--navy); margin-bottom: 24px; }
+.faq h2 { font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-weight: 400; font-size: 36px; color: var(--navy); margin-bottom: 24px; }
 
 details.faq-item {
   border: 1px solid var(--border);
@@ -1251,7 +1253,7 @@ details.faq-item {
   background: var(--surface);
   transition: border-color .2s, box-shadow .2s;
 }
-details.faq-item[open] { border-color: rgba(196,92,38,.4); box-shadow: var(--shadow-card); }
+details.faq-item[open] { border-color: rgba(224,85,0,.4); box-shadow: var(--shadow-card); }
 details.faq-item summary {
   list-style: none;
   cursor: pointer;
@@ -1267,7 +1269,7 @@ details.faq-item summary {
 details.faq-item summary::-webkit-details-marker { display: none; }
 details.faq-item summary::after {
   content: "+";
-  font-family: "Martel", sans-serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 24px;
   color: var(--orange);
   font-weight: 400;
@@ -1290,7 +1292,7 @@ details.faq-item .ans {
   align-self: start;
   box-shadow: var(--shadow-card);
 }
-.contact-card h2 { font-family: "Martel", serif; font-weight: 400; font-size: 28px; color: var(--navy); margin-bottom: 8px; }
+.contact-card h2 { font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif; font-weight: 400; font-size: 28px; color: var(--navy); margin-bottom: 8px; }
 .contact-card .lede { color: var(--text-muted); font-size: 14px; margin-bottom: 24px; }
 .field { margin-bottom: 16px; }
 .field label {
@@ -1315,7 +1317,7 @@ details.faq-item .ans {
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none;
   border-color: var(--orange);
-  box-shadow: 0 0 0 3px rgba(196,92,38, .15);
+  box-shadow: 0 0 0 3px rgba(224,85,0,.15);
 }
 .field textarea { resize: vertical; min-height: 110px; font-family: inherit; }
 .contact-card .btn { width: 100%; margin-top: 6px; }
@@ -1344,13 +1346,13 @@ details.faq-item .ans {
   padding: 24px;
   transition: transform .2s, box-shadow .2s, border-color .2s;
 }
-.del-opt:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); border-color: rgba(196,92,38,.25); }
+.del-opt:hover { transform: translateY(-2px); box-shadow: var(--shadow-card); border-color: rgba(224,85,0,.25); }
 .del-opt .num {
   display: inline-flex; align-items: center; justify-content: center;
   width: 32px; height: 32px;
   background: var(--gold-light);
   color: var(--orange);
-  font-family: "Martel", serif;
+  font-family: 'Lato','Mukta','Segoe UI',Arial,sans-serif;
   font-size: 14px;
   border-radius: 50%;
   margin-bottom: 14px;

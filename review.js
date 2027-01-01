@@ -144,21 +144,21 @@
     // ---------- the card ----------
     const STAR = "M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z";
     const CSS = `
-.asr{--g:#F5C542;--e:cubic-bezier(.22,1,.36,1);position:fixed;z-index:70;right:24px;bottom:24px;width:min(380px,calc(100vw - 24px));color:#fff;font-size:16px;line-height:1.5;text-align:center;
+.asr{--g:#E8610F;--e:cubic-bezier(.22,1,.36,1);position:fixed;z-index:70;right:24px;bottom:24px;width:min(380px,calc(100vw - 24px));color:#fff;font-size:16px;line-height:1.5;text-align:center;
  animation:asrIn .9s var(--e) both;touch-action:pan-x;will-change:transform}
 .asr *{box-sizing:border-box;margin:0}
 .asr.out{animation:asrOut .35s ease-in both;pointer-events:none}
-.asr-c{position:relative;overflow:hidden;border-radius:24px;background:#0C2340;border:1px solid rgba(245,197,66,.4);box-shadow:0 24px 60px -16px rgba(6,16,36,.65),0 4px 14px rgba(6,16,36,.25)}
+.asr-c{position:relative;overflow:hidden;border-radius:24px;background:#7A1F12;border:1px solid rgba(245,197,66,.4);box-shadow:0 24px 60px -16px rgba(6,16,36,.65),0 4px 14px rgba(6,16,36,.25)}
 .asr-in{position:relative;padding:54px 22px 16px}
 .asr-sky{position:absolute;inset:0;pointer-events:none}
 .asr-sky i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.2;animation:asrTw 3.2s ease-in-out infinite}
 .asr-sky i:nth-child(3n){background:var(--g);width:4px;height:4px}
 .asr-orb{position:absolute;left:50%;top:-38px;width:76px;height:76px;margin-left:-38px;z-index:1;animation:asrPop .8s cubic-bezier(.34,1.5,.5,1) .3s both}
 .asr-orb svg{position:absolute;inset:-14px;width:104px;height:104px;animation:asrSpin 26s linear infinite}
-.asr-orb img{position:relative;width:76px;height:76px;border-radius:50%;display:block;border:3px solid #0C2340;box-shadow:0 0 0 2px var(--g),0 0 34px rgba(245,197,66,.5)}
+.asr-orb img{position:relative;width:76px;height:76px;border-radius:50%;display:block;border:3px solid #7A1F12;box-shadow:0 0 0 2px var(--g),0 0 34px rgba(245,197,66,.5)}
 .asr-h{font-size:20px;line-height:1.35;font-weight:700;color:#fff;text-wrap:balance}
 .asr-p{margin-top:6px;font-size:15px;color:rgba(255,255,255,.8);text-wrap:pretty}
-.asr-n{font-size:14px;color:#F5C542}
+.asr-n{font-size:14px;color:#E8610F}
 .asr-s{display:flex;justify-content:center;gap:2px;margin:12px 0 6px}
 .asr-s button{width:54px;height:54px;padding:0;border:0;background:none;cursor:pointer;border-radius:14px;-webkit-tap-highlight-color:transparent;animation:asrStar .7s cubic-bezier(.34,1.56,.5,1) both;animation-delay:calc(.45s + var(--i)*80ms)}
 .asr-s svg{width:40px;height:40px;display:block;margin:auto;overflow:visible;transition:transform .35s cubic-bezier(.34,1.56,.5,1)}
@@ -167,7 +167,7 @@
 .asr-s .on svg{transform:scale(1.12) rotate(-6deg)}
 .asr-s button:active svg{transform:scale(.86)}
 .asr-s .hit svg{animation:asrHit .6s cubic-bezier(.34,1.56,.5,1)}
-.asr-b{display:inline-flex;align-items:center;justify-content:center;gap:10px;position:relative;overflow:hidden;width:100%;min-height:50px;margin-top:16px;padding:10px 18px;border-radius:999px;background:var(--g);color:#0C2340;font-weight:700;font-size:16px;line-height:1.25;text-decoration:none;transition:transform .3s var(--e)}
+.asr-b{display:inline-flex;align-items:center;justify-content:center;gap:10px;position:relative;overflow:hidden;width:100%;min-height:50px;margin-top:16px;padding:10px 18px;border-radius:999px;background:var(--g);color:#7A1F12;font-weight:700;font-size:16px;line-height:1.25;text-decoration:none;transition:transform .3s var(--e)}
 .asr-b:hover{transform:translateY(-2px)}.asr-b:active{transform:scale(.98)}
 .asr-b::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:translateX(-120%);animation:asrShine 3.4s ease-in-out 1s infinite}
 .asr-b svg{flex:none}
@@ -193,7 +193,7 @@
 @media (prefers-reduced-motion:reduce){.asr,.asr *,.asr *::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}.asr-b::after{display:none}}
 @media print{.asr{display:none}}`;
 
-    const rays = `<svg viewBox="0 0 104 104" aria-hidden="true">${Array.from({ length: 16 }, (_, i) => `<path d="M52 ${i % 2 ? 5 : 1}l2.6 ${i % 2 ? 6 : 9}h-5.2z" fill="#F5C542" opacity="${i % 2 ? .55 : .95}" transform="rotate(${i * 22.5} 52 52)"/>`).join("")}</svg>`;
+    const rays = `<svg viewBox="0 0 104 104" aria-hidden="true">${Array.from({ length: 16 }, (_, i) => `<path d="M52 ${i % 2 ? 5 : 1}l2.6 ${i % 2 ? 6 : 9}h-5.2z" fill="#E8610F" opacity="${i % 2 ? .55 : .95}" transform="rotate(${i * 22.5} 52 52)"/>`).join("")}</svg>`;
     const sky = `<div class="asr-sky" aria-hidden="true">${[[8, 22], [16, 64], [27, 14], [38, 82], [61, 12], [72, 78], [83, 38], [92, 66], [89, 14], [5, 88]].map(([x, y], i) => `<i style="left:${x}%;top:${y}%;animation-delay:${i * -.47}s"></i>`).join("")}</div>`;
 
     function open(why) {
@@ -246,7 +246,7 @@
                 const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
                 s.setAttribute("viewBox", "0 0 24 24");
                 s.setAttribute("class", "asr-bit");
-                s.innerHTML = `<path d="${STAR}" fill="${["#F5C542", "#FF9A3C", "#FFF1C2"][i % 3]}"/>`;
+                s.innerHTML = `<path d="${STAR}" fill="${["#E8610F", "#FF9A3C", "#FFD9B5"][i % 3]}"/>`;
                 el.append(s);
                 const turn = i / 22 * 2 * Math.PI, far = 60 + Math.random() * 90, dx = Math.cos(turn) * far, dy = Math.sin(turn) * far - 40;
                 s.animate([
@@ -327,7 +327,7 @@
         const home = document.querySelector(".testimonials .center-head"), related = document.querySelector("main.b-post .b-related, article .b-related");
         if (APP || !(home || related)) return;
         const st = document.createElement("style");
-        st.textContent = `.asl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;width:fit-content;max-width:100%;box-sizing:border-box;margin:24px auto;padding:12px 24px;border-radius:24px;background:#0C2340;color:#fff;font-size:16px;line-height:1.5;font-weight:600;text-align:center;text-wrap:balance}.asl span{display:inline-flex;gap:2px}.asl svg{width:20px;height:20px;fill:#F5C542}.center-head .asl{margin-bottom:0}@media (prefers-reduced-motion:no-preference){.asl.go svg{animation:aslPop .6s cubic-bezier(.34,1.56,.5,1) both;animation-delay:calc(var(--i)*90ms)}}@keyframes aslPop{from{opacity:0;transform:scale(.2) rotate(-60deg)}to{opacity:1;transform:none}}`;
+        st.textContent = `.asl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;width:fit-content;max-width:100%;box-sizing:border-box;margin:24px auto;padding:12px 24px;border-radius:24px;background:#7A1F12;color:#fff;font-size:16px;line-height:1.5;font-weight:600;text-align:center;text-wrap:balance}.asl span{display:inline-flex;gap:2px}.asl svg{width:20px;height:20px;fill:#E8610F}.center-head .asl{margin-bottom:0}@media (prefers-reduced-motion:no-preference){.asl.go svg{animation:aslPop .6s cubic-bezier(.34,1.56,.5,1) both;animation-delay:calc(var(--i)*90ms)}}@keyframes aslPop{from{opacity:0;transform:scale(.2) rotate(-60deg)}to{opacity:1;transform:none}}`;
         document.head.append(st);
         const el = document.createElement("p"), text = document.createElement("b");
         el.className = "asl notranslate";

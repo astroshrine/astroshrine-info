@@ -6,9 +6,9 @@
     padding:clamp(40px,7vw,84px) clamp(22px,5vw,64px);
     color:#fff;
     background:
-        radial-gradient(600px 300px at 85% 20%,rgba(240,196,58,.22),transparent 70%),
-        radial-gradient(500px 300px at 10% 110%,rgba(196,92,38,.30),transparent 70%),
-        linear-gradient(160deg,var(--shila) 0%,#0A1B33 100%);
+        radial-gradient(600px 300px at 85% 20%,rgba(255,160,90,.22),transparent 70%),
+        radial-gradient(500px 300px at 10% 110%,rgba(224,85,0,.30),transparent 70%),
+        linear-gradient(160deg,var(--shila) 0%,#5E120C 100%);
 }
 
 .pc-hero-in{position:relative;z-index:1;max-width:680px}
@@ -18,9 +18,9 @@
 .pc-jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6rem}
 .pc-jump a{
     display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
-    border:1px solid rgba(240,196,58,.45);color:#fff;font-weight:600;transition:background .15s;
+    border:1px solid rgba(255,174,112,.45);color:#fff;font-weight:600;transition:background .15s;
 }
-.pc-jump a:hover{background:rgba(240,196,58,.16)}
+.pc-jump a:hover{background:rgba(255,160,90,.16)}
 
 .pc-section{margin:0 0 4.5rem;scroll-margin-top:100px}
 .pc-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.2rem 2rem;margin-bottom:1.5rem}
@@ -44,12 +44,12 @@
 /* sunrise / sunset card */
 .pc-sun{
     grid-row:span 2;border-radius:20px;padding:22px;color:#fff;
-    background:linear-gradient(180deg,#183A66 0%,var(--shila) 70%);
+    background:linear-gradient(180deg,#8E2A16 0%,var(--shila) 70%);
 }
 .pc-sun svg{width:100%;color:var(--chandan);display:block}
-.pc-sun-dot{fill:var(--chandan);filter:drop-shadow(0 0 10px rgba(240,196,58,.9))}
+.pc-sun-dot{fill:var(--chandan);filter:drop-shadow(0 0 10px rgba(232,97,15,.9))}
 .pc-sun-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
-.pc-sun-facts div{background:rgba(255,255,255,.06);border:1px solid rgba(240,196,58,.2);border-radius:12px;padding:10px 12px}
+.pc-sun-facts div{background:rgba(255,255,255,.06);border:1px solid rgba(255,174,112,.2);border-radius:12px;padding:10px 12px}
 .pc-sun-facts i{color:var(--chandan);font-size:18px}
 .pc-sun-facts small{display:block;color:rgba(255,255,255,.65);font-size:12px}
 .pc-sun-facts b{font-size:16px}
@@ -61,10 +61,10 @@
     background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;
     box-shadow:var(--shadow);display:flex;flex-direction:column;gap:2px;
 }
-.pc-anga-head{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sindoor)}
+.pc-anga-head{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sindoor-d,#B84300)}
 .pc-anga-head i{font-size:17px}
 .pc-anga b{font-family:var(--font-h);font-size:20px;margin-top:6px}
-.pc-hi{font-family:'Tiro Devanagari Hindi',var(--font-h);color:var(--muted);font-size:15px}
+.pc-hi{font-family:'Lato','Mukta','Segoe UI',Arial,sans-serif;color:var(--muted);font-size:15px}
 .pc-anga small{color:var(--muted);font-size:13.5px}
 .pc-anga .pc-next{margin-top:4px;padding-top:6px;border-top:1px dashed var(--line)}
 
@@ -93,7 +93,7 @@
 }
 .rf-sign:hover{border-color:var(--chandan);transform:translateY(-1px)}
 .rf-sign[aria-pressed="true"]{background:var(--shila);border-color:var(--shila);color:#fff}
-.rf-glyph{font-size:24px;line-height:1.2;color:var(--sindoor)}
+.rf-glyph{font-size:24px;line-height:1.2;color:var(--sindoor-d,#B84300)}
 .rf-sign[aria-pressed="true"] .rf-glyph{color:var(--chandan)}
 .rf-sign b{font-size:14px}
 .rf-sign small{font-size:12px;opacity:.7}
@@ -121,7 +121,7 @@
 .rf-skel{height:18px;border-radius:8px;margin:14px 0;background:linear-gradient(90deg,var(--bhasma) 25%,#fff 50%,var(--bhasma) 75%);background-size:200% 100%;animation:pc-shine 1.2s infinite}
 .rf-skel--short{width:60%}
 .rf-more{display:inline-block;margin-top:14px;font-weight:600;color:var(--sindoor-d)}
-.rf-more:hover{color:var(--rudraksha)}
+.rf-more:hover{color:var(--sindoor-d,#B84300)}
 @keyframes pc-shine{to{background-position:-200% 0}}
 
 .pc-cta{
@@ -160,7 +160,7 @@
 .orb-wheel,.orb-nak{will-change:transform}
 .orb-halo{
     position:absolute;inset:18%;border-radius:50%;
-    background:radial-gradient(circle,rgba(240,196,58,.30),rgba(196,92,38,.10) 45%,transparent 70%);
+    background:radial-gradient(circle,rgba(255,160,90,.30),rgba(224,85,0,.10) 45%,transparent 70%);
     filter:blur(10px);transform:translateZ(-60px);
 }
 .orb-wheel{transform:translateZ(0)}
@@ -168,19 +168,19 @@
 .orb-glyphs span{
     position:absolute;display:grid;place-items:center;width:9%;aspect-ratio:1;border-radius:50%;
     margin:-4.5% 0 0 -4.5%; /* centred on its point; margins, not translate, because GSAP owns the transform */
-    font:clamp(14px,1.6vw,21px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:#F0C43A;
-    background:rgba(12,35,64,.35);border:1px solid rgba(240,196,58,.22);
+    font:clamp(14px,1.6vw,21px)/1 'Segoe UI Symbol','Noto Sans Symbols 2',serif;color:#FFC58A;
+    background:rgba(94,18,12,.35);border:1px solid rgba(255,174,112,.22);
     will-change:transform;
 }
-.orb-glyphs span.is-sun{border-color:#F0C43A;box-shadow:0 0 16px rgba(240,196,58,.55)}
-.orb-glyphs span.is-moon{border-color:#EDE7D6;box-shadow:0 0 16px rgba(237,231,214,.45)}
+.orb-glyphs span.is-sun{border-color:#F0A868;box-shadow:0 0 16px rgba(232,97,15,.55)}
+.orb-glyphs span.is-moon{border-color:#EBD9C9;box-shadow:0 0 16px rgba(235,217,201,.45)}
 .orb-core{position:absolute;inset:36%;transform:translateZ(70px)}
 .orb-core svg{width:100%;height:100%;overflow:visible}
 .orb-label{
     position:absolute;left:50%;top:66%;transform:translate(-50%,0) translateZ(90px);
     display:flex;flex-direction:column;align-items:center;gap:2px;white-space:nowrap;
     padding:5px 14px;border-radius:999px;color:#fff;
-    background:rgba(12,35,64,.55);border:1px solid rgba(240,196,58,.35);backdrop-filter:blur(8px);
+    background:rgba(94,18,12,.55);border:1px solid rgba(255,174,112,.35);backdrop-filter:blur(8px);
 }
 .orb-label b{font-family:var(--font-h);font-size:13px;color:var(--chandan)}
 .orb-label small{font-size:11px;color:rgba(255,255,255,.75)}
