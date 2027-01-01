@@ -22,7 +22,7 @@
     // ─── Orrery (Panchang page) ─────────────────────────────────────────────────────────
     const sky = window.pcSkyNow ? window.pcSkyNow() : null;
     const zod = hero.querySelector(".orb-zodiac"), nak = hero.querySelector(".orb-nak"), glyphBox = hero.querySelector(".orb-glyphs");
-    const gold = "#FFC58A";
+    const gold = "#FFFFFF";
     let arc = null;
     if (zod) {
 
@@ -58,7 +58,7 @@
     if (sky) {
         const defs = svgEl(zod, "defs", {});
         const lg = svgEl(defs, "linearGradient", { id: "orb-arc-g", x1: 0, y1: 0, x2: 1, y2: 1 });
-        svgEl(lg, "stop", { offset: 0, "stop-color": "#E8610F" });
+        svgEl(lg, "stop", { offset: 0, "stop-color": "#FFFFFF" });
         svgEl(lg, "stop", { offset: 1, "stop-color": gold });
         const R = 225, [sx, sy] = pt(R, sky.sun), [mx, my] = pt(R, sky.moon);
         arc = svgEl(zod, "path", {
@@ -69,8 +69,8 @@
         svgEl(sunDot, "circle", { cx: sx, cy: sy, r: 16, fill: gold, "fill-opacity": .25 });
         svgEl(sunDot, "circle", { cx: sx, cy: sy, r: 8, fill: gold });
         const moonDot = svgEl(zod, "g", { class: "orb-dot" });
-        svgEl(moonDot, "circle", { cx: mx, cy: my, r: 16, fill: "#F3DCCB", "fill-opacity": .2 });
-        svgEl(moonDot, "circle", { cx: mx, cy: my, r: 8, fill: "#F3DCCB" });
+        svgEl(moonDot, "circle", { cx: mx, cy: my, r: 16, fill: "#FFFFFF", "fill-opacity": .2 });
+        svgEl(moonDot, "circle", { cx: mx, cy: my, r: 8, fill: "#FFFFFF" });
 
         // names are "English|हिंदी"; a Hindi page (the Rashifal pages) shows the Hindi ones
         const hiPage = document.documentElement.dataset.defaultLang === "hi" || document.documentElement.lang === "hi";
@@ -91,8 +91,8 @@
         const defs = svgEl(core, "defs", {});
         const rg = svgEl(defs, "radialGradient", { id: "orb-corona" });
         svgEl(rg, "stop", { offset: 0, "stop-color": gold, "stop-opacity": .55 });
-        svgEl(rg, "stop", { offset: .55, "stop-color": "#E8610F", "stop-opacity": .15 });
-        svgEl(rg, "stop", { offset: 1, "stop-color": "#E8610F", "stop-opacity": 0 });
+        svgEl(rg, "stop", { offset: .55, "stop-color": "#FFFFFF", "stop-opacity": .15 });
+        svgEl(rg, "stop", { offset: 1, "stop-color": "#FFFFFF", "stop-opacity": 0 });
         const mg = svgEl(defs, "radialGradient", { id: "orb-moon-g", cx: .4, cy: .38 });
         svgEl(mg, "stop", { offset: 0, "stop-color": "#FFFBEA" });
         svgEl(mg, "stop", { offset: 1, "stop-color": "#E2D6B4" });
@@ -102,7 +102,7 @@
             const [x1, y1] = pt(50, i * 15, 100), [x2, y2] = pt(i % 2 ? 58 : 68, i * 15, 100);
             svgEl(rays, "line", { x1, y1, x2, y2, "stroke-width": i % 2 ? 1 : 2 });
         }
-        svgEl(core, "circle", { cx: 100, cy: 100, r: 40, fill: "#5E120C", stroke: gold, "stroke-opacity": .35 });
+        svgEl(core, "circle", { cx: 100, cy: 100, r: 40, fill: "#FF6200", stroke: gold, "stroke-opacity": .35 });
         // lit part: right half while waxing, left while waning; the terminator is an ellipse of width r·|cos(elongation)|
         const e = sky ? sky.elong : 90, r = 40, rx = Math.abs(Math.cos(e * Math.PI / 180)) * r;
         const waxing = e < 180, crescent = waxing ? e < 90 : e > 270;
@@ -161,7 +161,7 @@ void main(){
   vec2 q=vec2(fbm(p*1.5+T*.045),fbm(p*1.5+vec2(5.2,1.3)-T*.035));
   vec2 s=vec2(fbm(p*1.5+q*2.2+vec2(1.7,9.2)+T*.06),fbm(p*1.5+q*2.2+vec2(8.3,2.8)-T*.05));
   float f=fbm(p*1.5+s*2.);
-  vec3 deep=vec3(.29,.055,.035), navy=vec3(.50,.13,.07), gold=vec3(1.,.66,.38), saff=vec3(.88,.33,.0);
+  vec3 deep=vec3(1.,.384,.0), navy=vec3(1.,.384,.0), gold=vec3(1.,.52,.2), saff=vec3(1.,.384,.0);
   vec3 c=mix(deep,navy,smoothstep(.25,.85,f));
   c=mix(c,saff*.6,smoothstep(.55,.95,s.x)*.42);
   c=mix(c,gold*.7,smoothstep(.62,1.,f*q.y*1.3)*.45);
@@ -170,7 +170,7 @@ void main(){
   vec2 gp=p*55.; vec2 id=floor(gp); float rnd=h(id);         /* stars, carried by the liquid */
   vec2 off=vec2(h(id+3.1),h(id+7.7))-.5;
   c+=step(.94,rnd)*smoothstep(.16,0.,length(fract(gp)-.5-off*.6))*(.45+.55*sin(T*1.5+rnd*80.))*.9;
-  c*=1.-.3*length(uv-vec2(.55,.5));
+  c*=1.-.03*length(uv-vec2(.55,.5));
   gl_FragColor=vec4(c,1.);
 }`;
         const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; };

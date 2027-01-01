@@ -1,60 +1,60 @@
 /* Puja article pages (/pujas/<slug>) and the list of pujas (/pujas). Made by tools/make-pujas.mjs. */
-body.pj-body{background:#FBF6F0}
-.pj-body .nav-wrap{position:sticky;top:0;z-index:40;background:#5E120C;padding:10px 0}
-.pj{color:#2B1712;font-family:'Lato','Mukta','Segoe UI',Arial,sans-serif}
+body.pj-body{background:#ffffff}
+.pj-body .nav-wrap{position:sticky;top:0;z-index:40;background:#ff6200;padding:10px 0}
+.pj{color:#000000;font-family:'Lato','Mukta','Segoe UI',Arial,sans-serif}
 /* style.css keeps every <main> in a padded column: undo that here, so the blue banner reaches both screen edges
    (the banner text, article and lists have their own width) */
 main.pj{max-width:none;padding:0}
 .pj .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.pj-hero{background:linear-gradient(160deg,#5E120C,#8E2A16);color:#fff;padding:40px 0 34px}
-.pj-crumb{font-size:13px;color:#FFD9B5;display:flex;flex-wrap:wrap;gap:6px}
-.pj-crumb a{color:#FFD9B5;text-decoration:none}
+.pj-hero{background:linear-gradient(#ff6200,#ff6200);color:#fff;padding:40px 0 34px}
+.pj-crumb{font-size:13px;color:#ffffff;display:flex;flex-wrap:wrap;gap:6px}
+.pj-crumb a{color:#ffffff;text-decoration:none}
 .pj-crumb a:hover{text-decoration:underline}
 .pj-hero h1{font:700 clamp(28px,4vw,42px)/1.25 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:10px 0 8px;color:#fff}
-.pj-hero p.pj-lead{font-size:18px;line-height:1.6;max-width:760px;margin:0;color:#FBF3EC}
+.pj-hero p.pj-lead{font-size:18px;line-height:1.6;max-width:760px;margin:0;color:#ffffff}
 .pj-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.pj-meta span{background:rgba(255,160,90,.16);border:1px solid rgba(255,174,112,.4);color:#FFD9B5;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
-.pj-book{display:inline-flex;align-items:center;gap:8px;background:#E05500;color:#fff!important;font-weight:700;font-size:16px;padding:12px 20px;border-radius:12px;text-decoration:none;margin-top:18px}
+.pj-meta span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#ffffff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.pj-book{display:inline-flex;align-items:center;gap:8px;background:#ff6200;color:#fff!important;font-weight:700;font-size:16px;padding:12px 20px;border-radius:12px;text-decoration:none;margin-top:18px}
 .pj-book:hover{filter:brightness(1.05)}
 .pj-main{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;padding:26px 20px 60px;max-width:1120px;margin:0 auto}
-.pj h2{font:700 23px/1.35 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:28px 0 10px;color:#7A1712}
-.pj article p,.pj article li{font-size:17px;line-height:1.75;color:#2B1712}
+.pj h2{font:700 23px/1.35 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:28px 0 10px;color:#000000}
+.pj article p,.pj article li{font-size:17px;line-height:1.75;color:#000000}
 .pj article > p{margin:0 0 12px}
 .pj article li{margin-bottom:4px}
 .pj article ul{padding-left:22px}
 .pj-steps{counter-reset:s;list-style:none;padding:0!important;display:grid;gap:10px}
-.pj-steps li{counter-increment:s;background:#fff;border:1px solid #EBD9C9;border-radius:12px;padding:12px 14px 12px 52px;position:relative}
-.pj-steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:#E05500;color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
-.pj-faq details{background:#fff;border:1px solid #EBD9C9;border-radius:12px;padding:12px 16px;margin-bottom:10px}
-.pj-faq summary{font-weight:700;cursor:pointer;color:#2B1712;font-size:17px}
+.pj-steps li{counter-increment:s;background:#fff;border:1px solid #e4e4e4;border-radius:12px;padding:12px 14px 12px 52px;position:relative}
+.pj-steps li::before{content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:#ff6200;color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.pj-faq details{background:#fff;border:1px solid #e4e4e4;border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.pj-faq summary{font-weight:700;cursor:pointer;color:#000000;font-size:17px}
 .pj-faq details p{margin:8px 0 0}
-.pj-band{margin-top:34px;background:linear-gradient(120deg,#5E120C,#8E2A16);color:#fff;border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.pj-band{margin-top:34px;background:linear-gradient(#ff6200,#ff6200);color:#fff;border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .pj-band h3{font:700 21px/1.35 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:0 0 4px;color:#fff}
-.pj article .pj-band p{color:#F0DCCB;margin:0;font-size:15px;line-height:1.5}
+.pj article .pj-band p{color:#fff;margin:0;font-size:15px;line-height:1.5}
 .pj-band .pj-book{margin:0}
 .pj-pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.pj-pn a{background:#fff;border:1px solid #EBD9C9;border-radius:12px;padding:12px 14px;color:#2B1712;text-decoration:none;font-weight:700;display:flex;flex-direction:column}
-.pj-pn a small{color:#8A6E60;font-weight:400}
+.pj-pn a{background:#fff;border:1px solid #e4e4e4;border-radius:12px;padding:12px 14px;color:#000000;text-decoration:none;font-weight:700;display:flex;flex-direction:column}
+.pj-pn a small{color:#767676;font-weight:400}
 .pj-pn a.pj-next{text-align:right}
-.pj-pn a:hover{border-color:#F0A868}
-.pj article p.pj-note{font-size:14px;color:#5F4B43;margin-top:22px}
-.pj-side .pj-box{background:#fff;border:1px solid #EBD9C9;border-radius:14px;padding:14px;position:sticky;top:96px}
-.pj-side h4{margin:0 0 8px;font:700 15px 'Lato','Mukta','Segoe UI',Arial,sans-serif;color:#B84300}
-.pj-side a{display:block;padding:7px 10px;border-radius:8px;color:#2B1712;text-decoration:none;font-size:15px}
-.pj-side a:hover{background:#FBF6F0}
-.pj-side a[aria-current]{background:#FBF6F0;font-weight:700;box-shadow:inset 3px 0 0 #E05500}
-.pj-side a.pj-all{margin-top:8px;color:#B84300;font-weight:700}
+.pj-pn a:hover{border-color:#dedede}
+.pj article p.pj-note{font-size:14px;color:#555555;margin-top:22px}
+.pj-side .pj-box{background:#fff;border:1px solid #e4e4e4;border-radius:14px;padding:14px;position:sticky;top:96px}
+.pj-side h4{margin:0 0 8px;font:700 15px 'Lato','Mukta','Segoe UI',Arial,sans-serif;color:#000000}
+.pj-side a{display:block;padding:7px 10px;border-radius:8px;color:#000000;text-decoration:none;font-size:15px}
+.pj-side a:hover{background:#ffffff}
+.pj-side a[aria-current]{background:#ffffff;font-weight:700;box-shadow:inset 3px 0 0 #ff6200}
+.pj-side a.pj-all{margin-top:8px;color:#000000;font-weight:700}
 /* list of pujas */
 .pj-list{max-width:1120px;margin:0 auto;padding:10px 20px 60px}
 .pj-list h2{display:flex;align-items:center;gap:10px}
 .pj-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.pj-card{background:#fff;border:1px solid #EBD9C9;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#2B1712;transition:border-color .15s,transform .15s}
-.pj-card:hover{border-color:#F0A868;transform:translateY(-2px)}
-.pj-card h3{font:700 17px/1.35 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:0;color:#7A1712}
-.pj-card p{font-size:15px;line-height:1.55;color:#5F4B43;margin:0;flex:1}
-.pj-card small{display:flex;justify-content:space-between;color:#B84300;font-weight:700;font-size:14px}
-.pj-card small b{color:#8A6E60;font-weight:600}
-.pj-hero .pj-temple{display:inline-block;margin-top:14px;color:#FFD9B5;font-weight:600}
+.pj-card{background:#fff;border:1px solid #e4e4e4;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#000000;transition:border-color .15s,transform .15s}
+.pj-card:hover{border-color:#dedede;transform:translateY(-2px)}
+.pj-card h3{font:700 17px/1.35 'Lato','Mukta','Segoe UI',Arial,sans-serif;margin:0;color:#000000}
+.pj-card p{font-size:15px;line-height:1.55;color:#555555;margin:0;flex:1}
+.pj-card small{display:flex;justify-content:space-between;color:#000000;font-weight:700;font-size:14px}
+.pj-card small b{color:#767676;font-weight:600}
+.pj-hero .pj-temple{display:inline-block;margin-top:14px;color:#ffffff;font-weight:600}
 @media (max-width:860px){
     .pj-main{grid-template-columns:1fr}
     .pj-side .pj-box{position:static}
@@ -64,7 +64,7 @@ main.pj{max-width:none;padding:0}
 /* the puja's photo: beside the title, under it on phones; on the list, on top of each card */
 .pj-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:center}
 .pj-fig{margin:0}
-.pj-fig img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:3px solid rgba(255,174,112,.45);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.pj-fig img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:3px solid rgba(255,255,255,.45);box-shadow:0 16px 40px rgba(0,0,0,.35)}
 .pj-card img{display:block;max-width:none;width:calc(100% + 32px);margin:-16px -16px 6px;height:170px;object-fit:cover;border-radius:14px 14px 0 0}
 .pj-card{overflow:hidden}
 @media (max-width:860px){
@@ -72,15 +72,15 @@ main.pj{max-width:none;padding:0}
     .pj-fig{order:-1;max-width:320px}
 }
 /* "before you book" questions: the same look as the FAQ, with a gold edge */
-.pj-before details{border-left:3px solid #F0A868}
+.pj-before details{border-left:3px solid #dedede}
 /* information pages (not bookable): the note above the related-puja band */
-.pj article p.pj-info-note{background:#FBF6F0;border:1px solid #FFD9B5;border-radius:12px;padding:10px 14px;color:#B84300;margin-top:30px}
+.pj article p.pj-info-note{background:#ffffff;border:1px solid #dedede;border-radius:12px;padding:10px 14px;color:#000000;margin-top:30px}
 .pj-hero .pj-blogs-link{margin-left:18px}
-.pj article > .pj-answer{margin:0 0 18px;padding:14px 18px;background:#FBF6F0;border-left:4px solid #F0A868;border-radius:8px;color:#2B1712}
+.pj article > .pj-answer{margin:0 0 18px;padding:14px 18px;background:#ffffff;border-left:4px solid #dedede;border-radius:8px;color:#000000}
 /* written in Hindi only: hidden while the page is read in another language */
 html:not([lang="hi"]) [data-hi-only]{display:none}
 .pj article .pj-read{margin:18px 0 0;line-height:1.9}
-.pj article .pj-read a{color:#B84300;text-decoration:underline}
+.pj article .pj-read a{color:#000000;text-decoration:underline}
 /* Urdu: read from the right */
 main.pj[dir="rtl"]{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif;line-height:2}
 main.pj[dir="rtl"] :is(h1,h2,h3){font-family:inherit;line-height:1.6}
@@ -88,5 +88,9 @@ main.pj[dir="rtl"] article ul{padding-left:0;padding-right:22px}
 main.pj[dir="rtl"] .pj-steps li{padding-left:16px;padding-right:52px}
 main.pj[dir="rtl"] .pj-steps li::before{left:auto;right:14px}
 main.pj[dir="rtl"] .pj-pn a.pj-next{text-align:left}
-main.pj[dir="rtl"] .pj-before details{border-left:0;border-right:3px solid #F0A868}
+main.pj[dir="rtl"] .pj-before details{border-left:0;border-right:3px solid #dedede}
 main.pj[dir="rtl"] .pj-hero .pj-blogs-link{margin-left:0;margin-right:18px}
+
+/* ===== Orange blocks: white buttons with black text ===== */
+.pj-hero .pj-book,.pj-band .pj-book{background:#fff;color:#000!important}
+.pj-hero .pj-book:hover,.pj-band .pj-book:hover{background:#f5f5f5;filter:none}
