@@ -190,7 +190,6 @@ if (clock) {
 (() => {
     const hx = document.querySelector(".hx");
     if (!hx || matchMedia("(prefers-reduced-motion: reduce)").matches || !matchMedia("(hover: hover) and (pointer: fine)").matches) return;
-    const stage = hx.querySelector(".hx-stage");
     const tiles = [...hx.querySelectorAll(".hx-tile")];
     let raf = 0, ev = null;
     const frame = () => {
@@ -200,10 +199,6 @@ if (clock) {
         // the starry background and the zodiac wheel drift a few px against the pointer (depth)
         hx.style.setProperty("--sx", x.toFixed(3));
         hx.style.setProperty("--sy", y.toFixed(3));
-        if (stage) {
-            stage.style.setProperty("--ry", (-8 + x * 12).toFixed(2) + "deg");
-            stage.style.setProperty("--rx", (4 - y * 8).toFixed(2) + "deg");
-        }
         tiles.forEach(t => {
             const b = t.getBoundingClientRect();
             t.style.setProperty("--mx", (ev.clientX - b.left).toFixed(0) + "px");
@@ -212,7 +207,6 @@ if (clock) {
     };
     hx.addEventListener("pointermove", e => { ev = e; if (!raf) raf = requestAnimationFrame(frame); }, { passive: true });
     hx.addEventListener("pointerleave", () => {
-        if (stage) { stage.style.removeProperty("--ry"); stage.style.removeProperty("--rx"); }
         hx.style.removeProperty("--sx"); hx.style.removeProperty("--sy");
     });
 })();
