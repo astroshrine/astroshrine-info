@@ -1046,3 +1046,7 @@ body:has(.sw-home){overflow-x:clip}
 .sw-win .ls-15,.sw-win .ls-cap{fill:#000}.sw-win .ls-c rect{fill:#ff6200;stroke:#fff}
 .sw-svc span{color:#fff}
 .ap-slide .ap-hi,.ap-slide .ap-sub{color:#555}
+
+/* Shining headings: one plain colour, so no letter ever takes the colour of the page behind it */
+.sw-hero-navy h1 .sw-w--hl,.sw-team__h span,.sw-stage__h span,.sw-proud__b{background:linear-gradient(#ffffff,#ffffff);-webkit-background-clip:text;background-clip:text}
+.sw-suite__title span{background:linear-gradient(#ff6200,#ff6200);-webkit-background-clip:text;background-clip:text}
