@@ -61,6 +61,40 @@
         ur: ["آج کا راشی پھل", "ہفتہ وار راشی پھل", "ماہانہ راشی پھل", "سالانہ راشی پھل 2027", "محبت کا راشی پھل", "کیریئر کا راشی پھل", "دولت کا راشی پھل", "صحت کا راشی پھل"],
         sa: ["अद्यतनं राशिफलम्", "साप्ताहिकं राशिफलम्", "मासिकं राशिफलम्", "वार्षिकं राशिफलम् 2027", "प्रेमराशिफलम्", "वृत्तिराशिफलम्", "धनराशिफलम्", "स्वास्थ्यराशिफलम्"]
     };
+    // Our Mobile App: the web app's astrologers, the web app, Google Play and the AstroGems store, in the page's language.
+    const WEBAPP = { ne: "hi", sa: "hi", ur: "en" };   // the web app does not have these three
+    const APP_LINKS = {
+        en: ["Talk to Astrologer", "AstroShrine Web App", "Android App", "AstroGems Store"],
+        hi: ["ज्योतिषी से बात करें", "AstroShrine वेब ऐप", "Android ऐप", "AstroGems स्टोर"],
+        bn: ["জ্যোতিষীর সঙ্গে কথা বলুন", "AstroShrine ওয়েব অ্যাপ", "Android অ্যাপ", "AstroGems স্টোর"],
+        mr: ["ज्योतिषांशी बोला", "AstroShrine वेब ॲप", "Android ॲप", "AstroGems स्टोअर"],
+        gu: ["જ્યોતિષી સાથે વાત કરો", "AstroShrine વેબ એપ", "Android એપ", "AstroGems સ્ટોર"],
+        pa: ["ਜੋਤਸ਼ੀ ਨਾਲ ਗੱਲ ਕਰੋ", "AstroShrine ਵੈੱਬ ਐਪ", "Android ਐਪ", "AstroGems ਸਟੋਰ"],
+        or: ["ଜ୍ୟୋତିଷଙ୍କ ସହ କଥା ହୁଅନ୍ତୁ", "AstroShrine ୱେବ୍ ଆପ୍", "Android ଆପ୍", "AstroGems ଷ୍ଟୋର୍"],
+        as: ["জ্যোতিষীৰ সৈতে কথা পাতক", "AstroShrine ৱেব এপ", "Android এপ", "AstroGems ষ্ট'ৰ"],
+        ta: ["ஜோதிடரிடம் பேசுங்கள்", "AstroShrine வெப் ஆப்", "Android ஆப்", "AstroGems ஸ்டோர்"],
+        te: ["జ్యోతిష్కుడితో మాట్లాడండి", "AstroShrine వెబ్ యాప్", "Android యాప్", "AstroGems స్టోర్"],
+        kn: ["ಜ್ಯೋತಿಷಿಯೊಂದಿಗೆ ಮಾತನಾಡಿ", "AstroShrine ವೆಬ್ ಆ್ಯಪ್", "Android ಆ್ಯಪ್", "AstroGems ಸ್ಟೋರ್"],
+        ml: ["ജ്യോതിഷിയോട് സംസാരിക്കൂ", "AstroShrine വെബ് ആപ്പ്", "Android ആപ്പ്", "AstroGems സ്റ്റോർ"],
+        ne: ["ज्योतिषीसँग कुरा गर्नुहोस्", "AstroShrine वेब एप", "Android एप", "AstroGems स्टोर"],
+        ur: ["نجومی سے بات کریں", "AstroShrine ویب ایپ", "Android ایپ", "AstroGems اسٹور"],
+        sa: ["ज्योतिषिणा सह वदतु", "AstroShrine वेब-ऐप्", "Android ऐप्", "AstroGems आपणः"]
+    };
+    document.querySelectorAll('.nav-links > li > a[href$="#app"]').forEach(a => {
+        const ul = document.createElement("ul");
+        ul.className = "nav-sub";
+        ul.setAttribute("data-no-i18n", "");
+        a.parentElement.classList.add("nav-drop");
+        a.after(ul);
+        const fill = () => {
+            const code = APP_LINKS[document.documentElement.lang] ? document.documentElement.lang : "en", web = "https://app.astroshrine.in/" + (WEBAPP[code] || code);
+            const to = [[web + "/astrologers", "chats-circle"], [web, "globe"], ["https://play.google.com/store/apps/details?id=com.astroshrine", "google-play-logo"], ["https://astrogems.astroshrine.in", "diamond"]];
+            ul.innerHTML = to.map(([href, icon], i) => `<li><a href="${href}" target="_blank" rel="noopener"><i class="ph ph-${icon}" aria-hidden="true"></i>${esc(APP_LINKS[code][i])}</a></li>`).join("");
+        };
+        fill();
+        new MutationObserver(fill).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+    });
+
     const menuItem = (href, icon, name) => `<li${href === location.pathname.replace(/\.html$/, "") ? ' class="is-here"' : ""}><a href="${href}"><i class="ph ph-${icon}" aria-hidden="true"></i>${esc(name)}</a></li>`;
     const drops = [...document.querySelectorAll(".nav-links .nav-drop")].map(li => ({ a: li.querySelector("a"), ul: li.querySelector(".nav-sub") })).filter(d => d.ul);
     // on phones the lists are closed, or the menu is several screens long: the arrow beside the name opens one
