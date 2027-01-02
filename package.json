@@ -15,6 +15,7 @@
     "rashifal:periods": "node tools/make-rashifal-periods.mjs",
     "pujas": "node tools/make-pujas.mjs",
     "services": "node tools/make-service-pages.mjs && node tools/make-rashifal.mjs && node tools/make-pujas.mjs && node tools/make-prediction-2027.mjs && node tools/make-horoscope-2027.mjs",
+    "rashi-milan": "node tools/make-rashi-milan.mjs",
     "lang:pages": "node tools/make-lang-pages.mjs"
   },
   "dependencies": {

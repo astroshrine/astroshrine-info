@@ -130,3 +130,5 @@ main[dir="rtl"]{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic','Segoe UI',
 main[dir="rtl"] :is(h1,h2,h3){font-family:inherit;line-height:1.5}
 main[dir="rtl"] .pc-orrery{right:auto;left:26px}
 @media (max-width:960px){main[dir="rtl"] .pc-orrery{left:-180px}}
+/* first button on the orange hero: white, so it does not disappear into the orange */
+.sv-hero .sv-hero-btns .btn-gold{background:#fff;color:#000;box-shadow:none}
