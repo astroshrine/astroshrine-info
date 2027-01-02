@@ -1,0 +1,25 @@
+/* /rashi-milan and /naam-se-rashi (tools/make-rashi-milan.mjs) */
+.rm-grid td,.rm-grid th{text-align:center}
+.rm-grid td:first-child,.rm-grid th:first-child{text-align:start}
+.rm-grid small{display:block;color:var(--muted);font-weight:500}
+.rm-n{font-size:18px}
+.rm-ok{color:#15803D}
+.rm-key{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:999px;border:1px solid #dedede;font-size:12.5px;color:#555;white-space:nowrap}
+.rm-all{min-width:980px;font-size:14px}
+.rm-all th,.rm-all td{padding:0;text-align:center;vertical-align:middle;border-inline-start:1px solid var(--line)}
+.rm-all th{padding:10px 4px}
+.rm-all td:first-child,.rm-all th:first-child{position:sticky;inset-inline-start:0;background:#fff;padding:10px 12px;text-align:start;border-inline-start:0}
+.rm-all td a{display:block;padding:12px 4px;color:#000;text-decoration:none;font-weight:600;white-space:nowrap}
+.rm-all td a:hover{text-decoration:underline}
+.rm-find{max-width:640px;padding:22px;border:1px solid #dedede;border-radius:18px;background:#fff}
+.rm-find label{display:block;font-weight:700;margin-bottom:10px}
+.rm-find>div{display:flex;gap:10px;flex-wrap:wrap}
+.rm-find input{flex:1 1 220px;min-width:0;padding:12px 16px;border:1px solid #bbb;border-radius:12px;font:inherit}
+.rm-find input:focus-visible{outline:2px solid #FF6200;outline-offset:1px}
+.rm-find small{color:#555}
+.rm-out{min-height:1.6em;margin:14px 0 8px!important}
+.rm-out b{font-size:20px}
+.hz-mixed.hz-tag{border:1px solid #dedede}
+.sv-prose:has(.rm-all){max-width:none}
+.rm-grid,.rm-koot{min-width:0}
+@media (max-width:600px){.rm-grid th,.rm-grid td,.rm-koot th,.rm-koot td{padding:9px 8px;font-size:13.5px}.rm-grid td:first-child,.rm-koot td:first-child{white-space:normal}.rm-grid .rm-key{display:table;margin:4px auto 0}}
