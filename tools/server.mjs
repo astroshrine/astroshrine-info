@@ -5,11 +5,21 @@ import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
 import http from "node:http";
 import https from "node:https";
+import { makeBlogPages } from "./make-blog-pages.mjs";
 
 const PORT = Number(process.env.PORT) || 3000;
 const SITE_PORT = PORT === 3999 ? 3998 : 3999;   // "serve", reachable only on this machine
 const KUNDLI = new URL(process.env.KUNDLI_ORIGIN || "https://kundaliweb-production.up.railway.app");
 const isKundli = url => /^\/kundli(?=[/?]|$)/.test(url);
+
+// /blog is the first of the light pages the post list is split into; if they cannot be written, it is the full list as before
+let blogPages = false;
+try {
+    const { posts, pages } = makeBlogPages();
+    blogPages = true;
+    console.log(`blog: ${posts} posts on ${pages} pages`);
+} catch (e) { console.error(`blog pages not made, /blog shows the full list: ${e.stack}`); }
+const isBlog = url => /^\/blog\/?(?=\?|$)/.test(url);
 
 const agents = { "http:": new http.Agent({ keepAlive: true }), "https:": new https.Agent({ keepAlive: true }) };
 // headers that belong to one connection only
@@ -49,6 +59,7 @@ const server = http.createServer((req, res) => {
         pass(req, res, KUNDLI, { ...headers, host: KUNDLI.host },
             '<!doctype html><meta name="viewport" content="width=device-width"><p>The kundli page is not opening right now. Please try again in a minute. <a href="/">AstroShrine</a></p>');
     } else {
+        if (blogPages && isBlog(req.url)) req.url = req.url.replace(/^\/blog\/?/, "/blog/page/1");
         pass(req, res, site, clean(req.headers), "Please try again in a minute.");
     }
 });

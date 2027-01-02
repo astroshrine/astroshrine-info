@@ -191,7 +191,32 @@ ${t(300, 414, "Gana, Bhakoot and Nadi together hold 21 of the 36 points.", { siz
 `);
 })();
 
-export const SVGS = { "guna-points": gunaPoints, "north-chart": northChart, "reading-order": readingOrder, "moon-houses": moonHouses, "numerology-calc": numerologyCalc, "lo-shu": loShu, palm, "hand-types": handTypes, "vastu-chakra": vastuChakra, "five-angas": fiveAngas, "rahu-kaal": rahuKaal };
+// ─── Tarot: a three-card spread, and the four suits ──────────────────────────────────
+const star = (cx, cy, r, n = 8) => `<path d="M${Array.from({ length: n * 2 }, (_, i) => pol(cx, cy, i % 2 ? r * 0.45 : r, i * 180 / n).map(f1).join(" ")).join("L")}Z" fill="${C.goldD}"/>`;
+const tarotCard = (x, y, num, name, art) => `<rect x="${x}" y="${y}" width="140" height="226" rx="14" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/><rect x="${x + 12}" y="${y + 36}" width="116" height="146" rx="8" fill="#F5F5F5"/>` + t(x + 70, y + 26, num, { size: 15, weight: 700 }) + art(x + 70, y + 109) + t(x + 70, y + 209, name, { size: 16, weight: 700 });
+const tarotSpread = svg(620, 360, "A three-card tarot spread: what was, what is, and the next step", `
+${t(310, 38, "A three-card spread", { size: 18, weight: 700 })}
+${tarotCard(50, 62, "XVIII", "The Moon", (x, y) => `<circle cx="${x}" cy="${y - 14}" r="34" fill="${C.goldD}"/><circle cx="${x + 15}" cy="${y - 22}" r="29" fill="#F5F5F5"/><path d="M${x - 46} ${y + 48}q11 -12 23 0t23 0t23 0t23 0" fill="none" stroke="${C.ink}" stroke-width="2"/>`)}
+${tarotCard(240, 62, "XVII", "The Star", (x, y) => star(x, y - 14, 38) + [[-38, 26], [-14, 44], [16, 44], [40, 26]].map(([a, b]) => `<circle cx="${x + a}" cy="${y + b}" r="3.5" fill="${C.ink}"/>`).join(""))}
+${tarotCard(430, 62, "XIX", "The Sun", (x, y) => Array.from({ length: 12 }, (_, i) => { const [a, b] = pol(x, y, 38, i * 30), [c, d] = pol(x, y, 52, i * 30); return `<path d="M${f1(a)} ${f1(b)}L${f1(c)} ${f1(d)}" stroke="${C.ink}" stroke-width="2"/>`; }).join("") + `<circle cx="${x}" cy="${y}" r="30" fill="${C.goldD}"/>`)}
+${[["What was", 120], ["What is", 310], ["Next step", 500]].map(([s, x]) => t(x, 318, s, { size: 16, weight: 700, fill: C.sindoor })).join("")}
+${t(310, 346, "An example layout. Readers use many others.", { size: 12.5, fill: C.muted })}
+`);
+const tarotSuits = (() => {
+    const L = `fill="none" stroke="${C.ink}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"`;
+    const suits = [
+        ["Cups", "Feelings, love", x => `<path d="M${x - 26} 92h52v14a26 26 0 0 1-52 0zM${x} 132v28M${x - 18} 160h36" ${L}/>`],
+        ["Wands", "Energy, work", x => `<path d="M${x - 16} 162L${x + 16} 88M${x - 2} 128q-20 -2 -22 -18q18 0 22 18M${x + 5} 112q18 2 24 -12q-16 -6 -24 12" ${L}/>`],
+        ["Swords", "Thought, conflict", x => `<path d="M${x} 86l7 12v44h-14v-44zM${x - 20} 142h40M${x} 142v20" ${L}/>`],
+        ["Pentacles", "Money, body, home", x => `<circle cx="${x}" cy="125" r="36" ${L}/><path d="M${[0, 2, 4, 1, 3].map(i => pol(x, 125, 26, i * 72).map(f1).join(" ")).join("L")}Z" ${L}/>`],
+    ];
+    return svg(660, 270, "The four tarot suits: Cups, Wands, Swords and Pentacles", `
+${t(330, 40, "The four suits of the Minor Arcana", { size: 18, weight: 700 })}
+${suits.map(([n, d, art], i) => { const x = 90 + i * 160; return `<rect x="${x - 72}" y="62" width="144" height="180" rx="16" fill="${C.paper}" stroke="${C.line}" stroke-width="2"/>${art(x)}` + t(x, 200, n, { size: 17, weight: 700 }) + t(x, 223, d, { size: 13, fill: C.muted }); }).join("\n")}
+`);
+})();
+
+export const SVGS = { "tarot-spread": tarotSpread, "tarot-suits": tarotSuits, "guna-points": gunaPoints, "north-chart": northChart, "reading-order": readingOrder, "moon-houses": moonHouses, "numerology-calc": numerologyCalc, "lo-shu": loShu, palm, "hand-types": handTypes, "vastu-chakra": vastuChakra, "five-angas": fiveAngas, "rahu-kaal": rahuKaal };
 
 // kind: photo (puja photo, cropped 4:3), screen (phone screenshot), diagram (SVG above)
 const P = (src, alt, caption) => ({ kind: "photo", src: `/pujas/img/${src}.jpg`, w: 1000, h: 1000, alt, caption });
@@ -236,6 +261,10 @@ export const FIGURES = {
     "/online-numerology-consultation": [
         { after: 0, ...D("numerology-calc", "Worked example of Mulank 5 and Bhagyank 7 for the date 14 August 1992", "Mulank uses the day of birth; Bhagyank uses the whole date.") },
         { after: 2, ...D("lo-shu", "Lo Shu grid for 14 August 1992 showing present and missing numbers", "The Lo Shu grid places each digit of the date in a fixed 3 × 3 square.") },
+    ],
+    "/tarot-reading": [
+        { after: 0, ...D("tarot-spread", "Three tarot cards, The Moon, The Star and The Sun, laid out as what was, what is and next step", "Three cards read in order: what was, what is, and the next step.") },
+        { after: 2, ...D("tarot-suits", "The four tarot suits with their themes: Cups, Wands, Swords and Pentacles", "Each suit has fourteen cards: ace to ten, and four court cards.") },
     ],
     "/online-vastu-consultant": [
         { after: 0, ...P("griha-pravesh-puja", "A couple entering a new home decorated with marigold garlands", "A new home is when many families first think about Vastu.") },

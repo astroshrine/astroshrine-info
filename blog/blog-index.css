@@ -203,3 +203,13 @@ body{overflow-x:clip;container-type:inline-size}
 
 /* Heading in plain white on the orange top, so no letter disappears while it shines */
 .b-index-head h1{background:none;-webkit-text-fill-color:#fff;color:#fff}
+
+/* the numbered pages of the list */
+.b-pages{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:0 0 72px;position:relative;z-index:1}
+.b-pages a,.b-pages>span{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;font-weight:600;font-size:16px;color:#000}
+.b-pages>span{min-width:0;padding:0 2px;color:#555}
+.b-pages a{border:1px solid #dedede;border-radius:999px;background:#fff;text-decoration:none}
+.b-pages a:hover{border-color:#000}
+.b-pages a[aria-current]{background:#FF6200;border-color:#FF6200;color:#fff}
+.b-langs{flex-basis:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0 0}
+.b-layout--list{display:block}
