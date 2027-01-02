@@ -11,3 +11,6 @@ node_modules/
 
 # design checker output (screenshots, Chrome profile)
 software/.taste-skill/
+
+# the blog list in pages, written by the server at start (tools/make-blog-pages.mjs)
+blog/page/

@@ -38,8 +38,26 @@
     // Newest 48 cards first; "Show more posts" reveals the next 48. Every card stays in the HTML for search engines.
     // The cards of the chosen language are moved to the front, so the newest of them comes first.
     const all = [...grid.querySelectorAll(".b-card")];
+    // www.astroshrine.in serves the list in pages of 48 (tools/make-blog-pages.mjs), already in order. When a language with
+    // posts of its own is chosen, the newest of them go on top of the first page.
+    const listPage = document.body.dataset.blogPage;
+    if (listPage) {
+        const own = (document.body.dataset.blogLangs || "").split(" ");
+        let asked = "";
+        const showOwn = async code => {
+            asked = code;
+            grid.querySelectorAll(".b-own").forEach(c => c.remove());
+            if (listPage !== "1" || !own.includes(code)) return;
+            const html = await fetch(`/blog/page/${code}/1`).then(r => r.ok ? r.text() : "").catch(() => "");
+            if (asked !== code || !html) return;
+            const cards = [...new DOMParser().parseFromString(html, "text/html").querySelectorAll(".b-card")].slice(0, 12);
+            cards.forEach(c => c.classList.add("b-own"));
+            grid.prepend(...cards);
+        };
+        document.addEventListener("blog-lang", e => { if (e.detail !== asked) showOwn(e.detail); });
+    }
     const count = document.querySelector(".b-count");
-    if (count) { count.textContent = `${all.length.toLocaleString("en-IN")} articles`; count.hidden = false; }
+    if (count && !listPage) { count.textContent = `${all.length.toLocaleString("en-IN")} articles`; count.hidden = false; }
     const PAGE = 48;
     let shown = PAGE;
     const more = document.createElement("button");
@@ -58,12 +76,13 @@
     };
     more.addEventListener("click", () => { shown += PAGE; showPage(); });
     document.addEventListener("blog-lang", e => {
-        if (e.detail === lang) return;
+        if (listPage || e.detail === lang) return;
         lang = e.detail;
         shown = PAGE;
         showPage();
     });
-    showPage();
+    if (listPage) more.remove();
+    else showPage();
 
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 

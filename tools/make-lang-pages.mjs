@@ -19,7 +19,7 @@ const CODES = ["hi", "bn", "mr", "gu", "pa", "or", "as", "ta", "te", "kn", "ml",
 const PAGES = ["index", "services", "kundli-milan", "free-online-kundli", "kundli-analysis", "online-astrologer-consultation", "panchang-shubh-muhurat",
     "daily-horoscope-rashifal", "online-puja-booking", "rudrabhishek-puja-booking", "online-vastu-consultant", "online-numerology-consultation",
     "online-palmistry-consultation", "spiritual-guidance", "vedic-healers", "astrologer-in-raipur", "best-astrology-app-india", "best-kundli-app",
-    "best-kundli-matching-app", "best-panchang-app", "best-app-to-talk-to-astrologer"];
+    "best-kundli-matching-app", "best-panchang-app", "best-app-to-talk-to-astrologer", "tarot-reading"];
 // The 2027 topic pages are written in Hindi (tools/make-horoscope-2027.mjs): their keys are the Hindi text, in
 // tools/lang-pages/2027/<code>.json, and English is one of their translations, at /en/horoscope-2027/...
 const TOPICS = ["career", "business", "money", "love", "marriage", "education", "foreign-travel", "property-vehicle", "lucky-rashis", "challenging-rashis"].map(t => `horoscope-2027/${t}`);

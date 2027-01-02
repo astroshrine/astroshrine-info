@@ -273,8 +273,8 @@ for (const p of PAGES) writeFileSync(join(ROOT, `${p.path.slice(1)}.html`), page
 
 // ─── /services: the hub the menu's "Services" link opens ────────────────────────────────
 const GROUPS = [
-    ["consult", "Talk to an expert", "Consultations", "Astrologers, palmists, numerologists and Vastu experts on chat or call, with the per-minute rate shown before you start.",
-        ["/astrologer-in-raipur", "/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/online-vastu-consultant"]],
+    ["consult", "Talk to an expert", "Consultations", "Astrologers, palmists, numerologists, tarot readers and Vastu experts on chat or call, with the per-minute rate shown before you start.",
+        ["/astrologer-in-raipur", "/online-astrologer-consultation", "/online-palmistry-consultation", "/online-numerology-consultation", "/tarot-reading", "/online-vastu-consultant"]],
     ["charts", "Kundli &amp; horoscope", "Your chart and your day", "Make your birth chart, understand what it says, and read the day ahead for your rashi.",
         ["/free-online-kundli", "/kundli-milan", "/kundli-analysis", "/daily-horoscope-rashifal", "/panchang-shubh-muhurat"]],
     ["puja", "Puja &amp; spiritual", "Pujas and spiritual practice", "Pujas performed by Vedic pundits in your name and gotra, and practices for a steadier mind.",

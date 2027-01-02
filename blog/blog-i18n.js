@@ -18,7 +18,9 @@
     const SKIP = "script,style,.lang-menu,[data-no-i18n]";
     const norm = s => s.replace(/\s+/g, " ").trim();
     // the page's name: "index" for /blog, else the post's slug
-    const page = (location.pathname.replace(/\/+$/, "").split("/blog")[1] || "").replace(/^\/|\.html$/g, "") || "index";
+    const page = (document.body.dataset.blogPage ? "" : location.pathname.replace(/\/+$/, "").split("/blog")[1] || "").replace(/^\/|\.html$/g, "") || "index";
+    // the list of posts comes in pages (tools/make-blog-pages.mjs): each has the translations of its own cards only
+    const listPage = document.body.dataset.blogPage;
 
     // The Kundli link of the blog's header, on every post, and Rashifal on the older posts that lack it
     const main = document.querySelector(".b-links");
@@ -51,7 +53,7 @@
         Kundli: { hi: "कुंडली", mr: "कुंडली", gu: "કુંડળી", bn: "কুণ্ডলী", as: "কুণ্ডলী", pa: "ਕੁੰਡਲੀ", or: "କୁଣ୍ଡଳୀ", ta: "ஜாதகம்", te: "జాతకం", kn: "ಜಾತಕ", ml: "ജാതകം" } };
     const withNav = (code, d) => Object.keys(d).length ? { ...Object.fromEntries(Object.entries(NAV).map(([k, v]) => [k, v[code]]).filter(([, v]) => v)), ...d } : d;
     const load = code => dicts[code] ? Promise.resolve(dicts[code])
-        : fetch(`/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = withNav(code, d)));
+        : fetch(listPage ? `/blog/page/${listPage}.${code}.json` : `/blog/i18n/${page}.${code}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => (dicts[code] = withNav(code, d)));
 
     const menus = [...document.querySelectorAll(".lang-menu")];
     const apply = (code) => {
